@@ -1,0 +1,34 @@
+{
+  "scope": "record_review_only",
+  "newFlight": false,
+  "newCapture": false,
+  "modelCalls": false,
+  "beforePorts": {
+    "5174": false,
+    "5180": false,
+    "5181": false,
+    "5182": false,
+    "41451": false
+  },
+  "started": {
+    "runtime": {
+      "processIdentity": {
+        "pid": 35800,
+        "creationTicks": "134384107751389331",
+        "executable": "C:\\Users\\35128\\AppData\\Local\\Programs\\Python\\Python311\\python.exe"
+      },
+      "commandKind": "runtime"
+    },
+    "web": {
+      "processIdentity": {
+        "pid": 18904,
+        "creationTicks": "134384107758767159",
+        "executable": "C:\\Program Files\\nodejs\\node.exe"
+      },
+      "commandKind": "web"
+    }
+  },
+  "runtimeInstance": "9bd773bab50540ec816e037e0e5fb4cb",
+  "ready": true,
+  "url": "http://127.0.0.1:5174/mission-report?source=observation_task&view=replay&taskId=observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf&runId=vertical-ed66cab6882046958ca15cad6ab45c7a"
+}

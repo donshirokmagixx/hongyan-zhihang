@@ -1,0 +1,50 @@
+{
+  "stage": "P1.11B",
+  "state": "complete",
+  "sourceVersion": "0.4.15",
+  "liveServicesAtResume": "stopped",
+  "flightSubmitted": true,
+  "scope": "One RGB/depth capture inside the existing fixed 0.4m checkpoint window; no route or hold extension",
+  "resume": "P1.11B complete. Next integrate finite movement/hold/capture into task contract and shared page/report flow; then P1 full-chain acceptance. Read health/current trial first. Never rerun this live_trial.py or earlier accepted scripts. A new motion requires fresh same-scene admission and a new run. One RGB/depth pair is data, not semantic inspection success; no continuous route imagery or target calibration claimed.",
+  "liveVersion": "0.4.15",
+  "sourceFiles": 125,
+  "runId": "vertical-9f992824323c475089219fc9751f81d7",
+  "completedAt": "2026-10-30T11:51:40.154420+08:00",
+  "outcome": "motion_passed_and_capture_received_unverified",
+  "metrics": {
+    "runId": "vertical-9f992824323c475089219fc9751f81d7",
+    "durationSeconds": 46.8119999999999,
+    "maxRiseMeters": 2.8110029697418213,
+    "maxPositiveXMeters": 0.43041555702686196,
+    "checkpointX": 0.42213370025157815,
+    "maxTelemetryGapSeconds": 0.20300000000042928,
+    "maxReferenceReadSkewSeconds": 0.016000000000531145,
+    "imageRpcMilliseconds": 109.0,
+    "rgbDepthSkewMilliseconds": 0.0,
+    "bodyPairOffsetsMilliseconds": [
+      -78.001664,
+      48.001024
+    ],
+    "depthValidFraction": 1.0,
+    "artifactBytes": 1365645,
+    "workerPid": 36148,
+    "observationId": "obs-aab23438d1554dc49bb5813ebc5cee53",
+    "sensorFrames": 1
+  },
+  "auditChecks": 50,
+  "auditPassed": true,
+  "ordinaryRegression": {
+    "total": 868,
+    "passed": 867,
+    "skipped": 1,
+    "originalSameSourcePermissionSupplementVerified": true
+  },
+  "nativeRegression": {
+    "total": 395,
+    "passed": 395
+  },
+  "interruptionChecks": 15,
+  "evidenceState": "captured_unverified",
+  "missionSuccess": "unknown",
+  "currentState": "grounded_idle_api_released_worker_exit_confirmed_no_pending_markers"
+}

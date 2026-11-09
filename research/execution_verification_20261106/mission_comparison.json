@@ -1,0 +1,500 @@
+{
+  "schemaVersion": "1.0",
+  "ruleVersion": "p20-evidence-r1",
+  "verificationId": "verification-a67f96af4f3b41e5cd49c0af3717f4d3",
+  "createdAt": "2026-11-06T04:00:40.431889+00:00",
+  "asOf": "2026-11-06T04:00:40.431889+00:00",
+  "source": {
+    "kind": "mission",
+    "id": "mission-91d2d68719514b4aa61dc97c617c36db",
+    "runId": "run-2a016cf165d64cbda6995f78297b872c"
+  },
+  "subject": "semantic_requirements",
+  "contractSha256": "99af343bf06fcf18c1002302f01f2011c9679f7f55bd240bc5a9ec3c639ef89b",
+  "sourceFingerprint": "409655d67923e43259941f726ce9186f49ed2d7c9ec32656c320252797896e58",
+  "sourceSummary": {
+    "sourceRecordSha256": "4b237cb86d559e2ce357b1d565d43d3da2616ebfdcc5f48c79fb07846e4a942d",
+    "eventPrefix": 383,
+    "eventPrefixKind": "mission_event_sequence",
+    "eventPrefixSha256": "0f0c236789391680c8417f077fa41926d97134b70ec0d8beaa1695692eddc063",
+    "files": {
+      "missions/mission-91d2d68719514b4aa61dc97c617c36db/observations/obs-3fa2d56cd3f34d278d1b596d5192f1d4/rgb.png": "682e5f63d55046fcaa5ab05e894d0e5132e62a742e0c989ec9ea8533f0d7ed20",
+      "missions/mission-91d2d68719514b4aa61dc97c617c36db/observations/obs-3fa2d56cd3f34d278d1b596d5192f1d4/depth_planar.npy": "c7568b84a58a666ebcaa842db808e11df3319d8f8998fa105d9037405f4c6b62",
+      "missions/mission-91d2d68719514b4aa61dc97c617c36db/observations/obs-9b2b2bb68588440b9303436dbacc85a2/rgb.png": "fa365db6674b894788faa972e2cd808f0aec09f3f64314ab65bd6f03189184be",
+      "missions/mission-91d2d68719514b4aa61dc97c617c36db/observations/obs-9b2b2bb68588440b9303436dbacc85a2/depth_planar.npy": "73ed9180015ca02054e6549a1704c7ff478aca992378b2bdee6a6470b0ddbb66",
+      "missions/mission-91d2d68719514b4aa61dc97c617c36db/observations/obs-b05f2d7c4c184d409af95873eb114816/rgb.png": "4ff2be1286d21f14025e317440bab960bda68dcdf61f6677f30d9a0f3f3bdac8",
+      "missions/mission-91d2d68719514b4aa61dc97c617c36db/observations/obs-b05f2d7c4c184d409af95873eb114816/depth_planar.npy": "5f178022958d3fa763e5852e605ee5e10e85c894a3cb163f845dcd9d5bf28d64"
+    },
+    "contractSha256": "99af343bf06fcf18c1002302f01f2011c9679f7f55bd240bc5a9ec3c639ef89b"
+  },
+  "graph": {
+    "schemaVersion": "1.0",
+    "source": {
+      "kind": "mission",
+      "id": "mission-91d2d68719514b4aa61dc97c617c36db",
+      "runId": "run-2a016cf165d64cbda6995f78297b872c"
+    },
+    "nodes": [
+      {
+        "nodeId": "capture",
+        "label": "已保存本次运行的真实观测",
+        "predicate": "observation_recorded",
+        "temporalScope": "historical_fact",
+        "requiresCalibration": false,
+        "requiredBindings": [
+          "sceneVersion",
+          "sensorVersion",
+          "homeVersion"
+        ],
+        "hardConstraint": false
+      },
+      {
+        "nodeId": "current_observation",
+        "label": "当前观测是否仍在既有5秒有效窗内",
+        "predicate": "current_observation_available",
+        "temporalScope": "current_state",
+        "requiresCalibration": false,
+        "requiredBindings": [
+          "taskVersion",
+          "planVersion",
+          "sceneVersion",
+          "mapVersion",
+          "sensorVersion",
+          "homeVersion",
+          "runConfigId",
+          "runConfigDigest",
+          "commandVersion",
+          "taskIndex",
+          "clockSessionId"
+        ],
+        "hardConstraint": false
+      },
+      {
+        "nodeId": "target-e2867a3470e3f7a4-identity",
+        "label": "目标身份：施工路口",
+        "predicate": "target_identity_verified",
+        "temporalScope": "historical_fact",
+        "requiresCalibration": true,
+        "requiredBindings": [
+          "taskVersion",
+          "planVersion",
+          "sceneVersion",
+          "mapVersion",
+          "sensorVersion",
+          "homeVersion",
+          "runConfigId",
+          "runConfigDigest",
+          "contractSha256"
+        ],
+        "hardConstraint": false
+      },
+      {
+        "nodeId": "target-e2867a3470e3f7a4-visible",
+        "label": "所需区域可见：施工路口",
+        "predicate": "required_region_verified",
+        "temporalScope": "historical_fact",
+        "requiresCalibration": true,
+        "requiredBindings": [
+          "taskVersion",
+          "planVersion",
+          "sceneVersion",
+          "mapVersion",
+          "sensorVersion",
+          "homeVersion",
+          "runConfigId",
+          "runConfigDigest",
+          "contractSha256"
+        ],
+        "hardConstraint": false
+      },
+      {
+        "nodeId": "target-e2867a3470e3f7a4-fresh",
+        "label": "取证时效已核验：施工路口",
+        "predicate": "evidence_fresh_at_verification",
+        "temporalScope": "historical_fact",
+        "requiresCalibration": true,
+        "requiredBindings": [
+          "taskVersion",
+          "planVersion",
+          "sceneVersion",
+          "mapVersion",
+          "sensorVersion",
+          "homeVersion",
+          "runConfigId",
+          "runConfigDigest",
+          "contractSha256"
+        ],
+        "hardConstraint": false
+      },
+      {
+        "nodeId": "target-e2867a3470e3f7a4-inspection",
+        "label": "本目标巡检完成证明：施工路口",
+        "predicate": "inspection_completion_verified",
+        "temporalScope": "historical_fact",
+        "requiresCalibration": true,
+        "requiredBindings": [
+          "taskVersion",
+          "planVersion",
+          "sceneVersion",
+          "mapVersion",
+          "sensorVersion",
+          "homeVersion",
+          "runConfigId",
+          "runConfigDigest",
+          "contractSha256"
+        ],
+        "hardConstraint": false
+      },
+      {
+        "nodeId": "constraint-0",
+        "label": "约束：no_landing",
+        "predicate": "constraint_verified",
+        "temporalScope": "historical_fact",
+        "requiresCalibration": true,
+        "requiredBindings": [
+          "taskVersion",
+          "planVersion",
+          "sceneVersion",
+          "mapVersion",
+          "sensorVersion",
+          "homeVersion",
+          "runConfigId",
+          "runConfigDigest",
+          "contractSha256"
+        ],
+        "hardConstraint": true
+      }
+    ],
+    "edges": [
+      {
+        "from": "capture",
+        "to": "current_observation",
+        "kind": "evidence"
+      },
+      {
+        "from": "capture",
+        "to": "target-e2867a3470e3f7a4-identity",
+        "kind": "evidence"
+      },
+      {
+        "from": "capture",
+        "to": "target-e2867a3470e3f7a4-visible",
+        "kind": "evidence"
+      },
+      {
+        "from": "capture",
+        "to": "target-e2867a3470e3f7a4-fresh",
+        "kind": "evidence"
+      },
+      {
+        "from": "target-e2867a3470e3f7a4-identity",
+        "to": "target-e2867a3470e3f7a4-inspection",
+        "kind": "evidence"
+      },
+      {
+        "from": "target-e2867a3470e3f7a4-visible",
+        "to": "target-e2867a3470e3f7a4-inspection",
+        "kind": "evidence"
+      },
+      {
+        "from": "target-e2867a3470e3f7a4-fresh",
+        "to": "target-e2867a3470e3f7a4-inspection",
+        "kind": "evidence"
+      }
+    ],
+    "requiredNodeIds": [
+      "target-e2867a3470e3f7a4-inspection",
+      "constraint-0"
+    ],
+    "graphId": "graph-4add2ffd25841ed0f83d0ba2936d07f1"
+  },
+  "context": {
+    "source": {
+      "kind": "mission",
+      "id": "mission-91d2d68719514b4aa61dc97c617c36db",
+      "runId": "run-2a016cf165d64cbda6995f78297b872c"
+    },
+    "bindings": {
+      "taskVersion": 1,
+      "planVersion": 1,
+      "sceneVersion": "city_environ_v1",
+      "mapVersion": "city_spawn_low_candidate_v1",
+      "sensorVersion": "front_rgbd640_v1",
+      "homeVersion": "home_unregistered_v1",
+      "runConfigId": "city_local_geometry_shadow_v1",
+      "runConfigDigest": "fe64287b41ff972beb1d0b8fe14a2c00fffe46a22e1c18a3e880ed381f123ccd",
+      "contractSha256": "99af343bf06fcf18c1002302f01f2011c9679f7f55bd240bc5a9ec3c639ef89b",
+      "commandVersion": 0,
+      "taskIndex": 0,
+      "clockSessionId": "254755d6bcc247969d327f26bd3bffa5"
+    }
+  },
+  "evidence": [
+    {
+      "evidenceId": "capture-obs-3fa2d56cd3f34d278d1b596d5192f1d4",
+      "nodeId": "capture",
+      "source": {
+        "kind": "mission",
+        "id": "mission-91d2d68719514b4aa61dc97c617c36db",
+        "runId": "run-2a016cf165d64cbda6995f78297b872c"
+      },
+      "bindings": {
+        "taskVersion": 1,
+        "planVersion": 1,
+        "sceneVersion": "city_environ_v1",
+        "mapVersion": "city_spawn_low_candidate_v1",
+        "sensorVersion": "front_rgbd640_v1",
+        "homeVersion": "home_unregistered_v1",
+        "runConfigId": "city_local_geometry_shadow_v1",
+        "runConfigDigest": "fe64287b41ff972beb1d0b8fe14a2c00fffe46a22e1c18a3e880ed381f123ccd",
+        "commandVersion": 0,
+        "taskIndex": 0,
+        "clockSessionId": "254755d6bcc247969d327f26bd3bffa5"
+      },
+      "verdict": "satisfied",
+      "authority": "verified_artifact",
+      "availableAt": "2026-10-25T17:10:10.530091+00:00",
+      "occurredAt": "2026-10-25T17:10:10.530091+00:00",
+      "artifactRefs": [
+        {
+          "kind": "mission_observation",
+          "observationId": "obs-3fa2d56cd3f34d278d1b596d5192f1d4",
+          "imageSha256": "682e5f63d55046fcaa5ab05e894d0e5132e62a742e0c989ec9ea8533f0d7ed20"
+        }
+      ]
+    },
+    {
+      "evidenceId": "capture-obs-9b2b2bb68588440b9303436dbacc85a2",
+      "nodeId": "capture",
+      "source": {
+        "kind": "mission",
+        "id": "mission-91d2d68719514b4aa61dc97c617c36db",
+        "runId": "run-2a016cf165d64cbda6995f78297b872c"
+      },
+      "bindings": {
+        "taskVersion": 1,
+        "planVersion": 1,
+        "sceneVersion": "city_environ_v1",
+        "mapVersion": "city_spawn_low_candidate_v1",
+        "sensorVersion": "front_rgbd640_v1",
+        "homeVersion": "home_unregistered_v1",
+        "runConfigId": "city_local_geometry_shadow_v1",
+        "runConfigDigest": "fe64287b41ff972beb1d0b8fe14a2c00fffe46a22e1c18a3e880ed381f123ccd",
+        "commandVersion": 0,
+        "taskIndex": 0,
+        "clockSessionId": "254755d6bcc247969d327f26bd3bffa5"
+      },
+      "verdict": "satisfied",
+      "authority": "verified_artifact",
+      "availableAt": "2026-10-25T17:10:11.781091+00:00",
+      "occurredAt": "2026-10-25T17:10:11.781091+00:00",
+      "artifactRefs": [
+        {
+          "kind": "mission_observation",
+          "observationId": "obs-9b2b2bb68588440b9303436dbacc85a2",
+          "imageSha256": "fa365db6674b894788faa972e2cd808f0aec09f3f64314ab65bd6f03189184be"
+        }
+      ]
+    },
+    {
+      "evidenceId": "capture-obs-b05f2d7c4c184d409af95873eb114816",
+      "nodeId": "capture",
+      "source": {
+        "kind": "mission",
+        "id": "mission-91d2d68719514b4aa61dc97c617c36db",
+        "runId": "run-2a016cf165d64cbda6995f78297b872c"
+      },
+      "bindings": {
+        "taskVersion": 1,
+        "planVersion": 1,
+        "sceneVersion": "city_environ_v1",
+        "mapVersion": "city_spawn_low_candidate_v1",
+        "sensorVersion": "front_rgbd640_v1",
+        "homeVersion": "home_unregistered_v1",
+        "runConfigId": "city_local_geometry_shadow_v1",
+        "runConfigDigest": "fe64287b41ff972beb1d0b8fe14a2c00fffe46a22e1c18a3e880ed381f123ccd",
+        "commandVersion": 0,
+        "taskIndex": 0,
+        "clockSessionId": "254755d6bcc247969d327f26bd3bffa5"
+      },
+      "verdict": "satisfied",
+      "authority": "verified_artifact",
+      "availableAt": "2026-10-25T17:10:13.084161+00:00",
+      "occurredAt": "2026-10-25T17:10:13.084161+00:00",
+      "artifactRefs": [
+        {
+          "kind": "mission_observation",
+          "observationId": "obs-b05f2d7c4c184d409af95873eb114816",
+          "imageSha256": "4ff2be1286d21f14025e317440bab960bda68dcdf61f6677f30d9a0f3f3bdac8"
+        }
+      ]
+    },
+    {
+      "evidenceId": "current-obs-b05f2d7c4c184d409af95873eb114816",
+      "nodeId": "current_observation",
+      "source": {
+        "kind": "mission",
+        "id": "mission-91d2d68719514b4aa61dc97c617c36db",
+        "runId": "run-2a016cf165d64cbda6995f78297b872c"
+      },
+      "bindings": {
+        "taskVersion": 1,
+        "planVersion": 1,
+        "sceneVersion": "city_environ_v1",
+        "mapVersion": "city_spawn_low_candidate_v1",
+        "sensorVersion": "front_rgbd640_v1",
+        "homeVersion": "home_unregistered_v1",
+        "runConfigId": "city_local_geometry_shadow_v1",
+        "runConfigDigest": "fe64287b41ff972beb1d0b8fe14a2c00fffe46a22e1c18a3e880ed381f123ccd",
+        "commandVersion": 0,
+        "taskIndex": 0,
+        "clockSessionId": "254755d6bcc247969d327f26bd3bffa5"
+      },
+      "verdict": "satisfied",
+      "authority": "verified_artifact",
+      "availableAt": "2026-10-25T17:10:13.084161+00:00",
+      "occurredAt": "2026-10-25T17:10:13.084161+00:00",
+      "artifactRefs": [
+        {
+          "kind": "mission_observation",
+          "observationId": "obs-b05f2d7c4c184d409af95873eb114816",
+          "imageSha256": "4ff2be1286d21f14025e317440bab960bda68dcdf61f6677f30d9a0f3f3bdac8"
+        }
+      ],
+      "validUntil": "2026-10-25T17:10:18.084161+00:00"
+    }
+  ],
+  "evaluation": {
+    "schemaVersion": "1.0",
+    "source": {
+      "kind": "mission",
+      "id": "mission-91d2d68719514b4aa61dc97c617c36db",
+      "runId": "run-2a016cf165d64cbda6995f78297b872c"
+    },
+    "asOf": "2026-11-06T04:00:40.431889+00:00",
+    "nodes": [
+      {
+        "nodeId": "capture",
+        "state": "satisfied",
+        "factState": "satisfied",
+        "reasons": [],
+        "acceptedEvidenceIds": [
+          "capture-obs-3fa2d56cd3f34d278d1b596d5192f1d4",
+          "capture-obs-9b2b2bb68588440b9303436dbacc85a2",
+          "capture-obs-b05f2d7c4c184d409af95873eb114816"
+        ],
+        "rejectedEvidence": [],
+        "occurredAt": "2026-10-25T17:10:10.530091+00:00"
+      },
+      {
+        "nodeId": "current_observation",
+        "state": "unknown",
+        "factState": "unknown",
+        "reasons": [
+          "no_applicable_evidence"
+        ],
+        "acceptedEvidenceIds": [],
+        "rejectedEvidence": [
+          {
+            "evidenceId": "current-obs-b05f2d7c4c184d409af95873eb114816",
+            "reasons": [
+              "evidence_expired"
+            ]
+          }
+        ]
+      },
+      {
+        "nodeId": "target-e2867a3470e3f7a4-identity",
+        "state": "unknown",
+        "factState": "unknown",
+        "reasons": [
+          "no_applicable_evidence"
+        ],
+        "acceptedEvidenceIds": [],
+        "rejectedEvidence": []
+      },
+      {
+        "nodeId": "target-e2867a3470e3f7a4-visible",
+        "state": "unknown",
+        "factState": "unknown",
+        "reasons": [
+          "no_applicable_evidence"
+        ],
+        "acceptedEvidenceIds": [],
+        "rejectedEvidence": []
+      },
+      {
+        "nodeId": "target-e2867a3470e3f7a4-fresh",
+        "state": "unknown",
+        "factState": "unknown",
+        "reasons": [
+          "no_applicable_evidence"
+        ],
+        "acceptedEvidenceIds": [],
+        "rejectedEvidence": []
+      },
+      {
+        "nodeId": "target-e2867a3470e3f7a4-inspection",
+        "state": "blocked",
+        "factState": "unknown",
+        "reasons": [
+          "no_applicable_evidence",
+          "evidence_dependency_not_satisfied:target-e2867a3470e3f7a4-identity",
+          "evidence_dependency_not_satisfied:target-e2867a3470e3f7a4-visible",
+          "evidence_dependency_not_satisfied:target-e2867a3470e3f7a4-fresh"
+        ],
+        "acceptedEvidenceIds": [],
+        "rejectedEvidence": []
+      },
+      {
+        "nodeId": "constraint-0",
+        "state": "unknown",
+        "factState": "unknown",
+        "reasons": [
+          "no_applicable_evidence"
+        ],
+        "acceptedEvidenceIds": [],
+        "rejectedEvidence": []
+      }
+    ],
+    "overallState": "unknown",
+    "missingNodeIds": [
+      "target-e2867a3470e3f7a4-inspection",
+      "constraint-0"
+    ],
+    "violatedNodeIds": [],
+    "executionEligible": false,
+    "acceptedAsCompletionEvidence": false
+  },
+  "semanticSummary": {
+    "state": "unknown",
+    "reason": "visual_verifier_not_calibrated"
+  },
+  "sourceIssues": [],
+  "comparison": {
+    "previousVerificationId": "verification-1f3d96264c4f62b2a37d6c6e0e341a73",
+    "changedNodeIds": [],
+    "impact": {
+      "changedNodeIds": [],
+      "evidenceAffectedNodeIds": [],
+      "orderRecheckNodeIds": [],
+      "unaffectedNodeIds": [
+        "capture",
+        "current_observation",
+        "target-e2867a3470e3f7a4-identity",
+        "target-e2867a3470e3f7a4-visible",
+        "target-e2867a3470e3f7a4-fresh",
+        "target-e2867a3470e3f7a4-inspection",
+        "constraint-0"
+      ],
+      "executionEligible": false,
+      "actionsSelected": []
+    }
+  },
+  "snapshotOnly": true,
+  "executionEligible": false,
+  "acceptedAsCompletionEvidence": false,
+  "newSensorRequests": 0,
+  "newInferenceRequests": 0,
+  "artifactBytesRead": 3587839
+}

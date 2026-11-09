@@ -1,0 +1,19 @@
+{
+  "research\\mainline_20261020\\runtime_data\\vertical_trials\\vertical-02104e41876448068c8a209194016a42\\events.jsonl": "c39091cb20af7b362c60543117df237122451abf66e4ae6d0f1126518b34c89e",
+  "research\\mainline_20261020\\runtime_data\\vertical_trials\\vertical-02104e41876448068c8a209194016a42\\state.json": "b90e6a1bcdeca614710c217f07bc12ccfc40313e91a6ecc110fd118e070d892b",
+  "research\\forefly_beenav_fusion_20261024\\validation_p1_10c3_20261029\\verified_0413\\__pycache__\\live_trial.cpython-311.pyc": "ca41d76c2df94f5616de9770df9d33ba6031fbb0aac29361d4cc4636fed0f877",
+  "research\\forefly_beenav_fusion_20261024\\validation_p1_10c3_20261029\\verified_0413\\after_trial.json": "69384d5409d4a8d526428c014f0b88cca5cf45d691948605c7f430cc8fae8368",
+  "research\\forefly_beenav_fusion_20261024\\validation_p1_10c3_20261029\\verified_0413\\airborne_display.png": "204d506edd4dd0d1159da2f33a8754ccfe191835a55cfa0335eca268bcf391d6",
+  "research\\forefly_beenav_fusion_20261024\\validation_p1_10c3_20261029\\verified_0413\\before_trial.json": "136da698985aead6e1cc39d0f53bb3dee0d97fda8c8e7fb389bb4ca5160964db",
+  "research\\forefly_beenav_fusion_20261024\\validation_p1_10c3_20261029\\verified_0413\\collision_accepted.json": "eb0d294e0451569e806b6edaf66e4fa795537fcfdc15306511b4de5333ea47e6",
+  "research\\forefly_beenav_fusion_20261024\\validation_p1_10c3_20261029\\verified_0413\\collision_final.json": "67ed8caa293d5abe64cdfe88c7246e11cd85277a65742b27b209d5220c6501f5",
+  "research\\forefly_beenav_fusion_20261024\\validation_p1_10c3_20261029\\verified_0413\\collision_report.json": "69de45cbb91111e02b4a6cdcdaf097f64c8f4f1ee7bac6822b1d6e4a36c941a3",
+  "research\\forefly_beenav_fusion_20261024\\validation_p1_10c3_20261029\\verified_0413\\liftoff_reference.json": "1b1fc250ec6b3c17430e7aed46e111020fd56ed39c288275d9a04d7968051786",
+  "research\\forefly_beenav_fusion_20261024\\validation_p1_10c3_20261029\\verified_0413\\live_trial.py": "2caeedf1b1e04408236dcc733b513976c1931a497566f947c3f9e1867d899bf3",
+  "research\\forefly_beenav_fusion_20261024\\validation_p1_10c3_20261029\\verified_0413\\operator_capture.json": "47e0ba4d488c81b86da224eb49a006efb6ce884baa94e70496770fc240ece0a2",
+  "research\\forefly_beenav_fusion_20261024\\validation_p1_10c3_20261029\\verified_0413\\profile_reference.json": "8994a5a31f91d174faf9150003a35cfea0458d4258222ac79078528cbab7a0b0",
+  "research\\forefly_beenav_fusion_20261024\\validation_p1_10c3_20261029\\verified_0413\\trial_accepted.json": "40833168ff87ff119e2667eb67d85cb982da3281939f28dd8a7a445ce39529f9",
+  "research\\forefly_beenav_fusion_20261024\\validation_p1_10c3_20261029\\verified_0413\\trial_final.json": "3c3db094f2c5f64ff115a79457b4688952f58c8c4c8b9c2734e59aab99bffe0d",
+  "research\\forefly_beenav_fusion_20261024\\validation_p1_10c3_20261029\\verified_0413\\trial_poll.jsonl": "cffacb9df004c742a5457cb8dbe73d5c62f18e969c176286100c2f1321a99e8b",
+  "research\\forefly_beenav_fusion_20261024\\validation_p1_10c3_20261029\\verified_0413\\trial_report.json": "3890bf13640ef18f90a08709d6b8a27d3d1a1bc40b1a2beff94397f5ac33c171"
+}

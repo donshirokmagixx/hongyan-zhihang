@@ -1,0 +1,7 @@
+{
+  "id": "admission-ba55511e91e1dfa008a6ce1bcec88209",
+  "artifactSha256": "f3a71188eb6a7c5ec76ce5abbaa5b24971637c1d28382dd338c6c3a476482b11",
+  "observedAt": "2026-10-31T04:09:51.115008+00:00",
+  "validitySeconds": 60,
+  "scope": "native_vertical_trial_only"
+}

@@ -1,0 +1,39 @@
+{
+  "dateAsiaShanghai": "2026-11-06",
+  "stage": "P2.0",
+  "state": "complete",
+  "sourceVersion": "0.4.17",
+  "scope": "Evidence/dependency audit snapshots only; no execution, capture, model inference or training",
+  "implemented": [
+    "Pure historical/current evidence evaluation and typed dependency impact",
+    "Independent bounded snapshot persistence and idempotent HTTP interfaces",
+    "Trusted adapters for existing missions and fixed observation tasks",
+    "Report panels for condition support, unknown semantics and local recheck scope"
+  ],
+  "resume": [
+    "Read project memory and check fresh service identity before any next operation",
+    "Confirm Q13-Q15 model, recovery action scope and difficult cases; fix labels and evaluation protocol",
+    "Then add calibrated semantic verification and constrained recovery interfaces without relabelling old records"
+  ],
+  "completedAt": "2026-11-06T04:04:53.730992+00:00",
+  "completedScope": "P2.0 evidence/dependency audit foundation only; calibrated semantics and recovery execution remain future work",
+  "checks": {
+    "ordinary": 1004,
+    "ordinaryFailures": 0,
+    "ordinarySkipped": 1,
+    "native": 531,
+    "nativeFailures": 0,
+    "frontend": true,
+    "realSources": true,
+    "browserChecks": 34,
+    "preservation": true
+  },
+  "evidence": [
+    "checks/checks.json",
+    "frontend_checks.json",
+    "acceptance.json",
+    "browser_acceptance.json",
+    "final_preservation.json",
+    "final_health.json"
+  ]
+}

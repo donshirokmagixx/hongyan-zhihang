@@ -1,0 +1,123 @@
+{
+  "schemaVersion": "1.0",
+  "source": "observation_task",
+  "id": "observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf",
+  "state": "draft",
+  "runId": null,
+  "contract": {
+    "schemaVersion": "1.0",
+    "template": "checkpoint_rgbd_return_v1",
+    "originalText": "按已审核路线起飞，沿NED固定+X方向到相对原home为0.4米的观察点，在原停稳窗口采集一组RGB与深度，然后返回原基地并降落。",
+    "sourceMode": "reviewed_fixed_template",
+    "profileReference": {
+      "profileId": "horizontal-01b70e9f1dd4ea3124ef03cd455398e8",
+      "artifactSha256": "dc661fe3ec0f85f8b54fe1b5656cbacb42d8e84fafec98f886b041929ce11803",
+      "expectedExecutorInstance": "884107dc8e3a47b68d32dce0f9cb4afb"
+    },
+    "landingPolicy": "return_and_land",
+    "captureBudget": {
+      "maxFrames": 1,
+      "maxArtifactBytes": 8388608,
+      "maxRequestSeconds": 0.8
+    },
+    "operations": [
+      {
+        "kind": "takeoff",
+        "controller": "reviewed_native_trial"
+      },
+      {
+        "kind": "move_checkpoint",
+        "referenceFrame": "vehicle_local_ned",
+        "directionReference": "fixed_ned_axes_not_body_heading",
+        "displacementMeters": {
+          "x": 0.4,
+          "y": 0.0,
+          "z": 0.0
+        }
+      },
+      {
+        "kind": "checkpoint_hold",
+        "seconds": 1.0,
+        "extendForCapture": false
+      },
+      {
+        "kind": "capture_rgbd_once",
+        "width": 640,
+        "height": 360,
+        "cameraName": "0"
+      },
+      {
+        "kind": "return_original_home"
+      },
+      {
+        "kind": "land_and_release"
+      }
+    ],
+    "supportedTemplatePlan": [
+      {
+        "kind": "takeoff",
+        "controller": "reviewed_native_trial"
+      },
+      {
+        "kind": "move_checkpoint",
+        "referenceFrame": "vehicle_local_ned",
+        "directionReference": "fixed_ned_axes_not_body_heading",
+        "displacementMeters": {
+          "x": 0.4,
+          "y": 0.0,
+          "z": 0.0
+        }
+      },
+      {
+        "kind": "checkpoint_hold",
+        "seconds": 1.0,
+        "extendForCapture": false
+      },
+      {
+        "kind": "capture_rgbd_once",
+        "width": 640,
+        "height": 360,
+        "cameraName": "0"
+      },
+      {
+        "kind": "return_original_home"
+      },
+      {
+        "kind": "land_and_release"
+      }
+    ],
+    "executionEligible": "unknown_until_live_precheck",
+    "blockingReasons": [],
+    "versionBinding": "resolved_from_actual_accepted_native_run",
+    "capabilities": {
+      "fixedCheckpointRoute": true,
+      "singleRgbdCapture": true,
+      "abortRequest": true,
+      "arbitraryRoute": false,
+      "pause": false,
+      "noLanding": false,
+      "airborneHandover": false,
+      "semanticTargetVerification": false
+    },
+    "missionSuccess": "unknown",
+    "acceptedAsCompletionEvidence": false
+  },
+  "contractSha256": "57f910500c7431e603dc3ea4d2aaccdf0a63cfd3cda930922b948fdc8ea517e6",
+  "createdAt": "2026-10-31T04:11:53.329106+00:00",
+  "updatedAt": "2026-10-31T04:11:53.329106+00:00",
+  "ownerInstance": null,
+  "startRequestId": null,
+  "dispatchAttempted": false,
+  "blockingReasons": [],
+  "missionSuccess": "unknown",
+  "events": [
+    {
+      "seq": 1,
+      "eventType": "task_created",
+      "recordedAt": "2026-10-31T04:11:53.329106+00:00",
+      "taskId": "observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf",
+      "runId": null,
+      "payload": {}
+    }
+  ]
+}

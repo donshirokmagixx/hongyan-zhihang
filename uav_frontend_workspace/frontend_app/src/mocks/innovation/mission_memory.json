@@ -1,0 +1,35 @@
+[
+  {
+    "mission_id": "memory-city-20260325-01",
+    "user_task": "优先巡检楼顶太阳能板群，再确认任务调度中心塔周边视角。",
+    "poi_sequence": ["poi_rooftop_solar_array", "poi_dispatch_center_tower"],
+    "planner": "astar",
+    "risk_events": ["楼顶边缘风场扰动", "高层建筑遮挡"],
+    "rl_intervention_count": 1,
+    "path_length": 92.4,
+    "success": true,
+    "report_summary": "同类巡检任务适合由稳定执行链承担主路径，接近目标时保留智能增强链观察窗口。"
+  },
+  {
+    "mission_id": "memory-city-20260325-02",
+    "user_task": "从中心喷泉草坪起飞，抵达楼顶太阳能板群完成短路线展示。",
+    "poi_sequence": ["poi_central_fountain_lawn", "poi_rooftop_solar_array"],
+    "planner": "rl",
+    "risk_events": ["起飞段近地高度变化", "终端降落阶段不稳定"],
+    "rl_intervention_count": 4,
+    "path_length": 68.2,
+    "success": true,
+    "report_summary": "智能增强链适合短距离、高可视目标演示，主体到达目标即可作为主要成功判定。"
+  },
+  {
+    "mission_id": "memory-city-20260325-03",
+    "user_task": "巡检施工路口并复核低空障碍物绕行情况。",
+    "poi_sequence": ["poi_construction_intersection"],
+    "planner": "simpleavoid",
+    "risk_events": ["障碍阵列遮挡", "路径修正频繁"],
+    "rl_intervention_count": 0,
+    "path_length": 41.6,
+    "success": true,
+    "report_summary": "避障演示适合作为局部安全能力补充，不建议承担完整多任务主闭环。"
+  }
+]

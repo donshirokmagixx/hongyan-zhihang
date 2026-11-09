@@ -1,0 +1,38 @@
+[
+  {
+    "poi_id": "poi_rooftop_solar_array",
+    "display_name": "楼顶太阳能板群",
+    "coord": [78, 132, 34],
+    "semantic_tags": ["能源设施", "楼顶巡检", "高价值目标"],
+    "risk_tags": ["楼顶边缘", "高层风场", "遮挡风险"],
+    "historical_missions": 7,
+    "recommended_strategy": "astar"
+  },
+  {
+    "poi_id": "poi_dispatch_center_tower",
+    "display_name": "任务调度中心塔",
+    "coord": [21, 86, 42],
+    "semantic_tags": ["调度节点", "城市地标", "视角复核"],
+    "risk_tags": ["高层遮挡", "转向约束"],
+    "historical_missions": 5,
+    "recommended_strategy": "astar"
+  },
+  {
+    "poi_id": "poi_construction_intersection",
+    "display_name": "施工路口",
+    "coord": [-54, -38, 20],
+    "semantic_tags": ["道路施工", "低空巡检", "动态风险"],
+    "risk_tags": ["障碍物密集", "路线变更", "近地风险"],
+    "historical_missions": 4,
+    "recommended_strategy": "simpleavoid"
+  },
+  {
+    "poi_id": "poi_central_fountain_lawn",
+    "display_name": "中心喷泉草坪",
+    "coord": [0, 0, 12],
+    "semantic_tags": ["起降点", "开阔区域", "演示起点"],
+    "risk_tags": ["低空起飞", "人流避让"],
+    "historical_missions": 9,
+    "recommended_strategy": "rl"
+  }
+]

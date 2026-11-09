@@ -1,0 +1,37 @@
+{
+  "schema_name": "mission_request",
+  "schema_version": "1.0.0",
+  "mission_id": "delivery_demo_001",
+  "mission_type": "delivery",
+  "map_id": "city_environ",
+  "planner_profile": "city_environ_default",
+  "start": {
+    "site_id": "launch_pad_a",
+    "fallback_world_xy_m": [
+      288.0,
+      136.0
+    ]
+  },
+  "goal": {
+    "site_id": "handoff_pad_b",
+    "fallback_world_xy_m": [
+      260.0,
+      120.0
+    ]
+  },
+  "constraints": {
+    "fixed_altitude_m": 80.0,
+    "keep_constant_altitude": true,
+    "min_obstacle_clearance_m": 4.0,
+    "max_route_length_m": 800.0,
+    "prefer_roads_or_corridors": true,
+    "allow_emergency_landing": false
+  },
+  "event_context": {
+    "priority": "normal",
+    "weather": "clear",
+    "time_of_day": "day",
+    "payload_class": "small_parcel"
+  },
+  "notes": "Example request shared by frontend, A* planner, and future LLM planning agents."
+}

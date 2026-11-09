@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "1.0",
+  "capturedAt": "2026-09-10T14:27:17.716Z",
+  "workspace": "E:\\AUTMS",
+  "files": [
+    {
+      "path": "uav_frontend_workspace/frontend_app/package.json",
+      "available": true,
+      "sha256": "30d7ef1188909d010293e23811b293e80f47b44cfb5dce1a86c5c760e0bb8c0e",
+      "bytes": 1064
+    },
+    {
+      "path": "uav_frontend_workspace/city_environ_poi_catalog.v1.json",
+      "available": true,
+      "sha256": "75bfd7df575c8e86e1ca6e3d7d083ea4f49e273f57412cbbbf2e1b9eb6187b3a",
+      "bytes": 7925
+    },
+    {
+      "path": "A_No_CNN 150K/run_astar_pipeline.ps1",
+      "available": true,
+      "sha256": "4b3f49f9de34e5ff617d9fa9dee22dd0e0cff41f26e5fa8c3a9e90960e81e0c9",
+      "bytes": 5007
+    },
+    {
+      "path": "A_No_CNN 150K/airsim_settings/settings_city_multirotor.json",
+      "available": true,
+      "sha256": "9af9a5cbfa95f1a721849fe43b22ac331681956d14427aa6df4dc77cbcbba4da",
+      "bytes": 3216
+    },
+    {
+      "path": "A_No_CNN 150K/astar_stack/maps/generated/city_depthscan_full_z80_res4.npz",
+      "available": true,
+      "sha256": "d5f137687e725f048502761d4dc038c4c1124ce34edcccf1abe4e04d4138b092",
+      "bytes": 1660
+    },
+    {
+      "path": "UAV_Navigation_DRL_AirSim/configs/config_City_Multirotor_2D_nocnn_resume_from_150k_origlike_h110.ini",
+      "available": true,
+      "sha256": "ee69494138481d2b728d20eb33fd5ebae8190d629223d25d749b8fabab327653",
+      "bytes": 2353
+    },
+    {
+      "path": "UAV_Navigation_DRL_AirSim/saved_models/city_ckpt_best_530000_steps_20260314_2156.zip",
+      "available": true,
+      "sha256": "9f20145ec90ac0a2815fa1dd3fca30cd7e0380d8bd0a99cb54fb6ab9751ff16f",
+      "bytes": 308257
+    }
+  ],
+  "sourceMode": "historical_run",
+  "baselineMissionId": "m0-baseline-2026-09-10T14-27-17-706Z",
+  "readiness": {
+    "dependencyImport": "passed_separate_readonly_check",
+    "currentFlight": "not_run",
+    "normalDynamicsFlight": "not_verified",
+    "multiTaskFlight": "not_run"
+  },
+  "note": "Historical clamp runs retained as assisted demonstration baseline. No new simulation, model request, training or performance claim.",
+  "historicalRuns": [
+    {
+      "runId": "20260331_013747",
+      "sha256": "be2b2f6e970f73e0a420f5f02a9dad39d76b5292bbaa1b835eeded5edb03bbb8",
+      "simulationMode": "clamp",
+      "result": {
+        "navigation_success": "satisfied",
+        "visual_goal_verified": "unknown",
+        "inspection_complete": "unknown",
+        "landing_success": "unknown",
+        "mission_success": "unknown",
+        "scope": "legacy_run_not_full_mission"
+      }
+    },
+    {
+      "runId": "20260519_165917",
+      "sha256": "601a3a0100ecd6a59393dcaf615dfe9338cd12149ff6c77b296bce6359bce56e",
+      "simulationMode": "clamp",
+      "result": {
+        "navigation_success": "satisfied",
+        "visual_goal_verified": "unknown",
+        "inspection_complete": "unknown",
+        "landing_success": "not_applicable",
+        "mission_success": "unknown",
+        "scope": "legacy_run_not_full_mission"
+      }
+    }
+  ]
+}

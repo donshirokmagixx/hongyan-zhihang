@@ -1,0 +1,5281 @@
+{
+  "trial": {
+    "schemaVersion": "1.0",
+    "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+    "grant": {
+      "binding": {
+        "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+        "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+        "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+        "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+        "sceneGeneration": {
+          "pid": 31748,
+          "creationTicks": "134376816291337592",
+          "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+        }
+      },
+      "origin": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.453824769574567e-08,
+        "z": 1.603636384010315
+      },
+      "limits": {
+        "riseMeters": 3.0,
+        "maxHorizontalDriftMeters": 0.2,
+        "maxSpeedMetersPerSecond": 3.0,
+        "maxTiltDegrees": 15.0,
+        "heartbeatTtlSeconds": 3.0,
+        "maxTelemetryAgeSeconds": 0.5,
+        "settleSeconds": 1.0,
+        "stationarySpeedMetersPerSecond": 0.05,
+        "maxDescentMeters": 0.05,
+        "targetToleranceMeters": 0.2,
+        "reviewState": "reviewed",
+        "landingAllowed": true
+      },
+      "profileReference": {
+        "id": "admission-6562fa380055f34fdc9a974a9adb5689",
+        "artifactSha256": "6db4ab322707d93d9781509d2e44b8704d0c68c56f64b10a6eccfe1992fc6df0"
+      },
+      "settingsSha256": "0376e14c46ad1b0c22d9c3cabf974954f8f987c736db7d9ad229bb86fc512e1c",
+      "scope": "native_vertical_trial_only"
+    },
+    "state": "quarantined",
+    "quarantined": true,
+    "reason": "telemetry_receive_timeout",
+    "commandsSent": 5,
+    "correctionPulses": 0,
+    "maxHeightMeters": 0.0,
+    "maxHorizontalDriftMeters": 0.0,
+    "initialCollisionTimestampNs": "1793208036755534336",
+    "initialSensorTimestampNs": "1793208948819991296",
+    "lastTelemetry": {
+      "sensorTimestampNs": "1793208956887163392",
+      "landed": true,
+      "position": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.453824769574567e-08,
+        "z": 1.603636384010315
+      },
+      "speed": 0.0,
+      "orientation": {
+        "w": 0.9063064455986023,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.4226209223270416
+      },
+      "tiltDeg": 0.0,
+      "collisionTimestampNs": "1793208036755534336",
+      "hasCollided": false,
+      "apiControl": true,
+      "referencePosition": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.453824769574567e-08,
+        "z": 1.603636384010315
+      },
+      "positionSampleSkewSeconds": 0.0,
+      "simulatorPaused": false,
+      "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+    },
+    "positionCrosscheck": {
+      "referencePosition": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.453824769574567e-08,
+        "z": 1.603636384010315
+      },
+      "xyDiscrepancyMeters": 0.0,
+      "zDiscrepancyMeters": 0.0,
+      "positionSampleSkewSeconds": 0.0,
+      "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+    },
+    "targetReached": false,
+    "stopConfirmed": true,
+    "landingCommandSent": false,
+    "apiReleaseConfirmed": false,
+    "guardStatus": {
+      "schemaVersion": "1.0",
+      "scope": "vertical_guard_advisory_only",
+      "binding": {
+        "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+        "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+        "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+        "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+        "sceneGeneration": {
+          "pid": 31748,
+          "creationTicks": "134376816291337592",
+          "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+        }
+      },
+      "state": "quarantined",
+      "decision": "request_stop_and_hold",
+      "suggestedActions": [
+        "stop",
+        "hold"
+      ],
+      "reasons": [
+        "telemetry_receive_timeout",
+        "heartbeat_expired"
+      ],
+      "stopRequestId": "vertical-stop-1777ee4182634482a1cd575a205837d1",
+      "stopSent": false,
+      "stopReceiptId": null,
+      "stopConfirmed": false,
+      "releaseEligible": false,
+      "retainOwnership": true,
+      "heartbeatExpired": true,
+      "landingAllowed": true,
+      "landingProposed": false,
+      "motionReplayAllowed": false,
+      "missionSuccess": "unknown",
+      "executionEligible": false,
+      "controlApplied": false
+    },
+    "lastIntent": {
+      "action": "hover",
+      "parameters": {},
+      "receiptId": "vertical-receipt-6ed3cd5b8db647e1b52c40840b7e9fd4"
+    },
+    "updatedAt": "2026-10-28T17:36:01.304051+00:00",
+    "groundStopReceiptId": "vertical-receipt-f2bb8ba7feb541c58b27cf1a836b1714",
+    "faultReason": "ground_stop_not_confirmed"
+  },
+  "events": [
+    {
+      "kind": "trial_reserved",
+      "recordedAt": "2026-10-28T17:35:53.230319+00:00",
+      "monotonicSeconds": 2768.937,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "queued",
+      "groundReference": {
+        "sensorTimestampNs": "1793208948819991296",
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "tiltDeg": 0.0,
+        "landed": true,
+        "apiControl": false
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:53.727814+00:00",
+      "monotonicSeconds": 2769.437,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "queued",
+      "sample": {
+        "sensorTimestampNs": "1793208949333002240",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": false,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "request_stop_and_hold",
+        "suggestedActions": [
+          "stop",
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout"
+        ],
+        "stopRequestId": "vertical-stop-8fa3c2a1822f47a4bca643205209f592",
+        "stopSent": false,
+        "stopReceiptId": null,
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": false,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "control_intent",
+      "recordedAt": "2026-10-28T17:35:53.738327+00:00",
+      "monotonicSeconds": 2769.437,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "queued",
+      "action": "enable",
+      "parameters": {},
+      "receiptId": "vertical-receipt-2eb09386316e4f1bbc1cbae1d9fc899a",
+      "poseClamp": false
+    },
+    {
+      "kind": "control_returned",
+      "recordedAt": "2026-10-28T17:35:53.741852+00:00",
+      "monotonicSeconds": 2769.453,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "queued",
+      "action": "enable",
+      "receiptId": "vertical-receipt-2eb09386316e4f1bbc1cbae1d9fc899a",
+      "response": null,
+      "completionStillUnconfirmed": true
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:53.868727+00:00",
+      "monotonicSeconds": 2769.578,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "armed",
+      "sample": {
+        "sensorTimestampNs": "1793208949474005248",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "request_stop_and_hold",
+        "suggestedActions": [
+          "stop",
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout"
+        ],
+        "stopRequestId": "vertical-stop-8fa3c2a1822f47a4bca643205209f592",
+        "stopSent": false,
+        "stopReceiptId": null,
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": false,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "control_intent",
+      "recordedAt": "2026-10-28T17:35:53.878741+00:00",
+      "monotonicSeconds": 2769.578,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "armed",
+      "action": "stop",
+      "parameters": {},
+      "receiptId": "vertical-receipt-605032dda0684fee8823003447b5eaf7",
+      "poseClamp": false
+    },
+    {
+      "kind": "control_returned",
+      "recordedAt": "2026-10-28T17:35:53.881246+00:00",
+      "monotonicSeconds": 2769.593,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "armed",
+      "action": "stop",
+      "receiptId": "vertical-receipt-605032dda0684fee8823003447b5eaf7",
+      "response": null,
+      "completionStillUnconfirmed": true
+    },
+    {
+      "kind": "control_intent",
+      "recordedAt": "2026-10-28T17:35:53.889650+00:00",
+      "monotonicSeconds": 2769.593,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "armed",
+      "action": "hover",
+      "parameters": {},
+      "receiptId": "vertical-receipt-3d53d48e34b04998baab303ec02eee48",
+      "poseClamp": false
+    },
+    {
+      "kind": "control_returned",
+      "recordedAt": "2026-10-28T17:35:53.893156+00:00",
+      "monotonicSeconds": 2769.593,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "armed",
+      "action": "hover",
+      "receiptId": "vertical-receipt-3d53d48e34b04998baab303ec02eee48",
+      "response": null,
+      "completionStillUnconfirmed": true
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:54.009450+00:00",
+      "monotonicSeconds": 2769.718,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208949615008256",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "await_stop_confirmation",
+        "suggestedActions": [],
+        "reasons": [
+          "telemetry_receive_timeout"
+        ],
+        "stopRequestId": "vertical-stop-8fa3c2a1822f47a4bca643205209f592",
+        "stopSent": true,
+        "stopReceiptId": "vertical-receipt-605032dda0684fee8823003447b5eaf7",
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": false,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:54.132907+00:00",
+      "monotonicSeconds": 2769.843,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208949738010880",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "await_stop_confirmation",
+        "suggestedActions": [],
+        "reasons": [
+          "telemetry_receive_timeout"
+        ],
+        "stopRequestId": "vertical-stop-8fa3c2a1822f47a4bca643205209f592",
+        "stopSent": true,
+        "stopReceiptId": "vertical-receipt-605032dda0684fee8823003447b5eaf7",
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": false,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:54.259289+00:00",
+      "monotonicSeconds": 2769.968,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208949861013504",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "await_stop_confirmation",
+        "suggestedActions": [],
+        "reasons": [
+          "telemetry_receive_timeout"
+        ],
+        "stopRequestId": "vertical-stop-8fa3c2a1822f47a4bca643205209f592",
+        "stopSent": true,
+        "stopReceiptId": "vertical-receipt-605032dda0684fee8823003447b5eaf7",
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": false,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:54.398974+00:00",
+      "monotonicSeconds": 2770.109,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208950002016512",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "await_stop_confirmation",
+        "suggestedActions": [],
+        "reasons": [
+          "telemetry_receive_timeout"
+        ],
+        "stopRequestId": "vertical-stop-8fa3c2a1822f47a4bca643205209f592",
+        "stopSent": true,
+        "stopReceiptId": "vertical-receipt-605032dda0684fee8823003447b5eaf7",
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": false,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:54.537208+00:00",
+      "monotonicSeconds": 2770.25,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208950140019456",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.016000000000076398,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.016000000000076398,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "await_stop_confirmation",
+        "suggestedActions": [],
+        "reasons": [
+          "telemetry_receive_timeout"
+        ],
+        "stopRequestId": "vertical-stop-8fa3c2a1822f47a4bca643205209f592",
+        "stopSent": true,
+        "stopReceiptId": "vertical-receipt-605032dda0684fee8823003447b5eaf7",
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": false,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:54.658778+00:00",
+      "monotonicSeconds": 2770.359,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208950263022080",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "await_stop_confirmation",
+        "suggestedActions": [],
+        "reasons": [
+          "telemetry_receive_timeout"
+        ],
+        "stopRequestId": "vertical-stop-8fa3c2a1822f47a4bca643205209f592",
+        "stopSent": true,
+        "stopReceiptId": "vertical-receipt-605032dda0684fee8823003447b5eaf7",
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": false,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:54.781831+00:00",
+      "monotonicSeconds": 2770.484,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208950386024704",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "await_stop_confirmation",
+        "suggestedActions": [],
+        "reasons": [
+          "telemetry_receive_timeout"
+        ],
+        "stopRequestId": "vertical-stop-8fa3c2a1822f47a4bca643205209f592",
+        "stopSent": true,
+        "stopReceiptId": "vertical-receipt-605032dda0684fee8823003447b5eaf7",
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": false,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:54.905949+00:00",
+      "monotonicSeconds": 2770.609,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208950509027328",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "await_stop_confirmation",
+        "suggestedActions": [],
+        "reasons": [
+          "telemetry_receive_timeout"
+        ],
+        "stopRequestId": "vertical-stop-8fa3c2a1822f47a4bca643205209f592",
+        "stopSent": true,
+        "stopReceiptId": "vertical-receipt-605032dda0684fee8823003447b5eaf7",
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": false,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:55.030052+00:00",
+      "monotonicSeconds": 2770.734,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208950632029952",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "hold_confirmed_keep_ownership",
+        "suggestedActions": [
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout"
+        ],
+        "stopRequestId": "vertical-stop-8fa3c2a1822f47a4bca643205209f592",
+        "stopSent": true,
+        "stopReceiptId": "vertical-receipt-605032dda0684fee8823003447b5eaf7",
+        "stopConfirmed": true,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": false,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:55.169079+00:00",
+      "monotonicSeconds": 2770.875,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "holding",
+      "sample": {
+        "sensorTimestampNs": "1793208950773032960",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "hold_confirmed_keep_ownership",
+        "suggestedActions": [
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout"
+        ],
+        "stopRequestId": "vertical-stop-8fa3c2a1822f47a4bca643205209f592",
+        "stopSent": true,
+        "stopReceiptId": "vertical-receipt-605032dda0684fee8823003447b5eaf7",
+        "stopConfirmed": true,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": false,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:55.295256+00:00",
+      "monotonicSeconds": 2771.0,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "holding",
+      "sample": {
+        "sensorTimestampNs": "1793208950896035584",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "hold_confirmed_keep_ownership",
+        "suggestedActions": [
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout"
+        ],
+        "stopRequestId": "vertical-stop-8fa3c2a1822f47a4bca643205209f592",
+        "stopSent": true,
+        "stopReceiptId": "vertical-receipt-605032dda0684fee8823003447b5eaf7",
+        "stopConfirmed": true,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": false,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:55.418554+00:00",
+      "monotonicSeconds": 2771.125,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "holding",
+      "sample": {
+        "sensorTimestampNs": "1793208951022038272",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "hold_confirmed_keep_ownership",
+        "suggestedActions": [
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout"
+        ],
+        "stopRequestId": "vertical-stop-8fa3c2a1822f47a4bca643205209f592",
+        "stopSent": true,
+        "stopReceiptId": "vertical-receipt-605032dda0684fee8823003447b5eaf7",
+        "stopConfirmed": true,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": false,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:55.542275+00:00",
+      "monotonicSeconds": 2771.25,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "holding",
+      "sample": {
+        "sensorTimestampNs": "1793208951145040896",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "hold_confirmed_keep_ownership",
+        "suggestedActions": [
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout"
+        ],
+        "stopRequestId": "vertical-stop-8fa3c2a1822f47a4bca643205209f592",
+        "stopSent": true,
+        "stopReceiptId": "vertical-receipt-605032dda0684fee8823003447b5eaf7",
+        "stopConfirmed": true,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": false,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:55.666124+00:00",
+      "monotonicSeconds": 2771.375,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "holding",
+      "sample": {
+        "sensorTimestampNs": "1793208951268043520",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "hold_confirmed_keep_ownership",
+        "suggestedActions": [
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout"
+        ],
+        "stopRequestId": "vertical-stop-8fa3c2a1822f47a4bca643205209f592",
+        "stopSent": true,
+        "stopReceiptId": "vertical-receipt-605032dda0684fee8823003447b5eaf7",
+        "stopConfirmed": true,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": false,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:55.792290+00:00",
+      "monotonicSeconds": 2771.5,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "holding",
+      "sample": {
+        "sensorTimestampNs": "1793208951394046208",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "hold_confirmed_keep_ownership",
+        "suggestedActions": [
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout"
+        ],
+        "stopRequestId": "vertical-stop-8fa3c2a1822f47a4bca643205209f592",
+        "stopSent": true,
+        "stopReceiptId": "vertical-receipt-605032dda0684fee8823003447b5eaf7",
+        "stopConfirmed": true,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": false,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:55.916698+00:00",
+      "monotonicSeconds": 2771.625,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "holding",
+      "sample": {
+        "sensorTimestampNs": "1793208951517048832",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "hold_confirmed_keep_ownership",
+        "suggestedActions": [
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout"
+        ],
+        "stopRequestId": "vertical-stop-8fa3c2a1822f47a4bca643205209f592",
+        "stopSent": true,
+        "stopReceiptId": "vertical-receipt-605032dda0684fee8823003447b5eaf7",
+        "stopConfirmed": true,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": false,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:56.041901+00:00",
+      "monotonicSeconds": 2771.75,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "holding",
+      "sample": {
+        "sensorTimestampNs": "1793208951643051520",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "hold_confirmed_keep_ownership",
+        "suggestedActions": [
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout"
+        ],
+        "stopRequestId": "vertical-stop-8fa3c2a1822f47a4bca643205209f592",
+        "stopSent": true,
+        "stopReceiptId": "vertical-receipt-605032dda0684fee8823003447b5eaf7",
+        "stopConfirmed": true,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": false,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:56.165918+00:00",
+      "monotonicSeconds": 2771.875,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "holding",
+      "sample": {
+        "sensorTimestampNs": "1793208951766054144",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "hold_confirmed_keep_ownership",
+        "suggestedActions": [
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout"
+        ],
+        "stopRequestId": "vertical-stop-8fa3c2a1822f47a4bca643205209f592",
+        "stopSent": true,
+        "stopReceiptId": "vertical-receipt-605032dda0684fee8823003447b5eaf7",
+        "stopConfirmed": true,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": false,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "control_intent",
+      "recordedAt": "2026-10-28T17:35:56.177507+00:00",
+      "monotonicSeconds": 2771.89,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "holding",
+      "action": "stop",
+      "parameters": {},
+      "receiptId": "vertical-receipt-f2bb8ba7feb541c58b27cf1a836b1714",
+      "poseClamp": false
+    },
+    {
+      "kind": "control_returned",
+      "recordedAt": "2026-10-28T17:35:56.182014+00:00",
+      "monotonicSeconds": 2771.89,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "holding",
+      "action": "stop",
+      "receiptId": "vertical-receipt-f2bb8ba7feb541c58b27cf1a836b1714",
+      "response": null,
+      "completionStillUnconfirmed": true
+    },
+    {
+      "kind": "control_intent",
+      "recordedAt": "2026-10-28T17:35:56.193037+00:00",
+      "monotonicSeconds": 2771.906,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "holding",
+      "action": "hover",
+      "parameters": {},
+      "receiptId": "vertical-receipt-6ed3cd5b8db647e1b52c40840b7e9fd4",
+      "poseClamp": false
+    },
+    {
+      "kind": "control_returned",
+      "recordedAt": "2026-10-28T17:35:56.196037+00:00",
+      "monotonicSeconds": 2771.906,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "holding",
+      "action": "hover",
+      "receiptId": "vertical-receipt-6ed3cd5b8db647e1b52c40840b7e9fd4",
+      "response": null,
+      "completionStillUnconfirmed": true
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:56.337561+00:00",
+      "monotonicSeconds": 2772.046,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "ground_stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208951940057856",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "request_stop_and_hold",
+        "suggestedActions": [
+          "stop",
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout",
+          "heartbeat_expired"
+        ],
+        "stopRequestId": "vertical-stop-1777ee4182634482a1cd575a205837d1",
+        "stopSent": false,
+        "stopReceiptId": null,
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": true,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:56.477795+00:00",
+      "monotonicSeconds": 2772.187,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "ground_stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208952078060800",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.016000000000076398,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.016000000000076398,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "request_stop_and_hold",
+        "suggestedActions": [
+          "stop",
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout",
+          "heartbeat_expired"
+        ],
+        "stopRequestId": "vertical-stop-1777ee4182634482a1cd575a205837d1",
+        "stopSent": false,
+        "stopReceiptId": null,
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": true,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:56.615701+00:00",
+      "monotonicSeconds": 2772.328,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "ground_stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208952216063744",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "request_stop_and_hold",
+        "suggestedActions": [
+          "stop",
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout",
+          "heartbeat_expired"
+        ],
+        "stopRequestId": "vertical-stop-1777ee4182634482a1cd575a205837d1",
+        "stopSent": false,
+        "stopReceiptId": null,
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": true,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:56.753294+00:00",
+      "monotonicSeconds": 2772.453,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "ground_stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208952354066688",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "request_stop_and_hold",
+        "suggestedActions": [
+          "stop",
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout",
+          "heartbeat_expired"
+        ],
+        "stopRequestId": "vertical-stop-1777ee4182634482a1cd575a205837d1",
+        "stopSent": false,
+        "stopReceiptId": null,
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": true,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:56.877231+00:00",
+      "monotonicSeconds": 2772.578,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "ground_stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208952477069312",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "request_stop_and_hold",
+        "suggestedActions": [
+          "stop",
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout",
+          "heartbeat_expired"
+        ],
+        "stopRequestId": "vertical-stop-1777ee4182634482a1cd575a205837d1",
+        "stopSent": false,
+        "stopReceiptId": null,
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": true,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:56.999600+00:00",
+      "monotonicSeconds": 2772.703,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "ground_stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208952600071936",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "request_stop_and_hold",
+        "suggestedActions": [
+          "stop",
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout",
+          "heartbeat_expired"
+        ],
+        "stopRequestId": "vertical-stop-1777ee4182634482a1cd575a205837d1",
+        "stopSent": false,
+        "stopReceiptId": null,
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": true,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:57.123209+00:00",
+      "monotonicSeconds": 2772.828,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "ground_stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208952723074560",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "request_stop_and_hold",
+        "suggestedActions": [
+          "stop",
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout",
+          "heartbeat_expired"
+        ],
+        "stopRequestId": "vertical-stop-1777ee4182634482a1cd575a205837d1",
+        "stopSent": false,
+        "stopReceiptId": null,
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": true,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:57.248000+00:00",
+      "monotonicSeconds": 2772.953,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "ground_stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208952849077248",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "request_stop_and_hold",
+        "suggestedActions": [
+          "stop",
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout",
+          "heartbeat_expired"
+        ],
+        "stopRequestId": "vertical-stop-1777ee4182634482a1cd575a205837d1",
+        "stopSent": false,
+        "stopReceiptId": null,
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": true,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:57.372119+00:00",
+      "monotonicSeconds": 2773.078,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "ground_stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208952972079872",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "request_stop_and_hold",
+        "suggestedActions": [
+          "stop",
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout",
+          "heartbeat_expired"
+        ],
+        "stopRequestId": "vertical-stop-1777ee4182634482a1cd575a205837d1",
+        "stopSent": false,
+        "stopReceiptId": null,
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": true,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:57.495489+00:00",
+      "monotonicSeconds": 2773.203,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "ground_stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208953098082560",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "request_stop_and_hold",
+        "suggestedActions": [
+          "stop",
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout",
+          "heartbeat_expired"
+        ],
+        "stopRequestId": "vertical-stop-1777ee4182634482a1cd575a205837d1",
+        "stopSent": false,
+        "stopReceiptId": null,
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": true,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:57.618737+00:00",
+      "monotonicSeconds": 2773.328,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "ground_stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208953218085120",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "request_stop_and_hold",
+        "suggestedActions": [
+          "stop",
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout",
+          "heartbeat_expired"
+        ],
+        "stopRequestId": "vertical-stop-1777ee4182634482a1cd575a205837d1",
+        "stopSent": false,
+        "stopReceiptId": null,
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": true,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:57.755830+00:00",
+      "monotonicSeconds": 2773.468,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "ground_stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208953359088128",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "request_stop_and_hold",
+        "suggestedActions": [
+          "stop",
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout",
+          "heartbeat_expired"
+        ],
+        "stopRequestId": "vertical-stop-1777ee4182634482a1cd575a205837d1",
+        "stopSent": false,
+        "stopReceiptId": null,
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": true,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:57.895619+00:00",
+      "monotonicSeconds": 2773.609,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "ground_stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208953497091072",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "request_stop_and_hold",
+        "suggestedActions": [
+          "stop",
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout",
+          "heartbeat_expired"
+        ],
+        "stopRequestId": "vertical-stop-1777ee4182634482a1cd575a205837d1",
+        "stopSent": false,
+        "stopReceiptId": null,
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": true,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:58.034312+00:00",
+      "monotonicSeconds": 2773.734,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "ground_stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208953635094016",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "request_stop_and_hold",
+        "suggestedActions": [
+          "stop",
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout",
+          "heartbeat_expired"
+        ],
+        "stopRequestId": "vertical-stop-1777ee4182634482a1cd575a205837d1",
+        "stopSent": false,
+        "stopReceiptId": null,
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": true,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:58.159026+00:00",
+      "monotonicSeconds": 2773.859,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "ground_stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208953758096640",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "request_stop_and_hold",
+        "suggestedActions": [
+          "stop",
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout",
+          "heartbeat_expired"
+        ],
+        "stopRequestId": "vertical-stop-1777ee4182634482a1cd575a205837d1",
+        "stopSent": false,
+        "stopReceiptId": null,
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": true,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:58.282063+00:00",
+      "monotonicSeconds": 2773.984,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "ground_stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208953884099328",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "request_stop_and_hold",
+        "suggestedActions": [
+          "stop",
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout",
+          "heartbeat_expired"
+        ],
+        "stopRequestId": "vertical-stop-1777ee4182634482a1cd575a205837d1",
+        "stopSent": false,
+        "stopReceiptId": null,
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": true,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:58.407119+00:00",
+      "monotonicSeconds": 2774.109,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "ground_stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208954007101952",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "request_stop_and_hold",
+        "suggestedActions": [
+          "stop",
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout",
+          "heartbeat_expired"
+        ],
+        "stopRequestId": "vertical-stop-1777ee4182634482a1cd575a205837d1",
+        "stopSent": false,
+        "stopReceiptId": null,
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": true,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:58.531967+00:00",
+      "monotonicSeconds": 2774.234,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "ground_stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208954133104640",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "request_stop_and_hold",
+        "suggestedActions": [
+          "stop",
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout",
+          "heartbeat_expired"
+        ],
+        "stopRequestId": "vertical-stop-1777ee4182634482a1cd575a205837d1",
+        "stopSent": false,
+        "stopReceiptId": null,
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": true,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:58.656675+00:00",
+      "monotonicSeconds": 2774.359,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "ground_stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208954259107328",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "request_stop_and_hold",
+        "suggestedActions": [
+          "stop",
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout",
+          "heartbeat_expired"
+        ],
+        "stopRequestId": "vertical-stop-1777ee4182634482a1cd575a205837d1",
+        "stopSent": false,
+        "stopReceiptId": null,
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": true,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:58.779958+00:00",
+      "monotonicSeconds": 2774.484,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "ground_stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208954382109952",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "request_stop_and_hold",
+        "suggestedActions": [
+          "stop",
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout",
+          "heartbeat_expired"
+        ],
+        "stopRequestId": "vertical-stop-1777ee4182634482a1cd575a205837d1",
+        "stopSent": false,
+        "stopReceiptId": null,
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": true,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:58.904026+00:00",
+      "monotonicSeconds": 2774.609,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "ground_stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208954505112576",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "request_stop_and_hold",
+        "suggestedActions": [
+          "stop",
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout",
+          "heartbeat_expired"
+        ],
+        "stopRequestId": "vertical-stop-1777ee4182634482a1cd575a205837d1",
+        "stopSent": false,
+        "stopReceiptId": null,
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": true,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:59.027804+00:00",
+      "monotonicSeconds": 2774.734,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "ground_stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208954628115200",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "request_stop_and_hold",
+        "suggestedActions": [
+          "stop",
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout",
+          "heartbeat_expired"
+        ],
+        "stopRequestId": "vertical-stop-1777ee4182634482a1cd575a205837d1",
+        "stopSent": false,
+        "stopReceiptId": null,
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": true,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:59.153114+00:00",
+      "monotonicSeconds": 2774.859,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "ground_stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208954754117888",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "request_stop_and_hold",
+        "suggestedActions": [
+          "stop",
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout",
+          "heartbeat_expired"
+        ],
+        "stopRequestId": "vertical-stop-1777ee4182634482a1cd575a205837d1",
+        "stopSent": false,
+        "stopReceiptId": null,
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": true,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:59.274161+00:00",
+      "monotonicSeconds": 2774.984,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "ground_stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208954874120448",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "request_stop_and_hold",
+        "suggestedActions": [
+          "stop",
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout",
+          "heartbeat_expired"
+        ],
+        "stopRequestId": "vertical-stop-1777ee4182634482a1cd575a205837d1",
+        "stopSent": false,
+        "stopReceiptId": null,
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": true,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:59.399751+00:00",
+      "monotonicSeconds": 2775.109,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "ground_stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208955000123136",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "request_stop_and_hold",
+        "suggestedActions": [
+          "stop",
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout",
+          "heartbeat_expired"
+        ],
+        "stopRequestId": "vertical-stop-1777ee4182634482a1cd575a205837d1",
+        "stopSent": false,
+        "stopReceiptId": null,
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": true,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:59.539888+00:00",
+      "monotonicSeconds": 2775.25,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "ground_stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208955141126144",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "request_stop_and_hold",
+        "suggestedActions": [
+          "stop",
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout",
+          "heartbeat_expired"
+        ],
+        "stopRequestId": "vertical-stop-1777ee4182634482a1cd575a205837d1",
+        "stopSent": false,
+        "stopReceiptId": null,
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": true,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:59.678322+00:00",
+      "monotonicSeconds": 2775.39,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "ground_stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208955279129088",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.01499999999987267,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.01499999999987267,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "request_stop_and_hold",
+        "suggestedActions": [
+          "stop",
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout",
+          "heartbeat_expired"
+        ],
+        "stopRequestId": "vertical-stop-1777ee4182634482a1cd575a205837d1",
+        "stopSent": false,
+        "stopReceiptId": null,
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": true,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:59.802850+00:00",
+      "monotonicSeconds": 2775.515,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "ground_stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208955402131712",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "request_stop_and_hold",
+        "suggestedActions": [
+          "stop",
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout",
+          "heartbeat_expired"
+        ],
+        "stopRequestId": "vertical-stop-1777ee4182634482a1cd575a205837d1",
+        "stopSent": false,
+        "stopReceiptId": null,
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": true,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:35:59.926554+00:00",
+      "monotonicSeconds": 2775.64,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "ground_stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208955528134400",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "request_stop_and_hold",
+        "suggestedActions": [
+          "stop",
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout",
+          "heartbeat_expired"
+        ],
+        "stopRequestId": "vertical-stop-1777ee4182634482a1cd575a205837d1",
+        "stopSent": false,
+        "stopReceiptId": null,
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": true,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:36:00.052228+00:00",
+      "monotonicSeconds": 2775.765,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "ground_stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208955651137024",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "request_stop_and_hold",
+        "suggestedActions": [
+          "stop",
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout",
+          "heartbeat_expired"
+        ],
+        "stopRequestId": "vertical-stop-1777ee4182634482a1cd575a205837d1",
+        "stopSent": false,
+        "stopReceiptId": null,
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": true,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:36:00.176197+00:00",
+      "monotonicSeconds": 2775.875,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "ground_stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208955774139648",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "request_stop_and_hold",
+        "suggestedActions": [
+          "stop",
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout",
+          "heartbeat_expired"
+        ],
+        "stopRequestId": "vertical-stop-1777ee4182634482a1cd575a205837d1",
+        "stopSent": false,
+        "stopReceiptId": null,
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": true,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:36:00.299810+00:00",
+      "monotonicSeconds": 2776.0,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "ground_stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208955900142336",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "request_stop_and_hold",
+        "suggestedActions": [
+          "stop",
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout",
+          "heartbeat_expired"
+        ],
+        "stopRequestId": "vertical-stop-1777ee4182634482a1cd575a205837d1",
+        "stopSent": false,
+        "stopReceiptId": null,
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": true,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:36:00.422485+00:00",
+      "monotonicSeconds": 2776.125,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "ground_stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208956023144960",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "request_stop_and_hold",
+        "suggestedActions": [
+          "stop",
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout",
+          "heartbeat_expired"
+        ],
+        "stopRequestId": "vertical-stop-1777ee4182634482a1cd575a205837d1",
+        "stopSent": false,
+        "stopReceiptId": null,
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": true,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:36:00.546397+00:00",
+      "monotonicSeconds": 2776.25,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "ground_stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208956146147584",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "request_stop_and_hold",
+        "suggestedActions": [
+          "stop",
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout",
+          "heartbeat_expired"
+        ],
+        "stopRequestId": "vertical-stop-1777ee4182634482a1cd575a205837d1",
+        "stopSent": false,
+        "stopReceiptId": null,
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": true,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:36:00.669784+00:00",
+      "monotonicSeconds": 2776.375,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "ground_stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208956269150208",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "request_stop_and_hold",
+        "suggestedActions": [
+          "stop",
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout",
+          "heartbeat_expired"
+        ],
+        "stopRequestId": "vertical-stop-1777ee4182634482a1cd575a205837d1",
+        "stopSent": false,
+        "stopReceiptId": null,
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": true,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:36:00.794215+00:00",
+      "monotonicSeconds": 2776.5,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "ground_stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208956395152896",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "request_stop_and_hold",
+        "suggestedActions": [
+          "stop",
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout",
+          "heartbeat_expired"
+        ],
+        "stopRequestId": "vertical-stop-1777ee4182634482a1cd575a205837d1",
+        "stopSent": false,
+        "stopReceiptId": null,
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": true,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:36:00.916702+00:00",
+      "monotonicSeconds": 2776.625,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "ground_stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208956518155520",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "request_stop_and_hold",
+        "suggestedActions": [
+          "stop",
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout",
+          "heartbeat_expired"
+        ],
+        "stopRequestId": "vertical-stop-1777ee4182634482a1cd575a205837d1",
+        "stopSent": false,
+        "stopReceiptId": null,
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": true,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:36:01.041245+00:00",
+      "monotonicSeconds": 2776.75,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "ground_stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208956641158144",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "request_stop_and_hold",
+        "suggestedActions": [
+          "stop",
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout",
+          "heartbeat_expired"
+        ],
+        "stopRequestId": "vertical-stop-1777ee4182634482a1cd575a205837d1",
+        "stopSent": false,
+        "stopReceiptId": null,
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": true,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:36:01.164231+00:00",
+      "monotonicSeconds": 2776.875,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "ground_stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208956764160768",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "request_stop_and_hold",
+        "suggestedActions": [
+          "stop",
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout",
+          "heartbeat_expired"
+        ],
+        "stopRequestId": "vertical-stop-1777ee4182634482a1cd575a205837d1",
+        "stopSent": false,
+        "stopReceiptId": null,
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": true,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "telemetry",
+      "recordedAt": "2026-10-28T17:36:01.290042+00:00",
+      "monotonicSeconds": 2777.0,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "ground_stopping",
+      "sample": {
+        "sensorTimestampNs": "1793208956887163392",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "speed": 0.0,
+        "orientation": {
+          "w": 0.9063064455986023,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209223270416
+        },
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1793208036755534336",
+        "hasCollided": false,
+        "apiControl": true,
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "positionSampleSkewSeconds": 0.0,
+        "simulatorPaused": false,
+        "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+      },
+      "positionCrosscheck": {
+        "referencePosition": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "xyDiscrepancyMeters": 0.0,
+        "zDiscrepancyMeters": 0.0,
+        "positionSampleSkewSeconds": 0.0,
+        "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+      },
+      "guard": {
+        "schemaVersion": "1.0",
+        "scope": "vertical_guard_advisory_only",
+        "binding": {
+          "executorInstance": "9bda1623bad849d6a008710cd53375ad",
+          "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+          "commandId": "command-2689e2cd26324a5189aac4ac12829e09",
+          "planSha256": "e5c02a75937b8dc15856da0dbc27947658985f8ef8c4ecc1dde122fc0c98982b",
+          "sceneGeneration": {
+            "pid": 31748,
+            "creationTicks": "134376816291337592",
+            "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+          }
+        },
+        "state": "quarantined",
+        "decision": "request_stop_and_hold",
+        "suggestedActions": [
+          "stop",
+          "hold"
+        ],
+        "reasons": [
+          "telemetry_receive_timeout",
+          "heartbeat_expired"
+        ],
+        "stopRequestId": "vertical-stop-1777ee4182634482a1cd575a205837d1",
+        "stopSent": false,
+        "stopReceiptId": null,
+        "stopConfirmed": false,
+        "releaseEligible": false,
+        "retainOwnership": true,
+        "heartbeatExpired": true,
+        "landingAllowed": true,
+        "landingProposed": false,
+        "motionReplayAllowed": false,
+        "missionSuccess": "unknown",
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    },
+    {
+      "kind": "quarantined",
+      "recordedAt": "2026-10-28T17:36:01.299539+00:00",
+      "monotonicSeconds": 2777.0,
+      "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+      "state": "quarantined",
+      "reason": "ground_stop_not_confirmed"
+    }
+  ],
+  "missionSuccess": "unknown",
+  "acceptedAsCompletionEvidence": false,
+  "scope": "native_vertical_trial_only"
+}

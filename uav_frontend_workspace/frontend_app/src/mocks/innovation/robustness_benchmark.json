@@ -1,0 +1,47 @@
+[
+  {
+    "environment": "正常",
+    "algorithm": "A*",
+    "success_rate": 0.96,
+    "crash_rate": 0.01,
+    "path_deviation": 0.8,
+    "intervention_count": 0,
+    "safe_degradation_triggered": false
+  },
+  {
+    "environment": "低光",
+    "algorithm": "Hybrid",
+    "success_rate": 0.91,
+    "crash_rate": 0.03,
+    "path_deviation": 1.4,
+    "intervention_count": 1,
+    "safe_degradation_triggered": true
+  },
+  {
+    "environment": "雾霾",
+    "algorithm": "Residual Hybrid",
+    "success_rate": 0.88,
+    "crash_rate": 0.04,
+    "path_deviation": 1.9,
+    "intervention_count": 2,
+    "safe_degradation_triggered": true
+  },
+  {
+    "environment": "运动模糊",
+    "algorithm": "RL",
+    "success_rate": 0.78,
+    "crash_rate": 0.08,
+    "path_deviation": 2.7,
+    "intervention_count": 4,
+    "safe_degradation_triggered": true
+  },
+  {
+    "environment": "遮挡",
+    "algorithm": "Hybrid",
+    "success_rate": 0.84,
+    "crash_rate": 0.05,
+    "path_deviation": 2.1,
+    "intervention_count": 3,
+    "safe_degradation_triggered": true
+  }
+]

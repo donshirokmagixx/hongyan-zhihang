@@ -1,0 +1,77 @@
+{
+  "sourceEnvelope": {
+    "id": "envelope-f9d50afe7cc84524947e7dfa1c5952af",
+    "recordedAt": "2026-10-28T17:32:16.063894+00:00",
+    "artifactSha256": "53f9595d49fa6fa789f30e81e3ef5d2e5f263988a5981dbfd0ad89525937d78b",
+    "scope": "vehicle_component_envelope_diagnostic_only",
+    "summary": {
+      "bindingState": "bound_diagnostic",
+      "physicalBounds": {
+        "aabbMeters": {
+          "min": [
+            -0.5026735687255859,
+            -0.5028471755981445,
+            -0.1916818618774414
+          ],
+          "max": [
+            0.5025000381469726,
+            0.5028471755981445,
+            0.12530989646911622
+          ]
+        },
+        "aabbCoverage": "fixed_body_attitude_with_continuous_rotor_sweep",
+        "fullYawRadiusMetersUpperBound": 0.6941626680458669,
+        "fullAttitudeSphereRadiusMeters": 0.7170407090636993,
+        "xyRadiusIsUpperBound": true
+      },
+      "collisionHullBounds": {
+        "aabbMeters": {
+          "min": [
+            -0.5026735687255859,
+            -0.5028471755981445,
+            -0.1916818618774414
+          ],
+          "max": [
+            0.5025000381469726,
+            0.5028471755981445,
+            0.12530989646911622
+          ]
+        },
+        "aabbCoverage": "fixed_body_attitude_with_continuous_rotor_sweep",
+        "fullYawRadiusMetersUpperBound": 0.613894877489921,
+        "fullAttitudeSphereRadiusMeters": 0.6148739257961294,
+        "xyRadiusIsUpperBound": true
+      },
+      "candidateProfile": {
+        "id": "city_simpleflight_envelope_candidate_v2",
+        "reviewState": "pending",
+        "bodyRadiusMeters": 0.75,
+        "sourceEnvelopeId": "envelope-f9d50afe7cc84524947e7dfa1c5952af",
+        "sourceScope": "body_and_four_rotors_asset_bounds_with_runtime_property_bindings",
+        "localisationMarginIncluded": false,
+        "safetyMarginIncluded": false,
+        "childCameraPrimitiveInventoryState": "disabled_debug_glyphs_only",
+        "physxShapesVerified": false,
+        "numericRoundingAllowanceMeters": 0.0001,
+        "executionEligible": false,
+        "acceptedAsCompletionEvidence": false
+      },
+      "legacyRadiusComparison": {
+        "radiusMeters": 0.5,
+        "collisionHullConflict": true,
+        "physicalReferenceConflict": true,
+        "comparisonScope": "conditional_model_bounds_only; does_not_identify_effective_runtime_collision"
+      }
+    },
+    "executionEligible": false
+  },
+  "envelope": {
+    "bodyRadiusMeters": 0.75,
+    "localizationXYMeters": 0.5,
+    "localizationZMeters": 0.3,
+    "safetyMeters": 0.25,
+    "reviewState": "provisional"
+  },
+  "registeredRegionDigest": "d63bf7e4aeb1a04cd48a765c23b1a4ea99bbf4441be3400708106412c688a39d",
+  "registeredRegionModified": false
+}

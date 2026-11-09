@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "checks": {
+    "researchRestored": true,
+    "independentEntryReady": true,
+    "researchMobileNoOverflow": true,
+    "controlSameRun": true,
+    "controlThreeFrames": true,
+    "controlRestoration": true,
+    "controlFirstImage": true,
+    "reportSameRun": true,
+    "latestShowsRestored": true,
+    "prefixHidesFutureRestoration": true,
+    "prefixFirstView": true,
+    "prefixOneObservation": true,
+    "latestRestoredAgain": true,
+    "reportMobileNoOverflow": true,
+    "noPageErrors": true
+  },
+  "errors": [],
+  "missionId": "mission-91d2d68719514b4aa61dc97c617c36db",
+  "runId": "run-2a016cf165d64cbda6995f78297b872c",
+  "firstObservationEvent": 341,
+  "screenshots": "E:/AUTMS/output/playwright/p1_6_20261026"
+}

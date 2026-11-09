@@ -1,0 +1,206 @@
+{
+  "acceptedReceipt": {
+    "captureMode": "checkpoint_rgbd_once",
+    "executorInstance": "884107dc8e3a47b68d32dce0f9cb4afb",
+    "profileAgeSeconds": 12.245084,
+    "runId": "vertical-ed66cab6882046958ca15cad6ab45c7a",
+    "scope": "native_horizontal_out_and_back_trial_only",
+    "state": "queued",
+    "ttlSeconds": 3.0
+  },
+  "blockingReasons": [],
+  "contract": {
+    "acceptedAsCompletionEvidence": false,
+    "blockingReasons": [],
+    "capabilities": {
+      "abortRequest": true,
+      "airborneHandover": false,
+      "arbitraryRoute": false,
+      "fixedCheckpointRoute": true,
+      "noLanding": false,
+      "pause": false,
+      "semanticTargetVerification": false,
+      "singleRgbdCapture": true
+    },
+    "captureBudget": {
+      "maxArtifactBytes": 8388608,
+      "maxFrames": 1,
+      "maxRequestSeconds": 0.8
+    },
+    "executionEligible": "unknown_until_live_precheck",
+    "landingPolicy": "return_and_land",
+    "missionSuccess": "unknown",
+    "operations": [
+      {
+        "controller": "reviewed_native_trial",
+        "kind": "takeoff"
+      },
+      {
+        "directionReference": "fixed_ned_axes_not_body_heading",
+        "displacementMeters": {
+          "x": 0.4,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "kind": "move_checkpoint",
+        "referenceFrame": "vehicle_local_ned"
+      },
+      {
+        "extendForCapture": false,
+        "kind": "checkpoint_hold",
+        "seconds": 1.0
+      },
+      {
+        "cameraName": "0",
+        "height": 360,
+        "kind": "capture_rgbd_once",
+        "width": 640
+      },
+      {
+        "kind": "return_original_home"
+      },
+      {
+        "kind": "land_and_release"
+      }
+    ],
+    "originalText": "按已审核路线起飞，沿NED固定+X方向到相对原home为0.4米的观察点，在原停稳窗口采集一组RGB与深度，然后返回原基地并降落。",
+    "profileReference": {
+      "artifactSha256": "dc661fe3ec0f85f8b54fe1b5656cbacb42d8e84fafec98f886b041929ce11803",
+      "expectedExecutorInstance": "884107dc8e3a47b68d32dce0f9cb4afb",
+      "profileId": "horizontal-01b70e9f1dd4ea3124ef03cd455398e8"
+    },
+    "schemaVersion": "1.0",
+    "sourceMode": "reviewed_fixed_template",
+    "supportedTemplatePlan": [
+      {
+        "controller": "reviewed_native_trial",
+        "kind": "takeoff"
+      },
+      {
+        "directionReference": "fixed_ned_axes_not_body_heading",
+        "displacementMeters": {
+          "x": 0.4,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "kind": "move_checkpoint",
+        "referenceFrame": "vehicle_local_ned"
+      },
+      {
+        "extendForCapture": false,
+        "kind": "checkpoint_hold",
+        "seconds": 1.0
+      },
+      {
+        "cameraName": "0",
+        "height": 360,
+        "kind": "capture_rgbd_once",
+        "width": 640
+      },
+      {
+        "kind": "return_original_home"
+      },
+      {
+        "kind": "land_and_release"
+      }
+    ],
+    "template": "checkpoint_rgbd_return_v1",
+    "versionBinding": "resolved_from_actual_accepted_native_run"
+  },
+  "contractSha256": "57f910500c7431e603dc3ea4d2aaccdf0a63cfd3cda930922b948fdc8ea517e6",
+  "createdAt": "2026-10-31T04:11:53.329106+00:00",
+  "dispatchAttempted": true,
+  "events": [
+    {
+      "eventType": "task_created",
+      "payload": {},
+      "recordedAt": "2026-10-31T04:11:53.329106+00:00",
+      "runId": null,
+      "seq": 1,
+      "taskId": "observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf"
+    },
+    {
+      "eventType": "start_attempted",
+      "payload": {
+        "dispatchAttempted": true,
+        "ownerInstance": "726918d4511d448392728d11ec33df49",
+        "startRequestId": "start-bb3897e9-0a7f-4398-9dd4-24059593dd20",
+        "state": "start_attempted"
+      },
+      "recordedAt": "2026-10-31T04:11:58.399599+00:00",
+      "runId": null,
+      "seq": 2,
+      "taskId": "observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf"
+    },
+    {
+      "eventType": "native_run_accepted",
+      "payload": {
+        "acceptedReceipt": {
+          "captureMode": "checkpoint_rgbd_once",
+          "executorInstance": "884107dc8e3a47b68d32dce0f9cb4afb",
+          "profileAgeSeconds": 12.245084,
+          "runId": "vertical-ed66cab6882046958ca15cad6ab45c7a",
+          "scope": "native_horizontal_out_and_back_trial_only",
+          "state": "queued",
+          "ttlSeconds": 3.0
+        },
+        "blockingReasons": [],
+        "runId": "vertical-ed66cab6882046958ca15cad6ab45c7a",
+        "state": "accepted"
+      },
+      "recordedAt": "2026-10-31T04:12:00.565834+00:00",
+      "runId": "vertical-ed66cab6882046958ca15cad6ab45c7a",
+      "seq": 3,
+      "taskId": "observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf"
+    },
+    {
+      "eventType": "runtime_interrupted",
+      "payload": {
+        "blockingReasons": [
+          "runtime_restarted_no_motion_replay"
+        ],
+        "state": "interrupted"
+      },
+      "recordedAt": "2026-11-05T18:02:08.008110+00:00",
+      "runId": "vertical-ed66cab6882046958ca15cad6ab45c7a",
+      "seq": 4,
+      "taskId": "observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf"
+    },
+    {
+      "seq": 5,
+      "eventType": "task_reconciled",
+      "recordedAt": "2026-11-05T18:03:35.881915+00:00",
+      "taskId": "observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf",
+      "runId": "vertical-ed66cab6882046958ca15cad6ab45c7a",
+      "payload": {
+        "state": "reconciled",
+        "blockingReasons": [],
+        "reconciliation": {
+          "checkedAt": "2026-11-05T18:03:35.881915+00:00",
+          "nativeState": "passed",
+          "captureState": "captured_unverified",
+          "replayed": false,
+          "captureNeverStarted": false,
+          "missionSuccess": "unknown"
+        }
+      }
+    }
+  ],
+  "id": "observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf",
+  "missionSuccess": "unknown",
+  "ownerInstance": "726918d4511d448392728d11ec33df49",
+  "runId": "vertical-ed66cab6882046958ca15cad6ab45c7a",
+  "schemaVersion": "1.0",
+  "source": "observation_task",
+  "startRequestId": "start-bb3897e9-0a7f-4398-9dd4-24059593dd20",
+  "state": "reconciled",
+  "updatedAt": "2026-11-05T18:03:35.881915+00:00",
+  "reconciliation": {
+    "checkedAt": "2026-11-05T18:03:35.881915+00:00",
+    "nativeState": "passed",
+    "captureState": "captured_unverified",
+    "replayed": false,
+    "captureNeverStarted": false,
+    "missionSuccess": "unknown"
+  }
+}

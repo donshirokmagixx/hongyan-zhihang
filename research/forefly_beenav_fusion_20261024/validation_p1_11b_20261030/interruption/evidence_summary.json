@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "checks": 15,
+  "scope": "real_ledger_session_parent_death_only",
+  "latestRun": "run-20261030T033946Z",
+  "usage": {
+    "acceptedObservations": 0,
+    "artifactBytes": 42,
+    "discardedObservations": 0,
+    "partialArtifacts": 1,
+    "sensorFrameRequests": 1,
+    "sensorFramesPersisted": 0
+  },
+  "bothExitConfirmed": true,
+  "sourceSha256": {
+    "research/forefly_beenav_fusion_20261024/validation_p1_11b_20261030/interruption/verify_interruption.py": "760c5b9aebc8734075a7ad704ed85f8e983ab08ac4e73a281ea21b6f937cb56c",
+    "autms_runtime/motion_capture_ledger.py": "a910a666bcebebdc632778d2d1d12324cd73414d59ed113db9ad20aa8d91a4d4",
+    "autms_runtime/motion_capture_session.py": "7b434353ff5fc02859070084c636840b9be76aa7bd0c0b0eaa61ac48417908c2",
+    "research/forefly_beenav_fusion_20261024/validation_p1_11b_20261030/interruption/run-20261030T033946Z/result.json": "eb818f189f576995aec06269c3ff145a51616be9371d3d795745c617950cae59"
+  }
+}

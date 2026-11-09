@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "1.0",
+  "catalogVersion": "1.0.0",
+  "status": "awaiting_real_reference_capture",
+  "backend": "orb_hamming_ransac_v1",
+  "calibration": "not_calibrated",
+  "pois": [
+    {
+      "poiId": "poi_central_fountain_lawn_01",
+      "name": "中心喷泉草坪",
+      "targetXy": [
+        31.600865332612216,
+        -12.720389399675469
+      ],
+      "desiredReferenceViews": 3,
+      "observationWaypoints": [],
+      "waypointStatus": "not_validated"
+    },
+    {
+      "poiId": "poi_international_tower_roof_01",
+      "name": "国际大厦楼顶",
+      "targetXy": [
+        -83.92103839913469,
+        -97.73931855056784
+      ],
+      "desiredReferenceViews": 3,
+      "observationWaypoints": [],
+      "waypointStatus": "not_validated"
+    },
+    {
+      "poiId": "poi_financial_center_perimeter_01",
+      "name": "金融中心外围",
+      "targetXy": [
+        -44.98107084910765,
+        128.11249323958907
+      ],
+      "desiredReferenceViews": 3,
+      "observationWaypoints": [],
+      "waypointStatus": "not_validated"
+    },
+    {
+      "poiId": "poi_construction_intersection_01",
+      "name": "施工路口",
+      "targetXy": [
+        223.05570578691186,
+        109.29150892374264
+      ],
+      "desiredReferenceViews": 3,
+      "observationWaypoints": [],
+      "waypointStatus": "not_validated"
+    },
+    {
+      "poiId": "poi_new_town_community_01",
+      "name": "新城社区",
+      "targetXy": [
+        -117.02001081665767,
+        123.56949702541925
+      ],
+      "desiredReferenceViews": 3,
+      "observationWaypoints": [],
+      "waypointStatus": "not_validated"
+    },
+    {
+      "poiId": "poi_rooftop_solar_array_01",
+      "name": "楼顶太阳能板群",
+      "targetXy": [
+        93.81625441696099,
+        -70.99350809433804
+      ],
+      "desiredReferenceViews": 3,
+      "observationWaypoints": [],
+      "waypointStatus": "not_validated"
+    },
+    {
+      "poiId": "poi_task_dispatch_center_tower_01",
+      "name": "任务调度中心塔",
+      "targetXy": [
+        51.08472347768907,
+        103.21965650423209
+      ],
+      "desiredReferenceViews": 3,
+      "observationWaypoints": [],
+      "waypointStatus": "not_validated"
+    },
+    {
+      "poiId": "poi_west_city_intersection_01",
+      "name": "西城十字路口",
+      "targetXy": [
+        -196.75815597008796,
+        -47.32681403566437
+      ],
+      "desiredReferenceViews": 3,
+      "observationWaypoints": [],
+      "waypointStatus": "not_validated"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "originalFilesChecked": 85,
+  "changedOriginalFiles": [],
+  "changedOldMissionRows": [],
+  "counts": {
+    "missions": 8,
+    "events": 135,
+    "execution_diagnostics": 5,
+    "control_lease": 0
+  },
+  "globalSettingsUnchanged": true,
+  "perceptionProcessUnchanged": true
+}

@@ -1,0 +1,57 @@
+{
+  "date": "2026-10-26 Asia/Shanghai",
+  "version": "0.4.8",
+  "python": {
+    "total": 330,
+    "passed": 329,
+    "skipped": 1,
+    "batches": [
+      {
+        "scope": "full discovery before new integration tests",
+        "total": 322,
+        "skipped": 1,
+        "seconds": 46.653
+      },
+      {
+        "scope": "new contact integration",
+        "total": 8,
+        "passed": 8
+      },
+      {
+        "scope": "final contact scope including integration",
+        "total": 24,
+        "passed": 24
+      },
+      {
+        "scope": "independent final review contact and assets",
+        "total": 34,
+        "passed": 34
+      }
+    ],
+    "skipReason": "Windows symbolic-link privilege; resolved-path escape tested separately"
+  },
+  "native38": {
+    "contactGeometry": 11,
+    "assetGeometry": 10,
+    "contactIntegration": 8,
+    "passed": true
+  },
+  "frontend": {
+    "build": true,
+    "typeScript": true,
+    "targetedLint": true,
+    "p0Regression": true,
+    "duplicateEvidenceKeysFixed": true
+  },
+  "browser": {
+    "passed": true,
+    "checks": 18,
+    "unexpectedConsoleErrors": 0
+  },
+  "live": {
+    "passed": true,
+    "checks": 40
+  },
+  "recordId": "contact-21f5d6fe3dcc46db84e74e3f12645bde",
+  "scope": "P1.8 diagnostic slice complete; overall P1/limited motion incomplete"
+}

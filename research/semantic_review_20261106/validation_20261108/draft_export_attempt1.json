@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "1.0",
+  "requestId": "review-cfdaf0b3f3ff1ac72d955a02225da9e3",
+  "parentPackageSha256": "94772e1517aefe5471886181d5857d203100d0ec4b2547583c2aec02266fccc9",
+  "parentTargetSpecHash": "e63a11502542602c5a55548343ea3aa4e8b3f2a08839b00861c6afe1ff6c2ff0",
+  "criterionSha256": "34159f9a98d1bc4ebd10d39bfba9b582953ab65bcdd4c653ef180655ad1d493e",
+  "mode": "draft",
+  "reviewer": {
+    "kind": "assistant",
+    "id": null,
+    "reviewedAt": null
+  },
+  "reviewAcknowledged": false,
+  "annotations": [
+    {
+      "rowId": "obs-095bbcec04f4499096c1d13603b10a4e",
+      "imageSha256": "09c2a759738f66fa5243513a73d1598c3b3e50f7969d20b823c4e66576de1242",
+      "condition": "target_identity",
+      "verdict": "unknown",
+      "reason": "自动化验收草稿：本次仅检查导出与来源绑定，未作人工身份审核。",
+      "evidenceSufficient": false,
+      "roi": null
+    },
+    {
+      "rowId": "obs-095bbcec04f4499096c1d13603b10a4e",
+      "imageSha256": "09c2a759738f66fa5243513a73d1598c3b3e50f7969d20b823c4e66576de1242",
+      "condition": "required_region",
+      "verdict": "satisfied",
+      "reason": "自动化验收草稿：只检查原像素ROI表单，不批准此图区域。",
+      "evidenceSufficient": false,
+      "roi": [
+        0,
+        0,
+        256,
+        144
+      ]
+    }
+  ]
+}

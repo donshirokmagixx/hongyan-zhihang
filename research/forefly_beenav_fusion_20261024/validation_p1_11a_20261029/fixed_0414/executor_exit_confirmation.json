@@ -1,0 +1,10 @@
+{
+  "executorIdentity": {
+    "pid": 10868,
+    "creationTicks": "134377498214829452",
+    "executable": "E:\\anaconda\\envs\\airsim_drl\\python.exe"
+  },
+  "sceneExitConfirmed": true,
+  "exitConfirmed": true,
+  "flightControlApplied": false
+}

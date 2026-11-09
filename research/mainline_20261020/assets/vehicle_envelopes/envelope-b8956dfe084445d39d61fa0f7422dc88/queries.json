@@ -1,0 +1,232 @@
+{
+  "discovery": {
+    "command": "getall Actor RootComponent NAME=SimpleFlight",
+    "rpcReply": true,
+    "logOffset": 220046,
+    "logEnd": 220198,
+    "logIdentity": [
+      1078121405,
+      281474978369590
+    ],
+    "log": "[2026.10.29-12.33.45:457][290]0) BP_FlyingPawn_C /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.RootComponent = BodyMesh\r\n",
+    "elapsedMilliseconds": 390
+  },
+  "queries": [
+    {
+      "command": "getall Actor RootComponent NAME=SimpleFlight",
+      "rpcReply": true,
+      "logOffset": 220198,
+      "logEnd": 220350,
+      "logIdentity": [
+        1078121405,
+        281474978369590
+      ],
+      "log": "[2026.10.29-12.33.45:841][302]0) BP_FlyingPawn_C /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.RootComponent = BodyMesh\r\n",
+      "elapsedMilliseconds": 453
+    },
+    {
+      "command": "getall Actor bActorEnableCollision NAME=SimpleFlight",
+      "rpcReply": true,
+      "logOffset": 220350,
+      "logEnd": 220506,
+      "logIdentity": [
+        1078121405,
+        281474978369590
+      ],
+      "log": "[2026.10.29-12.33.46:286][316]0) BP_FlyingPawn_C /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.bActorEnableCollision = True\r\n",
+      "elapsedMilliseconds": 422
+    },
+    {
+      "command": "getall SceneComponent AttachParent OUTER=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight",
+      "rpcReply": true,
+      "logOffset": 220506,
+      "logEnd": 222172,
+      "logIdentity": [
+        1078121405,
+        281474978369590
+      ],
+      "log": "[2026.10.29-12.33.46:733][329]0) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.BodyMesh.AttachParent = None\r\n[2026.10.29-12.33.46:733][329]1) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.FrontRightCamera.AttachParent = BodyMesh\r\n[2026.10.29-12.33.46:733][329]2) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.FrontLeftCamera.AttachParent = BodyMesh\r\n[2026.10.29-12.33.46:733][329]3) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop3.AttachParent = BodyMesh\r\n[2026.10.29-12.33.46:733][329]4) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop2.AttachParent = BodyMesh\r\n[2026.10.29-12.33.46:733][329]5) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop0.AttachParent = BodyMesh\r\n[2026.10.29-12.33.46:733][329]6) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop1.AttachParent = BodyMesh\r\n[2026.10.29-12.33.46:733][329]7) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.FrontCenterCamera.AttachParent = BodyMesh\r\n[2026.10.29-12.33.46:733][329]8) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.BackCenterCamera.AttachParent = BodyMesh\r\n[2026.10.29-12.33.46:733][329]9) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.BottomCenterCamera.AttachParent = BodyMesh\r\n",
+      "elapsedMilliseconds": 391
+    },
+    {
+      "command": "getall SceneComponent AttachSocketName OUTER=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight",
+      "rpcReply": true,
+      "logOffset": 222172,
+      "logEnd": 223842,
+      "logIdentity": [
+        1078121405,
+        281474978369590
+      ],
+      "log": "[2026.10.29-12.33.47:111][341]0) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.BodyMesh.AttachSocketName = None\r\n[2026.10.29-12.33.47:111][341]1) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.FrontRightCamera.AttachSocketName = None\r\n[2026.10.29-12.33.47:111][341]2) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.FrontLeftCamera.AttachSocketName = None\r\n[2026.10.29-12.33.47:111][341]3) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop3.AttachSocketName = None\r\n[2026.10.29-12.33.47:111][341]4) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop2.AttachSocketName = None\r\n[2026.10.29-12.33.47:111][341]5) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop0.AttachSocketName = None\r\n[2026.10.29-12.33.47:111][341]6) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop1.AttachSocketName = None\r\n[2026.10.29-12.33.47:111][341]7) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.FrontCenterCamera.AttachSocketName = None\r\n[2026.10.29-12.33.47:111][341]8) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.BackCenterCamera.AttachSocketName = None\r\n[2026.10.29-12.33.47:111][341]9) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.BottomCenterCamera.AttachSocketName = None\r\n",
+      "elapsedMilliseconds": 437
+    },
+    {
+      "command": "getall SceneComponent RelativeLocation OUTER=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight",
+      "rpcReply": true,
+      "logOffset": 223842,
+      "logEnd": 225837,
+      "logIdentity": [
+        1078121405,
+        281474978369590
+      ],
+      "log": "[2026.10.29-12.33.47:548][355]0) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.BodyMesh.RelativeLocation = (X=0.582027,Y=0.374995,Z=-174.957520)\r\n[2026.10.29-12.33.47:548][355]1) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.FrontRightCamera.RelativeLocation = (X=46.000000,Y=12.500000,Z=0.000000)\r\n[2026.10.29-12.33.47:548][355]2) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.FrontLeftCamera.RelativeLocation = (X=46.000000,Y=-12.500000,Z=0.000000)\r\n[2026.10.29-12.33.47:548][355]3) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop3.RelativeLocation = (X=-25.000000,Y=25.000000,Z=0.099993)\r\n[2026.10.29-12.33.47:548][355]4) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop2.RelativeLocation = (X=25.000000,Y=-25.000000,Z=0.100003)\r\n[2026.10.29-12.33.47:548][355]5) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop0.RelativeLocation = (X=25.000000,Y=25.000000,Z=0.100003)\r\n[2026.10.29-12.33.47:548][355]6) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop1.RelativeLocation = (X=-25.000000,Y=-25.000000,Z=0.099993)\r\n[2026.10.29-12.33.47:548][355]7) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.FrontCenterCamera.RelativeLocation = (X=46.000000,Y=0.000000,Z=0.000000)\r\n[2026.10.29-12.33.47:548][355]8) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.BackCenterCamera.RelativeLocation = (X=-46.000000,Y=0.000000,Z=0.000000)\r\n[2026.10.29-12.33.47:548][355]9) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.BottomCenterCamera.RelativeLocation = (X=0.000000,Y=0.000000,Z=-12.000000)\r\n",
+      "elapsedMilliseconds": 438
+    },
+    {
+      "command": "getall SceneComponent RelativeRotation OUTER=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight",
+      "rpcReply": true,
+      "logOffset": 225837,
+      "logEnd": 227912,
+      "logIdentity": [
+        1078121405,
+        281474978369590
+      ],
+      "log": "[2026.10.29-12.33.47:985][368]0) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.BodyMesh.RelativeRotation = (Pitch=0.000041,Yaw=50.000332,Roll=0.000000)\r\n[2026.10.29-12.33.47:985][368]1) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.FrontRightCamera.RelativeRotation = (Pitch=0.000000,Yaw=0.000000,Roll=0.000000)\r\n[2026.10.29-12.33.47:985][368]2) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.FrontLeftCamera.RelativeRotation = (Pitch=0.000000,Yaw=0.000000,Roll=0.000000)\r\n[2026.10.29-12.33.47:985][368]3) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop3.RelativeRotation = (Pitch=0.000000,Yaw=-32.959003,Roll=-0.000000)\r\n[2026.10.29-12.33.47:985][368]4) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop2.RelativeRotation = (Pitch=0.000000,Yaw=-32.959003,Roll=-0.000000)\r\n[2026.10.29-12.33.47:985][368]5) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop0.RelativeRotation = (Pitch=0.000000,Yaw=32.958984,Roll=-0.000000)\r\n[2026.10.29-12.33.47:985][368]6) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop1.RelativeRotation = (Pitch=0.000000,Yaw=32.958984,Roll=-0.000000)\r\n[2026.10.29-12.33.47:985][368]7) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.FrontCenterCamera.RelativeRotation = (Pitch=0.000000,Yaw=0.000000,Roll=0.000000)\r\n[2026.10.29-12.33.47:985][368]8) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.BackCenterCamera.RelativeRotation = (Pitch=0.000000,Yaw=180.000000,Roll=0.000000)\r\n[2026.10.29-12.33.47:985][368]9) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.BottomCenterCamera.RelativeRotation = (Pitch=-90.000000,Yaw=0.000000,Roll=0.000000)\r\n",
+      "elapsedMilliseconds": 375
+    },
+    {
+      "command": "getall SceneComponent RelativeScale3D OUTER=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight",
+      "rpcReply": true,
+      "logOffset": 227912,
+      "logEnd": 229872,
+      "logIdentity": [
+        1078121405,
+        281474978369590
+      ],
+      "log": "[2026.10.29-12.33.48:358][380]0) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.BodyMesh.RelativeScale3D = (X=1.000000,Y=1.000000,Z=1.000000)\r\n[2026.10.29-12.33.48:358][380]1) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.FrontRightCamera.RelativeScale3D = (X=1.000000,Y=1.000000,Z=1.000000)\r\n[2026.10.29-12.33.48:358][380]2) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.FrontLeftCamera.RelativeScale3D = (X=1.000000,Y=1.000000,Z=1.000000)\r\n[2026.10.29-12.33.48:358][380]3) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop3.RelativeScale3D = (X=1.000000,Y=1.000000,Z=1.000000)\r\n[2026.10.29-12.33.48:358][380]4) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop2.RelativeScale3D = (X=1.000000,Y=1.000000,Z=1.000000)\r\n[2026.10.29-12.33.48:358][380]5) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop0.RelativeScale3D = (X=1.000000,Y=1.000000,Z=1.000000)\r\n[2026.10.29-12.33.48:358][380]6) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop1.RelativeScale3D = (X=1.000000,Y=1.000000,Z=1.000000)\r\n[2026.10.29-12.33.48:359][380]7) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.FrontCenterCamera.RelativeScale3D = (X=1.000000,Y=1.000000,Z=1.000000)\r\n[2026.10.29-12.33.48:359][380]8) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.BackCenterCamera.RelativeScale3D = (X=1.000000,Y=1.000000,Z=1.000000)\r\n[2026.10.29-12.33.48:359][380]9) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.BottomCenterCamera.RelativeScale3D = (X=1.000000,Y=1.000000,Z=1.000000)\r\n",
+      "elapsedMilliseconds": 437
+    },
+    {
+      "command": "getall SceneComponent bAbsoluteLocation OUTER=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight",
+      "rpcReply": true,
+      "logOffset": 229872,
+      "logEnd": 231562,
+      "logIdentity": [
+        1078121405,
+        281474978369590
+      ],
+      "log": "[2026.10.29-12.33.48:793][393]0) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.BodyMesh.bAbsoluteLocation = False\r\n[2026.10.29-12.33.48:793][393]1) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.FrontRightCamera.bAbsoluteLocation = False\r\n[2026.10.29-12.33.48:793][393]2) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.FrontLeftCamera.bAbsoluteLocation = False\r\n[2026.10.29-12.33.48:793][393]3) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop3.bAbsoluteLocation = False\r\n[2026.10.29-12.33.48:793][393]4) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop2.bAbsoluteLocation = False\r\n[2026.10.29-12.33.48:793][393]5) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop0.bAbsoluteLocation = False\r\n[2026.10.29-12.33.48:793][393]6) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop1.bAbsoluteLocation = False\r\n[2026.10.29-12.33.48:793][393]7) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.FrontCenterCamera.bAbsoluteLocation = False\r\n[2026.10.29-12.33.48:793][393]8) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.BackCenterCamera.bAbsoluteLocation = False\r\n[2026.10.29-12.33.48:793][393]9) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.BottomCenterCamera.bAbsoluteLocation = False\r\n",
+      "elapsedMilliseconds": 438
+    },
+    {
+      "command": "getall SceneComponent bAbsoluteRotation OUTER=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight",
+      "rpcReply": true,
+      "logOffset": 231562,
+      "logEnd": 233252,
+      "logIdentity": [
+        1078121405,
+        281474978369590
+      ],
+      "log": "[2026.10.29-12.33.49:234][406]0) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.BodyMesh.bAbsoluteRotation = False\r\n[2026.10.29-12.33.49:234][406]1) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.FrontRightCamera.bAbsoluteRotation = False\r\n[2026.10.29-12.33.49:234][406]2) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.FrontLeftCamera.bAbsoluteRotation = False\r\n[2026.10.29-12.33.49:234][406]3) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop3.bAbsoluteRotation = False\r\n[2026.10.29-12.33.49:234][406]4) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop2.bAbsoluteRotation = False\r\n[2026.10.29-12.33.49:234][406]5) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop0.bAbsoluteRotation = False\r\n[2026.10.29-12.33.49:234][406]6) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop1.bAbsoluteRotation = False\r\n[2026.10.29-12.33.49:234][406]7) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.FrontCenterCamera.bAbsoluteRotation = False\r\n[2026.10.29-12.33.49:234][406]8) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.BackCenterCamera.bAbsoluteRotation = False\r\n[2026.10.29-12.33.49:234][406]9) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.BottomCenterCamera.bAbsoluteRotation = False\r\n",
+      "elapsedMilliseconds": 391
+    },
+    {
+      "command": "getall SceneComponent bAbsoluteScale OUTER=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight",
+      "rpcReply": true,
+      "logOffset": 233252,
+      "logEnd": 234912,
+      "logIdentity": [
+        1078121405,
+        281474978369590
+      ],
+      "log": "[2026.10.29-12.33.49:616][418]0) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.BodyMesh.bAbsoluteScale = False\r\n[2026.10.29-12.33.49:616][418]1) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.FrontRightCamera.bAbsoluteScale = False\r\n[2026.10.29-12.33.49:616][418]2) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.FrontLeftCamera.bAbsoluteScale = False\r\n[2026.10.29-12.33.49:616][418]3) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop3.bAbsoluteScale = False\r\n[2026.10.29-12.33.49:616][418]4) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop2.bAbsoluteScale = False\r\n[2026.10.29-12.33.49:616][418]5) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop0.bAbsoluteScale = False\r\n[2026.10.29-12.33.49:616][418]6) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop1.bAbsoluteScale = False\r\n[2026.10.29-12.33.49:616][418]7) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.FrontCenterCamera.bAbsoluteScale = False\r\n[2026.10.29-12.33.49:616][418]8) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.BackCenterCamera.bAbsoluteScale = False\r\n[2026.10.29-12.33.49:616][418]9) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.BottomCenterCamera.bAbsoluteScale = False\r\n",
+      "elapsedMilliseconds": 437
+    },
+    {
+      "command": "getall PrimitiveComponent BodyInstance OUTER=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight",
+      "rpcReply": true,
+      "logOffset": 234912,
+      "logEnd": 246818,
+      "logIdentity": [
+        1078121405,
+        281474978369590
+      ],
+      "log": "[2026.10.29-12.33.50:054][431]0) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.BodyMesh.BodyInstance = (ObjectType=ECC_WorldStatic,CollisionEnabled=QueryAndPhysics,SleepFamily=Normal,DOFMode=Default,bUseCCD=False,bIgnoreAnalyticCollisions=False,bNotifyRigidBodyCollision=True,bSimulatePhysics=False,bOverrideMass=False,bEnableGravity=True,bAutoWeld=False,bStartAwake=True,bGenerateWakeEvents=False,bUpdateMassWhenScaleChanges=False,bLockTranslation=True,bLockRotation=True,bLockXTranslation=False,bLockYTranslation=False,bLockZTranslation=False,bLockXRotation=False,bLockYRotation=False,bLockZRotation=False,bOverrideMaxAngularVelocity=False,bOverrideMaxDepenetrationVelocity=False,bOverrideWalkableSlopeOnInstance=False,bInterpolateWhenSubStepping=True,CollisionProfileName=\"Custom\",PositionSolverIterationCount=8,VelocitySolverIterationCount=1,CollisionResponses=(ResponseToChannels=(WorldStatic=ECR_Block,WorldDynamic=ECR_Block,Pawn=ECR_Block,Visibility=ECR_Block,Camera=ECR_Block,PhysicsBody=ECR_Block,Vehicle=ECR_Block,Destructible=ECR_Block,EngineTraceChannel1=ECR_Ignore,EngineTraceChannel2=ECR_Block,EngineTraceChannel3=ECR_Block,EngineTraceChannel4=ECR_Block,EngineTraceChannel5=ECR_Block,EngineTraceChannel6=ECR_Block,GameTraceChannel1=ECR_Ignore,GameTraceChannel2=ECR_Block,GameTraceChannel3=ECR_Block,GameTraceChannel4=ECR_Ignore,GameTraceChannel5=ECR_Ignore,GameTraceChannel6=ECR_Ignore,GameTraceChannel7=ECR_Block,GameTraceChannel8=ECR_Block,GameTraceChannel9=ECR_Block,GameTraceChannel10=ECR_Block,GameTraceChannel11=ECR_Block,GameTraceChannel12=ECR_Block,GameTraceChannel13=ECR_Block,GameTraceChannel14=ECR_Block,GameTraceChannel15=ECR_Block,GameTraceChannel16=ECR_Block,GameTraceChannel17=ECR_Block,GameTraceChannel18=ECR_Block),ResponseArray=),MaxDepenetrationVelocity=0.000000,MassInKgOverride=100.000000,LinearDamping=0.010000,AngularDamping=0.000000,CustomDOFPlaneNormal=(X=0.000000,Y=0.000000,Z=0.000000),COMNudge=(X=0.000000,Y=0.000000,Z=0.000000),MassScale=1.000000,InertiaTensorScale=(X=1.000000,Y=1.000000,Z=1.000000),WalkableSlopeOverride=(WalkableSlopeBehavior=WalkableSlope_Default,WalkableSlopeAngle=0.000000),PhysMaterialOverride=PhysicalMaterial'\"/AirSim/Models/QuadBodyPhysicsMaterial.QuadBodyPhysicsMaterial\"',MaxAngularVelocity=3599.999756,CustomSleepThresholdMultiplier=1.000000,StabilizationThresholdMultiplier=1.000000,PhysicsBlendWeight=0.000000)\r\n[2026.10.29-12.33.50:054][431]1) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop3.BodyInstance = (ObjectType=ECC_WorldDynamic,CollisionEnabled=QueryAndPhysics,SleepFamily=Normal,DOFMode=Default,bUseCCD=False,bIgnoreAnalyticCollisions=False,bNotifyRigidBodyCollision=False,bSimulatePhysics=False,bOverrideMass=False,bEnableGravity=True,bAutoWeld=True,bStartAwake=True,bGenerateWakeEvents=False,bUpdateMassWhenScaleChanges=False,bLockTranslation=True,bLockRotation=True,bLockXTranslation=False,bLockYTranslation=False,bLockZTranslation=False,bLockXRotation=False,bLockYRotation=False,bLockZRotation=False,bOverrideMaxAngularVelocity=False,bOverrideMaxDepenetrationVelocity=False,bOverrideWalkableSlopeOnInstance=False,bInterpolateWhenSubStepping=True,CollisionProfileName=\"BlockAllDynamic\",PositionSolverIterationCount=8,VelocitySolverIterationCount=1,CollisionResponses=(ResponseToChannels=(WorldStatic=ECR_Block,WorldDynamic=ECR_Block,Pawn=ECR_Block,Visibility=ECR_Block,Camera=ECR_Block,PhysicsBody=ECR_Block,Vehicle=ECR_Block,Destructible=ECR_Block,EngineTraceChannel1=ECR_Ignore,EngineTraceChannel2=ECR_Block,EngineTraceChannel3=ECR_Block,EngineTraceChannel4=ECR_Block,EngineTraceChannel5=ECR_Block,EngineTraceChannel6=ECR_Block,GameTraceChannel1=ECR_Ignore,GameTraceChannel2=ECR_Block,GameTraceChannel3=ECR_Block,GameTraceChannel4=ECR_Ignore,GameTraceChannel5=ECR_Ignore,GameTraceChannel6=ECR_Ignore,GameTraceChannel7=ECR_Block,GameTraceChannel8=ECR_Block,GameTraceChannel9=ECR_Block,GameTraceChannel10=ECR_Block,GameTraceChannel11=ECR_Block,GameTraceChannel12=ECR_Block,GameTraceChannel13=ECR_Block,GameTraceChannel14=ECR_Block,GameTraceChannel15=ECR_Block,GameTraceChannel16=ECR_Block,GameTraceChannel17=ECR_Block,GameTraceChannel18=ECR_Block),ResponseArray=),MaxDepenetrationVelocity=0.000000,MassInKgOverride=100.000000,LinearDamping=0.010000,AngularDamping=0.000000,CustomDOFPlaneNormal=(X=0.000000,Y=0.000000,Z=0.000000),COMNudge=(X=0.000000,Y=0.000000,Z=0.000000),MassScale=1.000000,InertiaTensorScale=(X=1.000000,Y=1.000000,Z=1.000000),WalkableSlopeOverride=(WalkableSlopeBehavior=WalkableSlope_Default,WalkableSlopeAngle=0.000000),PhysMaterialOverride=None,MaxAngularVelocity=3599.999756,CustomSleepThresholdMultiplier=1.000000,StabilizationThresholdMultiplier=1.000000,PhysicsBlendWeight=0.000000)\r\n[2026.10.29-12.33.50:054][431]2) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop2.BodyInstance = (ObjectType=ECC_WorldDynamic,CollisionEnabled=QueryAndPhysics,SleepFamily=Normal,DOFMode=Default,bUseCCD=False,bIgnoreAnalyticCollisions=False,bNotifyRigidBodyCollision=False,bSimulatePhysics=False,bOverrideMass=False,bEnableGravity=True,bAutoWeld=True,bStartAwake=True,bGenerateWakeEvents=False,bUpdateMassWhenScaleChanges=False,bLockTranslation=True,bLockRotation=True,bLockXTranslation=False,bLockYTranslation=False,bLockZTranslation=False,bLockXRotation=False,bLockYRotation=False,bLockZRotation=False,bOverrideMaxAngularVelocity=False,bOverrideMaxDepenetrationVelocity=False,bOverrideWalkableSlopeOnInstance=False,bInterpolateWhenSubStepping=True,CollisionProfileName=\"BlockAllDynamic\",PositionSolverIterationCount=8,VelocitySolverIterationCount=1,CollisionResponses=(ResponseToChannels=(WorldStatic=ECR_Block,WorldDynamic=ECR_Block,Pawn=ECR_Block,Visibility=ECR_Block,Camera=ECR_Block,PhysicsBody=ECR_Block,Vehicle=ECR_Block,Destructible=ECR_Block,EngineTraceChannel1=ECR_Ignore,EngineTraceChannel2=ECR_Block,EngineTraceChannel3=ECR_Block,EngineTraceChannel4=ECR_Block,EngineTraceChannel5=ECR_Block,EngineTraceChannel6=ECR_Block,GameTraceChannel1=ECR_Ignore,GameTraceChannel2=ECR_Block,GameTraceChannel3=ECR_Block,GameTraceChannel4=ECR_Ignore,GameTraceChannel5=ECR_Ignore,GameTraceChannel6=ECR_Ignore,GameTraceChannel7=ECR_Block,GameTraceChannel8=ECR_Block,GameTraceChannel9=ECR_Block,GameTraceChannel10=ECR_Block,GameTraceChannel11=ECR_Block,GameTraceChannel12=ECR_Block,GameTraceChannel13=ECR_Block,GameTraceChannel14=ECR_Block,GameTraceChannel15=ECR_Block,GameTraceChannel16=ECR_Block,GameTraceChannel17=ECR_Block,GameTraceChannel18=ECR_Block),ResponseArray=),MaxDepenetrationVelocity=0.000000,MassInKgOverride=100.000000,LinearDamping=0.010000,AngularDamping=0.000000,CustomDOFPlaneNormal=(X=0.000000,Y=0.000000,Z=0.000000),COMNudge=(X=0.000000,Y=0.000000,Z=0.000000),MassScale=1.000000,InertiaTensorScale=(X=1.000000,Y=1.000000,Z=1.000000),WalkableSlopeOverride=(WalkableSlopeBehavior=WalkableSlope_Default,WalkableSlopeAngle=0.000000),PhysMaterialOverride=None,MaxAngularVelocity=3599.999756,CustomSleepThresholdMultiplier=1.000000,StabilizationThresholdMultiplier=1.000000,PhysicsBlendWeight=0.000000)\r\n[2026.10.29-12.33.50:054][431]3) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop0.BodyInstance = (ObjectType=ECC_WorldDynamic,CollisionEnabled=QueryAndPhysics,SleepFamily=Normal,DOFMode=Default,bUseCCD=False,bIgnoreAnalyticCollisions=False,bNotifyRigidBodyCollision=False,bSimulatePhysics=False,bOverrideMass=False,bEnableGravity=True,bAutoWeld=True,bStartAwake=True,bGenerateWakeEvents=False,bUpdateMassWhenScaleChanges=False,bLockTranslation=True,bLockRotation=True,bLockXTranslation=False,bLockYTranslation=False,bLockZTranslation=False,bLockXRotation=False,bLockYRotation=False,bLockZRotation=False,bOverrideMaxAngularVelocity=False,bOverrideMaxDepenetrationVelocity=False,bOverrideWalkableSlopeOnInstance=False,bInterpolateWhenSubStepping=True,CollisionProfileName=\"BlockAllDynamic\",PositionSolverIterationCount=8,VelocitySolverIterationCount=1,CollisionResponses=(ResponseToChannels=(WorldStatic=ECR_Block,WorldDynamic=ECR_Block,Pawn=ECR_Block,Visibility=ECR_Block,Camera=ECR_Block,PhysicsBody=ECR_Block,Vehicle=ECR_Block,Destructible=ECR_Block,EngineTraceChannel1=ECR_Ignore,EngineTraceChannel2=ECR_Block,EngineTraceChannel3=ECR_Block,EngineTraceChannel4=ECR_Block,EngineTraceChannel5=ECR_Block,EngineTraceChannel6=ECR_Block,GameTraceChannel1=ECR_Ignore,GameTraceChannel2=ECR_Block,GameTraceChannel3=ECR_Block,GameTraceChannel4=ECR_Ignore,GameTraceChannel5=ECR_Ignore,GameTraceChannel6=ECR_Ignore,GameTraceChannel7=ECR_Block,GameTraceChannel8=ECR_Block,GameTraceChannel9=ECR_Block,GameTraceChannel10=ECR_Block,GameTraceChannel11=ECR_Block,GameTraceChannel12=ECR_Block,GameTraceChannel13=ECR_Block,GameTraceChannel14=ECR_Block,GameTraceChannel15=ECR_Block,GameTraceChannel16=ECR_Block,GameTraceChannel17=ECR_Block,GameTraceChannel18=ECR_Block),ResponseArray=),MaxDepenetrationVelocity=0.000000,MassInKgOverride=100.000000,LinearDamping=0.010000,AngularDamping=0.000000,CustomDOFPlaneNormal=(X=0.000000,Y=0.000000,Z=0.000000),COMNudge=(X=0.000000,Y=0.000000,Z=0.000000),MassScale=1.000000,InertiaTensorScale=(X=1.000000,Y=1.000000,Z=1.000000),WalkableSlopeOverride=(WalkableSlopeBehavior=WalkableSlope_Default,WalkableSlopeAngle=0.000000),PhysMaterialOverride=None,MaxAngularVelocity=3599.999756,CustomSleepThresholdMultiplier=1.000000,StabilizationThresholdMultiplier=1.000000,PhysicsBlendWeight=0.000000)\r\n[2026.10.29-12.33.50:054][431]4) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop1.BodyInstance = (ObjectType=ECC_WorldDynamic,CollisionEnabled=QueryAndPhysics,SleepFamily=Normal,DOFMode=Default,bUseCCD=False,bIgnoreAnalyticCollisions=False,bNotifyRigidBodyCollision=False,bSimulatePhysics=False,bOverrideMass=False,bEnableGravity=True,bAutoWeld=True,bStartAwake=True,bGenerateWakeEvents=False,bUpdateMassWhenScaleChanges=False,bLockTranslation=True,bLockRotation=True,bLockXTranslation=False,bLockYTranslation=False,bLockZTranslation=False,bLockXRotation=False,bLockYRotation=False,bLockZRotation=False,bOverrideMaxAngularVelocity=False,bOverrideMaxDepenetrationVelocity=False,bOverrideWalkableSlopeOnInstance=False,bInterpolateWhenSubStepping=True,CollisionProfileName=\"BlockAllDynamic\",PositionSolverIterationCount=8,VelocitySolverIterationCount=1,CollisionResponses=(ResponseToChannels=(WorldStatic=ECR_Block,WorldDynamic=ECR_Block,Pawn=ECR_Block,Visibility=ECR_Block,Camera=ECR_Block,PhysicsBody=ECR_Block,Vehicle=ECR_Block,Destructible=ECR_Block,EngineTraceChannel1=ECR_Ignore,EngineTraceChannel2=ECR_Block,EngineTraceChannel3=ECR_Block,EngineTraceChannel4=ECR_Block,EngineTraceChannel5=ECR_Block,EngineTraceChannel6=ECR_Block,GameTraceChannel1=ECR_Ignore,GameTraceChannel2=ECR_Block,GameTraceChannel3=ECR_Block,GameTraceChannel4=ECR_Ignore,GameTraceChannel5=ECR_Ignore,GameTraceChannel6=ECR_Ignore,GameTraceChannel7=ECR_Block,GameTraceChannel8=ECR_Block,GameTraceChannel9=ECR_Block,GameTraceChannel10=ECR_Block,GameTraceChannel11=ECR_Block,GameTraceChannel12=ECR_Block,GameTraceChannel13=ECR_Block,GameTraceChannel14=ECR_Block,GameTraceChannel15=ECR_Block,GameTraceChannel16=ECR_Block,GameTraceChannel17=ECR_Block,GameTraceChannel18=ECR_Block),ResponseArray=),MaxDepenetrationVelocity=0.000000,MassInKgOverride=100.000000,LinearDamping=0.010000,AngularDamping=0.000000,CustomDOFPlaneNormal=(X=0.000000,Y=0.000000,Z=0.000000),COMNudge=(X=0.000000,Y=0.000000,Z=0.000000),MassScale=1.000000,InertiaTensorScale=(X=1.000000,Y=1.000000,Z=1.000000),WalkableSlopeOverride=(WalkableSlopeBehavior=WalkableSlope_Default,WalkableSlopeAngle=0.000000),PhysMaterialOverride=None,MaxAngularVelocity=3599.999756,CustomSleepThresholdMultiplier=1.000000,StabilizationThresholdMultiplier=1.000000,PhysicsBlendWeight=0.000000)\r\n",
+      "elapsedMilliseconds": 313
+    },
+    {
+      "command": "getall ChildActorComponent ChildActor OUTER=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight",
+      "rpcReply": true,
+      "logOffset": 246818,
+      "logEnd": 248155,
+      "logIdentity": [
+        1078121405,
+        281474978369590
+      ],
+      "log": "[2026.10.29-12.33.50:365][441]0) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.FrontRightCamera.ChildActor = BP_PIPCamera_C'/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481915'\r\n[2026.10.29-12.33.50:365][441]1) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.FrontLeftCamera.ChildActor = BP_PIPCamera_C'/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481906'\r\n[2026.10.29-12.33.50:365][441]2) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.FrontCenterCamera.ChildActor = BP_PIPCamera_C'/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481897'\r\n[2026.10.29-12.33.50:365][441]3) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.BackCenterCamera.ChildActor = BP_PIPCamera_C'/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481888'\r\n[2026.10.29-12.33.50:365][441]4) ChildActorComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.BottomCenterCamera.ChildActor = BP_PIPCamera_C'/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481879'\r\n",
+      "elapsedMilliseconds": 250
+    },
+    {
+      "command": "getall StaticMeshComponent StaticMesh OUTER=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight",
+      "rpcReply": true,
+      "logOffset": 248155,
+      "logEnd": 249200,
+      "logIdentity": [
+        1078121405,
+        281474978369590
+      ],
+      "log": "[2026.10.29-12.33.50:618][448]0) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.BodyMesh.StaticMesh = StaticMesh'/AirSim/Models/QuadRotor1/Quadrotor1.Quadrotor1'\r\n[2026.10.29-12.33.50:618][448]1) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop3.StaticMesh = StaticMesh'/AirSim/Models/QuadRotor1/Propeller.Propeller'\r\n[2026.10.29-12.33.50:618][448]2) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop2.StaticMesh = StaticMesh'/AirSim/Models/QuadRotor1/Propeller.Propeller'\r\n[2026.10.29-12.33.50:618][448]3) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop0.StaticMesh = StaticMesh'/AirSim/Models/QuadRotor1/Propeller.Propeller'\r\n[2026.10.29-12.33.50:618][448]4) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop1.StaticMesh = StaticMesh'/AirSim/Models/QuadRotor1/Propeller.Propeller'\r\n",
+      "elapsedMilliseconds": 421
+    },
+    {
+      "command": "getall StaticMeshComponent bUseDefaultCollision OUTER=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight",
+      "rpcReply": true,
+      "logOffset": 249200,
+      "logEnd": 250032,
+      "logIdentity": [
+        1078121405,
+        281474978369590
+      ],
+      "log": "[2026.10.29-12.33.51:051][462]0) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.BodyMesh.bUseDefaultCollision = True\r\n[2026.10.29-12.33.51:051][462]1) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop3.bUseDefaultCollision = False\r\n[2026.10.29-12.33.51:051][462]2) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop2.bUseDefaultCollision = False\r\n[2026.10.29-12.33.51:051][462]3) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop0.bUseDefaultCollision = False\r\n[2026.10.29-12.33.51:051][462]4) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop1.bUseDefaultCollision = False\r\n",
+      "elapsedMilliseconds": 422
+    },
+    {
+      "command": "getall RotatingMovementComponent UpdatedComponent OUTER=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight",
+      "rpcReply": true,
+      "logOffset": 250032,
+      "logEnd": 250720,
+      "logIdentity": [
+        1078121405,
+        281474978369590
+      ],
+      "log": "[2026.10.29-12.33.51:492][474]0) RotatingMovementComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Rotation1.UpdatedComponent = Prop1\r\n[2026.10.29-12.33.51:492][474]1) RotatingMovementComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Rotation3.UpdatedComponent = Prop3\r\n[2026.10.29-12.33.51:492][474]2) RotatingMovementComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Rotation0.UpdatedComponent = Prop0\r\n[2026.10.29-12.33.51:492][474]3) RotatingMovementComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Rotation2.UpdatedComponent = Prop2\r\n",
+      "elapsedMilliseconds": 375
+    },
+    {
+      "command": "getall RotatingMovementComponent RotationRate OUTER=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight",
+      "rpcReply": true,
+      "logOffset": 250720,
+      "logEnd": 251558,
+      "logIdentity": [
+        1078121405,
+        281474978369590
+      ],
+      "log": "[2026.10.29-12.33.51:865][485]0) RotatingMovementComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Rotation1.RotationRate = (Pitch=0.000000,Yaw=-9909.674805,Roll=0.000000)\r\n[2026.10.29-12.33.51:865][485]1) RotatingMovementComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Rotation3.RotationRate = (Pitch=0.000000,Yaw=9909.674805,Roll=0.000000)\r\n[2026.10.29-12.33.51:865][485]2) RotatingMovementComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Rotation0.RotationRate = (Pitch=0.000000,Yaw=-9909.674805,Roll=0.000000)\r\n[2026.10.29-12.33.51:865][485]3) RotatingMovementComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Rotation2.RotationRate = (Pitch=0.000000,Yaw=9909.674805,Roll=0.000000)\r\n",
+      "elapsedMilliseconds": 437
+    },
+    {
+      "command": "getall RotatingMovementComponent PivotTranslation OUTER=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight",
+      "rpcReply": true,
+      "logOffset": 251558,
+      "logEnd": 252362,
+      "logIdentity": [
+        1078121405,
+        281474978369590
+      ],
+      "log": "[2026.10.29-12.33.52:298][498]0) RotatingMovementComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Rotation1.PivotTranslation = (X=0.000000,Y=0.000000,Z=0.000000)\r\n[2026.10.29-12.33.52:298][498]1) RotatingMovementComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Rotation3.PivotTranslation = (X=0.000000,Y=0.000000,Z=0.000000)\r\n[2026.10.29-12.33.52:298][498]2) RotatingMovementComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Rotation0.PivotTranslation = (X=0.000000,Y=0.000000,Z=0.000000)\r\n[2026.10.29-12.33.52:298][498]3) RotatingMovementComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Rotation2.PivotTranslation = (X=0.000000,Y=0.000000,Z=0.000000)\r\n",
+      "elapsedMilliseconds": 438
+    },
+    {
+      "command": "getall RotatingMovementComponent bRotationInLocalSpace OUTER=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight",
+      "rpcReply": true,
+      "logOffset": 252362,
+      "logEnd": 253066,
+      "logIdentity": [
+        1078121405,
+        281474978369590
+      ],
+      "log": "[2026.10.29-12.33.52:732][510]0) RotatingMovementComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Rotation1.bRotationInLocalSpace = True\r\n[2026.10.29-12.33.52:732][510]1) RotatingMovementComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Rotation3.bRotationInLocalSpace = True\r\n[2026.10.29-12.33.52:732][510]2) RotatingMovementComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Rotation0.bRotationInLocalSpace = True\r\n[2026.10.29-12.33.52:732][510]3) RotatingMovementComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Rotation2.bRotationInLocalSpace = True\r\n",
+      "elapsedMilliseconds": 375
+    }
+  ]
+}

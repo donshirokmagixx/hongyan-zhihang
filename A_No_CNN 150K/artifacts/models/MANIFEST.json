@@ -1,0 +1,20 @@
+﻿{
+    "generated_at":  "2026-03-05T22:32:30.3400634+08:00",
+    "scope":  "local-archive",
+    "models":  [
+                   {
+                       "name":  "stage3_260k.zip",
+                       "purpose":  "stage3_best",
+                       "source_path":  "logs/SimpleAvoid/2026_03_04_19_08_Multirotor_No_CNN_SAC/models/model_checkpoint_260000_steps.zip",
+                       "copied_to":  "artifacts/models/stage3_260k.zip",
+                       "sha256":  "bdc50545c27391ccd202325916c129e44df17ecc80fe9022d6e7567323bff464"
+                   },
+                   {
+                       "name":  "stage4_380k.zip",
+                       "purpose":  "stage4_best",
+                       "source_path":  "logs/SimpleAvoid/2026_03_05_18_24_Multirotor_No_CNN_SAC/models/model_checkpoint_380000_steps.zip",
+                       "copied_to":  "artifacts/models/stage4_380k.zip",
+                       "sha256":  "07a43946269a575c6736cacb12cf96a91c42d4a2dea5aa53d52a37dd36085df6"
+                   }
+               ]
+}

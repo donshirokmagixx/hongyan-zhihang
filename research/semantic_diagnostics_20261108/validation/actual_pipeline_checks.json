@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "recordedAt": "2026-11-07T17:40:43.872359+00:00",
+  "checks": {
+    "actual_complete_pair_scope": true,
+    "human_labels_are_retained_separately": true,
+    "all_model_conditions_remain_unknown": true,
+    "four_queries_not_independent_repeats": true,
+    "reference_linked_queries_not_formal_test": true,
+    "no_fake_formal_zero_error": true,
+    "conservative_group_merge": true,
+    "negative_target_region_does_not_label_blur": true,
+    "dropping_real_hard_negative_rejected": true,
+    "wrong_image_link_rejected": true,
+    "unregistered_cross_run_geometry_rejected": true
+  },
+  "scope": "Actual source reports plus corrupted in-memory copies; original files/labels unchanged"
+}

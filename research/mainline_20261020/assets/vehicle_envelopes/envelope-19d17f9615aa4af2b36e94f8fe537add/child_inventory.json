@@ -1,0 +1,178 @@
+{
+  "state": "additional_components_unresolved",
+  "entries": [
+    {
+      "camera": "BackCenterCamera",
+      "className": "PrimitiveComponent",
+      "count": 1,
+      "query": {
+        "command": "obj list class=PrimitiveComponent INSIDE=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481888",
+        "rpcReply": true,
+        "logOffset": 317414,
+        "logEnd": 318979,
+        "logIdentity": [
+          1078121405,
+          281474978369590
+        ],
+        "log": "[2026.10.28-01.48.43:546][888]Obj List: class=PrimitiveComponent INSIDE=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481888\r\n[2026.10.28-01.48.43:546][888]Objects:\r\n[2026.10.28-01.48.43:546][888]\r\n[2026.10.28-01.48.43:549][888]                                                                                                                                      Object      NumKB      MaxKB   ResExcKB  ResExcDedSysKB  ResExcShrSysKB  ResExcDedVidKB  ResExcShrVidKB     ResExcUnkKB\r\n[2026.10.28-01.48.43:549][888]                   StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481888.LookAtGlyph       1.20       1.55       0.00            0.00            0.00            0.00            0.00            0.00\r\n[2026.10.28-01.48.43:549][888]\r\n[2026.10.28-01.48.43:549][888]                                                                                                Class    Count      NumKB      MaxKB   ResExcKB  ResExcDedSysKB  ResExcShrSysKB  ResExcDedVidKB  ResExcShrVidKB     ResExcUnkKB\r\n[2026.10.28-01.48.43:549][888]                                                                                  StaticMeshComponent        1       1.20       1.55       0.00            0.00            0.00            0.00            0.00            0.00\r\n[2026.10.28-01.48.43:549][888]\r\n[2026.10.28-01.48.43:549][888]1 Objects (Total: 0.001M / Max: 0.002M / Res: 0.000M | ResDedSys: 0.000M / ResShrSys: 0.000M / ResDedVid: 0.000M / ResShrVid: 0.000M / ResUnknown: 0.000M)\r\n",
+        "elapsedMilliseconds": 375
+      }
+    },
+    {
+      "camera": "BackCenterCamera",
+      "className": "ChildActorComponent",
+      "count": 0,
+      "query": {
+        "command": "obj list class=ChildActorComponent INSIDE=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481888",
+        "rpcReply": true,
+        "logOffset": 318979,
+        "logEnd": 319401,
+        "logIdentity": [
+          1078121405,
+          281474978369590
+        ],
+        "log": "[2026.10.28-01.48.43:923][902]Obj List: class=ChildActorComponent INSIDE=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481888\r\n[2026.10.28-01.48.43:923][902]Objects:\r\n[2026.10.28-01.48.43:923][902]\r\n[2026.10.28-01.48.43:926][902]0 Objects (Total: 0.000M / Max: 0.000M / Res: 0.000M | ResDedSys: 0.000M / ResShrSys: 0.000M / ResDedVid: 0.000M / ResShrVid: 0.000M / ResUnknown: 0.000M)\r\n",
+        "elapsedMilliseconds": 437
+      }
+    },
+    {
+      "camera": "BottomCenterCamera",
+      "className": "PrimitiveComponent",
+      "count": 1,
+      "query": {
+        "command": "obj list class=PrimitiveComponent INSIDE=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481879",
+        "rpcReply": true,
+        "logOffset": 319401,
+        "logEnd": 320966,
+        "logIdentity": [
+          1078121405,
+          281474978369590
+        ],
+        "log": "[2026.10.28-01.48.44:359][919]Obj List: class=PrimitiveComponent INSIDE=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481879\r\n[2026.10.28-01.48.44:359][919]Objects:\r\n[2026.10.28-01.48.44:359][919]\r\n[2026.10.28-01.48.44:364][919]                                                                                                                                      Object      NumKB      MaxKB   ResExcKB  ResExcDedSysKB  ResExcShrSysKB  ResExcDedVidKB  ResExcShrVidKB     ResExcUnkKB\r\n[2026.10.28-01.48.44:364][919]                   StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481879.LookAtGlyph       1.20       1.55       0.00            0.00            0.00            0.00            0.00            0.00\r\n[2026.10.28-01.48.44:364][919]\r\n[2026.10.28-01.48.44:364][919]                                                                                                Class    Count      NumKB      MaxKB   ResExcKB  ResExcDedSysKB  ResExcShrSysKB  ResExcDedVidKB  ResExcShrVidKB     ResExcUnkKB\r\n[2026.10.28-01.48.44:364][919]                                                                                  StaticMeshComponent        1       1.20       1.55       0.00            0.00            0.00            0.00            0.00            0.00\r\n[2026.10.28-01.48.44:364][919]\r\n[2026.10.28-01.48.44:364][919]1 Objects (Total: 0.001M / Max: 0.002M / Res: 0.000M | ResDedSys: 0.000M / ResShrSys: 0.000M / ResDedVid: 0.000M / ResShrVid: 0.000M / ResUnknown: 0.000M)\r\n",
+        "elapsedMilliseconds": 438
+      }
+    },
+    {
+      "camera": "BottomCenterCamera",
+      "className": "ChildActorComponent",
+      "count": 0,
+      "query": {
+        "command": "obj list class=ChildActorComponent INSIDE=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481879",
+        "rpcReply": true,
+        "logOffset": 320966,
+        "logEnd": 321388,
+        "logIdentity": [
+          1078121405,
+          281474978369590
+        ],
+        "log": "[2026.10.28-01.48.44:796][937]Obj List: class=ChildActorComponent INSIDE=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481879\r\n[2026.10.28-01.48.44:796][937]Objects:\r\n[2026.10.28-01.48.44:796][937]\r\n[2026.10.28-01.48.44:800][937]0 Objects (Total: 0.000M / Max: 0.000M / Res: 0.000M | ResDedSys: 0.000M / ResShrSys: 0.000M / ResDedVid: 0.000M / ResShrVid: 0.000M / ResUnknown: 0.000M)\r\n",
+        "elapsedMilliseconds": 375
+      }
+    },
+    {
+      "camera": "FrontCenterCamera",
+      "className": "PrimitiveComponent",
+      "count": 1,
+      "query": {
+        "command": "obj list class=PrimitiveComponent INSIDE=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481897",
+        "rpcReply": true,
+        "logOffset": 321388,
+        "logEnd": 322953,
+        "logIdentity": [
+          1078121405,
+          281474978369590
+        ],
+        "log": "[2026.10.28-01.48.45:172][951]Obj List: class=PrimitiveComponent INSIDE=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481897\r\n[2026.10.28-01.48.45:172][951]Objects:\r\n[2026.10.28-01.48.45:172][951]\r\n[2026.10.28-01.48.45:175][951]                                                                                                                                      Object      NumKB      MaxKB   ResExcKB  ResExcDedSysKB  ResExcShrSysKB  ResExcDedVidKB  ResExcShrVidKB     ResExcUnkKB\r\n[2026.10.28-01.48.45:175][951]                   StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481897.LookAtGlyph       1.20       1.55       0.00            0.00            0.00            0.00            0.00            0.00\r\n[2026.10.28-01.48.45:175][951]\r\n[2026.10.28-01.48.45:175][951]                                                                                                Class    Count      NumKB      MaxKB   ResExcKB  ResExcDedSysKB  ResExcShrSysKB  ResExcDedVidKB  ResExcShrVidKB     ResExcUnkKB\r\n[2026.10.28-01.48.45:175][951]                                                                                  StaticMeshComponent        1       1.20       1.55       0.00            0.00            0.00            0.00            0.00            0.00\r\n[2026.10.28-01.48.45:175][951]\r\n[2026.10.28-01.48.45:175][951]1 Objects (Total: 0.001M / Max: 0.002M / Res: 0.000M | ResDedSys: 0.000M / ResShrSys: 0.000M / ResDedVid: 0.000M / ResShrVid: 0.000M / ResUnknown: 0.000M)\r\n",
+        "elapsedMilliseconds": 437
+      }
+    },
+    {
+      "camera": "FrontCenterCamera",
+      "className": "ChildActorComponent",
+      "count": 0,
+      "query": {
+        "command": "obj list class=ChildActorComponent INSIDE=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481897",
+        "rpcReply": true,
+        "logOffset": 322953,
+        "logEnd": 323375,
+        "logIdentity": [
+          1078121405,
+          281474978369590
+        ],
+        "log": "[2026.10.28-01.48.45:604][968]Obj List: class=ChildActorComponent INSIDE=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481897\r\n[2026.10.28-01.48.45:604][968]Objects:\r\n[2026.10.28-01.48.45:604][968]\r\n[2026.10.28-01.48.45:609][968]0 Objects (Total: 0.000M / Max: 0.000M / Res: 0.000M | ResDedSys: 0.000M / ResShrSys: 0.000M / ResDedVid: 0.000M / ResShrVid: 0.000M / ResUnknown: 0.000M)\r\n",
+        "elapsedMilliseconds": 438
+      }
+    },
+    {
+      "camera": "FrontLeftCamera",
+      "className": "PrimitiveComponent",
+      "count": 1,
+      "query": {
+        "command": "obj list class=PrimitiveComponent INSIDE=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481906",
+        "rpcReply": true,
+        "logOffset": 323375,
+        "logEnd": 324940,
+        "logIdentity": [
+          1078121405,
+          281474978369590
+        ],
+        "log": "[2026.10.28-01.48.46:040][985]Obj List: class=PrimitiveComponent INSIDE=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481906\r\n[2026.10.28-01.48.46:040][985]Objects:\r\n[2026.10.28-01.48.46:040][985]\r\n[2026.10.28-01.48.46:044][985]                                                                                                                                      Object      NumKB      MaxKB   ResExcKB  ResExcDedSysKB  ResExcShrSysKB  ResExcDedVidKB  ResExcShrVidKB     ResExcUnkKB\r\n[2026.10.28-01.48.46:044][985]                   StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481906.LookAtGlyph       1.20       1.55       0.00            0.00            0.00            0.00            0.00            0.00\r\n[2026.10.28-01.48.46:044][985]\r\n[2026.10.28-01.48.46:044][985]                                                                                                Class    Count      NumKB      MaxKB   ResExcKB  ResExcDedSysKB  ResExcShrSysKB  ResExcDedVidKB  ResExcShrVidKB     ResExcUnkKB\r\n[2026.10.28-01.48.46:044][985]                                                                                  StaticMeshComponent        1       1.20       1.55       0.00            0.00            0.00            0.00            0.00            0.00\r\n[2026.10.28-01.48.46:044][985]\r\n[2026.10.28-01.48.46:044][985]1 Objects (Total: 0.001M / Max: 0.002M / Res: 0.000M | ResDedSys: 0.000M / ResShrSys: 0.000M / ResDedVid: 0.000M / ResShrVid: 0.000M / ResUnknown: 0.000M)\r\n",
+        "elapsedMilliseconds": 375
+      }
+    },
+    {
+      "camera": "FrontLeftCamera",
+      "className": "ChildActorComponent",
+      "count": 0,
+      "query": {
+        "command": "obj list class=ChildActorComponent INSIDE=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481906",
+        "rpcReply": true,
+        "logOffset": 324940,
+        "logEnd": 325362,
+        "logIdentity": [
+          1078121405,
+          281474978369590
+        ],
+        "log": "[2026.10.28-01.48.46:413][  0]Obj List: class=ChildActorComponent INSIDE=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481906\r\n[2026.10.28-01.48.46:413][  0]Objects:\r\n[2026.10.28-01.48.46:413][  0]\r\n[2026.10.28-01.48.46:416][  0]0 Objects (Total: 0.000M / Max: 0.000M / Res: 0.000M | ResDedSys: 0.000M / ResShrSys: 0.000M / ResDedVid: 0.000M / ResShrVid: 0.000M / ResUnknown: 0.000M)\r\n",
+        "elapsedMilliseconds": 437
+      }
+    },
+    {
+      "camera": "FrontRightCamera",
+      "className": "PrimitiveComponent",
+      "count": 1,
+      "query": {
+        "command": "obj list class=PrimitiveComponent INSIDE=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481915",
+        "rpcReply": true,
+        "logOffset": 325362,
+        "logEnd": 326927,
+        "logIdentity": [
+          1078121405,
+          281474978369590
+        ],
+        "log": "[2026.10.28-01.48.46:859][ 17]Obj List: class=PrimitiveComponent INSIDE=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481915\r\n[2026.10.28-01.48.46:859][ 17]Objects:\r\n[2026.10.28-01.48.46:859][ 17]\r\n[2026.10.28-01.48.46:862][ 17]                                                                                                                                      Object      NumKB      MaxKB   ResExcKB  ResExcDedSysKB  ResExcShrSysKB  ResExcDedVidKB  ResExcShrVidKB     ResExcUnkKB\r\n[2026.10.28-01.48.46:862][ 17]                   StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481915.LookAtGlyph       1.20       1.55       0.00            0.00            0.00            0.00            0.00            0.00\r\n[2026.10.28-01.48.46:862][ 17]\r\n[2026.10.28-01.48.46:862][ 17]                                                                                                Class    Count      NumKB      MaxKB   ResExcKB  ResExcDedSysKB  ResExcShrSysKB  ResExcDedVidKB  ResExcShrVidKB     ResExcUnkKB\r\n[2026.10.28-01.48.46:862][ 17]                                                                                  StaticMeshComponent        1       1.20       1.55       0.00            0.00            0.00            0.00            0.00            0.00\r\n[2026.10.28-01.48.46:862][ 17]\r\n[2026.10.28-01.48.46:862][ 17]1 Objects (Total: 0.001M / Max: 0.002M / Res: 0.000M | ResDedSys: 0.000M / ResShrSys: 0.000M / ResDedVid: 0.000M / ResShrVid: 0.000M / ResUnknown: 0.000M)\r\n",
+        "elapsedMilliseconds": 375
+      }
+    },
+    {
+      "camera": "FrontRightCamera",
+      "className": "ChildActorComponent",
+      "count": 0,
+      "query": {
+        "command": "obj list class=ChildActorComponent INSIDE=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481915",
+        "rpcReply": true,
+        "logOffset": 326927,
+        "logEnd": 327349,
+        "logIdentity": [
+          1078121405,
+          281474978369590
+        ],
+        "log": "[2026.10.28-01.48.47:236][ 32]Obj List: class=ChildActorComponent INSIDE=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481915\r\n[2026.10.28-01.48.47:236][ 32]Objects:\r\n[2026.10.28-01.48.47:236][ 32]\r\n[2026.10.28-01.48.47:239][ 32]0 Objects (Total: 0.000M / Max: 0.000M / Res: 0.000M | ResDedSys: 0.000M / ResShrSys: 0.000M / ResDedVid: 0.000M / ResShrVid: 0.000M / ResUnknown: 0.000M)\r\n",
+        "elapsedMilliseconds": 438
+      }
+    }
+  ],
+  "scope": "reflected_child_actor_outer_chains_only",
+  "arbitraryAttachedActorsVerified": false,
+  "executionEligible": false
+}

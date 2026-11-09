@@ -1,0 +1,308 @@
+{
+  "schemaVersion": "1.0",
+  "id": "envelope-abc04294fc6845c187eeca57d257759c",
+  "recordedAt": "2026-10-31T04:08:57.877516+00:00",
+  "scope": "vehicle_component_envelope_diagnostic_only",
+  "sceneProcessIdentity": {
+    "pid": 48180,
+    "creationTicks": "134378932651357597",
+    "executable": "E:\\AUTMS\\A_No_CNN 150K\\CityEnviron\\WindowsNoEditor\\CityEnviron\\Binaries\\Win64\\CityEnviron.exe"
+  },
+  "serviceInstances": {
+    "runtime": "726918d4511d448392728d11ec33df49",
+    "executor": "884107dc8e3a47b68d32dce0f9cb4afb"
+  },
+  "actorPath": "/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight",
+  "settingsSha256": "0376e14c46ad1b0c22d9c3cabf974954f8f987c736db7d9ad229bb86fc512e1c",
+  "registration": {
+    "state": "verified",
+    "method": "paired_vehicle_actor_pose",
+    "reasons": [],
+    "actorName": "SimpleFlight",
+    "vehicleName": "SimpleFlight",
+    "sameActorConfirmed": true,
+    "stationaryVerified": true,
+    "globalBodyPose": {
+      "pose": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": 1.7501318454742432
+      },
+      "orientation": {
+        "w": 0.9063065390255154,
+        "x": -1.5114100047111193e-07,
+        "y": 3.2412044747566676e-07,
+        "z": 0.42262093809874596
+      }
+    },
+    "vehicleBodyPose": {
+      "pose": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": 1.603635549545288
+      },
+      "orientation": {
+        "w": 0.9063065390255154,
+        "x": -1.5114100047111193e-07,
+        "y": 3.2412044747566676e-07,
+        "z": 0.42262093809874596
+      }
+    },
+    "evidenceRefs": [
+      "registration.json"
+    ],
+    "localQueriesEligible": true,
+    "executionEligible": false,
+    "scope": "stationary paired-frame transform only; not home, calibration or collision clearance"
+  },
+  "bodyBefore": {
+    "pose": {
+      "x": -4.5895575340182404e-08,
+      "y": -5.4836270635405526e-08,
+      "z": 1.603635549545288
+    },
+    "orientation": {
+      "w": 0.9063065283796784,
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.4226209609287915
+    },
+    "sensorTimestampNs": "1793419716612682496",
+    "landed": true,
+    "apiControl": false,
+    "speed": 0.0,
+    "linearVelocity": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "source": "getMultirotorState.kinematics_estimated",
+    "frame": "vehicle_local_ned"
+  },
+  "bodyAfter": {
+    "pose": {
+      "x": -4.5895575340182404e-08,
+      "y": -5.4836270635405526e-08,
+      "z": 1.603635549545288
+    },
+    "orientation": {
+      "w": 0.9063065283796784,
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.4226209609287915
+    },
+    "sensorTimestampNs": "1793419737463127296",
+    "landed": true,
+    "apiControl": false,
+    "speed": 0.0,
+    "linearVelocity": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "source": "getMultirotorState.kinematics_estimated",
+    "frame": "vehicle_local_ned"
+  },
+  "pairBefore": {
+    "defaultVehiclePose": {
+      "pose": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": 1.603635549545288
+      },
+      "orientation": {
+        "w": 0.9063065390255154,
+        "x": -1.5114100047111193e-07,
+        "y": 3.2412044747566676e-07,
+        "z": 0.42262093809874596
+      }
+    },
+    "reasons": [],
+    "vehicleName": "SimpleFlight",
+    "namedVehiclePose": {
+      "pose": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": 1.603635549545288
+      },
+      "orientation": {
+        "w": 0.9063065390255154,
+        "x": -1.5114100047111193e-07,
+        "y": 3.2412044747566676e-07,
+        "z": 0.42262093809874596
+      }
+    },
+    "actorName": "SimpleFlight",
+    "globalBodyPose": {
+      "pose": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": 1.7501318454742432
+      },
+      "orientation": {
+        "w": 0.9063065390255154,
+        "x": -1.5114100047111193e-07,
+        "y": 3.2412044747566676e-07,
+        "z": 0.42262093809874596
+      }
+    }
+  },
+  "pairAfter": {
+    "defaultVehiclePose": {
+      "pose": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": 1.603635549545288
+      },
+      "orientation": {
+        "w": 0.9063065390255154,
+        "x": -1.5114100047111193e-07,
+        "y": 3.2412044747566676e-07,
+        "z": 0.42262093809874596
+      }
+    },
+    "reasons": [],
+    "vehicleName": "SimpleFlight",
+    "namedVehiclePose": {
+      "pose": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": 1.603635549545288
+      },
+      "orientation": {
+        "w": 0.9063065390255154,
+        "x": -1.5114100047111193e-07,
+        "y": 3.2412044747566676e-07,
+        "z": 0.42262093809874596
+      }
+    },
+    "actorName": "SimpleFlight",
+    "globalBodyPose": {
+      "pose": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": 1.7501318454742432
+      },
+      "orientation": {
+        "w": 0.9063065390255154,
+        "x": -1.5114100047111193e-07,
+        "y": 3.2412044747566676e-07,
+        "z": 0.42262093809874596
+      }
+    }
+  },
+  "runtimePropertiesObserved": true,
+  "physxShapesVerified": false,
+  "executionEligible": false,
+  "loadedAssetBytesVerified": false,
+  "acceptedAsCompletionEvidence": false,
+  "controlApplied": false,
+  "artifacts": [
+    {
+      "file": "queries.json",
+      "bytes": 39864,
+      "sha256": "b7ca20c98f970d70688613cf3897640c9d157afda05eb1f90551e8a7bbaf0f76"
+    },
+    {
+      "file": "child_inventory.json",
+      "bytes": 64684,
+      "sha256": "13aada29626122555853c46c8547de1ee948f5f9eb662642978d6e3af7507482"
+    },
+    {
+      "file": "components.json",
+      "bytes": 33625,
+      "sha256": "e1ae4298c367df9e7fa45205c8e450f4099a8c44a37103e1cb7014d47a2007e0"
+    },
+    {
+      "file": "assets.json",
+      "bytes": 23973,
+      "sha256": "dc9c264b88523813b3c28007e0f5ecffe41379b37cf9ad80cec0953300dc6140"
+    },
+    {
+      "file": "envelope.json",
+      "bytes": 13462,
+      "sha256": "4ad0a171211f459fa5b540de865320b8b75ee6b086869e4e2395be2f75bcc47c"
+    },
+    {
+      "file": "settings.json",
+      "bytes": 1464,
+      "sha256": "f6756ee5e03258ecb4e5a41bd52844ff48bcbe1bfb1309ad1391db56beb2213e"
+    },
+    {
+      "file": "candidate_profile.json",
+      "bytes": 550,
+      "sha256": "5c8b26c87f20e51a1352bc88bf670da4778e861a67242ae0f9536d7ffdbd521d"
+    }
+  ],
+  "summary": {
+    "bindingState": "bound_diagnostic",
+    "physicalBounds": {
+      "aabbMeters": {
+        "min": [
+          -0.5026735687255859,
+          -0.5028471755981445,
+          -0.1916818618774414
+        ],
+        "max": [
+          0.5025000381469726,
+          0.5028471755981445,
+          0.12530989646911622
+        ]
+      },
+      "aabbCoverage": "fixed_body_attitude_with_continuous_rotor_sweep",
+      "fullYawRadiusMetersUpperBound": 0.6941626680458669,
+      "fullAttitudeSphereRadiusMeters": 0.7170407090636993,
+      "xyRadiusIsUpperBound": true
+    },
+    "collisionHullBounds": {
+      "aabbMeters": {
+        "min": [
+          -0.5026735687255859,
+          -0.5028471755981445,
+          -0.1916818618774414
+        ],
+        "max": [
+          0.5025000381469726,
+          0.5028471755981445,
+          0.12530989646911622
+        ]
+      },
+      "aabbCoverage": "fixed_body_attitude_with_continuous_rotor_sweep",
+      "fullYawRadiusMetersUpperBound": 0.613894877489921,
+      "fullAttitudeSphereRadiusMeters": 0.6148739257961294,
+      "xyRadiusIsUpperBound": true
+    },
+    "candidateProfile": {
+      "id": "city_simpleflight_envelope_candidate_v2",
+      "reviewState": "pending",
+      "bodyRadiusMeters": 0.75,
+      "sourceEnvelopeId": "envelope-abc04294fc6845c187eeca57d257759c",
+      "sourceScope": "body_and_four_rotors_asset_bounds_with_runtime_property_bindings",
+      "localisationMarginIncluded": false,
+      "safetyMarginIncluded": false,
+      "childCameraPrimitiveInventoryState": "disabled_debug_glyphs_only",
+      "physxShapesVerified": false,
+      "numericRoundingAllowanceMeters": 0.0001,
+      "executionEligible": false,
+      "acceptedAsCompletionEvidence": false
+    },
+    "legacyRadiusComparison": {
+      "radiusMeters": 0.5,
+      "collisionHullConflict": true,
+      "physicalReferenceConflict": true,
+      "comparisonScope": "conditional_model_bounds_only; does_not_identify_effective_runtime_collision"
+    }
+  },
+  "limitations": [
+    "Sequential read-only queries are not a frozen physics snapshot.",
+    "Disk asset hashes and reflected mesh paths do not certify loaded native asset/PhysX bytes.",
+    "ChildActor camera internals and native PhysX per-shape/weld state are not enumerated.",
+    "No flight corridor, terrain contact permission, or task completion is granted."
+  ],
+  "usage": {
+    "consoleRequests": 49,
+    "imageRequests": 0,
+    "modelRequests": 0,
+    "flightRequests": 0
+  }
+}

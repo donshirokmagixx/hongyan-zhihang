@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "expandedDossier": true,
+  "viewport": {
+    "width": 390,
+    "scrollWidth": 375
+  },
+  "surfacePoints": 750,
+  "scope": "read-only expansion; no action or inference requested"
+}

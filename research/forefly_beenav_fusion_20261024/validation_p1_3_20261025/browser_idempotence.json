@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "sameUsage": true,
+  "sameEventCount": true,
+  "version": "0.4.3",
+  "noPending": true,
+  "noLease": true,
+  "grounded": true,
+  "released": true,
+  "mobileBudgetOverflow": false
+}

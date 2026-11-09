@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "file": "A_No_CNN 150K/astar_stack/scripts/run_astar_pipeline.py",
+      "blockedBeforeControl": true,
+      "exitCode": 1
+    },
+    {
+      "file": "uav_frontend_workspace/frontend_app/bff/rl_demo_runner.py",
+      "blockedBeforeControl": true,
+      "exitCode": 1
+    }
+  ],
+  "scope": "supported A* and RL runner entries only; no arbitrary RPC client enforcement"
+}

@@ -1,0 +1,109 @@
+{
+  "version": "0.4.3",
+  "files": [
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\__init__.py",
+      "sha256": "7c7bb89ecea48894c206a56b24138d50377dd5c2a5f7c18a90770f817a7c1da3"
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\data_lock.py",
+      "sha256": "8fd1ab585fd480e19f81515c14b6f0bcb5cf2183de816b1e0cafba99c05819d0"
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\process_identity.py",
+      "sha256": "24d695c47f2fa31f2d24ce07f3c4711020b9368df800923b6440c2bbc84b62b0"
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\maintenance.py",
+      "sha256": "77f2193291391b362eaa3d9c035ae177353a47a5d3afec65f94c2549301852fa"
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\idle_upgrade.py",
+      "sha256": "fdc4f6c801ab26a511a667ba293d5f80ad59673008517ee69b83ec7b84265242"
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\capture_recovery.py",
+      "sha256": "e22f6c18879de03d119c951c26f564ea43e33987a5e3e9bc4aee0ccdc64fc4f8"
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\capture_session.py",
+      "sha256": "8fe3cf59566b5a27f4cd9b06f60e9ef74964a2eb4f544f0a42e424bae8c20284"
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\capture_worker.py",
+      "sha256": "aee88f378f7eea6be7b65ea89ffb2063fb86b21d47abe3beb39800d5ab58c61a"
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\store.py",
+      "sha256": "e2fe353e160a487076ed137c9738b10efb4fe53549850eeedd9b4a540342360a"
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\engine.py",
+      "sha256": "87ad87389a6e6c80db8f17392caca8df5d79e020b0aabdc23eb61572df2b2add"
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\server.py",
+      "sha256": "fb38d46835ae3269cd1b031681083a9daf40d0e1ab7aef4988cdb030810d090d"
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\executor_server.py",
+      "sha256": "44325cfb85d6c7010db1e163099091238f4613b396c2987950aacae8395af0cb"
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\README.md",
+      "sha256": "042b5dc28e4449fd4b5d0629c252b5eb2a5ec173c4be1fdb6ba5538553ca7655"
+    },
+    {
+      "path": "E:\\AUTMS\\scripts\\demo_launcher.py",
+      "sha256": "d813d5e51f7d14bc594ae45c4d636373fb1d77d8ef3f5e871ce640a80f4996c5"
+    },
+    {
+      "path": "E:\\AUTMS\\tests\\test_capture_recovery.py",
+      "sha256": "44707f52e43c1133aa3430e0828c10ec63f2ef1b4cd5892d9e5071491f61a7a2"
+    },
+    {
+      "path": "E:\\AUTMS\\tests\\test_idle_upgrade.py",
+      "sha256": "46620f623d76eb992a5baa646d8bed805e12fafc54ea3d21d3bccc13d1200455"
+    },
+    {
+      "path": "E:\\AUTMS\\tests\\recovery_worker_fixture.py",
+      "sha256": "4a4a76fb95a1c7902c2dd6cddc24d62e2b5b590adf72d08bfbfe820b3ebd42f9"
+    },
+    {
+      "path": "E:\\AUTMS\\tests\\recovery_runtime_fixture.py",
+      "sha256": "24299b962839f1de319e5c1c486f6914107a48bff18b81c53df9bb2704e2fbb2"
+    },
+    {
+      "path": "E:\\AUTMS\\tests\\test_research_runtime.py",
+      "sha256": "44da2c0e80b9560a3e7a38a69a6b1b6e3ba21a0aa5313d5af133f883131c0dbd"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\bff\\viteRuntimePlugin.ts",
+      "sha256": "af8e650abb147b61996c6691ba7d9ba547ebb04ec593e6b7198eb14d69a57f14"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\vite.config.ts",
+      "sha256": "09477aea47da596bcdbbd1c5e4976960230179b0a5211b60feb6499a051c2584"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\src\\types\\runView.ts",
+      "sha256": "71bf8e79862f7348c1172d9cdd733064d7af3089cbcc7a225b72e5c4b98d77b2"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\src\\components\\runtime\\RuntimeMissionReport.tsx",
+      "sha256": "537b4567092f7eefe6defc76da0710be15c163dc9ac3a117f510007051ad5c18"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\src\\components\\runtime\\runtimePresentation.ts",
+      "sha256": "564c045846a912fe7099306eb39d3031e8f6509a3f31a0232d2a87fadd721eb9"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\src\\pages\\ResearchRuntimePage.tsx",
+      "sha256": "61f6df6c2dce591501cea27ee631565f67fbae4ff37c0f6badd0a89e9bb9794d"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\scripts\\test-research-api.mjs",
+      "sha256": "f8fbdbd823f0f3854b7ccb48cb47e5ffdc4dfaf489adc46b750c60dbb64bf4c4"
+    }
+  ]
+}

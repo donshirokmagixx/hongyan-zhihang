@@ -1,0 +1,52 @@
+{
+  "date": "2026-10-26 Asia/Shanghai",
+  "version": "0.4.7",
+  "python": {
+    "total": 296,
+    "passed": 295,
+    "skipped": 1,
+    "batches": [
+      {
+        "scope": "full discovery before new scene-probe tests",
+        "total": 285,
+        "skipped": 1,
+        "seconds": 45.748
+      },
+      {
+        "scope": "new scene-probe tests",
+        "total": 11,
+        "passed": 11,
+        "seconds": 0.114
+      }
+    ],
+    "skipReason": "Windows symlink creation privilege; resolved-path escape covered separately"
+  },
+  "native38": {
+    "voxel": 19,
+    "deploymentFingerprint": 13,
+    "sceneProbe": 11,
+    "compilePassed": true
+  },
+  "frontend": {
+    "typeScript": true,
+    "build": true,
+    "targetedLint": true,
+    "p0Regression": true
+  },
+  "browser": {
+    "passed": true,
+    "checks": 14
+  },
+  "live": {
+    "passed": true,
+    "checks": 32,
+    "evidenceId": "environment-01ece81781bd4f0c8de909543405f715"
+  },
+  "launcher": {
+    "normalStartupActuallyRun": true,
+    "probeModuleActuallyRun": true,
+    "optionalFlagGuardRejectedCheckOnly": true,
+    "optionalFlagCompile": true,
+    "optionalCombinedRunRepeated": false
+  }
+}

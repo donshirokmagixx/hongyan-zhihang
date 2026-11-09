@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0",
+  "defaultId": "city_readonly_rgbd640_v1",
+  "profiles": [
+    {
+      "id": "city_readonly_rgbd640_v1",
+      "label": "CityEnviron 前视 RGBD 640，只读采集",
+      "sceneVersion": "city_environ_v1",
+      "mapVersion": "city_unreviewed_v1",
+      "planVersion": 1,
+      "sensorVersion": "front_rgbd640_v1",
+      "homeVersion": "home_unregistered_v1",
+      "executionScope": "read_only_shadow",
+      "mapReview": "not_reviewed_for_motion",
+      "homeRegistration": "not_registered",
+      "sensor": { "cameraName": "0", "vehicleName": "", "width": 640, "height": 360, "horizontalFovDegrees": 90 },
+      "coordinateFrame": "airsim_ned",
+      "sceneIdentitySource": "declared_run_configuration_not_simulator_verified"
+    },
+    {
+      "id": "city_local_geometry_shadow_v1",
+      "label": "低空候选区域与路径影子核验",
+      "sceneVersion": "city_environ_v1",
+      "mapVersion": "city_spawn_low_candidate_v1",
+      "planVersion": 1,
+      "sensorVersion": "front_rgbd640_v1",
+      "homeVersion": "home_unregistered_v1",
+      "executionScope": "read_only_shadow",
+      "mapReview": "not_reviewed_for_motion",
+      "homeRegistration": "not_registered",
+      "sensor": { "cameraName": "0", "vehicleName": "", "width": 640, "height": 360, "horizontalFovDegrees": 90 },
+      "coordinateFrame": "airsim_ned",
+      "sceneIdentitySource": "declared_run_configuration_not_simulator_verified",
+      "regionId": "city_spawn_low_candidate_v1"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "rmseM": 2.129905925370962,
+  "p95ErrorM": 3.030788938783847,
+  "maxErrorM": 3.4931917705417783,
+  "failureDurationS": 28.919999999999998,
+  "failureRate": 0.964,
+  "recoveryTimeS": 9.0,
+  "meanComputeMs": 0.01603097935006491,
+  "p95ComputeMs": 0.06789999997636187,
+  "measurementCount": 251,
+  "droppedCount": 48,
+  "trajectoryLengthM": 293.96736006249046
+}

@@ -1,0 +1,239 @@
+{
+  "case": "storage_guard",
+  "passed": true,
+  "checks": {
+    "unconfirmed": true,
+    "oneProcess": true,
+    "bounded": true,
+    "exited": true,
+    "causalAudit": true,
+    "noArtifact": true,
+    "stoppedAtOneRequest": true,
+    "budgetStop": true
+  },
+  "report": {
+    "mission": {
+      "id": "mission-700c913bf0b04ba2893ff38eeb7730cb",
+      "state": "unconfirmed",
+      "mode": "shadow",
+      "contract": {
+        "schemaVersion": "2.0",
+        "missionId": "mission-700c913bf0b04ba2893ff38eeb7730cb",
+        "taskVersion": 1,
+        "originalText": "检查施工路口，不要降落",
+        "sourceMode": "local_fallback",
+        "semanticReviewRequired": true,
+        "targets": [
+          {
+            "queryId": "query-35270c3d253a4c0996a2347b63143a8c",
+            "description": "施工路口",
+            "candidatePoiIds": [
+              "poi_construction_intersection_01"
+            ],
+            "attributes": [],
+            "relations": []
+          }
+        ],
+        "constraints": [
+          {
+            "kind": "no_landing",
+            "value": true,
+            "state": "unknown"
+          }
+        ],
+        "issues": [],
+        "verificationCriteria": [
+          "target_identity",
+          "required_region_visible",
+          "fresh_evidence",
+          "constraints_satisfied"
+        ],
+        "budget": {
+          "maxObservations": 3,
+          "maxSensorFrames": 3,
+          "maxSeconds": 30,
+          "maxModelCalls": 4,
+          "maxFeatureEncodes": 2,
+          "maxDinoCalls": 2,
+          "maxLlmCalls": 1,
+          "maxGeometryCalls": 10,
+          "maxArtifactBytes": 1
+        },
+        "retrieval": [
+          {
+            "id": "poi_construction_intersection_01",
+            "text": "施工路口 施工区域路口 施工地带路口 施工口交叉点",
+            "source": "formal_poi_catalog",
+            "sceneVersion": "city_environ_v1",
+            "kind": "target",
+            "retrievalScore": 0.3333333333333333
+          },
+          {
+            "id": "poi_west_city_intersection_01",
+            "text": "西城十字路口 西城路口 西城区十字路口 西城交通路口",
+            "source": "formal_poi_catalog",
+            "sceneVersion": "city_environ_v1",
+            "kind": "target",
+            "retrievalScore": 0.1111111111111111
+          }
+        ],
+        "createdAt": "2026-10-25T05:01:58.003984+00:00",
+        "planVersion": 1,
+        "sceneVersion": "city_environ_v1",
+        "mapVersion": "city_unreviewed_v1",
+        "sensorVersion": "front_rgbd640_v1",
+        "homeVersion": "home_unregistered_v1",
+        "runConfigId": "city_readonly_rgbd640_v1",
+        "runConfigDigest": "fc108d0da192fcbe6f7c9b8ed0634c714f1bc6ee943a47dee8de9960c978f89d",
+        "runConfiguration": {
+          "id": "city_readonly_rgbd640_v1",
+          "label": "CityEnviron 前视 RGBD 640，只读采集",
+          "sceneVersion": "city_environ_v1",
+          "mapVersion": "city_unreviewed_v1",
+          "planVersion": 1,
+          "sensorVersion": "front_rgbd640_v1",
+          "homeVersion": "home_unregistered_v1",
+          "executionScope": "read_only_shadow",
+          "mapReview": "not_reviewed_for_motion",
+          "homeRegistration": "not_registered",
+          "sensor": {
+            "cameraName": "0",
+            "vehicleName": "",
+            "width": 640,
+            "height": 360,
+            "horizontalFovDegrees": 90
+          },
+          "coordinateFrame": "airsim_ned",
+          "sceneIdentitySource": "declared_run_configuration_not_simulator_verified"
+        },
+        "observationSchemaVersion": "3.0"
+      },
+      "runId": "run-dc2bc0dc570f4a7e8bea3c31c13aa1b3",
+      "runtimeVersion": "0.4.3",
+      "commandVersion": 0,
+      "createdAt": "2026-10-25T05:01:58.003984+00:00",
+      "updatedAt": "2026-10-25T05:01:59.510895+00:00",
+      "observationCount": 0,
+      "taskIndex": 0,
+      "capabilities": {
+        "flight": false,
+        "visualCompletion": false
+      },
+      "result": {
+        "navigation_success": "unknown",
+        "visual_goal_verified": "unknown",
+        "inspection_complete": "unknown",
+        "landing_success": "unknown",
+        "mission_success": "unknown"
+      },
+      "usageSchemaVersion": "1.0",
+      "usage": {
+        "sensorFrameRequests": 1,
+        "sensorFramesPersisted": 0,
+        "acceptedObservations": 0,
+        "discardedObservations": 0,
+        "captureFailures": 1,
+        "featureEncodeRequests": 0,
+        "dinoRequests": 0,
+        "llmRequests": 0,
+        "geometryRequests": 0,
+        "perceptionRequests": 0,
+        "perceptionFailures": 0,
+        "artifactBytes": 0,
+        "elapsedSeconds": 1.4530000000004293
+      },
+      "captureLifecycle": {
+        "protocolVersion": "1.0",
+        "state": "exited",
+        "workerId": "worker-bdf9b96a06b6423ebdae25d98ae86b48",
+        "lockPath": "E:\\AUTMS\\research\\forefly_beenav_fusion_20261024\\validation_p1_3_20261025\\live_isolated_043\\runtime_data\\missions\\mission-700c913bf0b04ba2893ff38eeb7730cb\\capture.lock",
+        "processIdentity": {
+          "pid": 27756,
+          "creationTicks": "134373781180876950",
+          "executable": "E:\\anaconda\\envs\\airsim_drl\\python.exe"
+        },
+        "exitConfirmed": true
+      },
+      "pendingCaptureRequest": null,
+      "captureSession": {
+        "processStarts": 1,
+        "requests": 1,
+        "replies": 1,
+        "queueCapacity": 1,
+        "queueOverflows": 0,
+        "exitConfirmed": true,
+        "workerPid": 27756
+      },
+      "usageRecovery": {
+        "state": "reconciled",
+        "reasons": [],
+        "workerId": "worker-bdf9b96a06b6423ebdae25d98ae86b48",
+        "evidenceAdopted": false,
+        "scope": "observation_rgb_depth_metadata_only",
+        "observedArtifactBytes": 0,
+        "completeArtifacts": 0,
+        "artifactIssues": [],
+        "registeredRequestIds": [
+          "capture-bb88e0ea1bbd4be5af193bf417bd4757"
+        ],
+        "unansweredRequestIds": [],
+        "fingerprint": "0fb542b303ac417f96071b7ecfbc47836b7216c8da3b1fcabb16ed1d9e30399c",
+        "checkedAt": "2026-10-25T05:01:59.510895+00:00"
+      }
+    },
+    "result": {
+      "navigation_success": "unknown",
+      "visual_goal_verified": "unknown",
+      "inspection_complete": "unknown",
+      "landing_success": "unknown",
+      "mission_success": "unknown"
+    },
+    "costs": {
+      "observations": 0,
+      "localPerceptionRequests": 0,
+      "modelUsage": null,
+      "money": "unknown",
+      "resourceUsage": {
+        "sensorFrameRequests": 1,
+        "sensorFramesPersisted": 0,
+        "acceptedObservations": 0,
+        "discardedObservations": 0,
+        "captureFailures": 1,
+        "featureEncodeRequests": 0,
+        "dinoRequests": 0,
+        "llmRequests": 0,
+        "geometryRequests": 0,
+        "perceptionRequests": 0,
+        "perceptionFailures": 0,
+        "artifactBytes": 0,
+        "elapsedSeconds": 1.4530000000004293
+      },
+      "storageScope": "observation_rgb_depth_metadata_only; excludes SQLite, logs and model sidecars"
+    },
+    "source": "sqlite_runtime_events",
+    "eventCount": 10,
+    "usageRecovery": {
+      "state": "reconciled",
+      "reasons": [],
+      "workerId": "worker-bdf9b96a06b6423ebdae25d98ae86b48",
+      "evidenceAdopted": false,
+      "scope": "observation_rgb_depth_metadata_only",
+      "observedArtifactBytes": 0,
+      "completeArtifacts": 0,
+      "artifactIssues": [],
+      "registeredRequestIds": [
+        "capture-bb88e0ea1bbd4be5af193bf417bd4757"
+      ],
+      "unansweredRequestIds": [],
+      "fingerprint": "0fb542b303ac417f96071b7ecfbc47836b7216c8da3b1fcabb16ed1d9e30399c",
+      "checkedAt": "2026-10-25T05:01:59.510895+00:00"
+    },
+    "limitations": [
+      "read_only_shadow",
+      "visual_verifier_not_calibrated",
+      "no_flight_execution"
+    ]
+  },
+  "elapsedSeconds": 1.5779999999995198,
+  "requestDurationMs": []
+}

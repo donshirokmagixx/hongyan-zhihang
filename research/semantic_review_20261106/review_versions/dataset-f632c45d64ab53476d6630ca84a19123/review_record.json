@@ -1,0 +1,246 @@
+{
+  "offlineOnly": true,
+  "acceptedAsCompletionEvidence": false,
+  "schemaVersion": "1.0",
+  "requestId": "review-f632c45d64ab53476d6630ca84a19123",
+  "mode": "draft",
+  "reviewedAt": null,
+  "parentPackageSha256": "94772e1517aefe5471886181d5857d203100d0ec4b2547583c2aec02266fccc9",
+  "parentTargetSpecHash": "e63a11502542602c5a55548343ea3aa4e8b3f2a08839b00861c6afe1ff6c2ff0",
+  "parentLabelsSha256": "d3428d21798469d4c051bd1cc791590dd9820d1e947193e0d21a5088a8e07307",
+  "criterionSha256": "34159f9a98d1bc4ebd10d39bfba9b582953ab65bcdd4c653ef180655ad1d493e",
+  "payloadSha256": "8382be96699a9a249223862a96a29649d1d3cb26affeab15791e605d6c748019",
+  "payload": {
+    "schemaVersion": "1.0",
+    "requestId": "review-f632c45d64ab53476d6630ca84a19123",
+    "parentPackageSha256": "94772e1517aefe5471886181d5857d203100d0ec4b2547583c2aec02266fccc9",
+    "parentTargetSpecHash": "e63a11502542602c5a55548343ea3aa4e8b3f2a08839b00861c6afe1ff6c2ff0",
+    "criterionSha256": "34159f9a98d1bc4ebd10d39bfba9b582953ab65bcdd4c653ef180655ad1d493e",
+    "mode": "draft",
+    "reviewer": {
+      "kind": "assistant",
+      "id": "Codex visual review",
+      "reviewedAt": null
+    },
+    "reviewAcknowledged": false,
+    "annotations": [
+      {
+        "rowId": "obs-6627c591c35a482ab02f47742b87257b",
+        "imageSha256": "cc7a1ae387666c8a2085b0da0f15c79962599cb6e52cac7887527e5cca286dd0",
+        "condition": "target_identity",
+        "verdict": "satisfied",
+        "reason": "已有用户确认文件明确将这张参考关联到施工路口身份；本次实际看图的路口/斑马线/邻楼结构与该依据相符。确认只覆盖参考目标身份，ROI来自Codex，不能升级为人工充分性标签。",
+        "evidenceSufficient": false,
+        "roi": null
+      },
+      {
+        "rowId": "obs-6627c591c35a482ab02f47742b87257b",
+        "imageSha256": "cc7a1ae387666c8a2085b0da0f15c79962599cb6e52cac7887527e5cca286dd0",
+        "condition": "required_region",
+        "verdict": "satisfied",
+        "reason": "用户本轮已确认区域标准；以下仍是助手看图建议，未作为人工标签批准。当前冻结target_spec没有经审核的必要区域定义，因此正式建议仍unknown。若采用本草稿统一粗尺度候选定义，汇合核心、最近斑马线和相邻路缘结构可辨，候选判断为satisfied；边界仍须独立审核。",
+        "evidenceSufficient": false,
+        "roi": null
+      },
+      {
+        "rowId": "obs-6627c591c35a482ab02f47742b87257b",
+        "imageSha256": "cc7a1ae387666c8a2085b0da0f15c79962599cb6e52cac7887527e5cca286dd0",
+        "condition": "image_quality",
+        "verdict": "satisfied",
+        "reason": "256×144原图中斑马线、道路虚线和相邻楼体边界可辨，未见阻碍粗尺度结构判断的明显失焦或过曝；不能据此读取细小标志、号牌或施工细节。",
+        "evidenceSufficient": false,
+        "roi": null
+      },
+      {
+        "rowId": "obs-ed66816bbe7646bca4727f090d01d853",
+        "imageSha256": "5f015912d62cc41a07c2fd87ff541a9688c5e35432334e78b9a4ddc0a9a8a09f",
+        "condition": "target_identity",
+        "verdict": "satisfied",
+        "reason": "已有用户确认文件明确将这张参考关联到施工路口身份；本次实际看图的路口/斑马线/邻楼结构与该依据相符。确认只覆盖参考目标身份，ROI来自Codex，不能升级为人工充分性标签。",
+        "evidenceSufficient": false,
+        "roi": null
+      },
+      {
+        "rowId": "obs-ed66816bbe7646bca4727f090d01d853",
+        "imageSha256": "5f015912d62cc41a07c2fd87ff541a9688c5e35432334e78b9a4ddc0a9a8a09f",
+        "condition": "required_region",
+        "verdict": "satisfied",
+        "reason": "用户本轮已确认区域标准；以下仍是助手看图建议，未作为人工标签批准。当前冻结target_spec没有经审核的必要区域定义，因此正式建议仍unknown。若采用本草稿统一粗尺度候选定义，汇合核心、最近斑马线和相邻路缘结构可辨，候选判断为satisfied；边界仍须独立审核。",
+        "evidenceSufficient": false,
+        "roi": null
+      },
+      {
+        "rowId": "obs-ed66816bbe7646bca4727f090d01d853",
+        "imageSha256": "5f015912d62cc41a07c2fd87ff541a9688c5e35432334e78b9a4ddc0a9a8a09f",
+        "condition": "image_quality",
+        "verdict": "satisfied",
+        "reason": "256×144原图的斑马线、路口连接形状和邻楼轮廓可分辨，阴影未完全吞没关键标记；仅支持粗尺度路口核对。",
+        "evidenceSufficient": false,
+        "roi": null
+      },
+      {
+        "rowId": "obs-9bfb0f0811d94fa5837ce17e9252c99f",
+        "imageSha256": "91a9348afd1b55e6e872c2b4c115e2a813898f2fafee7fb1fe2b8e1c393ab478",
+        "condition": "target_identity",
+        "verdict": "satisfied",
+        "reason": "已有用户确认文件明确将这张参考关联到施工路口身份；本次实际看图的路口/斑马线/邻楼结构与该依据相符。确认只覆盖参考目标身份，ROI来自Codex，不能升级为人工充分性标签。",
+        "evidenceSufficient": false,
+        "roi": null
+      },
+      {
+        "rowId": "obs-9bfb0f0811d94fa5837ce17e9252c99f",
+        "imageSha256": "91a9348afd1b55e6e872c2b4c115e2a813898f2fafee7fb1fe2b8e1c393ab478",
+        "condition": "required_region",
+        "verdict": "satisfied",
+        "reason": "用户本轮已确认区域标准；以下仍是助手看图建议，未作为人工标签批准。当前冻结target_spec没有经审核的必要区域定义，因此正式建议仍unknown。若采用本草稿统一粗尺度候选定义，汇合核心、最近斑马线和相邻路缘结构可辨，候选判断为satisfied；边界仍须独立审核。",
+        "evidenceSufficient": false,
+        "roi": null
+      },
+      {
+        "rowId": "obs-9bfb0f0811d94fa5837ce17e9252c99f",
+        "imageSha256": "91a9348afd1b55e6e872c2b4c115e2a813898f2fafee7fb1fe2b8e1c393ab478",
+        "condition": "image_quality",
+        "verdict": "satisfied",
+        "reason": "透视倾斜仍保留清楚的道路标记和网格楼体边界，足以做粗尺度外观比对；图幅和分辨率不足以新增精细对象属性标签。",
+        "evidenceSufficient": false,
+        "roi": null
+      },
+      {
+        "rowId": "obs-2e364a14fcd2472d832b68e361beb248",
+        "imageSha256": "fd5b6bcf5eaac1b0c090bd55a885ab6d6301e3bff0400c92ea58a85935c7e2a4",
+        "condition": "target_identity",
+        "verdict": "satisfied",
+        "reason": "助手逐图比对已确认参考后，道路汇合、斑马线和相邻楼体布局一致，建议身份可匹配；这是新的assistant/pending判断，不是用户逐图确认，旧ORB分数未充当真值。",
+        "evidenceSufficient": false,
+        "roi": null
+      },
+      {
+        "rowId": "obs-2e364a14fcd2472d832b68e361beb248",
+        "imageSha256": "fd5b6bcf5eaac1b0c090bd55a885ab6d6301e3bff0400c92ea58a85935c7e2a4",
+        "condition": "required_region",
+        "verdict": "satisfied",
+        "reason": "用户本轮已确认区域标准；以下仍是助手看图建议，未作为人工标签批准。当前冻结target_spec没有经审核的必要区域定义，因此正式建议仍unknown。若采用本草稿统一粗尺度候选定义，汇合核心、最近斑马线和相邻路缘结构可辨，候选判断为satisfied；边界仍须独立审核。",
+        "evidenceSufficient": false,
+        "roi": null
+      },
+      {
+        "rowId": "obs-2e364a14fcd2472d832b68e361beb248",
+        "imageSha256": "fd5b6bcf5eaac1b0c090bd55a885ab6d6301e3bff0400c92ea58a85935c7e2a4",
+        "condition": "image_quality",
+        "verdict": "satisfied",
+        "reason": "道路标记和邻楼结构清楚，车辆仅占小面积；当前粗尺度比较未见明显质量故障，不代表精细施工要求已满足。",
+        "evidenceSufficient": false,
+        "roi": null
+      },
+      {
+        "rowId": "obs-8120b4574be34eeb8e2f3c51757fcf60",
+        "imageSha256": "8e5ca694c1f93afedc27118695062053b6ba9aa8276602534daa8f92ff8775d0",
+        "condition": "target_identity",
+        "verdict": "satisfied",
+        "reason": "助手逐图比对已确认参考后，道路汇合、斑马线和相邻楼体布局一致，建议身份可匹配；这是新的assistant/pending判断，不是用户逐图确认，旧ORB分数未充当真值。",
+        "evidenceSufficient": false,
+        "roi": null
+      },
+      {
+        "rowId": "obs-8120b4574be34eeb8e2f3c51757fcf60",
+        "imageSha256": "8e5ca694c1f93afedc27118695062053b6ba9aa8276602534daa8f92ff8775d0",
+        "condition": "required_region",
+        "verdict": "satisfied",
+        "reason": "用户本轮已确认区域标准；以下仍是助手看图建议，未作为人工标签批准。当前冻结target_spec没有经审核的必要区域定义，因此正式建议仍unknown。若采用本草稿统一粗尺度候选定义，汇合核心、最近斑马线和相邻路缘结构可辨，候选判断为satisfied；边界仍须独立审核。",
+        "evidenceSufficient": false,
+        "roi": null
+      },
+      {
+        "rowId": "obs-8120b4574be34eeb8e2f3c51757fcf60",
+        "imageSha256": "8e5ca694c1f93afedc27118695062053b6ba9aa8276602534daa8f92ff8775d0",
+        "condition": "image_quality",
+        "verdict": "satisfied",
+        "reason": "斑马线、道路边界、楼体和树木轮廓可区分，没有明显整幅模糊；只能按候选粗尺度定义建议质量可用。",
+        "evidenceSufficient": false,
+        "roi": null
+      },
+      {
+        "rowId": "obs-095bbcec04f4499096c1d13603b10a4e",
+        "imageSha256": "09c2a759738f66fa5243513a73d1598c3b3e50f7969d20b823c4e66576de1242",
+        "condition": "target_identity",
+        "verdict": "satisfied",
+        "reason": "助手逐图比对已确认参考后，道路汇合、斑马线和相邻楼体布局一致，建议身份可匹配；这是新的assistant/pending判断，不是用户逐图确认，旧ORB分数未充当真值。",
+        "evidenceSufficient": false,
+        "roi": null
+      },
+      {
+        "rowId": "obs-095bbcec04f4499096c1d13603b10a4e",
+        "imageSha256": "09c2a759738f66fa5243513a73d1598c3b3e50f7969d20b823c4e66576de1242",
+        "condition": "required_region",
+        "verdict": "satisfied",
+        "reason": "用户本轮已确认区域标准；以下仍是助手看图建议，未作为人工标签批准。当前冻结target_spec没有经审核的必要区域定义，因此正式建议仍unknown。若采用本草稿统一粗尺度候选定义，汇合核心、最近斑马线和相邻路缘结构可辨，候选判断为satisfied；边界仍须独立审核。",
+        "evidenceSufficient": false,
+        "roi": null
+      },
+      {
+        "rowId": "obs-095bbcec04f4499096c1d13603b10a4e",
+        "imageSha256": "09c2a759738f66fa5243513a73d1598c3b3e50f7969d20b823c4e66576de1242",
+        "condition": "image_quality",
+        "verdict": "satisfied",
+        "reason": "斜向道路和斑马线可辨，主体未被整幅曝光或模糊破坏；可用于路口粗结构比对，不支持精细目标读数。",
+        "evidenceSufficient": false,
+        "roi": null
+      },
+      {
+        "rowId": "obs-53ff2eb7bc934b4db115c2d95d0cc651",
+        "imageSha256": "16e7ec45e52a6576b2e58b2a19681d912e24a009923daf55f2503549c44a5a58",
+        "condition": "target_identity",
+        "verdict": "unknown",
+        "reason": "仅看到楼立面与天空，缺少已确认参考的路口结构。不能凭未入画或旧ORB零分判定目标不存在，也不能断言飞到了错误地点。",
+        "evidenceSufficient": false,
+        "roi": null
+      },
+      {
+        "rowId": "obs-53ff2eb7bc934b4db115c2d95d0cc651",
+        "imageSha256": "16e7ec45e52a6576b2e58b2a19681d912e24a009923daf55f2503549c44a5a58",
+        "condition": "required_region",
+        "verdict": "violated",
+        "reason": "用户本轮已确认区域标准；以下仍是助手看图建议，未作为人工标签批准。当前冻结target_spec没有经审核的必要区域定义，因此正式建议仍unknown。若采用本草稿统一候选定义，图中道路汇合核心/斑马线/路缘均未出现，候选判断为violated；仅表示本帧区域未覆盖，不表示地图中目标不存在。",
+        "evidenceSufficient": false,
+        "roi": null
+      },
+      {
+        "rowId": "obs-53ff2eb7bc934b4db115c2d95d0cc651",
+        "imageSha256": "16e7ec45e52a6576b2e58b2a19681d912e24a009923daf55f2503549c44a5a58",
+        "condition": "image_quality",
+        "verdict": "unknown",
+        "reason": "立面轮廓、窗格及天空边界清楚，没有充分依据标成模糊/曝光失败。但目标区域不在图中，不能确认它满足本任务区域细节的质量要求；技术清晰性建议可用，任务相关image_quality保留未知。",
+        "evidenceSufficient": false,
+        "roi": null
+      }
+    ]
+  },
+  "targetSpecHash": "456e374b4edf5e181175923e25f1f497b67a01e81887ed5f24b7c5eb78e31a57",
+  "labelVersion": "p21-review-8382be96699a9a24",
+  "reviewedLabelIds": [
+    "pending-67d82c54c76424d7b4acf9e3",
+    "pending-4349adcff16225e28eaf4374",
+    "pending-3e4cdb3613113b012c691a27",
+    "pending-5019f4413bb4612c4e132b2e",
+    "pending-7d6b53a37b993f57848eb015",
+    "pending-41c11a08a714e01b4bdbfcb7",
+    "pending-ae0b2a6ce6540e943805d3f2",
+    "pending-5a235d10835b84f9489929d2",
+    "pending-d75b3ec9c10075de8196846b",
+    "pending-1d939540840fb8511a95c637",
+    "pending-818d37fff1348077819054b3",
+    "pending-cc9560dc5037a71fad56c933",
+    "pending-8675cf9e1a231222c3dec517",
+    "pending-fdf10ca0d5591e4de6375e89",
+    "pending-a9642e17d28435580f3a091c",
+    "pending-77d4ac2f6c79cb26062236ef",
+    "pending-98a6f0c1ef069d117df40edf",
+    "pending-5b00b82df586541f53089ecf",
+    "pending-c11f0d4cf92d84620c148d1d",
+    "pending-d71694c8bbbfe00ad662e9cb",
+    "pending-1c210c0326d753db11824b04"
+  ],
+  "inheritedApprovalRetained": false,
+  "groupsAndPartitionsChanged": false,
+  "runtimeEvidenceProduced": false
+}

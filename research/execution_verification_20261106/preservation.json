@@ -1,0 +1,42 @@
+{
+  "recordedAt": "2026-11-06T12:00:46.598506+08:00",
+  "baselineUnchanged": true,
+  "changedBaselineKeys": [],
+  "checkedBaselineKeys": [
+    "workspace",
+    "missions",
+    "events",
+    "execution_diagnostics",
+    "geometry_surveys",
+    "leaseCount",
+    "cameraJobs",
+    "artifactHashes",
+    "globalSettingsSha256",
+    "scene",
+    "previousArchiveHashes"
+  ],
+  "fileDelta": {
+    "changed": [],
+    "removed": [],
+    "added": [
+      "task_verifications/verification-1f3d96264c4f62b2a37d6c6e0e341a73.json",
+      "task_verifications/verification-a67f96af4f3b41e5cd49c0af3717f4d3.json",
+      "task_verifications/verification-c93f7d4c34dab925962e7633694ed134.json",
+      "task_verifications/verification-d3ea98662707435b2f40b28a2bff771b.json"
+    ]
+  },
+  "unexpectedNewFiles": [],
+  "expectedNewSidecars": [
+    "task_verifications/verification-1f3d96264c4f62b2a37d6c6e0e341a73.json",
+    "task_verifications/verification-a67f96af4f3b41e5cd49c0af3717f4d3.json",
+    "task_verifications/verification-c93f7d4c34dab925962e7633694ed134.json",
+    "task_verifications/verification-d3ea98662707435b2f40b28a2bff771b.json"
+  ],
+  "excludedVolatilePhysicalFiles": [
+    "runtime.sqlite3-shm",
+    "runtime.sqlite3-wal"
+  ],
+  "databaseScope": "all baseline logical rows and primary database bytes",
+  "ownershipLocks": "existing size checked; live Windows byte-range locks are not read",
+  "sourceRecordsUnchanged": true
+}

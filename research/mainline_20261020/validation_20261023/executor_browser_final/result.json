@@ -1,0 +1,4629 @@
+{
+  "diagnostic": {
+    "id": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+    "ownerInstance": "3faeab99cba146a592fc32f7ade1f672",
+    "state": "passed",
+    "createdAt": "2026-10-23T13:38:38.763432+00:00",
+    "landingAllowed": true,
+    "missionSuccess": "unknown",
+    "scope": "in-place dynamics diagnostic; not an inspection mission",
+    "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+    "reason": null,
+    "updatedAt": "2026-10-23T13:39:02.356784+00:00",
+    "origin": {
+      "x": -4.5895575340182404e-08,
+      "y": -5.4836270635405526e-08,
+      "z": 1.6127327680587769
+    },
+    "initialCollisionTimestampNs": "1792762158032862976",
+    "initialSensorTimestampNs": "1792762717475797504",
+    "startedMonotonicSeconds": 40650.89,
+    "maxHeight": 2.615723967552185,
+    "maxHorizontalDrift": 0,
+    "groundSupport": {
+      "nativeLandedBeforeDisarm": false,
+      "returnedToOriginGround": true,
+      "stableSeconds": 1.014999999999418,
+      "deltaHeight": 1.1920928955078125e-06,
+      "horizontalDrift": 0.0,
+      "telemetry": {
+        "sensorTimestampNs": "1792762740339285248",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.6127315759658813
+        },
+        "speed": 0.0,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762739298263040",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    "finishedAt": "2026-10-23T13:39:02.342676+00:00",
+    "finalTelemetry": {
+      "sensorTimestampNs": "1792762740618291200",
+      "landed": true,
+      "position": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": 1.6127315759658813
+      },
+      "speed": 0.0,
+      "tiltDeg": 0.0,
+      "collisionTimestampNs": "1792762739298263040",
+      "hasCollided": false,
+      "apiControl": false
+    }
+  },
+  "events": [
+    {
+      "recordedAt": "2026-10-23T13:38:39.178378+00:00",
+      "monotonicSeconds": 40650.89,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762717475797504",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.6127327680587769
+        },
+        "speed": 0.0,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": false
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:39.179542+00:00",
+      "monotonicSeconds": 40650.89,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "control_intent",
+      "action": "enable",
+      "parameters": {},
+      "poseClamp": false
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:39.181784+00:00",
+      "monotonicSeconds": 40650.89,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "control_sent",
+      "action": "enable",
+      "receipt": null
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:39.182337+00:00",
+      "monotonicSeconds": 40650.89,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "control_intent",
+      "action": "takeoff",
+      "parameters": {},
+      "poseClamp": false
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:39.183991+00:00",
+      "monotonicSeconds": 40650.89,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "control_sent",
+      "action": "takeoff",
+      "receipt": null
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:39.203517+00:00",
+      "monotonicSeconds": 40650.906,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "phase_changed",
+      "phase": "taking_off"
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:39.318309+00:00",
+      "monotonicSeconds": 40651.031,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762717616800512",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.5834605693817139
+        },
+        "speed": 0.39335620403289795,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:39.428019+00:00",
+      "monotonicSeconds": 40651.14,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762717727802880",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.5364112854003906
+        },
+        "speed": 0.4400847256183624,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:39.536595+00:00",
+      "monotonicSeconds": 40651.25,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762717835805184",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.48827064037323
+        },
+        "speed": 0.4499010145664215,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:39.645885+00:00",
+      "monotonicSeconds": 40651.359,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762717943807488",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.439363956451416
+        },
+        "speed": 0.4555075764656067,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:39.754307+00:00",
+      "monotonicSeconds": 40651.468,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762718051809792",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.38991117477417
+        },
+        "speed": 0.4601566195487976,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:39.877373+00:00",
+      "monotonicSeconds": 40651.593,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762718174812416",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.333019495010376
+        },
+        "speed": 0.4647829532623291,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:40.001222+00:00",
+      "monotonicSeconds": 40651.703,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762718297815040",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.275596261024475
+        },
+        "speed": 0.46882298588752747,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:40.108601+00:00",
+      "monotonicSeconds": 40651.812,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762718405817344",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.2247902154922485
+        },
+        "speed": 0.47194862365722656,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:40.216216+00:00",
+      "monotonicSeconds": 40651.921,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762718513819648",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.1736665964126587
+        },
+        "speed": 0.47472599148750305,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:40.325858+00:00",
+      "monotonicSeconds": 40652.031,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762718621821952",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.1222591400146484
+        },
+        "speed": 0.4771939814090729,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:40.433195+00:00",
+      "monotonicSeconds": 40652.14,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762718729824256",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.0706006288528442
+        },
+        "speed": 0.479387104511261,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:40.539257+00:00",
+      "monotonicSeconds": 40652.25,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762718837826560",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.0187183618545532
+        },
+        "speed": 0.48133599758148193,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:40.647288+00:00",
+      "monotonicSeconds": 40652.359,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762718945828864",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.9666377902030945
+        },
+        "speed": 0.4830678105354309,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:40.757321+00:00",
+      "monotonicSeconds": 40652.468,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762719053831168",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.914380669593811
+        },
+        "speed": 0.48460686206817627,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:40.866150+00:00",
+      "monotonicSeconds": 40652.578,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762719161833472",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.8619664907455444
+        },
+        "speed": 0.4859744906425476,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:40.974642+00:00",
+      "monotonicSeconds": 40652.687,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762719272835840",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.8079516887664795
+        },
+        "speed": 0.4872215986251831,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:40.975649+00:00",
+      "monotonicSeconds": 40652.687,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "control_intent",
+      "action": "climb",
+      "parameters": {
+        "z": -1.3872672319412231
+      },
+      "poseClamp": false
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:40.976649+00:00",
+      "monotonicSeconds": 40652.687,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "control_sent",
+      "action": "climb",
+      "receipt": null
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:40.993024+00:00",
+      "monotonicSeconds": 40652.703,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "phase_changed",
+      "phase": "ascending"
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:41.097981+00:00",
+      "monotonicSeconds": 40652.812,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762719395838464",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.7174788117408752
+        },
+        "speed": 0.9472339749336243,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:41.219207+00:00",
+      "monotonicSeconds": 40652.921,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762719515841024",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.5987322330474854
+        },
+        "speed": 1.0078941583633423,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:41.326378+00:00",
+      "monotonicSeconds": 40653.031,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762719623843328",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.48961663246154785
+        },
+        "speed": 1.0110212564468384,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:41.433451+00:00",
+      "monotonicSeconds": 40653.14,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762719728845568",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.38350677490234375
+        },
+        "speed": 1.0099316835403442,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:41.540436+00:00",
+      "monotonicSeconds": 40653.25,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762719836847872",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.2745087444782257
+        },
+        "speed": 1.0085185766220093,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:41.648096+00:00",
+      "monotonicSeconds": 40653.359,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762719944850176",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.16565802693367004
+        },
+        "speed": 1.0072163343429565,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:41.755533+00:00",
+      "monotonicSeconds": 40653.468,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762720052852480",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.05694040283560753
+        },
+        "speed": 1.0060526132583618,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:41.865387+00:00",
+      "monotonicSeconds": 40653.578,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762720160854784",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.051658593118190765
+        },
+        "speed": 1.0050170421600342,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:41.973330+00:00",
+      "monotonicSeconds": 40653.687,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762720268857088",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.16015201807022095
+        },
+        "speed": 1.0040959119796753,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:42.096020+00:00",
+      "monotonicSeconds": 40653.812,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762720391859712",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.28360021114349365
+        },
+        "speed": 1.0031697750091553,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:42.219586+00:00",
+      "monotonicSeconds": 40653.921,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762720517862400",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.40994876623153687
+        },
+        "speed": 1.0023406744003296,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:42.344978+00:00",
+      "monotonicSeconds": 40654.046,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762720640865024",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.5331948399543762
+        },
+        "speed": 1.0016331672668457,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:42.455156+00:00",
+      "monotonicSeconds": 40654.171,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762720751867392",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.6443467140197754
+        },
+        "speed": 1.0010708570480347,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:42.578912+00:00",
+      "monotonicSeconds": 40654.281,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762720874870016",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.7674464583396912
+        },
+        "speed": 1.0005217790603638,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:42.687039+00:00",
+      "monotonicSeconds": 40654.39,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762720982872320",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.8754816651344299
+        },
+        "speed": 1.000096321105957,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:42.795040+00:00",
+      "monotonicSeconds": 40654.5,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762721090874624",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9668406844139099
+        },
+        "speed": 0.5958095788955688,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:42.904658+00:00",
+      "monotonicSeconds": 40654.609,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762721201876992",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -1.0029911994934082
+        },
+        "speed": 0.06528078019618988,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:43.013457+00:00",
+      "monotonicSeconds": 40654.718,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762721309879296",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9986250996589661
+        },
+        "speed": 0.08793999999761581,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:43.121941+00:00",
+      "monotonicSeconds": 40654.828,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762721417881600",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9894053936004639
+        },
+        "speed": 0.07757029682397842,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:43.229196+00:00",
+      "monotonicSeconds": 40654.937,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762721525883904",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9821797609329224
+        },
+        "speed": 0.05637534707784653,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:43.338371+00:00",
+      "monotonicSeconds": 40655.046,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762721633886208",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9771110415458679
+        },
+        "speed": 0.038171183317899704,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:43.446572+00:00",
+      "monotonicSeconds": 40655.156,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762721741888512",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9737905263900757
+        },
+        "speed": 0.02393786981701851,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:43.447646+00:00",
+      "monotonicSeconds": 40655.156,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "control_intent",
+      "action": "hover",
+      "parameters": {},
+      "poseClamp": false
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:43.448188+00:00",
+      "monotonicSeconds": 40655.156,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "control_sent",
+      "action": "hover",
+      "receipt": null
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:43.466359+00:00",
+      "monotonicSeconds": 40655.171,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "phase_changed",
+      "phase": "hovering"
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:43.568904+00:00",
+      "monotonicSeconds": 40655.281,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762721864891136",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9716325998306274
+        },
+        "speed": 0.011790010146796703,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:43.678524+00:00",
+      "monotonicSeconds": 40655.39,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762721972893440",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9708042144775391
+        },
+        "speed": 0.0039386022835969925,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:43.786183+00:00",
+      "monotonicSeconds": 40655.5,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762722080895744",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9707082509994507
+        },
+        "speed": 0.0018645345699042082,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:43.909809+00:00",
+      "monotonicSeconds": 40655.625,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762722203898368",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9712438583374023
+        },
+        "speed": 0.006542258895933628,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:44.033473+00:00",
+      "monotonicSeconds": 40655.75,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762722329901056",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9722827672958374
+        },
+        "speed": 0.009714549407362938,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:44.157656+00:00",
+      "monotonicSeconds": 40655.859,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762722452903680",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9736059904098511
+        },
+        "speed": 0.011636530980467796,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:44.266248+00:00",
+      "monotonicSeconds": 40655.968,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762722560905984",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9749204516410828
+        },
+        "speed": 0.012611057609319687,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:44.375375+00:00",
+      "monotonicSeconds": 40656.078,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762722668908288",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.976311981678009
+        },
+        "speed": 0.013087483122944832,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:44.483383+00:00",
+      "monotonicSeconds": 40656.187,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762722776910592",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9777339100837708
+        },
+        "speed": 0.01319155003875494,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:44.592004+00:00",
+      "monotonicSeconds": 40656.296,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762722887912960",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9791906476020813
+        },
+        "speed": 0.013014241121709347,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:44.701709+00:00",
+      "monotonicSeconds": 40656.406,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762722995915264",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9805777072906494
+        },
+        "speed": 0.012643779627978802,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:44.808113+00:00",
+      "monotonicSeconds": 40656.515,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762723103917568",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9819169640541077
+        },
+        "speed": 0.01213772315531969,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:44.915280+00:00",
+      "monotonicSeconds": 40656.625,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762723208919808",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9831616878509521
+        },
+        "speed": 0.01156026404350996,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:45.023424+00:00",
+      "monotonicSeconds": 40656.734,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762723316922112",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9843756556510925
+        },
+        "speed": 0.010912577621638775,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:45.131748+00:00",
+      "monotonicSeconds": 40656.843,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762723424924416",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9855178594589233
+        },
+        "speed": 0.010236740112304688,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:45.239178+00:00",
+      "monotonicSeconds": 40656.953,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762723532926720",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9865865111351013
+        },
+        "speed": 0.009552986361086369,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:45.347967+00:00",
+      "monotonicSeconds": 40657.062,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762723643929088",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9876081943511963
+        },
+        "speed": 0.008857853710651398,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:45.457981+00:00",
+      "monotonicSeconds": 40657.171,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762723751931392",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9885292053222656
+        },
+        "speed": 0.008199483156204224,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:45.566583+00:00",
+      "monotonicSeconds": 40657.281,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762723859933696",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9893803000450134
+        },
+        "speed": 0.007566493935883045,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:45.690692+00:00",
+      "monotonicSeconds": 40657.406,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762723982936320",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9902685880661011
+        },
+        "speed": 0.006882458459585905,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:45.814083+00:00",
+      "monotonicSeconds": 40657.515,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762724108939008",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9910940527915955
+        },
+        "speed": 0.006226870696991682,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:45.938771+00:00",
+      "monotonicSeconds": 40657.64,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762724231941632",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9918230772018433
+        },
+        "speed": 0.005633238237351179,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:46.061180+00:00",
+      "monotonicSeconds": 40657.765,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762724354944256",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9924817085266113
+        },
+        "speed": 0.005085666663944721,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:46.168690+00:00",
+      "monotonicSeconds": 40657.875,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762724462946560",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9930067658424377
+        },
+        "speed": 0.00464203767478466,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:46.275508+00:00",
+      "monotonicSeconds": 40657.984,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762724567948800",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9934729337692261
+        },
+        "speed": 0.0042427037842571735,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:46.381783+00:00",
+      "monotonicSeconds": 40658.093,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762724672951040",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9938987493515015
+        },
+        "speed": 0.003873829497024417,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:46.489540+00:00",
+      "monotonicSeconds": 40658.203,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762724783953408",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.994308590888977
+        },
+        "speed": 0.003515338059514761,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:46.610920+00:00",
+      "monotonicSeconds": 40658.312,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762724903955968",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9947088360786438
+        },
+        "speed": 0.0031618087086826563,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:46.734869+00:00",
+      "monotonicSeconds": 40658.437,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762725026958592",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9950772523880005
+        },
+        "speed": 0.0028334674425423145,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:46.842249+00:00",
+      "monotonicSeconds": 40658.546,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762725134960896",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9953689575195312
+        },
+        "speed": 0.00257176929153502,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:46.951513+00:00",
+      "monotonicSeconds": 40658.656,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762725242963200",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.995633602142334
+        },
+        "speed": 0.002333044772967696,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:47.059267+00:00",
+      "monotonicSeconds": 40658.765,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762725350965504",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9958736300468445
+        },
+        "speed": 0.002115362323820591,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:47.166727+00:00",
+      "monotonicSeconds": 40658.875,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762725458967808",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9960912466049194
+        },
+        "speed": 0.001917271874845028,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:47.275884+00:00",
+      "monotonicSeconds": 40658.984,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762725566970112",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9962884187698364
+        },
+        "speed": 0.0017369423294439912,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:47.383287+00:00",
+      "monotonicSeconds": 40659.093,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762725674972416",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9964670538902283
+        },
+        "speed": 0.001573009300045669,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:47.491593+00:00",
+      "monotonicSeconds": 40659.203,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762725782974720",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9966287612915039
+        },
+        "speed": 0.0014240917516872287,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:47.600892+00:00",
+      "monotonicSeconds": 40659.312,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762725893977088",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9967790246009827
+        },
+        "speed": 0.001285357284359634,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:47.708825+00:00",
+      "monotonicSeconds": 40659.421,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762725998979328",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9969075918197632
+        },
+        "speed": 0.001166323316283524,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:47.816400+00:00",
+      "monotonicSeconds": 40659.531,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762726106981632",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9970273971557617
+        },
+        "speed": 0.0010552345775067806,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:47.940758+00:00",
+      "monotonicSeconds": 40659.656,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762726232984320",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9971528649330139
+        },
+        "speed": 0.0009386796737089753,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:48.063584+00:00",
+      "monotonicSeconds": 40659.765,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762726352986880",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9972594380378723
+        },
+        "speed": 0.0008394301403313875,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:48.171812+00:00",
+      "monotonicSeconds": 40659.875,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762726463989248",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.997347891330719
+        },
+        "speed": 0.0007568937144242227,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:48.279648+00:00",
+      "monotonicSeconds": 40659.984,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762726571991552",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9974236488342285
+        },
+        "speed": 0.0006862220470793545,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:48.387776+00:00",
+      "monotonicSeconds": 40660.093,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762726679993856",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9974959492683411
+        },
+        "speed": 0.0006185815436765552,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:48.497351+00:00",
+      "monotonicSeconds": 40660.203,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762726787996160",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9975594878196716
+        },
+        "speed": 0.0005591411609202623,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:48.498351+00:00",
+      "monotonicSeconds": 40660.203,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "control_intent",
+      "action": "land",
+      "parameters": {},
+      "poseClamp": false
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:48.499352+00:00",
+      "monotonicSeconds": 40660.203,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "control_sent",
+      "action": "land",
+      "receipt": null
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:48.517091+00:00",
+      "monotonicSeconds": 40660.218,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "phase_changed",
+      "phase": "landing"
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:48.620741+00:00",
+      "monotonicSeconds": 40660.328,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762726910998784",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9789092540740967
+        },
+        "speed": 0.26746949553489685,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:48.730454+00:00",
+      "monotonicSeconds": 40660.437,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762727019001088",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9481789469718933
+        },
+        "speed": 0.2900467813014984,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:48.839537+00:00",
+      "monotonicSeconds": 40660.546,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762727130003456",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.9162999391555786
+        },
+        "speed": 0.2832593321800232,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:48.947425+00:00",
+      "monotonicSeconds": 40660.656,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762727238005760",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.8861768245697021
+        },
+        "speed": 0.2746160328388214,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:49.056090+00:00",
+      "monotonicSeconds": 40660.765,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762727346008064",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.8569554686546326
+        },
+        "speed": 0.26665064692497253,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:49.165093+00:00",
+      "monotonicSeconds": 40660.875,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762727454010368",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.8285479545593262
+        },
+        "speed": 0.2595430612564087,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:49.273267+00:00",
+      "monotonicSeconds": 40660.984,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762727565012736",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.8001052141189575
+        },
+        "speed": 0.25306040048599243,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:49.381049+00:00",
+      "monotonicSeconds": 40661.093,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762727670014976",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.7738245725631714
+        },
+        "speed": 0.2476128190755844,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:49.489251+00:00",
+      "monotonicSeconds": 40661.203,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762727778017280",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.7473565340042114
+        },
+        "speed": 0.24262672662734985,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:49.613176+00:00",
+      "monotonicSeconds": 40661.328,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762727901019904",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.7178274393081665
+        },
+        "speed": 0.23762290179729462,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:49.735396+00:00",
+      "monotonicSeconds": 40661.437,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762728024022528",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.6888741254806519
+        },
+        "speed": 0.2332504242658615,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:49.860344+00:00",
+      "monotonicSeconds": 40661.562,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762728150025216",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.6597356796264648
+        },
+        "speed": 0.22934280335903168,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:49.984120+00:00",
+      "monotonicSeconds": 40661.687,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762728273027840",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.6317349672317505
+        },
+        "speed": 0.2260155975818634,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:50.094144+00:00",
+      "monotonicSeconds": 40661.796,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762728384030208",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.6067962646484375
+        },
+        "speed": 0.22337493300437927,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:50.201346+00:00",
+      "monotonicSeconds": 40661.906,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762728489032448",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.5834602117538452
+        },
+        "speed": 0.22115632891654968,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:50.311861+00:00",
+      "monotonicSeconds": 40662.015,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762728600034816",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.559029221534729
+        },
+        "speed": 0.21907304227352142,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:50.419049+00:00",
+      "monotonicSeconds": 40662.125,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762728708037120",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.5354678630828857
+        },
+        "speed": 0.21727538108825684,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:50.528533+00:00",
+      "monotonicSeconds": 40662.234,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762728816039424",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.5120894312858582
+        },
+        "speed": 0.21567896008491516,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:50.637177+00:00",
+      "monotonicSeconds": 40662.343,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762728927041792",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.48823100328445435
+        },
+        "speed": 0.214223712682724,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:50.747606+00:00",
+      "monotonicSeconds": 40662.453,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762729035044096",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.4651634395122528
+        },
+        "speed": 0.2129683941602707,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:50.855306+00:00",
+      "monotonicSeconds": 40662.562,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762729143046400",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.4422236382961273
+        },
+        "speed": 0.21185320615768433,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:50.963316+00:00",
+      "monotonicSeconds": 40662.671,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762729251048704",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.4193975329399109
+        },
+        "speed": 0.2108629196882248,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:51.073345+00:00",
+      "monotonicSeconds": 40662.781,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762729362051072",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.3960423469543457
+        },
+        "speed": 0.2099601924419403,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:51.183161+00:00",
+      "monotonicSeconds": 40662.89,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762729470053376",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.37340906262397766
+        },
+        "speed": 0.2091815173625946,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:51.290933+00:00",
+      "monotonicSeconds": 40663.0,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762729578055680",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.35085517168045044
+        },
+        "speed": 0.20848967134952545,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:51.399228+00:00",
+      "monotonicSeconds": 40663.109,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762729689058048",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.32774800062179565
+        },
+        "speed": 0.2078593671321869,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:51.507023+00:00",
+      "monotonicSeconds": 40663.218,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762729797060352",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.30532872676849365
+        },
+        "speed": 0.20731541514396667,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:51.616906+00:00",
+      "monotonicSeconds": 40663.328,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762729905062656",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.2829647362232208
+        },
+        "speed": 0.20683245360851288,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:51.726121+00:00",
+      "monotonicSeconds": 40663.437,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762730013064960",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.26065000891685486
+        },
+        "speed": 0.20640331506729126,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:51.833940+00:00",
+      "monotonicSeconds": 40663.546,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762730121067264",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.2383788824081421
+        },
+        "speed": 0.20602236688137054,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:51.944331+00:00",
+      "monotonicSeconds": 40663.656,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762730232069632",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.21552954614162445
+        },
+        "speed": 0.20567496120929718,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:52.052092+00:00",
+      "monotonicSeconds": 40663.765,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762730340071936",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.19333264231681824
+        },
+        "speed": 0.20537538826465607,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:52.161184+00:00",
+      "monotonicSeconds": 40663.875,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762730448074240",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.17116625607013702
+        },
+        "speed": 0.20510931313037872,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:52.270723+00:00",
+      "monotonicSeconds": 40663.984,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762730559076608",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.14841237664222717
+        },
+        "speed": 0.20486675202846527,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:52.380007+00:00",
+      "monotonicSeconds": 40664.093,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762730667078912",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.12629783153533936
+        },
+        "speed": 0.20465746521949768,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:52.501337+00:00",
+      "monotonicSeconds": 40664.203,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762730790081536",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.10113762319087982
+        },
+        "speed": 0.20444752275943756,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:52.626386+00:00",
+      "monotonicSeconds": 40664.328,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762730913084160",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.07600158452987671
+        },
+        "speed": 0.20426414906978607,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:52.734765+00:00",
+      "monotonicSeconds": 40664.437,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762731021086464",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.05394839122891426
+        },
+        "speed": 0.20412223041057587,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:52.843147+00:00",
+      "monotonicSeconds": 40664.546,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762731129088768",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.03190966323018074
+        },
+        "speed": 0.20399628579616547,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:52.951773+00:00",
+      "monotonicSeconds": 40664.656,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762731240091136",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.009272093884646893
+        },
+        "speed": 0.2038813680410385,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:53.061726+00:00",
+      "monotonicSeconds": 40664.765,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762731348093440",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.012742102146148682
+        },
+        "speed": 0.20378229022026062,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:53.170499+00:00",
+      "monotonicSeconds": 40664.875,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762731456095744",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.034746211022138596
+        },
+        "speed": 0.2036942094564438,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:53.278662+00:00",
+      "monotonicSeconds": 40664.984,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762731564098048",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.05674134939908981
+        },
+        "speed": 0.20361611247062683,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:53.386176+00:00",
+      "monotonicSeconds": 40665.093,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762731672100352",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.07872854173183441
+        },
+        "speed": 0.20354656875133514,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:53.495993+00:00",
+      "monotonicSeconds": 40665.203,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762731780102656",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.10070865601301193
+        },
+        "speed": 0.2034849375486374,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:53.604456+00:00",
+      "monotonicSeconds": 40665.312,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762731888104960",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.12268248945474625
+        },
+        "speed": 0.2034301459789276,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:53.711631+00:00",
+      "monotonicSeconds": 40665.421,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762731999107328",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.14526088535785675
+        },
+        "speed": 0.20338031649589539,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:53.819993+00:00",
+      "monotonicSeconds": 40665.531,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762732107109632",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.16722404956817627
+        },
+        "speed": 0.20333711802959442,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:53.928526+00:00",
+      "monotonicSeconds": 40665.64,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762732215111936",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.1891828179359436
+        },
+        "speed": 0.20329897105693817,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:54.038062+00:00",
+      "monotonicSeconds": 40665.75,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762732323114240",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.21113769710063934
+        },
+        "speed": 0.20326486229896545,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:54.145330+00:00",
+      "monotonicSeconds": 40665.859,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762732431116544",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.23308910429477692
+        },
+        "speed": 0.2032347172498703,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:54.254532+00:00",
+      "monotonicSeconds": 40665.968,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762732539118848",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.255037397146225
+        },
+        "speed": 0.2032078504562378,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:54.375379+00:00",
+      "monotonicSeconds": 40666.078,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762732662121472",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.2800308167934418
+        },
+        "speed": 0.20318104326725006,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:54.483204+00:00",
+      "monotonicSeconds": 40666.187,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762732767123712",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.3013641834259033
+        },
+        "speed": 0.20316064357757568,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:54.591562+00:00",
+      "monotonicSeconds": 40666.296,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762732875126016",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.32330501079559326
+        },
+        "speed": 0.20314213633537292,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:54.699368+00:00",
+      "monotonicSeconds": 40666.406,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762732983128320",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.345243901014328
+        },
+        "speed": 0.20312562584877014,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:54.808357+00:00",
+      "monotonicSeconds": 40666.515,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762733094130688",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.36779046058654785
+        },
+        "speed": 0.20311076939105988,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:54.917310+00:00",
+      "monotonicSeconds": 40666.625,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762733202132992",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.3897261619567871
+        },
+        "speed": 0.2030976414680481,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:55.025562+00:00",
+      "monotonicSeconds": 40666.734,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762733310135296",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.4116605520248413
+        },
+        "speed": 0.20308621227741241,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:55.131756+00:00",
+      "monotonicSeconds": 40666.843,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762733415137536",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.43298453092575073
+        },
+        "speed": 0.2030760645866394,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:55.238175+00:00",
+      "monotonicSeconds": 40666.953,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762733523139840",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.45491668581962585
+        },
+        "speed": 0.20306693017482758,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:55.360266+00:00",
+      "monotonicSeconds": 40667.062,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762733643142400",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.4792846441268921
+        },
+        "speed": 0.2030579298734665,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:55.467661+00:00",
+      "monotonicSeconds": 40667.171,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762733751144704",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.5012150406837463
+        },
+        "speed": 0.20305101573467255,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:55.575606+00:00",
+      "monotonicSeconds": 40667.281,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762733859147008",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.5231447815895081
+        },
+        "speed": 0.20304469764232635,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:55.683151+00:00",
+      "monotonicSeconds": 40667.39,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762733967149312",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.5450745224952698
+        },
+        "speed": 0.20303921401500702,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:55.789627+00:00",
+      "monotonicSeconds": 40667.5,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762734072151552",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.5663931369781494
+        },
+        "speed": 0.20303426682949066,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:55.896249+00:00",
+      "monotonicSeconds": 40667.609,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762734180153856",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.5883207321166992
+        },
+        "speed": 0.20302996039390564,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:56.005003+00:00",
+      "monotonicSeconds": 40667.718,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762734288156160",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.610248327255249
+        },
+        "speed": 0.2030259221792221,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:56.128538+00:00",
+      "monotonicSeconds": 40667.843,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762734411158784",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.6352214217185974
+        },
+        "speed": 0.20302201807498932,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:56.251750+00:00",
+      "monotonicSeconds": 40667.953,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762734537161472",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.6608030796051025
+        },
+        "speed": 0.20301835238933563,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:56.376124+00:00",
+      "monotonicSeconds": 40668.078,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762734660164096",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.6857737302780151
+        },
+        "speed": 0.20301540195941925,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:56.500891+00:00",
+      "monotonicSeconds": 40668.203,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762734786166784",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.7113534212112427
+        },
+        "speed": 0.2030126452445984,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:56.624904+00:00",
+      "monotonicSeconds": 40668.328,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762734909169408",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.7363240718841553
+        },
+        "speed": 0.20301024615764618,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:56.733286+00:00",
+      "monotonicSeconds": 40668.437,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762735017171712",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.7582495212554932
+        },
+        "speed": 0.2030085027217865,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:56.842206+00:00",
+      "monotonicSeconds": 40668.546,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762735125174016",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.780174970626831
+        },
+        "speed": 0.20300684869289398,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:56.951079+00:00",
+      "monotonicSeconds": 40668.656,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762735233176320",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.802100419998169
+        },
+        "speed": 0.20300540328025818,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:57.059452+00:00",
+      "monotonicSeconds": 40668.765,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762735341178624",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.8240258693695068
+        },
+        "speed": 0.20300409197807312,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:57.167469+00:00",
+      "monotonicSeconds": 40668.875,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762735449180928",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.8459513187408447
+        },
+        "speed": 0.20300297439098358,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:57.276207+00:00",
+      "monotonicSeconds": 40668.984,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762735557183232",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.8678767681121826
+        },
+        "speed": 0.20300191640853882,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:57.383192+00:00",
+      "monotonicSeconds": 40669.093,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762735665185536",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.8898022174835205
+        },
+        "speed": 0.20300103724002838,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:57.492106+00:00",
+      "monotonicSeconds": 40669.203,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762735773187840",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.9117276668548584
+        },
+        "speed": 0.20300020277500153,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:57.600400+00:00",
+      "monotonicSeconds": 40669.312,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762735881190144",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.9336531162261963
+        },
+        "speed": 0.2029995322227478,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:57.710144+00:00",
+      "monotonicSeconds": 40669.421,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762735992192512",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.9561866521835327
+        },
+        "speed": 0.20299872756004333,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:57.819620+00:00",
+      "monotonicSeconds": 40669.531,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762736100194816",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.9781099557876587
+        },
+        "speed": 0.20299825072288513,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:57.927429+00:00",
+      "monotonicSeconds": 40669.64,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762736208197120",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.0000332593917847
+        },
+        "speed": 0.20299772918224335,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:58.036130+00:00",
+      "monotonicSeconds": 40669.75,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762736319199488",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.0225677490234375
+        },
+        "speed": 0.2029973268508911,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:58.145171+00:00",
+      "monotonicSeconds": 40669.859,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762736427201792",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.0444931983947754
+        },
+        "speed": 0.20299682021141052,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:58.268314+00:00",
+      "monotonicSeconds": 40669.984,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762736550204416",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.069463849067688
+        },
+        "speed": 0.20299643278121948,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:58.393251+00:00",
+      "monotonicSeconds": 40670.109,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762736673207040",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.0944344997406006
+        },
+        "speed": 0.20299600064754486,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:58.515590+00:00",
+      "monotonicSeconds": 40670.218,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762736796209664",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.1194051504135132
+        },
+        "speed": 0.2029958814382553,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:58.622391+00:00",
+      "monotonicSeconds": 40670.328,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762736901211904",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.1407215595245361
+        },
+        "speed": 0.20299558341503143,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:58.731073+00:00",
+      "monotonicSeconds": 40670.437,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762737009214208",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.162647008895874
+        },
+        "speed": 0.20299547910690308,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:58.839774+00:00",
+      "monotonicSeconds": 40670.546,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762737120216576",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.1851814985275269
+        },
+        "speed": 0.2029951959848404,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:58.947836+00:00",
+      "monotonicSeconds": 40670.656,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762737228218880",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.2071069478988647
+        },
+        "speed": 0.202995166182518,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:59.055470+00:00",
+      "monotonicSeconds": 40670.765,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762737336221184",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.2290323972702026
+        },
+        "speed": 0.20299482345581055,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:59.164993+00:00",
+      "monotonicSeconds": 40670.875,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762737444223488",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.2509578466415405
+        },
+        "speed": 0.20299480855464935,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:59.271600+00:00",
+      "monotonicSeconds": 40670.984,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762737552225792",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.2728832960128784
+        },
+        "speed": 0.2029944658279419,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:59.380482+00:00",
+      "monotonicSeconds": 40671.093,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762737660228096",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.2948087453842163
+        },
+        "speed": 0.20299440622329712,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:59.488271+00:00",
+      "monotonicSeconds": 40671.203,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762737768230400",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.3167341947555542
+        },
+        "speed": 0.20299409329891205,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:59.611276+00:00",
+      "monotonicSeconds": 40671.328,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762737891233024",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.3417048454284668
+        },
+        "speed": 0.2029939889907837,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:59.736085+00:00",
+      "monotonicSeconds": 40671.437,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762738014235648",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.3666754961013794
+        },
+        "speed": 0.20299383997917175,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:59.844953+00:00",
+      "monotonicSeconds": 40671.546,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762738125238016",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.3892099857330322
+        },
+        "speed": 0.20299385488033295,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:38:59.953574+00:00",
+      "monotonicSeconds": 40671.656,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762738233240320",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.4111354351043701
+        },
+        "speed": 0.202993705868721,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:39:00.060788+00:00",
+      "monotonicSeconds": 40671.765,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762738341242624",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.433060884475708
+        },
+        "speed": 0.20299388468265533,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:39:00.168381+00:00",
+      "monotonicSeconds": 40671.875,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762738449244928",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.454986333847046
+        },
+        "speed": 0.20299391448497772,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:39:00.278647+00:00",
+      "monotonicSeconds": 40671.984,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762738557247232",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.4769117832183838
+        },
+        "speed": 0.20299392938613892,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:39:00.387165+00:00",
+      "monotonicSeconds": 40672.093,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762738665249536",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.4988372325897217
+        },
+        "speed": 0.2029937505722046,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:39:00.496275+00:00",
+      "monotonicSeconds": 40672.203,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762738773251840",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.5207626819610596
+        },
+        "speed": 0.20299389958381653,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:39:00.606480+00:00",
+      "monotonicSeconds": 40672.312,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762738884254208",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.5432971715927124
+        },
+        "speed": 0.20299378037452698,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:39:00.715052+00:00",
+      "monotonicSeconds": 40672.421,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762738992256512",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.5652226209640503
+        },
+        "speed": 0.20299391448497772,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:39:00.823229+00:00",
+      "monotonicSeconds": 40672.531,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762739100258816",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.5871480703353882
+        },
+        "speed": 0.20299386978149414,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:39:00.931435+00:00",
+      "monotonicSeconds": 40672.64,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762739208261120",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.609073519706726
+        },
+        "speed": 0.20299385488033295,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:39:01.040308+00:00",
+      "monotonicSeconds": 40672.75,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762739316263424",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.6127315759658813
+        },
+        "speed": 0.0,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762739298263040",
+        "hasCollided": true,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:39:01.148996+00:00",
+      "monotonicSeconds": 40672.859,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762739424265728",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.6127315759658813
+        },
+        "speed": 0.0,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762739298263040",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:39:01.258327+00:00",
+      "monotonicSeconds": 40672.968,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762739535268096",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.6127315759658813
+        },
+        "speed": 0.0,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762739298263040",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:39:01.365987+00:00",
+      "monotonicSeconds": 40673.078,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762739643270400",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.6127315759658813
+        },
+        "speed": 0.0,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762739298263040",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:39:01.474801+00:00",
+      "monotonicSeconds": 40673.187,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762739751272704",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.6127315759658813
+        },
+        "speed": 0.0,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762739298263040",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:39:01.581520+00:00",
+      "monotonicSeconds": 40673.296,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762739859275008",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.6127315759658813
+        },
+        "speed": 0.0,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762739298263040",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:39:01.691969+00:00",
+      "monotonicSeconds": 40673.406,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762739967277312",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.6127315759658813
+        },
+        "speed": 0.0,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762739298263040",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:39:01.814308+00:00",
+      "monotonicSeconds": 40673.515,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762740090279936",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.6127315759658813
+        },
+        "speed": 0.0,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762739298263040",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:39:01.938737+00:00",
+      "monotonicSeconds": 40673.64,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762740216282624",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.6127315759658813
+        },
+        "speed": 0.0,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762739298263040",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:39:02.062441+00:00",
+      "monotonicSeconds": 40673.765,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762740339285248",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.6127315759658813
+        },
+        "speed": 0.0,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762739298263040",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:39:02.079312+00:00",
+      "monotonicSeconds": 40673.781,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "control_intent",
+      "action": "disarm",
+      "parameters": {},
+      "poseClamp": false
+    },
+    {
+      "recordedAt": "2026-10-23T13:39:02.080312+00:00",
+      "monotonicSeconds": 40673.796,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "control_sent",
+      "action": "disarm",
+      "receipt": {
+        "disarmAcknowledged": true,
+        "nativeGroundRecheckRequired": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:39:02.094203+00:00",
+      "monotonicSeconds": 40673.796,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "phase_changed",
+      "phase": "confirming_ground"
+    },
+    {
+      "recordedAt": "2026-10-23T13:39:02.202653+00:00",
+      "monotonicSeconds": 40673.906,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762740477288192",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.6127315759658813
+        },
+        "speed": 0.0,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762739298263040",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:39:02.203327+00:00",
+      "monotonicSeconds": 40673.906,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "control_intent",
+      "action": "release",
+      "parameters": {},
+      "poseClamp": false
+    },
+    {
+      "recordedAt": "2026-10-23T13:39:02.205086+00:00",
+      "monotonicSeconds": 40673.921,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "control_sent",
+      "action": "release",
+      "receipt": null
+    },
+    {
+      "recordedAt": "2026-10-23T13:39:02.220849+00:00",
+      "monotonicSeconds": 40673.937,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "phase_changed",
+      "phase": "releasing"
+    },
+    {
+      "recordedAt": "2026-10-23T13:39:02.342121+00:00",
+      "monotonicSeconds": 40674.046,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "telemetry",
+      "sample": {
+        "sensorTimestampNs": "1792762740618291200",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.6127315759658813
+        },
+        "speed": 0.0,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762739298263040",
+        "hasCollided": false,
+        "apiControl": false
+      }
+    },
+    {
+      "recordedAt": "2026-10-23T13:39:02.369175+00:00",
+      "monotonicSeconds": 40674.078,
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "diagnosticId": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "kind": "diagnostic_finished",
+      "state": "passed"
+    }
+  ],
+  "scope": "dynamics only; no inspection completion",
+  "passed": true,
+  "source": "actual browser click",
+  "markerPresentDuringExecution": true,
+  "markerClearedAfterGroundConfirmation": true
+}

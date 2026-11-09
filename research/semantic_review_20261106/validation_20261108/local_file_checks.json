@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "checks": {
+    "workspaceRendered": true,
+    "imageDecoded": true,
+    "localDraftSaved": true,
+    "originBindingsSaved": true,
+    "humanApprovalStillOff": true,
+    "cryptoAndBlobAvailable": true
+  },
+  "exitCode": 0,
+  "scope": "Same embedded UI plus diagnostic probe; fresh local Edge profile, file URL, no human approval"
+}

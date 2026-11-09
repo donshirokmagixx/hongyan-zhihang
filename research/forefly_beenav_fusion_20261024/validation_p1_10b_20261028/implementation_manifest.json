@@ -1,0 +1,20 @@
+{
+  "autms_runtime/vertical_preflight.py": "7961019bbe1cf206fd8e56710ca26cb2d22fd3c180eee2d99d2aa6d35bb809d3",
+  "autms_runtime/vertical_guard.py": "e7e7cb307d89cc907845a32a1c926a7f3000c30eadefc97ede1da6e0b28df2ab",
+  "autms_runtime/preflight_context.py": "35e01b47c5330169406c1c31668e1e124e6e7707a220096821bcbd6296891510",
+  "autms_runtime/executor_vertical_preflight.py": "385ade4c965845aed5ba0ed5cb8c4d916814511859eeb65a5752c48394f5426f",
+  "autms_runtime/executor.py": "f7f4fc367f69a9ada8d59b013695f4e061eb914d889c6ff781c4d07f8bb67984",
+  "autms_runtime/executor_server.py": "841875925429e4ac509b086ed49edeb3e1474b9413971867f59477a664461b9c",
+  "autms_runtime/flight_adapter.py": "71d508e458f7f804cd55db836e55a8c12e79165cab24000b32447ff740f45f1e",
+  "autms_runtime/engine.py": "01da5aaf45296d42d5fe4e4d9c635da0b10171182306f286233ac98ec69b490b",
+  "autms_runtime/server.py": "5f456594a414015ae4ec7eeaa68b31b14c8f2f54188b215d170eece6b4a92b1c",
+  "autms_runtime/idle_upgrade.py": "ebc66c2e4a3e2db18dc1928d51cbab2302a98f2fff7cb2832a4c6ce649399759",
+  "autms_runtime/environment_scene_probe.py": "56bb03c433b21d800a9dea3cd89e30d4f7e98b2546d495827bc1aa4a295d9dca",
+  "autms_runtime/__init__.py": "df72ee489512145cefafe5da7f71f5e1361144ea2ccc06dd224af86edaa945ba",
+  "tests/test_vertical_preflight.py": "0b3808223873009595ea8b0b71b539b7ed1281dd1c5a1f65fe8e4f1355f76583",
+  "tests/test_vertical_guard.py": "9b02797578377a45f98a2202d90ff0eb7d487343a2bfaeed5363c86ba03a409f",
+  "tests/test_preflight_context.py": "544be3858245190be34bbb4d9699c226d950f7a86ab850dc789894b68ee82e6b",
+  "tests/test_vertical_preflight_http.py": "d34c06b360da840d3d840ad36996df7302bdad49946dba1018ae8aa4f8ff76f6",
+  "tests/test_idle_upgrade.py": "bf30711cb6fdbcaf4a784e967ba7edc0776a0ec74320e80035feb714dce01b52",
+  "scripts/demo_launcher.py": "96e3e460af76e3ceaa2e4b93762ac7f167e29ab8c5304b92e936d486ced184ec"
+}

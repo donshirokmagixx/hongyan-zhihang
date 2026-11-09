@@ -1,0 +1,99 @@
+{
+  "phase": "P1.1",
+  "runtimeVersion": "0.4.1",
+  "scope": "versioned read-only configuration and distinct body/camera observation records",
+  "files": [
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\__init__.py",
+      "sha256": "67ddeed66c1bc9dd1dcdce4396101e264d8816f13e183deb1adfacc4871ba232"
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\configuration.py",
+      "sha256": "0b5380bbcd83cf4aef1b64c3f6f20c2d457e8b1cdcba54e02ca2d730d26c3bd8"
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\engine.py",
+      "sha256": "221d67fdefc6590200da5e739cd098a3442c23278724abb432a58f12dfc37010"
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\capture_worker.py",
+      "sha256": "4dac449a18d07cdec32d97140775c716ed0f2bc3191195076d4efa1deed23a91"
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\semantics.py",
+      "sha256": "776026a33e794b51a0a7d18822fd15804412fe1bf35659afc23da5384490c31e"
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\server.py",
+      "sha256": "307ce8d5a19af485d2cf744188ee280bf50f4a8301e4415f34f649e0a61ee63e"
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\policy.py",
+      "sha256": "d9a3311fa06d68f173aec14a216c0690d8d35b8489bbf7bfce9dc692f1bb1a02"
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\perception.py",
+      "sha256": "aed1abe5ba0e555f32b22faf6094a6bef8859f49b571fea0daf620106cdee171"
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\artifacts.py",
+      "sha256": "1475c4e202629faf55c9419138c329a9ec69d163eb8fd68184e05e484e1fd65a"
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\foresight.py",
+      "sha256": "0e60909b4d4359eb34ce228a904c2f98d859bb38785ef93dbf910d730902f399"
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\replay.py",
+      "sha256": "553c2e307d803f2eb249b6d0ad8c45907c27930f99c3a364cd821f0ae1954464"
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\dataset.py",
+      "sha256": "9fec5490113f87f3afb97da0d4691e3dbaa9f4ed3cc055a29e8bb5a225aed616"
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\README.md",
+      "sha256": "a746405e5cfb3b4ce3a9e4d2cd2927a359823c3fd3f27e2adc8955d6172c9894"
+    },
+    {
+      "path": "E:\\AUTMS\\research\\mainline_20261020\\assets\\run_configurations.json",
+      "sha256": "c635632db21c6ba396b62ed57d2a69386717b3e13e9d5de8a7f89212835e16cf"
+    },
+    {
+      "path": "E:\\AUTMS\\tests\\test_run_configuration.py",
+      "sha256": "28ec9072b3772276bd22bc63d42fff250b5735f6fa890f58e8567fdaad1114b4"
+    },
+    {
+      "path": "E:\\AUTMS\\tests\\test_research_runtime.py",
+      "sha256": "cf3b98e0ff7fc8e28c2c0cdf9db16db02b3963d9696507b0bad37b16e4d8bc0c"
+    },
+    {
+      "path": "E:\\AUTMS\\tests\\test_perception_geometry.py",
+      "sha256": "304e84d62975c467bb8635f982f599a5785234541456e1150f73aff13d51e17f"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\src\\types\\runView.ts",
+      "sha256": "780e4b1c10763ca92198eb9fd8f6efa53dec3f6517d3da5283a4355bd26e240e"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\src\\services\\runProjection.ts",
+      "sha256": "6930439cec72341cdef17a5bb4e8e8899ee4b87d5f187819634009845e82d9db"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\src\\components\\runtime\\RuntimeEvidence.tsx",
+      "sha256": "7648013c2838ccd17630bceea53484ca63789a5c304c2a8763798728e24d7fab"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\src\\components\\runtime\\RuntimeMissionReport.tsx",
+      "sha256": "b72f818c648f7235010692ef9fe7047b98eb3d28faa2371096842805f8da19ed"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\scripts\\test-run-projection.mjs",
+      "sha256": "a48020c475cf1c68d06d257ece8d2467af9bddc8d1b784f9255869ffd1f88070"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\scripts\\test-research-api.mjs",
+      "sha256": "840686017339b590dbeb7dbc1a1321b6e5d2e44c13c8310ac8d6f7c763ef639b"
+    }
+  ]
+}

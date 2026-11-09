@@ -1,0 +1,10 @@
+{
+  "pid": 17748,
+  "reason": "stdin_eof",
+  "requestIds": [
+    "interruption-request-a"
+  ],
+  "captureRequests": 1,
+  "sdkCalls": 0,
+  "controlApplied": false
+}

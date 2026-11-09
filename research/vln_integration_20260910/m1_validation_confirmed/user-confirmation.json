@@ -1,0 +1,26 @@
+{
+  "userStatement": "确认是施工路口",
+  "poiId": "poi_construction_intersection_01",
+  "scope": "user confirmed target identity; ROI rectangles selected by Codex",
+  "recordedAt": "2026-09-11T11:01:35.904752+00:00",
+  "referenceRois": {
+    "obs-6627c591c35a482ab02f47742b87257b": [
+      55,
+      25,
+      155,
+      105
+    ],
+    "obs-ed66816bbe7646bca4727f090d01d853": [
+      60,
+      28,
+      150,
+      105
+    ],
+    "obs-9bfb0f0811d94fa5837ce17e9252c99f": [
+      45,
+      25,
+      170,
+      105
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "sourceVersion": "0.4.2",
+  "scope": "persistent read-only capture and request/observation-storage budgets",
+  "files": [
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\__init__.py",
+      "sha256": "366c82629cae5899b95337ab04694750582bc06adc305bbe1b16ee8197edf72e"
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\budgets.py",
+      "sha256": "4ab3ae4aaf57beae0a6aac8d9b60f01ff99499406c56a131a66d02b32474d805"
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\capture_session.py",
+      "sha256": "2592838192e7204794b6b64cc843473a1bf3df934bdce7d1a4c02bdf12f305c9"
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\capture_worker.py",
+      "sha256": "d4b8fd9111b25fad77045e10a9d184653aba6e3a70441091a46ad8c183aeea55"
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\engine.py",
+      "sha256": "90c0ecaf98b481a1d38b00e51a22a5c80e797cf6919546a18fb3e441c22550e1"
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\store.py",
+      "sha256": "71f121ffd876a3ec60c04b52a68c5dc1052462e1d67c72948cc5ba87e42d8ece"
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\dataset.py",
+      "sha256": "05720722a5404d5fb15d941666c50065dd727669de8d74dfc91e971891d6d6ae"
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\README.md",
+      "sha256": "b2388a89d2e35ddcf61930bd2187d606d334f3d0435c3d68d7d3c2cace8dd2e4"
+    },
+    {
+      "path": "E:\\AUTMS\\tests\\capture_protocol_fixture.py",
+      "sha256": "61ede237dfcf76e503458112436e20c06e4d8f12c966679f6c9eca9c06c030d5"
+    },
+    {
+      "path": "E:\\AUTMS\\tests\\test_capture_stream.py",
+      "sha256": "a3ca5ef797dc3b0410fb66880eb028b9ddfb085b95ab439e8ba931796e4b8057"
+    },
+    {
+      "path": "E:\\AUTMS\\tests\\test_research_runtime.py",
+      "sha256": "a56ac28196713af659cd1e6591fd5e9e955bb30cbcea2c03833a1c06dfab1129"
+    },
+    {
+      "path": "E:\\AUTMS\\scripts\\validate_capture_stream_live.py",
+      "sha256": "e96eb698d42d4745fed0e6e1551da551f654087cc772c106b24afe2663aac853"
+    },
+    {
+      "path": "E:\\AUTMS\\scripts\\validate_persistent_capture_live.py",
+      "sha256": "0e52ff658a5723ab47ac35c9739cac17c457c2fe9fa0bf708e5077b0b0859403"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\src\\types\\runView.ts",
+      "sha256": "4605e92ddaa824c767cd67e069f95839346ecdba810860fc5b59693cbcbdfe3a"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\src\\components\\runtime\\runtimePresentation.ts",
+      "sha256": "6efb55d512cf240d045a60fec02a3da35f9e254268ae4859461e53c0df16cf2a"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\src\\components\\runtime\\RuntimeMissionReport.tsx",
+      "sha256": "93bedc5d3935fac8f0163b6b1fb51e58db914b8ee693bd4f5433522c56b717d6"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\src\\pages\\ResearchRuntimePage.tsx",
+      "sha256": "e6368e6def0cb472040b17ee3bb28648b6d414367134273ee6451da3435a6c7b"
+    }
+  ]
+}

@@ -1,0 +1,323 @@
+{
+  "schema_name": "poi_catalog",
+  "schema_version": "1.0.0",
+  "scene_id": "city_environ",
+  "source_annotation_file": "city_environ_poi_candidates.json",
+  "catalog_status": "draft_v1",
+  "default_altitude_profiles": {
+    "astar": 80.0,
+    "rl": 90.0
+  },
+  "formal_pois": [
+    {
+      "id": "poi_central_fountain_lawn_01",
+      "display_name": "中心喷泉草坪",
+      "scenario_name": "中心喷泉草坪",
+      "aliases": [
+        "喷泉草坪",
+        "中心草坪",
+        "中央喷泉草坪"
+      ],
+      "feature_type": "poi",
+      "coord_xy_m": [
+        31.600865332612216,
+        -12.720389399675469
+      ],
+      "preferred_strategy": "A*",
+      "supported_strategies": [
+        "A*",
+        "RL"
+      ],
+      "altitude_profiles": {
+        "astar": 80.0,
+        "rl": 90.0
+      },
+      "surface_role": "open_lawn",
+      "allowed_mission_types": [
+        "inspection",
+        "delivery",
+        "demonstration"
+      ],
+      "capabilities": {
+        "can_launch_astar": false,
+        "can_land_astar": true,
+        "can_launch_rl": false,
+        "can_land_rl": false
+      },
+      "status": "formal"
+    },
+    {
+      "id": "poi_international_tower_roof_01",
+      "display_name": "国际大厦楼顶",
+      "scenario_name": "国际大厦楼顶",
+      "aliases": [
+        "国际大厦屋顶",
+        "国际大厦顶楼",
+        "大厦楼顶"
+      ],
+      "feature_type": "landing_point",
+      "coord_xy_m": [
+        -83.92103839913469,
+        -97.73931855056784
+      ],
+      "preferred_strategy": "A*",
+      "supported_strategies": [
+        "A*",
+        "RL"
+      ],
+      "altitude_profiles": {
+        "astar": 80.0,
+        "rl": 90.0
+      },
+      "surface_role": "roof_pad",
+      "allowed_mission_types": [
+        "inspection",
+        "delivery",
+        "demonstration"
+      ],
+      "capabilities": {
+        "can_launch_astar": true,
+        "can_land_astar": true,
+        "can_launch_rl": false,
+        "can_land_rl": false
+      },
+      "status": "formal"
+    },
+    {
+      "id": "poi_financial_center_perimeter_01",
+      "display_name": "金融中心外围",
+      "scenario_name": "金融中心外围",
+      "aliases": [
+        "金融中心外立面",
+        "金融中心外围巡检点",
+        "金融中心高层外侧"
+      ],
+      "feature_type": "observation_point",
+      "coord_xy_m": [
+        -44.98107084910765,
+        128.11249323958907
+      ],
+      "preferred_strategy": "A*",
+      "supported_strategies": [
+        "A*",
+        "RL"
+      ],
+      "altitude_profiles": {
+        "astar": 80.0,
+        "rl": 90.0
+      },
+      "surface_role": "highrise_perimeter",
+      "allowed_mission_types": [
+        "inspection",
+        "anomaly_scan",
+        "demonstration"
+      ],
+      "capabilities": {
+        "can_launch_astar": false,
+        "can_land_astar": false,
+        "can_launch_rl": false,
+        "can_land_rl": false
+      },
+      "status": "formal"
+    },
+    {
+      "id": "poi_construction_intersection_01",
+      "display_name": "施工路口",
+      "scenario_name": "施工路口",
+      "aliases": [
+        "施工区域路口",
+        "施工地带路口",
+        "施工口交叉点"
+      ],
+      "feature_type": "observation_point",
+      "coord_xy_m": [
+        223.05570578691186,
+        109.29150892374264
+      ],
+      "preferred_strategy": "A*",
+      "supported_strategies": [
+        "A*",
+        "RL"
+      ],
+      "altitude_profiles": {
+        "astar": 80.0,
+        "rl": 90.0
+      },
+      "surface_role": "intersection",
+      "allowed_mission_types": [
+        "inspection",
+        "traffic",
+        "demonstration"
+      ],
+      "capabilities": {
+        "can_launch_astar": false,
+        "can_land_astar": false,
+        "can_launch_rl": false,
+        "can_land_rl": false
+      },
+      "status": "formal"
+    },
+    {
+      "id": "poi_new_town_community_01",
+      "display_name": "新城社区",
+      "scenario_name": "新城社区",
+      "aliases": [
+        "社区住宅区",
+        "新城住宅社区",
+        "社区配送点"
+      ],
+      "feature_type": "poi",
+      "coord_xy_m": [
+        -117.02001081665767,
+        123.56949702541925
+      ],
+      "preferred_strategy": "A*",
+      "supported_strategies": [
+        "A*",
+        "RL"
+      ],
+      "altitude_profiles": {
+        "astar": 80.0,
+        "rl": 90.0
+      },
+      "surface_role": "community_service_area",
+      "allowed_mission_types": [
+        "delivery",
+        "emergency_assist",
+        "inspection",
+        "demonstration"
+      ],
+      "capabilities": {
+        "can_launch_astar": false,
+        "can_land_astar": false,
+        "can_launch_rl": false,
+        "can_land_rl": false
+      },
+      "status": "formal"
+    },
+    {
+      "id": "poi_rooftop_solar_array_01",
+      "display_name": "楼顶太阳能板群",
+      "scenario_name": "楼顶太阳能板群",
+      "aliases": [
+        "太阳能板楼顶",
+        "楼顶光伏板区域",
+        "光伏设备巡检点"
+      ],
+      "feature_type": "observation_point",
+      "coord_xy_m": [
+        93.81625441696099,
+        -70.99350809433804
+      ],
+      "preferred_strategy": "A*",
+      "supported_strategies": [
+        "A*",
+        "RL"
+      ],
+      "altitude_profiles": {
+        "astar": 80.0,
+        "rl": 90.0
+      },
+      "surface_role": "rooftop_equipment_zone",
+      "allowed_mission_types": [
+        "inspection",
+        "anomaly_scan",
+        "demonstration"
+      ],
+      "capabilities": {
+        "can_launch_astar": false,
+        "can_land_astar": false,
+        "can_launch_rl": false,
+        "can_land_rl": false
+      },
+      "status": "formal"
+    },
+    {
+      "id": "poi_task_dispatch_center_tower_01",
+      "display_name": "任务调度中心塔",
+      "scenario_name": "任务调度中心塔",
+      "aliases": [
+        "调度中心塔",
+        "任务中心塔",
+        "指挥塔楼"
+      ],
+      "feature_type": "observation_point",
+      "coord_xy_m": [
+        51.08472347768907,
+        103.21965650423209
+      ],
+      "preferred_strategy": "A*",
+      "supported_strategies": [
+        "A*",
+        "RL"
+      ],
+      "altitude_profiles": {
+        "astar": 80.0,
+        "rl": 90.0
+      },
+      "surface_role": "tower_observation_point",
+      "allowed_mission_types": [
+        "inspection",
+        "dispatch_support",
+        "demonstration"
+      ],
+      "capabilities": {
+        "can_launch_astar": false,
+        "can_land_astar": false,
+        "can_launch_rl": false,
+        "can_land_rl": false
+      },
+      "status": "formal"
+    },
+    {
+      "id": "poi_west_city_intersection_01",
+      "display_name": "西城十字路口",
+      "scenario_name": "西城十字路口",
+      "aliases": [
+        "西城路口",
+        "西城区十字路口",
+        "西城交通路口"
+      ],
+      "feature_type": "observation_point",
+      "coord_xy_m": [
+        -196.75815597008796,
+        -47.32681403566437
+      ],
+      "preferred_strategy": "A*",
+      "supported_strategies": [
+        "A*",
+        "RL"
+      ],
+      "altitude_profiles": {
+        "astar": 80.0,
+        "rl": 90.0
+      },
+      "surface_role": "intersection",
+      "allowed_mission_types": [
+        "traffic",
+        "inspection",
+        "emergency_assist",
+        "demonstration"
+      ],
+      "capabilities": {
+        "can_launch_astar": false,
+        "can_land_astar": false,
+        "can_launch_rl": false,
+        "can_land_rl": false
+      },
+      "status": "formal"
+    }
+  ],
+  "pending_review": [
+    {
+      "id": "poi_candidate_02",
+      "feature_type": "launch_point",
+      "coord_xy_m": [
+        -70.94104921579233,
+        -88.65332612222821
+      ],
+      "status": "needs_human_review",
+      "notes": "已保存但尚未完成正式命名与用途确认，暂不纳入 formal_pois。"
+    }
+  ]
+}

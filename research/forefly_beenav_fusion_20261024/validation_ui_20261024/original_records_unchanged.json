@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "originalFilesChecked": 75,
+  "changedOriginalFiles": [],
+  "counts": {
+    "missions": 5,
+    "events": 84,
+    "execution_diagnostics": 5
+  },
+  "activeMissionLeases": 0,
+  "noFlightOrModelRequests": true,
+  "scope": "UI checks intercept all writes; no data or model artifact updates"
+}

@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-09",
+  "workspace": "E:\\AUTMS-source",
+  "compileall": "passed",
+  "python_tests": {
+    "test_task_evidence": 39,
+    "test_semantic_review": 22,
+    "result": "passed"
+  },
+  "frontend": {
+    "npm_ci": "passed",
+    "build": "passed",
+    "test_p0": "passed",
+    "note": "Build generator was tested with external old-demo assets absent; original generated source snapshot then restored for import fidelity."
+  },
+  "credential_scan": {
+    "text_files": 1779,
+    "findings": 0,
+    "scope": "credential prefixes, literal assignments, embedded URL passwords; no values printed"
+  },
+  "runtime_flight": "not run; original workspace untouched",
+  "upload": "waiting for GitHub CLI browser authorization",
+  "manifest_entries": 1812,
+  "curated_changed_original_files": [
+    "AGENTS.md",
+    "docs/PROJECT_PLAN.md",
+    "docs/memory/ENVIRONMENT.md",
+    "docs/memory/NEXT_STEPS.md",
+    "docs/memory/PROGRESS.md"
+  ]
+}

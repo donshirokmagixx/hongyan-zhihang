@@ -1,0 +1,89 @@
+{
+  "phase": "P1.10c3",
+  "state": "complete",
+  "recordedAt": "2026-10-29T00:48:19.190237+00:00",
+  "sourceVersion": "0.4.13",
+  "liveVersion": "0.4.13",
+  "successfulRun": "vertical-02104e41876448068c8a209194016a42",
+  "nativeTrialResult": "passed",
+  "missionSuccess": "unknown",
+  "metrics": {
+    "maxHeightMeters": 2.805142879486084,
+    "maxHorizontalDriftMeters": 0.0,
+    "maxSpeedMetersPerSecond": 1.0054912567138672,
+    "maxTiltDegrees": 0.0,
+    "maxPairSkewSeconds": 0.01600000000325963,
+    "maxXYReferenceDiscrepancyMeters": 0.0,
+    "maxZReferenceDiscrepancyMeters": 0.02998405694961548,
+    "maxTelemetryGapSeconds": 0.18800000000192085,
+    "firstWorkerObservationSeconds": 0.01599999999962165,
+    "durationSeconds": 27.156999999999243,
+    "telemetrySamples": 197,
+    "controlIntents": 18,
+    "correctionPulses": 7,
+    "actions": [
+      "enable",
+      "takeoff",
+      "climb",
+      "end_position_control",
+      "nudge_vertical",
+      "nudge_vertical",
+      "nudge_vertical",
+      "nudge_vertical",
+      "nudge_vertical",
+      "nudge_vertical",
+      "nudge_vertical",
+      "stop",
+      "hover",
+      "land",
+      "stop",
+      "hover",
+      "disarm",
+      "release"
+    ]
+  },
+  "verified": [
+    "703 normal checks:702 passed,1 original Windows permission case complemented",
+    "230 native Python3.8 checks and compile",
+    "50 preservation and live checks",
+    "same-scene bounded native flight, trueLanded and APIrelease",
+    "both failed attempts preserved and explicitly recovered by original owners",
+    "58 pre-existing archive files unchanged",
+    "real operator airborne capture, no synthetic pixels"
+  ],
+  "services": {
+    "runtime": {
+      "pid": 39204,
+      "instanceId": "dcf5c20af59c4d108a0411f93e915421",
+      "version": "0.4.13",
+      "phase": null,
+      "connected": null
+    },
+    "executor": {
+      "pid": 39160,
+      "instanceId": "f165c3990b4b4f20a41f49545faecefd",
+      "version": "0.4.13",
+      "phase": "idle",
+      "connected": true
+    },
+    "perception": {
+      "pid": 2128,
+      "instanceId": null,
+      "version": null,
+      "phase": null,
+      "connected": null
+    }
+  },
+  "scenePid": 31748,
+  "activeOwnership": false,
+  "manualUserActionRequired": false,
+  "failedAttempts": [
+    "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+    "vertical-ffd41236e1564b81a1e2a46cf08ffc59"
+  ],
+  "upgradeLog": "demo_logs/20261029_083829_968960/upgrade.json",
+  "audit": "preservation_and_live_audit.json",
+  "displayArtifact": "verified_0413/airborne_display.png",
+  "nextPhase": "P1.11 finite horizontal motion, whole-path envelope review and one RGB/depth evidence capture",
+  "doNotReplay": "Do not rerun one-shot validation scripts. Create fresh scoped proposals/evidence for any new movement; old regions remain pending and general flight remains disabled."
+}

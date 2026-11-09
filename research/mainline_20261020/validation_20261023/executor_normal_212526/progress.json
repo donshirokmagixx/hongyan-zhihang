@@ -1,0 +1,12 @@
+{
+  "case": "normal",
+  "scope": "local simulation in-place flight; not an inspection task",
+  "stage": "passed",
+  "updatedAt": "2026-10-23T21:25:49+0800",
+  "runtimePid": 11960,
+  "runtimeInstance": "ea7345aafce7488e899e36431f0e1631",
+  "diagnosticId": "diagnostic-1819fab19c094cf3a98e9b5d6ff097e1",
+  "phase": "passed",
+  "reason": null,
+  "output": "E:\\AUTMS\\research\\mainline_20261020\\validation_20261023\\executor_normal_212526"
+}

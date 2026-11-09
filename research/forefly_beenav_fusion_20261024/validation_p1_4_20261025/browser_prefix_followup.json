@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "draftPrefixLabeled": true,
+  "draftExcludedAfterStart": true,
+  "currentRunLabeled": true,
+  "viewport": {
+    "width": 390,
+    "scrollWidth": 375
+  },
+  "posts": []
+}

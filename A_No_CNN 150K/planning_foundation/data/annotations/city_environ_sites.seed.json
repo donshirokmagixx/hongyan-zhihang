@@ -1,0 +1,49 @@
+{
+  "schema_name": "site_annotations",
+  "schema_version": "1.0.0",
+  "map_id": "city_environ",
+  "features": [
+    {
+      "feature_id": "launch_pad_a",
+      "feature_type": "launch_point",
+      "geometry": {
+        "type": "Point",
+        "coordinates_world_xy_m": [
+          288.0,
+          136.0
+        ]
+      },
+      "labels": [
+        "seed",
+        "sim_verified"
+      ],
+      "properties": {
+        "preferred_altitude_m": 80.0,
+        "verification_status": "needs_human_review",
+        "source_log": "logs/astar_runs/20260312_234022/metrics.json",
+        "notes": "Successful end-to-end takeoff and landing route."
+      }
+    },
+    {
+      "feature_id": "handoff_pad_b",
+      "feature_type": "landing_point",
+      "geometry": {
+        "type": "Point",
+        "coordinates_world_xy_m": [
+          260.0,
+          120.0
+        ]
+      },
+      "labels": [
+        "seed",
+        "sim_verified"
+      ],
+      "properties": {
+        "preferred_altitude_m": 80.0,
+        "verification_status": "needs_human_review",
+        "source_log": "logs/astar_runs/20260312_234022/metrics.json",
+        "notes": "Successful end-to-end takeoff and landing route."
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "missionId": "mission-22cc2425e7d74b31b5c08c93eeaca8ba",
+  "runId": "run-2ca311549a39456a83a97a8b0ad121df",
+  "passed": true,
+  "errors": [],
+  "observations": 3,
+  "decisions": [
+    {
+      "seq": 67,
+      "observationId": "obs-f274e65ea07641d39ae957082afe3c84",
+      "action": "observe",
+      "controlApplied": false
+    },
+    {
+      "seq": 71,
+      "observationId": "obs-b33477aa0c724e4ebc609a49965384c3",
+      "action": "observe",
+      "controlApplied": false
+    },
+    {
+      "seq": 75,
+      "observationId": "obs-2991ab13a30544bda5db70b15a122fd0",
+      "action": "stop_unconfirmed",
+      "controlApplied": false
+    }
+  ],
+  "scope": "causal record and image integrity only; no control or perception performance claim"
+}

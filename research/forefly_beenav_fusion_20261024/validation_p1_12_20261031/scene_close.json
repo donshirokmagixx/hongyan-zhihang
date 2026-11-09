@@ -1,0 +1,258 @@
+{
+  "scope": "exact_owned_simulation_window_close_only",
+  "flightControlApplied": false,
+  "nativeGroundVerified": false,
+  "apiReleaseConfirmed": false,
+  "runtimeBefore": {
+    "service": "autms-research-runtime",
+    "version": "0.4.16",
+    "schemaVersion": "2.0",
+    "observationSchemaVersion": "3.0",
+    "instanceId": "2b95dadd248b4272a988177f2984c1f0",
+    "pid": 8600,
+    "workspace": "E:\\AUTMS",
+    "activeMissionId": null,
+    "dataRoot": "E:\\AUTMS\\research\\mainline_20261020\\runtime_data",
+    "maintenance": false,
+    "activeCameraJobId": null,
+    "verticalPreflightPending": false,
+    "verticalTrialPending": true,
+    "motionCapturePending": false,
+    "motionCaptureRecoveryPending": [],
+    "observationTaskPending": true,
+    "observationTaskRecoveryPending": [
+      {
+        "taskId": "observation-task-a45f6977684a4952a21d2a4a0fe10d6d",
+        "state": "accepted",
+        "runId": "vertical-0f42c14fe79b404597c7f9748b10b077",
+        "reasons": []
+      }
+    ],
+    "captureRecoveryPending": [],
+    "surveyPending": [],
+    "capabilities": {
+      "capture": true,
+      "flight": false,
+      "inPlaceFlightDiagnostic": true,
+      "visualCompletion": false,
+      "foresightCheckpoint": false,
+      "pathCheck": true,
+      "geometrySurvey": true,
+      "groundCameraCollection": true,
+      "environmentEvidence": true,
+      "contactEvidence": true,
+      "verticalPreflight": true,
+      "baseAdmission": true,
+      "guardedVerticalTrial": true,
+      "horizontalAdmission": true,
+      "boundedHorizontalTrial": true,
+      "airborneCheckpointCapture": true,
+      "boundedObservationTasks": true
+    }
+  },
+  "executorBefore": {
+    "service": "autms-executor",
+    "version": "0.4.16",
+    "workspace": "E:\\AUTMS",
+    "pid": 41812,
+    "pythonVersion": "3.8.20",
+    "storageSqliteVersion": "3.51.0",
+    "instanceId": "a8ee9c2015214efa9a8c89e3f6446f96",
+    "connected": true,
+    "quarantined": true,
+    "diagnosticId": null,
+    "phase": "vertical_trial:quarantined",
+    "telemetry": {
+      "sensorTimestampNs": "1793419464283682304",
+      "landed": false,
+      "position": {
+        "x": 0.19470001757144928,
+        "y": -0.0008552318904548883,
+        "z": -1.195899486541748
+      },
+      "speed": 4.973407213710489e-05,
+      "orientation": {
+        "w": 0.906310498714447,
+        "x": 5.8996377561015834e-08,
+        "y": 1.9558208350645145e-06,
+        "z": 0.4226124882698059
+      },
+      "tiltDeg": 0.0002242224816317476,
+      "collisionTimestampNs": "1793418882163264000",
+      "hasCollided": false,
+      "apiControl": true,
+      "referencePosition": {
+        "x": 0.1946985274553299,
+        "y": -0.0008521341951563954,
+        "z": -1.195899486541748
+      },
+      "positionSampleSkewSeconds": 0.0,
+      "simulatorPaused": false,
+      "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+    },
+    "activeCameraJobId": null,
+    "cameraJob": null,
+    "cameraQuarantined": false,
+    "cameraHeartbeatTtlSeconds": 3.0,
+    "verticalPreflightPending": false,
+    "collisionProbePending": false,
+    "verticalTrialPending": true,
+    "verticalTrialId": "vertical-0f42c14fe79b404597c7f9748b10b077",
+    "motionCapturePending": false,
+    "observationTaskPending": true,
+    "verticalTrialReconcilePending": false,
+    "verticalTrialReconcileError": null,
+    "heartbeatTtlSeconds": 3.0,
+    "controlScope": "native_horizontal_out_and_back_trial_only",
+    "boundedHorizontalTrial": true,
+    "generalFlightEnabled": false
+  },
+  "runId": "vertical-0f42c14fe79b404597c7f9748b10b077",
+  "captureBefore": {
+    "acceptedAsCompletionEvidence": false,
+    "binding": {
+      "commandId": "command-6eca781cb5d849f98df4a306a8ab3c38",
+      "executorInstance": "a8ee9c2015214efa9a8c89e3f6446f96",
+      "planSha256": "19088fe4031498698015606981a227eb97740ce1a356acc8416dfc32c9f839d3",
+      "runId": "vertical-0f42c14fe79b404597c7f9748b10b077",
+      "sceneGeneration": {
+        "creationTicks": "134378924714176831",
+        "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe",
+        "pid": 46212
+      }
+    },
+    "budget": {
+      "maxArtifactBytes": 8388608,
+      "maxFrames": 1,
+      "maxRequestSeconds": 0.8
+    },
+    "finalized": true,
+    "missionSuccess": "unknown",
+    "motionReplayAllowed": false,
+    "ownerInstance": "2b95dadd248b4272a988177f2984c1f0",
+    "ownerKind": "motion_trial",
+    "packet": null,
+    "reason": "capture_window_or_request_unavailable",
+    "request": null,
+    "reservationId": "capture-reservation-848e1060935d4c62a677afa51f320e57",
+    "runId": "vertical-0f42c14fe79b404597c7f9748b10b077",
+    "schemaVersion": "1.0",
+    "seq": 3,
+    "state": "unconfirmed",
+    "updatedAt": "2026-10-31T03:59:47.667137+00:00",
+    "usage": {
+      "acceptedObservations": 0,
+      "artifactBytes": 0,
+      "discardedObservations": 0,
+      "partialArtifacts": 0,
+      "sensorFrameRequests": 0,
+      "sensorFramesPersisted": 0
+    },
+    "usageRecovery": {
+      "artifactBudgetExceeded": false,
+      "artifactIssues": [],
+      "completeArtifacts": 0,
+      "evidenceAdopted": false,
+      "motionReplayAllowed": false,
+      "observedArtifactBytes": 0,
+      "partialArtifacts": 0,
+      "reasons": [],
+      "scope": "motion_trial_rgb_depth_metadata_only",
+      "state": "reconciled",
+      "unconfirmedReasons": [
+        "capture_window_or_request_unavailable"
+      ],
+      "workerExitConfirmed": true
+    },
+    "worker": {
+      "activationProtocol": "identity_before_activate_v1",
+      "processIdentity": {
+        "creationTicks": "134378927633346899",
+        "executable": "E:\\anaconda\\envs\\airsim_drl\\python.exe",
+        "pid": 20324
+      },
+      "workerId": "motion-worker-d136bda7dbf64a78958143169041b811"
+    },
+    "workerStats": {
+      "bytesObserved": 0,
+      "exitConfirmed": true,
+      "ownerInstance": "2b95dadd248b4272a988177f2984c1f0",
+      "processIdentity": {
+        "creationTicks": "134378927633346899",
+        "executable": "E:\\anaconda\\envs\\airsim_drl\\python.exe",
+        "pid": 20324
+      },
+      "processStarts": 1,
+      "protocolFault": null,
+      "queueCapacity": 1,
+      "queueOverflows": 0,
+      "reason": "motion_finished_or_quarantined_before_capture",
+      "replies": 0,
+      "requests": 0,
+      "runId": "vertical-0f42c14fe79b404597c7f9748b10b077",
+      "scope": "motion_trial_read_only_capture",
+      "workerId": "motion-worker-d136bda7dbf64a78958143169041b811",
+      "workerPid": 20324
+    }
+  },
+  "sceneWindow": {
+    "sceneProcessIdentity": {
+      "pid": 46212,
+      "creationTicks": "134378924714176831",
+      "executable": "E:\\AUTMS\\A_No_CNN 150K\\CityEnviron\\WindowsNoEditor\\CityEnviron\\Binaries\\Win64\\CityEnviron.exe"
+    },
+    "windowHandle": 1052362,
+    "windowTitle": "CityEnviron (64-bit Development PCD3D_SM5) ",
+    "windowClass": "UnrealWindow",
+    "windowRect": {
+      "left": -32000,
+      "top": -32000,
+      "right": -31724,
+      "bottom": -31955,
+      "width": 276,
+      "height": 45
+    },
+    "clientRect": {
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0,
+      "width": 0,
+      "height": 0
+    },
+    "normalRect": {
+      "left": 83,
+      "top": 66,
+      "right": 1379,
+      "bottom": 825,
+      "width": 1296,
+      "height": 759
+    },
+    "windowVisible": true,
+    "minimized": true,
+    "cloaked": false,
+    "ownerWindowHandle": 0,
+    "foregroundWindowHandle": 199464,
+    "foregroundPid": 32192,
+    "foregroundIsScene": false,
+    "focusRequested": false,
+    "focusApiReturned": null,
+    "focusConfirmed": false,
+    "windowPresentationAttempted": false,
+    "flightControlApplied": false,
+    "simulatorRpcApplied": false,
+    "scope": "window_presentation_only"
+  },
+  "sceneExitConfirmed": true,
+  "runtimeStopped": {
+    "pid": 8600,
+    "creationTicks": "134378924621647382",
+    "executable": "C:\\Users\\35128\\AppData\\Local\\Programs\\Python\\Python311\\python.exe"
+  },
+  "executorStopped": {
+    "pid": 41812,
+    "creationTicks": "134378924524504527",
+    "executable": "E:\\anaconda\\envs\\airsim_drl\\python.exe"
+  },
+  "completed": true
+}

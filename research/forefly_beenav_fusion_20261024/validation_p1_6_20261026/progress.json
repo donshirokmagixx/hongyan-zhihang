@@ -1,0 +1,11 @@
+{
+  "phase": "P1.6",
+  "status": "complete",
+  "version": "0.4.6",
+  "currentTask": "grounded multidirection camera collection and restoration",
+  "nextTask": "asset/home/envelope/calibration review before limited displacement",
+  "missionId": "mission-91d2d68719514b4aa61dc97c617c36db",
+  "runId": "run-2a016cf165d64cbda6995f78297b872c",
+  "flightEnabled": false,
+  "primaryPlanComplete": false
+}

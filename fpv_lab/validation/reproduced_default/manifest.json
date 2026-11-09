@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "engineVersion": "0.1.0",
+  "sourceKind": "synthetic_sensor_replay",
+  "observationDigest": "cbad3c62854a3ddd9ab28e7d0f247f1da1d05541d38c8cf6da545d44934513d6",
+  "pythonVersion": "3.11.9",
+  "coordinateFrame": "local right-handed, z up; SI",
+  "codeHashes": {
+    "__init__.py": "69cbbdc34637e01796c075633d3a2d6c831a0cc887cce02631a5939be1f9a1de",
+    "artifacts.py": "08b4fb9e9741eb974dc5255e58870108fd75ef50ad10f98905e6416078ba87fc",
+    "download_reference.py": "a08231fb1b624c3d5f4081aff722de9c42103c49a29bbf768cab878908c6d650",
+    "engine.py": "392549e8e51dc7f426ef91f42a14514464a5d925b1c084a2745e3f2520a2fff0",
+    "reproduce.py": "8d3077bfebe49316e26564e963374bc4ea318e80ceb5a4e7ac8d7328f5c51b98",
+    "server.py": "6203e998ff657f74de1059a584dd5a5e74c2914c631d784ced1ed2e03deef17e",
+    "store.py": "94cfe9597f8fc146f98d269e10702a99872b87755f26e05d62d6241ad21468e4",
+    "trajectory.py": "1eabafff1e8f8a13ee0680f3415f357412d9bf32b5b34cadc46926e39de4f461",
+    "worker.py": "2d680172713a841fa1281e83884f4965aa86b710e6cecf6c7f5a38744502db5d"
+  },
+  "files": {
+    "config.json": "96887e435892602e657286f2bd3b7db1de01ed994c772d8e3d2cfd446df4062a",
+    "failure_windows.json": "3a15e57b44678564beaeccbc42c618d93c8aae0be562ee13662b561695bf5cfb",
+    "metrics.json": "6343d63d2814307b845bfcf8ccf2073694edfbc08ea9a691ed2f2ce46dacbd8a",
+    "report.md": "11b5e9cf9029d2b99464638252c0403977703581bd54bc8dd1fac615adad2f95",
+    "result.json": "6aa09deec2616a0d654cb633ccdc02f2b8f7adfd694308fbe1ef3cd38f8f2a1f",
+    "samples.csv": "3e120873e4ad79b4278754fa9497d8ef1476cfdd030b04436b80081567f19eef"
+  },
+  "numpyVersion": "1.26.4"
+}

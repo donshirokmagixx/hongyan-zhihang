@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "1.0",
+  "observationId": "obs-2e364a14fcd2472d832b68e361beb248",
+  "candidatePoiId": "poi_construction_intersection_01",
+  "missionId": "",
+  "split": "query",
+  "sessionId": "query-20260911-c",
+  "acquisitionRunId": "20260911_190137",
+  "sceneVersion": "city-v1",
+  "sourceMode": "airsim_live",
+  "receivedAt": "2026-09-11T11:02:16.531409+00:00",
+  "sensorTimestampNs": "1789124535663432448",
+  "sensorClockDomain": "airsim_simulation",
+  "requestDurationMs": 375.0,
+  "cameraId": "0",
+  "poseFrame": "airsim_ned",
+  "poseKind": "camera_pose_from_image_response",
+  "cameraPosition": {
+    "x": 227.7451934814453,
+    "y": 109.89097595214844,
+    "z": -79.94524383544922
+  },
+  "cameraOrientation": {
+    "w": -0.6317529678344727,
+    "x": -0.30074864625930786,
+    "y": 0.6527881026268005,
+    "z": -0.29035434126853943
+  },
+  "sha256": "fd5b6bcf5eaac1b0c090bd55a885ab6d6301e3bff0400c92ea58a85935c7e2a4",
+  "quality": {
+    "width": 256,
+    "height": 144,
+    "keypoints": 373,
+    "laplacianVariance": 1345.383751762502
+  },
+  "review": {
+    "state": "pending",
+    "roi": null,
+    "reviewer": null
+  },
+  "note": "Selected POI is only a label candidate; camera proximity is not identity evidence.",
+  "captureSetup": {
+    "relativeCameraPosition": [
+      0.5,
+      0,
+      0
+    ],
+    "pitchDegrees": -90,
+    "yawDegrees": 0,
+    "persistentMarkersCleared": true,
+    "setupSource": "explicit diagnostic commands after route ended"
+  }
+}

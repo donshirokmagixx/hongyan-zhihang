@@ -1,0 +1,42 @@
+{
+  "stage": "finished",
+  "mode": "read_only",
+  "modelRequests": 0,
+  "controlRequests": 0,
+  "runtimeVersion": "0.4.1",
+  "beforeExecutor": {
+    "service": "autms-executor",
+    "version": "0.4.1",
+    "workspace": "E:\\AUTMS",
+    "pid": 17300,
+    "pythonVersion": "3.8.20",
+    "storageSqliteVersion": "3.51.0",
+    "instanceId": "19be78704d124b339c4ce36530ba01fe",
+    "connected": true,
+    "quarantined": false,
+    "diagnosticId": null,
+    "phase": "idle",
+    "telemetry": {
+      "sensorTimestampNs": "1792902026397022464",
+      "landed": true,
+      "position": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.453824769574567e-08,
+        "z": 1.6036219596862793
+      },
+      "speed": 0.0,
+      "tiltDeg": 0.0,
+      "collisionTimestampNs": "1792901963089671936",
+      "hasCollided": false,
+      "apiControl": false
+    },
+    "heartbeatTtlSeconds": 3.0,
+    "controlScope": "in_place_diagnostic_only",
+    "generalFlightEnabled": false,
+    "available": true
+  },
+  "missionId": "mission-d75b89f66939475d9f3c064d5da7c524",
+  "state": "unconfirmed",
+  "observations": 3,
+  "passed": true
+}

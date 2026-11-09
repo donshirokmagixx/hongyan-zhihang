@@ -1,0 +1,28 @@
+{
+  "dateAsiaShanghai": "2026-11-08",
+  "recordedAt": "2026-11-07T16:48:54.093412+00:00",
+  "stage": "P2.1B",
+  "status": "review_workflow_complete_human_labels_and_calibration_pending",
+  "runtimeSourceVersion": "0.4.17 unchanged",
+  "checksEachInterpreter": 57,
+  "browserChecks": 27,
+  "localFileChecks": 6,
+  "preservedSourceFiles": 209,
+  "priorPhaseArtifactsUnchanged": true,
+  "priorBusinessRecordsUnchanged": true,
+  "newOfflineDraftVersions": [
+    "review_versions\\dataset-f632c45d64ab53476d6630ca84a19123",
+    "review_versions\\dataset-fff68662cb1e2c5e9ada8f07577cf356"
+  ],
+  "realHumanApprovals": 0,
+  "allEffectiveLabelsUnknown": true,
+  "previewExitConfirmed": true,
+  "criterionConfirmedByUser": true,
+  "newFlights": 0,
+  "newCaptures": 0,
+  "onlineModelCalls": 0,
+  "trainingRuns": 0,
+  "calibrated": false,
+  "workspace": "workspace_v2/index.html",
+  "supersededWorkspace": "workspace_v1/index.html"
+}

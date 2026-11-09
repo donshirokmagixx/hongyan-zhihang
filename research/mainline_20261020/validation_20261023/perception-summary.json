@@ -1,0 +1,64 @@
+{
+  "updatedAt": "2026-10-23T12:57:05+0800",
+  "phase": "rgbd_geometry_frozen_perception_v0.3",
+  "missionId": "mission-22cc2425e7d74b31b5c08c93eeaca8ba",
+  "checks": {
+    "pythonTests": 42,
+    "pythonPassed": true,
+    "frontendBuildPassed": true,
+    "runtimeHttpRegressionPassed": true,
+    "python38CompilationPassed": true
+  },
+  "health": {
+    "service": "autms-research-runtime",
+    "version": "0.3.0",
+    "schemaVersion": "2.0",
+    "instanceId": "3a8d7f6e7333491a85c866256a6a02cd",
+    "pid": 38556,
+    "workspace": "E:\\AUTMS",
+    "activeMissionId": null,
+    "capabilities": {
+      "capture": true,
+      "flight": false,
+      "visualCompletion": false,
+      "foresightCheckpoint": false
+    }
+  },
+  "perception": {
+    "available": true,
+    "service": "autms-perception",
+    "workspace": "E:\\AUTMS",
+    "pid": 16940,
+    "models": {
+      "openclip": {
+        "configured": true,
+        "revision": "1a25a446712ba5ee05982a381eed697ef9b435cf",
+        "loaded": false
+      },
+      "grounding_dino": {
+        "configured": true,
+        "revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+        "loaded": true
+      }
+    },
+    "queueCapacity": 1,
+    "device": "cpu",
+    "controlEligible": false
+  },
+  "latestDiagnostic": {
+    "backend": "grounding_dino",
+    "elapsedMs": 40562.0,
+    "detections": 5,
+    "controlEligible": false
+  },
+  "resultFile": "E:\\AUTMS\\research\\mainline_20261020\\validation_20261023\\mission-22cc2425e7d74b31b5c08c93eeaca8ba\\result.json",
+  "featureExport": "E:\\AUTMS\\research\\mainline_20261020\\validation_20261023\\mission-22cc2425e7d74b31b5c08c93eeaca8ba\\features-integrity-v2-unassigned.jsonl",
+  "screenshot": "E:/AUTMS/output/playwright/research-detection-boxes-20261023.png",
+  "limitations": [
+    "same-session ground data",
+    "uncalibrated diagnostics",
+    "no flight",
+    "no trained foresight model",
+    "no accuracy claim"
+  ]
+}

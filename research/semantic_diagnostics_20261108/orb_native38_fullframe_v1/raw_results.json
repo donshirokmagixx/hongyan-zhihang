@@ -1,0 +1,374 @@
+{
+  "offlineOnly": true,
+  "acceptedAsCompletionEvidence": false,
+  "calibrated": false,
+  "schemaVersion": "1.0",
+  "status": "raw_matching_complete",
+  "startedAt": "2026-11-07T17:32:30.617884+00:00",
+  "finishedAt": "2026-11-07T17:32:30.695138+00:00",
+  "elapsedSeconds": 0.07800000000133878,
+  "sourceVersion": "research\\semantic_review_20261106\\review_versions\\dataset-fe7a327b6cef3cacc823c108c6845992",
+  "sourceVersionReceiptSha256": "be8a9ade005b13efa783537a0f20b82a5f5eb81dbc109f39a83ef1164195e8d2",
+  "selection": {
+    "source": "research\\semantic_review_20261106\\assistant_review_draft.json",
+    "sourceSha256": "3956fd6473be53354b2e14c59ea59d1e79e762d87aacf814326e0f3b2a37cd41",
+    "policy": "Pre-human first batch intersected with immutable manifest roles; no label-based selection",
+    "queries": 4,
+    "references": 3
+  },
+  "matcher": {
+    "backend": "orb_hamming_ransac_v1_full_frame",
+    "script": "uav_frontend_workspace\\frontend_app\\bff\\visual_evidence.py",
+    "scriptSha256": "9c6a838c869c088ef2fe340bc13e16facbc5c4013a2b7ac0e4b52614b373eae0",
+    "loadedFunctions": [
+      "features",
+      "compare_images"
+    ],
+    "loadedDefinitionSha256": "805a4116cdd0a6977c6f090dd8930016c8156a0f5b8f76cd93611a08aa1da04f",
+    "referencePreprocessing": "Full original image; no historical Codex ROI or human ROI used",
+    "queryPreprocessing": "Full original image",
+    "rngSeedEachPair": 0,
+    "opencvThreads": 1,
+    "openclEnabled": false,
+    "fixedExistingParameters": "ORB nfeatures=800; Hamming ratio=.75; RANSAC reprojection=3px; no dataset tuning"
+  },
+  "environment": {
+    "executable": "E:\\anaconda\\envs\\airsim_drl\\python.exe",
+    "python": "3.8.20 (default, Oct  3 2024, 15:19:54) [MSC v.1929 64 bit (AMD64)]",
+    "opencv": "4.7.0",
+    "numpy": "1.24.3"
+  },
+  "images": [
+    {
+      "rowId": "obs-095bbcec04f4499096c1d13603b10a4e",
+      "role": "sample",
+      "source": {
+        "kind": "legacy_m1",
+        "id": "obs-095bbcec04f4499096c1d13603b10a4e",
+        "runId": "20260911_190137"
+      },
+      "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-095bbcec04f4499096c1d13603b10a4e/image.png",
+      "imageSha256": "09c2a759738f66fa5243513a73d1598c3b3e50f7969d20b823c4e66576de1242",
+      "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-095bbcec04f4499096c1d13603b10a4e/metadata.json",
+      "metadataSha256": "617c229af7712d62464dac264d6324d9ef9c469693fb3eaf962917ce03857a16",
+      "width": 256,
+      "height": 144
+    },
+    {
+      "rowId": "obs-2e364a14fcd2472d832b68e361beb248",
+      "role": "sample",
+      "source": {
+        "kind": "legacy_m1",
+        "id": "obs-2e364a14fcd2472d832b68e361beb248",
+        "runId": "20260911_190137"
+      },
+      "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-2e364a14fcd2472d832b68e361beb248/image.png",
+      "imageSha256": "fd5b6bcf5eaac1b0c090bd55a885ab6d6301e3bff0400c92ea58a85935c7e2a4",
+      "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-2e364a14fcd2472d832b68e361beb248/metadata.json",
+      "metadataSha256": "29abd8c191176aa2c7caf166faabbde62cbe5e5e506fdb97085a8836218ae3cc",
+      "width": 256,
+      "height": 144
+    },
+    {
+      "rowId": "obs-53ff2eb7bc934b4db115c2d95d0cc651",
+      "role": "sample",
+      "source": {
+        "kind": "legacy_m1",
+        "id": "obs-53ff2eb7bc934b4db115c2d95d0cc651",
+        "runId": "20260911_190137"
+      },
+      "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-53ff2eb7bc934b4db115c2d95d0cc651/image.png",
+      "imageSha256": "16e7ec45e52a6576b2e58b2a19681d912e24a009923daf55f2503549c44a5a58",
+      "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-53ff2eb7bc934b4db115c2d95d0cc651/metadata.json",
+      "metadataSha256": "d827ad922afab45ca5b184ba2451068db94a5d4329137fe6230b02a2e6a52679",
+      "width": 256,
+      "height": 144
+    },
+    {
+      "rowId": "obs-6627c591c35a482ab02f47742b87257b",
+      "role": "reference",
+      "source": {
+        "kind": "legacy_m1",
+        "id": "obs-6627c591c35a482ab02f47742b87257b",
+        "runId": "20260911_183203"
+      },
+      "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-6627c591c35a482ab02f47742b87257b/image.png",
+      "imageSha256": "cc7a1ae387666c8a2085b0da0f15c79962599cb6e52cac7887527e5cca286dd0",
+      "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-6627c591c35a482ab02f47742b87257b/metadata.json",
+      "metadataSha256": "e5361b3267b686aadf289b5d3b0d321e2713c05d8c59daa382e30daf1bdcb192",
+      "width": 256,
+      "height": 144
+    },
+    {
+      "rowId": "obs-8120b4574be34eeb8e2f3c51757fcf60",
+      "role": "sample",
+      "source": {
+        "kind": "legacy_m1",
+        "id": "obs-8120b4574be34eeb8e2f3c51757fcf60",
+        "runId": "20260911_190137"
+      },
+      "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-8120b4574be34eeb8e2f3c51757fcf60/image.png",
+      "imageSha256": "8e5ca694c1f93afedc27118695062053b6ba9aa8276602534daa8f92ff8775d0",
+      "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-8120b4574be34eeb8e2f3c51757fcf60/metadata.json",
+      "metadataSha256": "7e6673c6cdc5477a43b4c00688bdfcfda1ff0b67140e28a43c8feb36ef1f94f0",
+      "width": 256,
+      "height": 144
+    },
+    {
+      "rowId": "obs-9bfb0f0811d94fa5837ce17e9252c99f",
+      "role": "reference",
+      "source": {
+        "kind": "legacy_m1",
+        "id": "obs-9bfb0f0811d94fa5837ce17e9252c99f",
+        "runId": "20260911_183203"
+      },
+      "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-9bfb0f0811d94fa5837ce17e9252c99f/image.png",
+      "imageSha256": "91a9348afd1b55e6e872c2b4c115e2a813898f2fafee7fb1fe2b8e1c393ab478",
+      "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-9bfb0f0811d94fa5837ce17e9252c99f/metadata.json",
+      "metadataSha256": "33de39ef733352f8723db6bba4022e13c464181183cfb19c1881f7eab1827283",
+      "width": 256,
+      "height": 144
+    },
+    {
+      "rowId": "obs-ed66816bbe7646bca4727f090d01d853",
+      "role": "reference",
+      "source": {
+        "kind": "legacy_m1",
+        "id": "obs-ed66816bbe7646bca4727f090d01d853",
+        "runId": "20260911_183203"
+      },
+      "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-ed66816bbe7646bca4727f090d01d853/image.png",
+      "imageSha256": "5f015912d62cc41a07c2fd87ff541a9688c5e35432334e78b9a4ddc0a9a8a09f",
+      "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-ed66816bbe7646bca4727f090d01d853/metadata.json",
+      "metadataSha256": "cf10d86af8f34c65dae4f27c06d4bf228b717c9ae0358445e978c423cbac1dcf",
+      "width": 256,
+      "height": 144
+    }
+  ],
+  "comparisonCap": 12,
+  "comparisons": 12,
+  "rejectedPairs": [],
+  "pairs": [
+    {
+      "queryId": "obs-095bbcec04f4499096c1d13603b10a4e",
+      "referenceId": "obs-6627c591c35a482ab02f47742b87257b",
+      "queryImageSha256": "09c2a759738f66fa5243513a73d1598c3b3e50f7969d20b823c4e66576de1242",
+      "referenceImageSha256": "cc7a1ae387666c8a2085b0da0f15c79962599cb6e52cac7887527e5cca286dd0",
+      "raw": {
+        "inliers": 10,
+        "goodMatches": 12,
+        "inlierRatio": 0.8333333333333334,
+        "quality": {
+          "width": 256,
+          "height": 144,
+          "keypoints": 371,
+          "laplacianVariance": 1333.7167766175153
+        }
+      },
+      "sourceImagesUnchangedAfterComparison": true
+    },
+    {
+      "queryId": "obs-095bbcec04f4499096c1d13603b10a4e",
+      "referenceId": "obs-9bfb0f0811d94fa5837ce17e9252c99f",
+      "queryImageSha256": "09c2a759738f66fa5243513a73d1598c3b3e50f7969d20b823c4e66576de1242",
+      "referenceImageSha256": "91a9348afd1b55e6e872c2b4c115e2a813898f2fafee7fb1fe2b8e1c393ab478",
+      "raw": {
+        "inliers": 92,
+        "goodMatches": 116,
+        "inlierRatio": 0.7931034482758621,
+        "quality": {
+          "width": 256,
+          "height": 144,
+          "keypoints": 371,
+          "laplacianVariance": 1333.7167766175153
+        }
+      },
+      "sourceImagesUnchangedAfterComparison": true
+    },
+    {
+      "queryId": "obs-095bbcec04f4499096c1d13603b10a4e",
+      "referenceId": "obs-ed66816bbe7646bca4727f090d01d853",
+      "queryImageSha256": "09c2a759738f66fa5243513a73d1598c3b3e50f7969d20b823c4e66576de1242",
+      "referenceImageSha256": "5f015912d62cc41a07c2fd87ff541a9688c5e35432334e78b9a4ddc0a9a8a09f",
+      "raw": {
+        "inliers": 71,
+        "goodMatches": 81,
+        "inlierRatio": 0.8765432098765432,
+        "quality": {
+          "width": 256,
+          "height": 144,
+          "keypoints": 371,
+          "laplacianVariance": 1333.7167766175153
+        }
+      },
+      "sourceImagesUnchangedAfterComparison": true
+    },
+    {
+      "queryId": "obs-2e364a14fcd2472d832b68e361beb248",
+      "referenceId": "obs-6627c591c35a482ab02f47742b87257b",
+      "queryImageSha256": "fd5b6bcf5eaac1b0c090bd55a885ab6d6301e3bff0400c92ea58a85935c7e2a4",
+      "referenceImageSha256": "cc7a1ae387666c8a2085b0da0f15c79962599cb6e52cac7887527e5cca286dd0",
+      "raw": {
+        "inliers": 156,
+        "goodMatches": 169,
+        "inlierRatio": 0.9230769230769231,
+        "quality": {
+          "width": 256,
+          "height": 144,
+          "keypoints": 373,
+          "laplacianVariance": 1345.383751762502
+        }
+      },
+      "sourceImagesUnchangedAfterComparison": true
+    },
+    {
+      "queryId": "obs-2e364a14fcd2472d832b68e361beb248",
+      "referenceId": "obs-9bfb0f0811d94fa5837ce17e9252c99f",
+      "queryImageSha256": "fd5b6bcf5eaac1b0c090bd55a885ab6d6301e3bff0400c92ea58a85935c7e2a4",
+      "referenceImageSha256": "91a9348afd1b55e6e872c2b4c115e2a813898f2fafee7fb1fe2b8e1c393ab478",
+      "raw": {
+        "inliers": 23,
+        "goodMatches": 30,
+        "inlierRatio": 0.7666666666666667,
+        "quality": {
+          "width": 256,
+          "height": 144,
+          "keypoints": 373,
+          "laplacianVariance": 1345.383751762502
+        }
+      },
+      "sourceImagesUnchangedAfterComparison": true
+    },
+    {
+      "queryId": "obs-2e364a14fcd2472d832b68e361beb248",
+      "referenceId": "obs-ed66816bbe7646bca4727f090d01d853",
+      "queryImageSha256": "fd5b6bcf5eaac1b0c090bd55a885ab6d6301e3bff0400c92ea58a85935c7e2a4",
+      "referenceImageSha256": "5f015912d62cc41a07c2fd87ff541a9688c5e35432334e78b9a4ddc0a9a8a09f",
+      "raw": {
+        "inliers": 45,
+        "goodMatches": 50,
+        "inlierRatio": 0.9,
+        "quality": {
+          "width": 256,
+          "height": 144,
+          "keypoints": 373,
+          "laplacianVariance": 1345.383751762502
+        }
+      },
+      "sourceImagesUnchangedAfterComparison": true
+    },
+    {
+      "queryId": "obs-53ff2eb7bc934b4db115c2d95d0cc651",
+      "referenceId": "obs-6627c591c35a482ab02f47742b87257b",
+      "queryImageSha256": "16e7ec45e52a6576b2e58b2a19681d912e24a009923daf55f2503549c44a5a58",
+      "referenceImageSha256": "cc7a1ae387666c8a2085b0da0f15c79962599cb6e52cac7887527e5cca286dd0",
+      "raw": {
+        "inliers": 0,
+        "goodMatches": 2,
+        "inlierRatio": 0.0,
+        "quality": {
+          "width": 256,
+          "height": 144,
+          "keypoints": 230,
+          "laplacianVariance": 631.3226233934179
+        }
+      },
+      "sourceImagesUnchangedAfterComparison": true
+    },
+    {
+      "queryId": "obs-53ff2eb7bc934b4db115c2d95d0cc651",
+      "referenceId": "obs-9bfb0f0811d94fa5837ce17e9252c99f",
+      "queryImageSha256": "16e7ec45e52a6576b2e58b2a19681d912e24a009923daf55f2503549c44a5a58",
+      "referenceImageSha256": "91a9348afd1b55e6e872c2b4c115e2a813898f2fafee7fb1fe2b8e1c393ab478",
+      "raw": {
+        "inliers": 0,
+        "goodMatches": 0,
+        "inlierRatio": 0.0,
+        "quality": {
+          "width": 256,
+          "height": 144,
+          "keypoints": 230,
+          "laplacianVariance": 631.3226233934179
+        }
+      },
+      "sourceImagesUnchangedAfterComparison": true
+    },
+    {
+      "queryId": "obs-53ff2eb7bc934b4db115c2d95d0cc651",
+      "referenceId": "obs-ed66816bbe7646bca4727f090d01d853",
+      "queryImageSha256": "16e7ec45e52a6576b2e58b2a19681d912e24a009923daf55f2503549c44a5a58",
+      "referenceImageSha256": "5f015912d62cc41a07c2fd87ff541a9688c5e35432334e78b9a4ddc0a9a8a09f",
+      "raw": {
+        "inliers": 0,
+        "goodMatches": 2,
+        "inlierRatio": 0.0,
+        "quality": {
+          "width": 256,
+          "height": 144,
+          "keypoints": 230,
+          "laplacianVariance": 631.3226233934179
+        }
+      },
+      "sourceImagesUnchangedAfterComparison": true
+    },
+    {
+      "queryId": "obs-8120b4574be34eeb8e2f3c51757fcf60",
+      "referenceId": "obs-6627c591c35a482ab02f47742b87257b",
+      "queryImageSha256": "8e5ca694c1f93afedc27118695062053b6ba9aa8276602534daa8f92ff8775d0",
+      "referenceImageSha256": "cc7a1ae387666c8a2085b0da0f15c79962599cb6e52cac7887527e5cca286dd0",
+      "raw": {
+        "inliers": 53,
+        "goodMatches": 69,
+        "inlierRatio": 0.7681159420289855,
+        "quality": {
+          "width": 256,
+          "height": 144,
+          "keypoints": 448,
+          "laplacianVariance": 1284.9636098808712
+        }
+      },
+      "sourceImagesUnchangedAfterComparison": true
+    },
+    {
+      "queryId": "obs-8120b4574be34eeb8e2f3c51757fcf60",
+      "referenceId": "obs-9bfb0f0811d94fa5837ce17e9252c99f",
+      "queryImageSha256": "8e5ca694c1f93afedc27118695062053b6ba9aa8276602534daa8f92ff8775d0",
+      "referenceImageSha256": "91a9348afd1b55e6e872c2b4c115e2a813898f2fafee7fb1fe2b8e1c393ab478",
+      "raw": {
+        "inliers": 75,
+        "goodMatches": 82,
+        "inlierRatio": 0.9146341463414634,
+        "quality": {
+          "width": 256,
+          "height": 144,
+          "keypoints": 448,
+          "laplacianVariance": 1284.9636098808712
+        }
+      },
+      "sourceImagesUnchangedAfterComparison": true
+    },
+    {
+      "queryId": "obs-8120b4574be34eeb8e2f3c51757fcf60",
+      "referenceId": "obs-ed66816bbe7646bca4727f090d01d853",
+      "queryImageSha256": "8e5ca694c1f93afedc27118695062053b6ba9aa8276602534daa8f92ff8775d0",
+      "referenceImageSha256": "5f015912d62cc41a07c2fd87ff541a9688c5e35432334e78b9a4ddc0a9a8a09f",
+      "raw": {
+        "inliers": 108,
+        "goodMatches": 114,
+        "inlierRatio": 0.9473684210526315,
+        "quality": {
+          "width": 256,
+          "height": 144,
+          "keypoints": 448,
+          "laplacianVariance": 1284.9636098808712
+        }
+      },
+      "sourceImagesUnchangedAfterComparison": true
+    }
+  ],
+  "scoreMeaning": "Raw geometric matches/counts/ratio and image quality; never probability or completion decision",
+  "thresholdFitted": false,
+  "automaticCompletion": false,
+  "humanLabelValuesUsedByMatcher": false,
+  "failureInterpretation": "Zero matches do not establish object absence; positive matches alone do not establish semantic sufficiency"
+}

@@ -1,0 +1,121 @@
+{
+  "date": "2026-10-24",
+  "stage": "P0",
+  "status": "engineering_checks_passed",
+  "backendVersion": "0.4.0",
+  "nextStage": "P1",
+  "pythonRegression": {
+    "passed": true,
+    "tests": 58,
+    "scope": "temporary unit-test fixtures"
+  },
+  "projectionChecks": {
+    "passed": true,
+    "groups": 11
+  },
+  "nodeSuite": {
+    "status": "fulfilled",
+    "value": {
+      "chunk_id": "85b46d",
+      "wall_time_seconds": 6.1432274,
+      "exit_code": 0,
+      "original_token_count": 418,
+      "output": "\n> frontend_app@0.0.0 test:p0\n> node scripts/test-run-projection.mjs && node scripts/test-legacy-read-model.mjs && node scripts/test-camera-spawn-failure.mjs && node scripts/test-research-api.mjs\n\nPASS all provenances round trip without changing live/replay identity\nPASS default source only applies to an explicit valid mission reference\nPASS invalid, duplicate, empty and cross-source identity query is rejected\nPASS explicit wrong run and mission fail without historical fallback\nPASS incremental stream sorts, deduplicates and preserves global sequence gaps\nPASS unknown/missing results remain unknown/missing and camera poses never create flight path\nPASS missing costs do not become zero and partial event window does not imply zero calls\nPASS analysis associates only exact mission/run/observation/version/hash identity\nPASS late perception without its frame cannot attach to latest other frame\nPASS malformed saved image/model shapes cannot crash typed presentation components\nPASS projection does not mutate saved mission, packets or events\n11 run identity/projection checks passed; no network, models or flight requested.\nPASS legacy read model: missing/invalid/bounded files, zeros, strict booleans, success isolation, hashes, directory constraints, stable IDs, list limit, offline HTTP and read-only/path guards\nPASS camera plugin: async/sync spawn errors contained, socket error status, HTTP survival, no startup retry loop, stale-child/retry isolation, normal frames and research WS 403\n{\"passed\":true,\"runtimeIndependentOfVite\":true,\"researchLegacyGuards\":true,\"scope\":\"temporary SQLite and HTTP validation; no flight, model requests, or image capture\"}\n"
+    }
+  },
+  "productionBuild": {
+    "status": "fulfilled",
+    "value": {
+      "chunk_id": "82c578",
+      "wall_time_seconds": 8.0289126,
+      "exit_code": 0,
+      "original_token_count": 1018,
+      "output": "\n> frontend_app@0.0.0 build\n> npm run prepare:demo && tsc -b && vite build\n\n\n> frontend_app@0.0.0 prepare:demo\n> node scripts/generate-local-demo-snapshot.mjs\n\nWrote local demo snapshot to E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\src\\generated\\localDemoSnapshot.ts\nvite v8.0.2 building client environment for production...\n\u001b[2K\rtransforming...✓ 1858 modules transformed.\nrendering chunks...\ncomputing gzip size...\ndist/index.html                                                     0.72 kB │ gzip:  0.45 kB\ndist/assets/space-grotesk-vietnamese-700-normal-DMty7AZE.woff2      4.20 kB\ndist/assets/manrope-vietnamese-500-normal-DCXiE_xi.woff2            4.32 kB\ndist/assets/space-grotesk-vietnamese-500-normal-BmEvtly_.woff2      4.32 kB\ndist/assets/manrope-vietnamese-700-normal-CUqMx5-1.woff2            4.55 kB\ndist/assets/manrope-greek-700-normal-CHUG9PD8.woff2                 5.23 kB\ndist/assets/manrope-greek-500-normal-GeMIHyWm.woff2                 5.25 kB\ndist/assets/space-grotesk-vietnamese-700-normal-Duxec5Rn.woff       5.58 kB\ndist/assets/space-grotesk-vietnamese-500-normal-BTqKIpxg.woff       5.71 kB\ndist/assets/manrope-vietnamese-500-normal-DaZ8i3XM.woff             6.06 kB\ndist/assets/manrope-vietnamese-700-normal-pt65Fn2Z.woff             6.36 kB\ndist/assets/manrope-greek-700-normal-DyfsrCpP.woff                  6.74 kB\ndist/assets/manrope-greek-500-normal-DyxYGEtJ.woff                  6.76 kB\ndist/assets/manrope-cyrillic-700-normal-Dw_fZAg2.woff2              7.85 kB\ndist/assets/manrope-cyrillic-500-normal-B1OEZity.woff2              7.87 kB\ndist/assets/manrope-latin-ext-500-normal-dm74KBQw.woff2             8.19 kB\ndist/assets/manrope-latin-ext-700-normal-DYOwVNan.woff2             8.27 kB\ndist/assets/manrope-cyrillic-700-normal-7JNVKxyl.woff              10.00 kB\ndist/assets/manrope-cyrillic-500-normal-CNwnNrRC.woff              10.01 kB\ndist/assets/manrope-latin-ext-500-normal-EtoS1VaI.woff             11.24 kB\ndist/assets/manrope-latin-ext-700-normal-eVCcYqtJ.woff             11.35 kB\ndist/assets/space-grotesk-latin-ext-700-normal-BQnZhY3m.woff2      11.99 kB\ndist/assets/space-grotesk-latin-ext-500-normal-DUe3BAxM.woff2      12.27 kB\ndist/assets/space-grotesk-latin-700-normal-RjhwGPKo.woff2          12.84 kB\ndist/assets/space-grotesk-latin-500-normal-lFbtlQH6.woff2          13.31 kB\ndist/assets/manrope-latin-500-normal-BYYD-dBL.woff2                14.04 kB\ndist/assets/manrope-latin-700-normal-BZp_XxE4.woff2                14.21 kB\ndist/assets/space-grotesk-latin-700-normal-CwsQ-cCU.woff           16.41 kB\ndist/assets/space-grotesk-latin-ext-700-normal-HVCqSBdx.woff       16.46 kB\ndist/assets/space-grotesk-latin-ext-500-normal-3dgZTiw9.woff       16.78 kB\ndist/assets/space-grotesk-latin-500-normal-CNSSEhBt.woff           16.98 kB\ndist/assets/manrope-latin-500-normal-DMZssgOp.woff                 18.24 kB\ndist/assets/manrope-latin-700-normal-DGRFkw-m.woff                 18.41 kB\ndist/assets/simple-world-light-6Z6OZgsj.png                       207.55 kB\ndist/assets/mission-control-city-BxdW2Ud8.png                   2,767.22 kB\ndist/assets/ResearchRuntimePage-Bc4czIgt.css                        1.86 kB │ gzip:  0.72 kB\ndist/assets/index-V040Aj_w.css                                    132.09 kB │ gzip: 29.19 kB\ndist/assets/ResearchRuntimePage-B1aW5MZx.js                        13.56 kB │ gzip:  5.31 kB\ndist/assets/MissionReportPage-7ikbQM79.js                          13.91 kB │ gzip:  4.05 kB\ndist/assets/MissionControlPage-WItYB72z.js                         20.80 kB │ gzip:  7.08 kB\ndist/assets/reportPresentation-Dyymbbwq.js                         36.92 kB │ gzip: 12.69 kB\ndist/assets/LegacyDemoShell-Bm9_i0aH.js                            54.64 kB │ gzip: 18.60 kB\ndist/assets/missionStore-CU8hTf_-.js                               69.96 kB │ gzip: 19.59 kB\ndist/assets/chunk-UVKPFVEO-C-vHv4oE.js                            100.21 kB │ gzip: 33.22 kB\ndist/assets/index-B7bSfImE.js                                     256.77 kB │ gzip: 79.31 kB\n\n✓ built in 400ms\n"
+    }
+  },
+  "targetedEslint": {
+    "passed": true,
+    "scope": "new/changed runtime frontend, legacy shell/report, read models and camera plugin",
+    "existingUntouchedIssue": "Legacy MissionControlPage setState-in-effect; only link changed"
+  },
+  "browser": {
+    "savedRecords": {
+      "passed": true,
+      "scope": "saved records; no flight, model or capture requests",
+      "checks": [
+        "unconfirmed_result_preserved",
+        "real_640_image_available",
+        "source_bound_dino_overlay",
+        "observation_switch_clears_overlay",
+        "control_report_same_run",
+        "prefix_excludes_future_image",
+        "prefix_excludes_future_analysis",
+        "research_uses_shared_selection",
+        "refresh_revalidates_selection",
+        "diagnostic_not_inspection",
+        "legacy_hash_provenance",
+        "wrong_run_no_fallback",
+        "conflicting_url_stays_invalid",
+        "root_redirect_keeps_identity",
+        "research_mode_cannot_mount_legacy_control",
+        "read_only_navigation_zero_posts"
+      ],
+      "writes": []
+    },
+    "edgeFixtures": {
+      "passed": true,
+      "scope": "browser-only fault/race fixtures; all POSTs intercepted, no files or runs added",
+      "checks": [
+        "disconnect_keeps_last_confirmed_model",
+        "disconnect_keeps_unknown_results",
+        "reconnect_requests_incremental_cursor",
+        "recovered_event_deduplicated",
+        "delayed_old_read_fixture_exercised",
+        "late_runtime_read_cannot_replace_diagnostic",
+        "diagnostic_retains_record_with_explicit_read_error",
+        "mocked_create_never_sent_upstream",
+        "late_create_does_not_override_new_diagnostic_selection",
+        "operation_error_stays_with_its_source_identity",
+        "missing_artifact_has_no_neighbor_or_sample_fallback",
+        "mobile_no_horizontal_overflow"
+      ],
+      "eventQueries": [
+        0,
+        84,
+        184,
+        0,
+        0
+      ]
+    },
+    "legacyCompatibility": {
+      "passed": true,
+      "scope": "browser-only old-mode UI fixture; actual BFF research mode; all writes intercepted; no legacy flight",
+      "checks": [
+        "legacy_control_compatible",
+        "legacy_report_requires_explicit_ai_request",
+        "bff_remains_available"
+      ],
+      "writes": []
+    },
+    "totalChecks": 31
+  },
+  "limitations": [
+    "No new flight or capture performed",
+    "No new model inference, LLM call, training or weights downloaded",
+    "P1 constrained motion, continuous capture and P2+ inspection/homing not implemented",
+    "Old-mode UI tested with browser mode fixture; no old navigation flight repeated"
+  ],
+  "manualReview": [
+    "Three-page presentation and task wording",
+    "Diagnostic/navigation outcomes clearly distinct from inspection evidence"
+  ],
+  "servicesFile": "services.json",
+  "preservationFile": "original_records_unchanged.json",
+  "failureResolved": {
+    "action": "Legacy camera stream spawn conda ENOENT terminated own Vite; captured, fixed and regression tested",
+    "originalVitePid": 36784,
+    "restartedOwnVitePid": 35856,
+    "runtimePid": 36644,
+    "originalLog": "vite.stderr.log"
+  }
+}

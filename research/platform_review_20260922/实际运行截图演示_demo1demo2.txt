@@ -1,0 +1,112 @@
+
+--- PAGE 1 ---
+MANET 网络DDoS 攻击仿真实验
+操作步骤都有严格的执行顺序
+搭建了5 节点链式拓扑的移动自组织网络（MANET），通过OLSR 路由协议实现多跳连通性，
+并模拟了针对目标节点的分布式拒绝服务（DDoS）攻击，验证了MANET 网络的路由收敛机制与
+攻击对网络性能的影响。具体实验步骤如下：
+终端1（保持打开）
+bash /root/manet_lab/scripts/start_topology.sh
+启动5 节点链式拓扑，构建MANET 基础环境
+看到five_nodes_manet started 就停在这里，不关闭、不Ctrl+C
+终端2（网络初始化）
+bash /root/manet_lab/scripts/connect_mgmt.sh
+
+
+--- PAGE 2 ---
+配置节点管理IP，建立节点间链路
+bash /root/manet_lab/scripts/start_olsr.sh
+启动OLSR 路由进程，等待路由收敛
+sleep 20
+
+
+--- PAGE 3 ---
+bash /root/manet_lab/scripts/check_connectivity.sh
+验证网络连通性（ping + traceroute）
+终端3（攻击+ 抓包）
+bash /root/manet_lab/scripts/start_capture.sh attack/ddos run_001
+启动全节点流量抓包
+bash /root/manet_lab/scripts/attack_ddos.sh run_001 30
+启动30s DDoS 攻击，同时生成正常业务流量
+sleep 35
+bash /root/manet_lab/scripts/stop_capture.sh
+停止抓包，保存攻击流量数据
+查看结果（终端3）
+
+
+--- PAGE 4 ---
+ls -lh /root/manet_lab/dataset/attack/ddos/run_001/pcap
+ls -lh /root/manet_lab/dataset/attack/ddos/run_001/logs
+cat /root/manet_lab/dataset/attack/ddos/run_001/notes/README.txt
+实验结束清理（终端2 或3）
+bash /root/manet_lab/scripts/kill_manet.sh
+→回到终端1，手动按Ctrl+C 关闭拓扑进程
+
+
+--- PAGE 5 ---
+MANET 4 机协同仿真实验
+搭建了4 节点链式无人机MANET 网络，结合Gazebo 物理仿真与ROS/PX4 飞控栈，实现了
+多跳网络通信下的无人机自主飞行控制，验证了MANET 路由协议与无人机控制指令跨节点传输的
+有效性，完成了从地面节点到远端无人机的远程起飞、移动与降落任务闭环。具体实验步骤如下：
+终端1（拓扑，保持打开）
+bash /root/manet_lab/scripts/start_topology_4uav.sh
+→保持运行，最后手动Ctrl+C
+启动4 节点链式MANET 拓扑，分配节点IP 与链路
+终端2（网络初始化）
+bash /root/manet_lab/scripts/connect_mgmt_4uav.sh
+配置节点管理IP，建立节点间虚拟链路
+bash /root/manet_lab/scripts/start_olsr_4uav.sh
+启动OLSR 路由进程，等待路由收敛
+sleep 20
+
+
+--- PAGE 6 ---
+bash /root/manet_lab/scripts/check_connectivity_4uav.sh
+验证n1→n4 多跳连通性，确认路由正常
+✅正常：n1 ping n4 通，traceroute 4 跳
+终端3（ROS 核心）
+bash /root/manet_lab/scripts/run_roscore_4uav.sh
+启动ROS 核心服务，初始化通信主节点
+终端4（Gazebo 仿真）
+bash /root/manet_lab/scripts/run_sim_4uav.sh
+
+
+--- PAGE 7 ---
+启动Gazebo 仿真环境，加载4 架无人机模型
+→等待Gazebo 完全加载（2–5 分钟），出现4 架无人机再下一步
+终端5（无人机控制）
+bash /root/manet_lab/scripts/run_ctrl_4uav.sh
+启动Prometheus 控制节点，初始化无人机状态
+终端6（bind 绑定+ 任务执行）
+export ROS_MASTER_URI=http://172.16.20.1:11311
+export ROS_IP=172.16.20.1
+bash /root/manet_lab/scripts/run_bind_4uav_nodes.sh
+
+
+--- PAGE 8 ---
+绑定n4 节点与无人机，建立网络- 控制层通信
+bash /root/manet_lab/scripts/run_task_seq_takeoff_land_from_n1.sh
+执行远程控制任务：解锁→起飞→移动→降落
+查看日志（终端6）
+cat /root/manet_lab/logs/task/task_seq_takeoff_land_4uav.log
+cat /root/manet_lab/logs/bind/uav4_n4.log
+实验结束全清理（终端6）
+→先回到终端1，手动Ctrl+C 关闭拓扑
+再复制以下代码清理进程
+pkill -f "/root/manet_lab/agent/uav_bind_adapter_4uav.py"
+pkill -f "/root/manet_lab/task/task_seq_takeoff_land_4uav.py"
+pkill -f "/root/manet_lab/topo/four_nodes_uav_manet.py"
+pkill -f "/opt/ros/noetic/bin/roscore"
+pkill -x olsrd
+pkill -f roslaunch
+
+
+--- PAGE 9 ---
+pkill -f gazebo gzserver gzclient
+pkill -f px4
+~/kill_prometheus_p450.sh
+ip link del brcore 2>/dev/null
+ip link del br-n1 br-n2 br-n3 br-n4 2>/dev/null
+rm -rf /tmp/pycore.*
+rm -f /root/manet_lab/logs/bind/*.log
+rm -f /root/manet_lab/logs/task/*.log

@@ -1,0 +1,14 @@
+{
+  "id": "city_simpleflight_envelope_candidate_v2",
+  "reviewState": "pending",
+  "bodyRadiusMeters": 0.75,
+  "sourceEnvelopeId": "envelope-53284f69d46640f9b477b8d8b3d11299",
+  "sourceScope": "body_and_four_rotors_asset_bounds_with_runtime_property_bindings",
+  "localisationMarginIncluded": false,
+  "safetyMarginIncluded": false,
+  "childCameraPrimitiveInventoryState": "disabled_debug_glyphs_only",
+  "physxShapesVerified": false,
+  "numericRoundingAllowanceMeters": 0.0001,
+  "executionEligible": false,
+  "acceptedAsCompletionEvidence": false
+}

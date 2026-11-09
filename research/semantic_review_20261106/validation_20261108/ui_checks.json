@@ -1,0 +1,18 @@
+{
+  "dateAsiaShanghai": "2026-11-08",
+  "javascriptSyntaxPassed": true,
+  "impeccableContextRan": true,
+  "detectorWarnings": 3,
+  "detectorDisposition": "Two missing-src warnings are dynamic image elements populated from audited embedded images before workspace display; one image-stage padding warning is the original-image canvas without text. Browser verified decoded images and layout.",
+  "browserChecks": 27,
+  "browserPassed": true,
+  "visualReview": "Desktop and 390px screenshots inspected; graphite-blue hierarchy and source/unknown boundaries retained.",
+  "realHumanApprovalProduced": false,
+  "sourceSha256": {
+    "research/semantic_review_20261106/ui/review.js": "65024450af2446e7930dced95fe0d9eb70595d98a6dcaf8d0d12911a4e54c84e",
+    "research/semantic_review_20261106/ui/review.html": "8b880d8eeedb2b83954e4a7bcb2648ae9ed314ed762c2bebba25bc9ac5b08980",
+    "research/semantic_review_20261106/ui/review.css": "39e0bd0ad9bf89b01f8d13884d41295bfa12790aecf89e5178f89f3a4b4b0872"
+  },
+  "browserTransport": "Read-only loopback whitelist serving the exact self-contained workspace_v2 HTML",
+  "directFileBrowserValidation": "Not run: browser tool blocks file: protocol; local file opening/storage behavior remains a user-machine check"
+}

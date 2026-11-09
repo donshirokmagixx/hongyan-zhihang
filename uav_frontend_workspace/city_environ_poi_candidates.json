@@ -1,0 +1,417 @@
+{
+  "schema_name": "site_annotations",
+  "schema_version": "1.0.0",
+  "map_id": "city_environ",
+  "features": [
+    {
+      "feature_id": "poi_central_fountain_lawn_01",
+      "feature_type": "poi",
+      "geometry": {
+        "type": "Point",
+        "coordinates_world_xy_m": [
+          31.600865332612216,
+          -12.720389399675469
+        ]
+      },
+      "labels": [
+        "candidate",
+        "poi",
+        "landmark",
+        "open_area"
+      ],
+      "properties": {
+        "display_name": "中心喷泉草坪",
+        "scenario_name": "中心喷泉草坪",
+        "aliases": [
+          "喷泉草坪",
+          "中心草坪",
+          "中央喷泉草坪"
+        ],
+        "verification_status": "candidate_3d_checked",
+        "preferred_strategy": "A*",
+        "supported_strategies": [
+          "A*",
+          "RL"
+        ],
+        "preferred_altitude_m": 80.0,
+        "altitude_profiles": {
+          "astar": 80.0,
+          "rl": 90.0
+        },
+        "allowed_mission_types": [
+          "inspection",
+          "delivery",
+          "demonstration"
+        ],
+        "surface_role": "open_lawn",
+        "can_land_astar": true,
+        "can_land_rl": false,
+        "notes": "中心区域开阔草坪点。A* 可作为 80m 城市场景终点并执行起飞/降落；RL 当前仅作为固定 x/y 目标点使用，90m 巡航高度由 demo 配置控制。"
+      }
+    },
+    {
+      "feature_id": "poi_candidate_02",
+      "feature_type": "launch_point",
+      "geometry": {
+        "type": "Point",
+        "coordinates_world_xy_m": [
+          -70.94104921579233,
+          -88.65332612222821
+        ]
+      },
+      "labels": [
+        "candidate"
+      ],
+      "properties": {
+        "verification_status": "needs_human_review",
+        "preferred_altitude_m": 80.0
+      }
+    },
+    {
+      "feature_id": "poi_international_tower_roof_01",
+      "feature_type": "landing_point",
+      "geometry": {
+        "type": "Point",
+        "coordinates_world_xy_m": [
+          -83.92103839913469,
+          -97.73931855056784
+        ]
+      },
+      "labels": [
+        "candidate",
+        "poi",
+        "landmark",
+        "rooftop",
+        "highrise"
+      ],
+      "properties": {
+        "display_name": "国际大厦楼顶",
+        "scenario_name": "国际大厦楼顶",
+        "aliases": [
+          "国际大厦屋顶",
+          "国际大厦顶楼",
+          "大厦楼顶"
+        ],
+        "verification_status": "candidate_3d_checked",
+        "preferred_strategy": "A*",
+        "supported_strategies": [
+          "A*",
+          "RL"
+        ],
+        "preferred_altitude_m": 80.0,
+        "altitude_profiles": {
+          "astar": 80.0,
+          "rl": 90.0
+        },
+        "allowed_mission_types": [
+          "inspection",
+          "delivery",
+          "demonstration"
+        ],
+        "surface_role": "roof_pad",
+        "can_launch_astar": true,
+        "can_land_astar": true,
+        "can_launch_rl": false,
+        "can_land_rl": false,
+        "notes": "高层建筑楼顶点。当前作为 A* 城市场景中的双用途屋顶点（可起飞/可降落）保留；RL 现阶段可作为 90m 固定目标点，后续若补 scripted takeoff/landing，可扩展为完整起降点。"
+      }
+    },
+    {
+      "feature_id": "poi_financial_center_perimeter_01",
+      "feature_type": "observation_point",
+      "geometry": {
+        "type": "Point",
+        "coordinates_world_xy_m": [
+          -44.98107084910765,
+          128.11249323958907
+        ]
+      },
+      "labels": [
+        "candidate",
+        "poi",
+        "landmark",
+        "highrise",
+        "facade_inspection"
+      ],
+      "properties": {
+        "display_name": "金融中心外围",
+        "scenario_name": "金融中心外围",
+        "aliases": [
+          "金融中心外立面",
+          "金融中心外围巡检点",
+          "金融中心高层外侧"
+        ],
+        "verification_status": "candidate_3d_checked",
+        "preferred_strategy": "A*",
+        "supported_strategies": [
+          "A*",
+          "RL"
+        ],
+        "preferred_altitude_m": 80.0,
+        "altitude_profiles": {
+          "astar": 80.0,
+          "rl": 90.0
+        },
+        "allowed_mission_types": [
+          "inspection",
+          "anomaly_scan",
+          "demonstration"
+        ],
+        "surface_role": "highrise_perimeter",
+        "can_launch_astar": false,
+        "can_land_astar": false,
+        "can_launch_rl": false,
+        "can_land_rl": false,
+        "notes": "高层建筑外围观察点，适合外立面异常巡检、建筑周界观察与定点巡查任务。当前建议优先作为 A* 的观察/到访目标点，同时保留为 RL 的固定目标点。"
+      }
+    },
+    {
+      "feature_id": "poi_construction_intersection_01",
+      "feature_type": "observation_point",
+      "geometry": {
+        "type": "Point",
+        "coordinates_world_xy_m": [
+          223.05570578691186,
+          109.29150892374264
+        ]
+      },
+      "labels": [
+        "candidate",
+        "poi",
+        "landmark",
+        "intersection",
+        "traffic_observation"
+      ],
+      "properties": {
+        "display_name": "施工路口",
+        "scenario_name": "施工路口",
+        "aliases": [
+          "施工区域路口",
+          "施工地带路口",
+          "施工口交叉点"
+        ],
+        "verification_status": "candidate_3d_checked",
+        "preferred_strategy": "A*",
+        "supported_strategies": [
+          "A*",
+          "RL"
+        ],
+        "preferred_altitude_m": 80.0,
+        "altitude_profiles": {
+          "astar": 80.0,
+          "rl": 90.0
+        },
+        "allowed_mission_types": [
+          "inspection",
+          "traffic",
+          "demonstration"
+        ],
+        "surface_role": "intersection",
+        "can_launch_astar": false,
+        "can_land_astar": false,
+        "can_launch_rl": false,
+        "can_land_rl": false,
+        "notes": "道路/路口类观察点，适合施工区域巡检、路口态势观察与交通流监测任务。当前优先作为 A* 的巡检目标点，同时保留为 RL 的固定目标点。"
+      }
+    },
+    {
+      "feature_id": "poi_new_town_community_01",
+      "feature_type": "poi",
+      "geometry": {
+        "type": "Point",
+        "coordinates_world_xy_m": [
+          -117.02001081665767,
+          123.56949702541925
+        ]
+      },
+      "labels": [
+        "candidate",
+        "poi",
+        "landmark",
+        "community",
+        "residential_service"
+      ],
+      "properties": {
+        "display_name": "新城社区",
+        "scenario_name": "新城社区",
+        "aliases": [
+          "社区住宅区",
+          "新城住宅社区",
+          "社区配送点"
+        ],
+        "verification_status": "candidate_3d_checked",
+        "preferred_strategy": "A*",
+        "supported_strategies": [
+          "A*",
+          "RL"
+        ],
+        "preferred_altitude_m": 80.0,
+        "altitude_profiles": {
+          "astar": 80.0,
+          "rl": 90.0
+        },
+        "allowed_mission_types": [
+          "delivery",
+          "emergency_assist",
+          "inspection",
+          "demonstration"
+        ],
+        "surface_role": "community_service_area",
+        "can_launch_astar": false,
+        "can_land_astar": false,
+        "can_launch_rl": false,
+        "can_land_rl": false,
+        "notes": "社区住宅类服务点，适合快递/货物运输投送、社区火情与灾情协助观察、社区上空定点巡查等任务。当前优先作为 A* 的社区任务目标点，同时保留为 RL 的固定目标点。"
+      }
+    },
+    {
+      "feature_id": "poi_rooftop_solar_array_01",
+      "feature_type": "observation_point",
+      "geometry": {
+        "type": "Point",
+        "coordinates_world_xy_m": [
+          93.81625441696099,
+          -70.99350809433804
+        ]
+      },
+      "labels": [
+        "candidate",
+        "poi",
+        "landmark",
+        "rooftop",
+        "equipment_inspection",
+        "solar_array"
+      ],
+      "properties": {
+        "display_name": "楼顶太阳能板群",
+        "scenario_name": "楼顶太阳能板群",
+        "aliases": [
+          "太阳能板楼顶",
+          "楼顶光伏板区域",
+          "光伏设备巡检点"
+        ],
+        "verification_status": "candidate_3d_checked",
+        "preferred_strategy": "A*",
+        "supported_strategies": [
+          "A*",
+          "RL"
+        ],
+        "preferred_altitude_m": 80.0,
+        "altitude_profiles": {
+          "astar": 80.0,
+          "rl": 90.0
+        },
+        "allowed_mission_types": [
+          "inspection",
+          "anomaly_scan",
+          "demonstration"
+        ],
+        "surface_role": "rooftop_equipment_zone",
+        "can_launch_astar": false,
+        "can_land_astar": false,
+        "can_launch_rl": false,
+        "can_land_rl": false,
+        "notes": "高层楼顶设备巡检点，适合太阳能板/光伏设备状态检查、故障排查与屋顶设备异常观察任务。当前优先作为 A* 的屋顶巡检目标点，同时保留为 RL 的固定目标点。"
+      }
+    },
+    {
+      "feature_id": "poi_task_dispatch_center_tower_01",
+      "feature_type": "observation_point",
+      "geometry": {
+        "type": "Point",
+        "coordinates_world_xy_m": [
+          51.08472347768907,
+          103.21965650423209
+        ]
+      },
+      "labels": [
+        "candidate",
+        "poi",
+        "landmark",
+        "tower",
+        "command_observation"
+      ],
+      "properties": {
+        "display_name": "任务调度中心塔",
+        "scenario_name": "任务调度中心塔",
+        "aliases": [
+          "调度中心塔",
+          "任务中心塔",
+          "指挥塔楼"
+        ],
+        "verification_status": "candidate_3d_checked",
+        "preferred_strategy": "A*",
+        "supported_strategies": [
+          "A*",
+          "RL"
+        ],
+        "preferred_altitude_m": 80.0,
+        "altitude_profiles": {
+          "astar": 80.0,
+          "rl": 90.0
+        },
+        "allowed_mission_types": [
+          "inspection",
+          "dispatch_support",
+          "demonstration"
+        ],
+        "surface_role": "tower_observation_point",
+        "can_launch_astar": false,
+        "can_land_astar": false,
+        "can_launch_rl": false,
+        "can_land_rl": false,
+        "notes": "高层塔式观察点，适合任务调度、区域俯视观察、态势监测与高点巡查类任务。当前优先作为 A* 的高点巡检目标点，同时保留为 RL 的固定目标点。"
+      }
+    },
+    {
+      "feature_id": "poi_west_city_intersection_01",
+      "feature_type": "observation_point",
+      "geometry": {
+        "type": "Point",
+        "coordinates_world_xy_m": [
+          -196.75815597008796,
+          -47.32681403566437
+        ]
+      },
+      "labels": [
+        "candidate",
+        "poi",
+        "landmark",
+        "intersection",
+        "traffic_command"
+      ],
+      "properties": {
+        "display_name": "西城十字路口",
+        "scenario_name": "西城十字路口",
+        "aliases": [
+          "西城路口",
+          "西城区十字路口",
+          "西城交通路口"
+        ],
+        "verification_status": "candidate_3d_checked",
+        "preferred_strategy": "A*",
+        "supported_strategies": [
+          "A*",
+          "RL"
+        ],
+        "preferred_altitude_m": 80.0,
+        "altitude_profiles": {
+          "astar": 80.0,
+          "rl": 90.0
+        },
+        "allowed_mission_types": [
+          "traffic",
+          "inspection",
+          "emergency_assist",
+          "demonstration"
+        ],
+        "surface_role": "intersection",
+        "can_launch_astar": false,
+        "can_land_astar": false,
+        "can_launch_rl": false,
+        "can_land_rl": false,
+        "notes": "十字路口类观察点，适合交通情况查看、车祸事故勘察、交通指挥与无人交通监管任务。当前优先作为 A* 的交通巡检目标点，同时保留为 RL 的固定目标点。"
+      }
+    }
+  ]
+}

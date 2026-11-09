@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "originalFilesChecked": 75,
+  "changedOriginalFiles": [],
+  "mainDatabaseCounts": {
+    "missions": 6,
+    "events": 99,
+    "execution_diagnostics": 5,
+    "control_lease": 0
+  },
+  "addedMainMission": "mission-d75b89f66939475d9f3c064d5da7c524",
+  "isolatedValidationRoot": "E:\\AUTMS\\research\\forefly_beenav_fusion_20261024\\validation_p1_2_20261025\\live_042\\runtime_data",
+  "note": "one actual 0.4.1 read-only mission added to main data; 0.4.2 tests isolated; old 75 files unchanged"
+}

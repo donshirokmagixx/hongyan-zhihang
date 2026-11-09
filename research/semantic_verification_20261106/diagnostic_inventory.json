@@ -1,0 +1,628 @@
+{
+  "legacyOrb": [
+    {
+      "path": "research/vln_integration_20260910/m1_visual/evidence/evidence-0a1c9196aa7a47548d354030484aa72b.json",
+      "sha256": "6a0745f9e709730193a66283fe1861467c79d3a709be6fc9628e7d2da5101b13",
+      "observationId": "obs-8120b4574be34eeb8e2f3c51757fcf60",
+      "backend": "orb_hamming_ransac_v1",
+      "state": "unknown",
+      "verified": false,
+      "calibration": "not_calibrated",
+      "candidates": [
+        {
+          "poiId": "poi_construction_intersection_01",
+          "referenceId": "obs-9bfb0f0811d94fa5837ce17e9252c99f",
+          "inliers": 18,
+          "goodMatches": 23,
+          "inlierRatio": 0.782608695652174,
+          "quality": {
+            "width": 256,
+            "height": 144,
+            "keypoints": 448,
+            "laplacianVariance": 1284.9636098808712
+          }
+        }
+      ],
+      "authority": "historic_uncalibrated_ORB_diagnostic"
+    },
+    {
+      "path": "research/vln_integration_20260910/m1_visual/evidence/evidence-380e77943751454aa5b8c90a44b70c31.json",
+      "sha256": "909c0a8b492b3e6d8079ae006ade938b0f5a7a6e2e3e105ec43e9d16d6a6cda6",
+      "observationId": "obs-ab89dee64d7f4300ad542de4fb113e6e",
+      "backend": "orb_hamming_ransac_v1",
+      "state": "unknown",
+      "verified": false,
+      "calibration": "not_calibrated",
+      "candidates": [],
+      "authority": "historic_uncalibrated_ORB_diagnostic"
+    },
+    {
+      "path": "research/vln_integration_20260910/m1_visual/evidence/evidence-443d52707d7a4d61bba05c1c52abfe66.json",
+      "sha256": "9e19108f0ee44367f34ea8c36d63277f67d3c1c370bcef7e03c140556b2c86b3",
+      "observationId": "obs-2e364a14fcd2472d832b68e361beb248",
+      "backend": "orb_hamming_ransac_v1",
+      "state": "unknown",
+      "verified": false,
+      "calibration": "not_calibrated",
+      "candidates": [
+        {
+          "poiId": "poi_construction_intersection_01",
+          "referenceId": "obs-6627c591c35a482ab02f47742b87257b",
+          "inliers": 19,
+          "goodMatches": 21,
+          "inlierRatio": 0.9047619047619048,
+          "quality": {
+            "width": 256,
+            "height": 144,
+            "keypoints": 373,
+            "laplacianVariance": 1345.383751762502
+          }
+        }
+      ],
+      "authority": "historic_uncalibrated_ORB_diagnostic"
+    },
+    {
+      "path": "research/vln_integration_20260910/m1_visual/evidence/evidence-5828a5635fee43aaa18816bdfe568a7c.json",
+      "sha256": "34aca5e17fa7e17bff0a1b14e4be1cb9b878b17bc8f450db2b13b13fe396f0b2",
+      "observationId": "obs-53ff2eb7bc934b4db115c2d95d0cc651",
+      "backend": "orb_hamming_ransac_v1",
+      "state": "unknown",
+      "verified": false,
+      "calibration": "not_calibrated",
+      "candidates": [
+        {
+          "poiId": "poi_construction_intersection_01",
+          "referenceId": "obs-6627c591c35a482ab02f47742b87257b",
+          "inliers": 0,
+          "goodMatches": 1,
+          "inlierRatio": 0.0,
+          "quality": {
+            "width": 256,
+            "height": 144,
+            "keypoints": 230,
+            "laplacianVariance": 631.3226233934179
+          }
+        }
+      ],
+      "authority": "historic_uncalibrated_ORB_diagnostic"
+    },
+    {
+      "path": "research/vln_integration_20260910/m1_visual/evidence/evidence-83f64e76f6fc4db891a2b70d5d782d91.json",
+      "sha256": "23d61dee218d1ac666776886285cfb23d474ba8a52319519ebd4ce1f5e412c2a",
+      "observationId": "obs-ab89dee64d7f4300ad542de4fb113e6e",
+      "backend": "orb_hamming_ransac_v1",
+      "state": "unknown",
+      "verified": false,
+      "calibration": "not_calibrated",
+      "candidates": [],
+      "authority": "historic_uncalibrated_ORB_diagnostic"
+    },
+    {
+      "path": "research/vln_integration_20260910/m1_visual/evidence/evidence-9ff0fb8b03214a878c990916cdccd6a3.json",
+      "sha256": "4b067c21b6643d97e78d6552071c247093c5eb08135c7e446863ec7f6683bb0b",
+      "observationId": "obs-095bbcec04f4499096c1d13603b10a4e",
+      "backend": "orb_hamming_ransac_v1",
+      "state": "unknown",
+      "verified": false,
+      "calibration": "not_calibrated",
+      "candidates": [
+        {
+          "poiId": "poi_construction_intersection_01",
+          "referenceId": "obs-ed66816bbe7646bca4727f090d01d853",
+          "inliers": 25,
+          "goodMatches": 31,
+          "inlierRatio": 0.8064516129032258,
+          "quality": {
+            "width": 256,
+            "height": 144,
+            "keypoints": 371,
+            "laplacianVariance": 1333.7167766175153
+          }
+        }
+      ],
+      "authority": "historic_uncalibrated_ORB_diagnostic"
+    }
+  ],
+  "observationTasks": [
+    {
+      "path": "research/mainline_20261020/runtime_data/observation_tasks/observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf.json",
+      "sha256": "7370f9821c51fff08192190452e9e92da29cd31e3b310e1d7e7b19f98b39a2e8",
+      "id": "observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf",
+      "runId": "vertical-ed66cab6882046958ca15cad6ab45c7a",
+      "state": "reconciled",
+      "contract": {
+        "acceptedAsCompletionEvidence": false,
+        "blockingReasons": [],
+        "capabilities": {
+          "abortRequest": true,
+          "airborneHandover": false,
+          "arbitraryRoute": false,
+          "fixedCheckpointRoute": true,
+          "noLanding": false,
+          "pause": false,
+          "semanticTargetVerification": false,
+          "singleRgbdCapture": true
+        },
+        "captureBudget": {
+          "maxArtifactBytes": 8388608,
+          "maxFrames": 1,
+          "maxRequestSeconds": 0.8
+        },
+        "executionEligible": "unknown_until_live_precheck",
+        "landingPolicy": "return_and_land",
+        "missionSuccess": "unknown",
+        "operations": [
+          {
+            "controller": "reviewed_native_trial",
+            "kind": "takeoff"
+          },
+          {
+            "directionReference": "fixed_ned_axes_not_body_heading",
+            "displacementMeters": {
+              "x": 0.4,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "kind": "move_checkpoint",
+            "referenceFrame": "vehicle_local_ned"
+          },
+          {
+            "extendForCapture": false,
+            "kind": "checkpoint_hold",
+            "seconds": 1.0
+          },
+          {
+            "cameraName": "0",
+            "height": 360,
+            "kind": "capture_rgbd_once",
+            "width": 640
+          },
+          {
+            "kind": "return_original_home"
+          },
+          {
+            "kind": "land_and_release"
+          }
+        ],
+        "originalText": "按已审核路线起飞，沿NED固定+X方向到相对原home为0.4米的观察点，在原停稳窗口采集一组RGB与深度，然后返回原基地并降落。",
+        "profileReference": {
+          "artifactSha256": "dc661fe3ec0f85f8b54fe1b5656cbacb42d8e84fafec98f886b041929ce11803",
+          "expectedExecutorInstance": "884107dc8e3a47b68d32dce0f9cb4afb",
+          "profileId": "horizontal-01b70e9f1dd4ea3124ef03cd455398e8"
+        },
+        "schemaVersion": "1.0",
+        "sourceMode": "reviewed_fixed_template",
+        "supportedTemplatePlan": [
+          {
+            "controller": "reviewed_native_trial",
+            "kind": "takeoff"
+          },
+          {
+            "directionReference": "fixed_ned_axes_not_body_heading",
+            "displacementMeters": {
+              "x": 0.4,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "kind": "move_checkpoint",
+            "referenceFrame": "vehicle_local_ned"
+          },
+          {
+            "extendForCapture": false,
+            "kind": "checkpoint_hold",
+            "seconds": 1.0
+          },
+          {
+            "cameraName": "0",
+            "height": 360,
+            "kind": "capture_rgbd_once",
+            "width": 640
+          },
+          {
+            "kind": "return_original_home"
+          },
+          {
+            "kind": "land_and_release"
+          }
+        ],
+        "template": "checkpoint_rgbd_return_v1",
+        "versionBinding": "resolved_from_actual_accepted_native_run"
+      },
+      "semanticTruth": "unknown"
+    },
+    {
+      "path": "research/mainline_20261020/runtime_data/observation_tasks/observation-task-407be0a62bb7438eb52efe12ac8b3a47.json",
+      "sha256": "4b9a17fabcf054228cea20f8fb08c71d38301234b1c816f2ee2849cc7fe7c8c2",
+      "id": "observation-task-407be0a62bb7438eb52efe12ac8b3a47",
+      "runId": null,
+      "state": "rejected",
+      "contract": {
+        "acceptedAsCompletionEvidence": false,
+        "blockingReasons": [],
+        "capabilities": {
+          "abortRequest": true,
+          "airborneHandover": false,
+          "arbitraryRoute": false,
+          "fixedCheckpointRoute": true,
+          "noLanding": false,
+          "pause": false,
+          "semanticTargetVerification": false,
+          "singleRgbdCapture": true
+        },
+        "captureBudget": {
+          "maxArtifactBytes": 8388608,
+          "maxFrames": 1,
+          "maxRequestSeconds": 0.8
+        },
+        "executionEligible": "unknown_until_live_precheck",
+        "landingPolicy": "return_and_land",
+        "missionSuccess": "unknown",
+        "operations": [
+          {
+            "controller": "reviewed_native_trial",
+            "kind": "takeoff"
+          },
+          {
+            "directionReference": "fixed_ned_axes_not_body_heading",
+            "displacementMeters": {
+              "x": 0.4,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "kind": "move_checkpoint",
+            "referenceFrame": "vehicle_local_ned"
+          },
+          {
+            "extendForCapture": false,
+            "kind": "checkpoint_hold",
+            "seconds": 1.0
+          },
+          {
+            "cameraName": "0",
+            "height": 360,
+            "kind": "capture_rgbd_once",
+            "width": 640
+          },
+          {
+            "kind": "return_original_home"
+          },
+          {
+            "kind": "land_and_release"
+          }
+        ],
+        "originalText": "按已审核路线起飞，沿NED固定+X方向到相对原home为0.4米的观察点，在原停稳窗口采集一组RGB与深度，然后返回原基地并降落。",
+        "profileReference": {
+          "artifactSha256": "02b11b93f2338cb8a3b28375043a2bef81e653b8e1faace26dd294e982c3a09b",
+          "expectedExecutorInstance": "a8ee9c2015214efa9a8c89e3f6446f96",
+          "profileId": "horizontal-6659baa6663a6207b69813e30acc235a"
+        },
+        "schemaVersion": "1.0",
+        "sourceMode": "reviewed_fixed_template",
+        "supportedTemplatePlan": [
+          {
+            "controller": "reviewed_native_trial",
+            "kind": "takeoff"
+          },
+          {
+            "directionReference": "fixed_ned_axes_not_body_heading",
+            "displacementMeters": {
+              "x": 0.4,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "kind": "move_checkpoint",
+            "referenceFrame": "vehicle_local_ned"
+          },
+          {
+            "extendForCapture": false,
+            "kind": "checkpoint_hold",
+            "seconds": 1.0
+          },
+          {
+            "cameraName": "0",
+            "height": 360,
+            "kind": "capture_rgbd_once",
+            "width": 640
+          },
+          {
+            "kind": "return_original_home"
+          },
+          {
+            "kind": "land_and_release"
+          }
+        ],
+        "template": "checkpoint_rgbd_return_v1",
+        "versionBinding": "resolved_from_actual_accepted_native_run"
+      },
+      "semanticTruth": "unknown"
+    },
+    {
+      "path": "research/mainline_20261020/runtime_data/observation_tasks/observation-task-900f64e80b284bd7b4e55e26bc79eaee.json",
+      "sha256": "f94d2266fd004392e12849ff3600921c70645081ba6146cb76f9e7a052b7c91e",
+      "id": "observation-task-900f64e80b284bd7b4e55e26bc79eaee",
+      "runId": null,
+      "state": "rejected",
+      "contract": {
+        "acceptedAsCompletionEvidence": false,
+        "blockingReasons": [],
+        "capabilities": {
+          "abortRequest": true,
+          "airborneHandover": false,
+          "arbitraryRoute": false,
+          "fixedCheckpointRoute": true,
+          "noLanding": false,
+          "pause": false,
+          "semanticTargetVerification": false,
+          "singleRgbdCapture": true
+        },
+        "captureBudget": {
+          "maxArtifactBytes": 8388608,
+          "maxFrames": 1,
+          "maxRequestSeconds": 0.8
+        },
+        "executionEligible": "unknown_until_live_precheck",
+        "landingPolicy": "return_and_land",
+        "missionSuccess": "unknown",
+        "operations": [
+          {
+            "controller": "reviewed_native_trial",
+            "kind": "takeoff"
+          },
+          {
+            "directionReference": "fixed_ned_axes_not_body_heading",
+            "displacementMeters": {
+              "x": 0.4,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "kind": "move_checkpoint",
+            "referenceFrame": "vehicle_local_ned"
+          },
+          {
+            "extendForCapture": false,
+            "kind": "checkpoint_hold",
+            "seconds": 1.0
+          },
+          {
+            "cameraName": "0",
+            "height": 360,
+            "kind": "capture_rgbd_once",
+            "width": 640
+          },
+          {
+            "kind": "return_original_home"
+          },
+          {
+            "kind": "land_and_release"
+          }
+        ],
+        "originalText": "按已审核路线起飞，沿NED固定+X方向到相对原home为0.4米的观察点，在原停稳窗口采集一组RGB与深度，然后返回原基地并降落。",
+        "profileReference": {
+          "artifactSha256": "05bffe1bd62e0b32be154396c8d9622bd6a2dc9d6005612ffe40a2bd8ef38fd7",
+          "expectedExecutorInstance": "884107dc8e3a47b68d32dce0f9cb4afb",
+          "profileId": "horizontal-7c9e7e83e99809ff24aebb09c4560e4f"
+        },
+        "schemaVersion": "1.0",
+        "sourceMode": "reviewed_fixed_template",
+        "supportedTemplatePlan": [
+          {
+            "controller": "reviewed_native_trial",
+            "kind": "takeoff"
+          },
+          {
+            "directionReference": "fixed_ned_axes_not_body_heading",
+            "displacementMeters": {
+              "x": 0.4,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "kind": "move_checkpoint",
+            "referenceFrame": "vehicle_local_ned"
+          },
+          {
+            "extendForCapture": false,
+            "kind": "checkpoint_hold",
+            "seconds": 1.0
+          },
+          {
+            "cameraName": "0",
+            "height": 360,
+            "kind": "capture_rgbd_once",
+            "width": 640
+          },
+          {
+            "kind": "return_original_home"
+          },
+          {
+            "kind": "land_and_release"
+          }
+        ],
+        "template": "checkpoint_rgbd_return_v1",
+        "versionBinding": "resolved_from_actual_accepted_native_run"
+      },
+      "semanticTruth": "unknown"
+    },
+    {
+      "path": "research/mainline_20261020/runtime_data/observation_tasks/observation-task-a45f6977684a4952a21d2a4a0fe10d6d.json",
+      "sha256": "20b74b881b7d803283710d9895a7105e08deaba315954ba23203aef837f55d62",
+      "id": "observation-task-a45f6977684a4952a21d2a4a0fe10d6d",
+      "runId": "vertical-0f42c14fe79b404597c7f9748b10b077",
+      "state": "reconciled",
+      "contract": {
+        "acceptedAsCompletionEvidence": false,
+        "blockingReasons": [],
+        "capabilities": {
+          "abortRequest": true,
+          "airborneHandover": false,
+          "arbitraryRoute": false,
+          "fixedCheckpointRoute": true,
+          "noLanding": false,
+          "pause": false,
+          "semanticTargetVerification": false,
+          "singleRgbdCapture": true
+        },
+        "captureBudget": {
+          "maxArtifactBytes": 8388608,
+          "maxFrames": 1,
+          "maxRequestSeconds": 0.8
+        },
+        "executionEligible": "unknown_until_live_precheck",
+        "landingPolicy": "return_and_land",
+        "missionSuccess": "unknown",
+        "operations": [
+          {
+            "controller": "reviewed_native_trial",
+            "kind": "takeoff"
+          },
+          {
+            "directionReference": "fixed_ned_axes_not_body_heading",
+            "displacementMeters": {
+              "x": 0.4,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "kind": "move_checkpoint",
+            "referenceFrame": "vehicle_local_ned"
+          },
+          {
+            "extendForCapture": false,
+            "kind": "checkpoint_hold",
+            "seconds": 1.0
+          },
+          {
+            "cameraName": "0",
+            "height": 360,
+            "kind": "capture_rgbd_once",
+            "width": 640
+          },
+          {
+            "kind": "return_original_home"
+          },
+          {
+            "kind": "land_and_release"
+          }
+        ],
+        "originalText": "按已审核路线起飞，沿NED固定+X方向到相对原home为0.4米的观察点，在原停稳窗口采集一组RGB与深度，然后返回原基地并降落。",
+        "profileReference": {
+          "artifactSha256": "7956b858006a27b2503a7b5b424361d13c565bdb02688770f27b7777fab0791d",
+          "expectedExecutorInstance": "a8ee9c2015214efa9a8c89e3f6446f96",
+          "profileId": "horizontal-0dd8c4c0485454e89f7085ae6d814eec"
+        },
+        "schemaVersion": "1.0",
+        "sourceMode": "reviewed_fixed_template",
+        "supportedTemplatePlan": [
+          {
+            "controller": "reviewed_native_trial",
+            "kind": "takeoff"
+          },
+          {
+            "directionReference": "fixed_ned_axes_not_body_heading",
+            "displacementMeters": {
+              "x": 0.4,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "kind": "move_checkpoint",
+            "referenceFrame": "vehicle_local_ned"
+          },
+          {
+            "extendForCapture": false,
+            "kind": "checkpoint_hold",
+            "seconds": 1.0
+          },
+          {
+            "cameraName": "0",
+            "height": 360,
+            "kind": "capture_rgbd_once",
+            "width": 640
+          },
+          {
+            "kind": "return_original_home"
+          },
+          {
+            "kind": "land_and_release"
+          }
+        ],
+        "template": "checkpoint_rgbd_return_v1",
+        "versionBinding": "resolved_from_actual_accepted_native_run"
+      },
+      "semanticTruth": "unknown"
+    },
+    {
+      "path": "research/mainline_20261020/runtime_data/observation_tasks/observation-task-cb7485d1508543f5ab2e598cc605165c.json",
+      "sha256": "5e00ec78bfad6632c913acfce9d216285f1ec6d824a06c43f3a61c5f79374b16",
+      "id": "observation-task-cb7485d1508543f5ab2e598cc605165c",
+      "runId": null,
+      "state": "blocked",
+      "contract": {
+        "acceptedAsCompletionEvidence": false,
+        "blockingReasons": [
+          "no_landing_hold_and_handover_not_verified"
+        ],
+        "capabilities": {
+          "abortRequest": true,
+          "airborneHandover": false,
+          "arbitraryRoute": false,
+          "fixedCheckpointRoute": true,
+          "noLanding": false,
+          "pause": false,
+          "semanticTargetVerification": false,
+          "singleRgbdCapture": true
+        },
+        "captureBudget": {
+          "maxArtifactBytes": 8388608,
+          "maxFrames": 1,
+          "maxRequestSeconds": 0.8
+        },
+        "executionEligible": "blocked",
+        "landingPolicy": "no_landing",
+        "missionSuccess": "unknown",
+        "operations": [],
+        "originalText": "要求观察采集后返回基地且不降落。空中保持与任务交接尚未验证，本任务阻塞，不执行参考路线。",
+        "profileReference": {
+          "artifactSha256": "02b11b93f2338cb8a3b28375043a2bef81e653b8e1faace26dd294e982c3a09b",
+          "expectedExecutorInstance": "a8ee9c2015214efa9a8c89e3f6446f96",
+          "profileId": "horizontal-6659baa6663a6207b69813e30acc235a"
+        },
+        "schemaVersion": "1.0",
+        "sourceMode": "reviewed_fixed_template",
+        "supportedTemplatePlan": [
+          {
+            "controller": "reviewed_native_trial",
+            "kind": "takeoff"
+          },
+          {
+            "directionReference": "fixed_ned_axes_not_body_heading",
+            "displacementMeters": {
+              "x": 0.4,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "kind": "move_checkpoint",
+            "referenceFrame": "vehicle_local_ned"
+          },
+          {
+            "extendForCapture": false,
+            "kind": "checkpoint_hold",
+            "seconds": 1.0
+          },
+          {
+            "cameraName": "0",
+            "height": 360,
+            "kind": "capture_rgbd_once",
+            "width": 640
+          },
+          {
+            "kind": "return_original_home"
+          },
+          {
+            "kind": "land_and_release"
+          }
+        ],
+        "template": "checkpoint_rgbd_return_v1",
+        "versionBinding": "resolved_from_actual_accepted_native_run"
+      },
+      "semanticTruth": "unknown"
+    }
+  ]
+}

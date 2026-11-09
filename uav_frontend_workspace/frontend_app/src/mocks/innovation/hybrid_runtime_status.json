@@ -1,0 +1,34 @@
+[
+  {
+    "strategy_id": "astar",
+    "current_mode": "Normal",
+    "switch_reason": "正式目标已映射，当前由稳定执行链承接主任务闭环。",
+    "execution_strategy": "A* 生成主路径骨架，安全执行链负责稳定跟踪。",
+    "next_capability": "任务完成后写入报告与任务记忆。",
+    "safety_degradation": "monitoring"
+  },
+  {
+    "strategy_id": "rl",
+    "current_mode": "Obstacle-Rich",
+    "switch_reason": "当前任务强调动态响应与短路线智能增强演示。",
+    "execution_strategy": "智能增强链负责局部修正，主体到达目标即视为展示达成。",
+    "next_capability": "保留稳定链接管与报告总结。",
+    "safety_degradation": "monitoring"
+  },
+  {
+    "strategy_id": "simpleavoid",
+    "current_mode": "Obstacle-Rich",
+    "switch_reason": "当前场景用于验证低空避障与路径修正能力。",
+    "execution_strategy": "避障演示独立呈现障碍阵列穿越与出口抵达。",
+    "next_capability": "将风险样本沉淀到安全评测。",
+    "safety_degradation": "standby"
+  },
+  {
+    "strategy_id": "hybrid",
+    "current_mode": "Report",
+    "switch_reason": "融合链当前作为科研展示方向，承接 A*、安全链与 residual 的分层叙事。",
+    "execution_strategy": "根据场景密度在稳定链与智能增强链之间进行仲裁。",
+    "next_capability": "后续接入真实场景仲裁状态。",
+    "safety_degradation": "standby"
+  }
+]

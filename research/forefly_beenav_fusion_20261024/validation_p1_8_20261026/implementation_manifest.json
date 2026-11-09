@@ -1,0 +1,18 @@
+{
+  "autms_runtime\\__init__.py": "a92c25f72891cd4120cddc0113b62af4f901a1e689413ca74f92c583c88002f1",
+  "autms_runtime\\server.py": "a2ed6d66c2680ce355b98b320e1054df034a887354f7dca1fb6cb76c553b1996",
+  "autms_runtime\\idle_upgrade.py": "9ccda25c709ab70b88bd27660b19d4229c9405458bfe2ca4f82e4571c71f5040",
+  "autms_runtime\\environment_scene_probe.py": "28e9c0139a02894f5edc622e52675715a04e388a699bc34a661eb736aa0a94ef",
+  "autms_runtime\\contact_geometry.py": "4f71ae1da92b65a89480820b2a43f99c8dd5cdf4b73adb612b02c8f21df2e9f0",
+  "autms_runtime\\contact_evidence.py": "1a202bef3efbda5ae35e371bdfa8a120060e54cc973301335e13e40f4fb439eb",
+  "autms_runtime\\contact_probe.py": "8d16873c42b7e8bc690334c98ffbad3f6ac9c4fdfed29981b780e919e1abe447",
+  "autms_runtime\\vehicle_asset_geometry.py": "975b54e16fdb2e3666b184a931e0dac2361026a2b5fa42b04b9f94081d548160",
+  "scripts\\demo_launcher.py": "74341bf4762db3587cabf57a574dea6e696135d7fad7092ecb862dd546a70ebd",
+  "tests\\test_contact_geometry.py": "7f4eee5148641125cdece55a21144780f967aa6fb8ed1bb08a14751ce38f852a",
+  "tests\\test_contact_evidence.py": "0a487f68c00a0f95f0995dea2fd0afc97322dd1f364561169e6d9df596437d35",
+  "tests\\test_contact_probe_integration.py": "56fbe9e620a099a94e06e9b168ae3baf33513bd383676f92c21902d761319efc",
+  "tests\\test_vehicle_asset_geometry.py": "97d5451b0dc6f79566ade31bd6299f2567dae56841861aa7972e56c8a57161ac",
+  "uav_frontend_workspace\\frontend_app\\src\\components\\runtime\\GroundContactEvidence.tsx": "28224b06b2530eef64f1da84d62c9da4f8f813369a4944e85b892a8d74293cef",
+  "uav_frontend_workspace\\frontend_app\\src\\components\\runtime\\GroundContactEvidence.css": "ae2f82022a00536de02026f3b97f90182714fe9c8fa2a79ab7adaed4ccd31532",
+  "uav_frontend_workspace\\frontend_app\\src\\pages\\ResearchRuntimePage.tsx": "818d75beb62f98a9ce5c41fe81b7ccdd4128f823c669ed72459835408cc76a23"
+}

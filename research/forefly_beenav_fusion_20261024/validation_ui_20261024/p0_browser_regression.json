@@ -1,0 +1,50 @@
+{
+  "saved": {
+    "passed": true,
+    "scope": "saved records; no flight, model or capture requests",
+    "checks": [
+      "unconfirmed_result_preserved",
+      "real_640_image_available",
+      "source_bound_dino_overlay",
+      "observation_switch_clears_overlay",
+      "control_report_same_run",
+      "prefix_excludes_future_image",
+      "prefix_excludes_future_analysis",
+      "research_uses_shared_selection",
+      "refresh_revalidates_selection",
+      "diagnostic_not_inspection",
+      "legacy_hash_provenance",
+      "wrong_run_no_fallback",
+      "conflicting_url_stays_invalid",
+      "root_redirect_keeps_identity",
+      "research_mode_cannot_mount_legacy_control",
+      "read_only_navigation_zero_posts"
+    ],
+    "writes": []
+  },
+  "edge": {
+    "passed": true,
+    "scope": "browser-only fault/race fixtures; all POSTs intercepted, no files or runs added",
+    "checks": [
+      "disconnect_keeps_last_confirmed_model",
+      "disconnect_keeps_unknown_results",
+      "reconnect_requests_incremental_cursor",
+      "recovered_event_deduplicated",
+      "delayed_old_read_fixture_exercised",
+      "late_runtime_read_cannot_replace_diagnostic",
+      "diagnostic_retains_record_with_explicit_read_error",
+      "mocked_create_never_sent_upstream",
+      "late_create_does_not_override_new_diagnostic_selection",
+      "operation_error_stays_with_its_source_identity",
+      "missing_artifact_has_no_neighbor_or_sample_fallback",
+      "mobile_no_horizontal_overflow"
+    ],
+    "eventQueries": [
+      0,
+      84,
+      184,
+      0,
+      0
+    ]
+  }
+}

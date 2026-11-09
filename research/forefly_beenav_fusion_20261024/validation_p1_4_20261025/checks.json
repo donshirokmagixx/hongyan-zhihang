@@ -1,0 +1,155 @@
+{
+  "python": {
+    "passed": true,
+    "tests": 111,
+    "output": "Ran 111 tests in 26.094s; OK",
+    "note": "Existing JSONL settled-snapshot test now waits for the worker; first run exposed an export race in the test waiter."
+  },
+  "frontend": {
+    "chunk_id": "2332c8",
+    "wall_time_seconds": 7.4597465,
+    "exit_code": 0,
+    "original_token_count": 480,
+    "output": "\n> frontend_app@0.0.0 test:p0\n> node scripts/test-run-projection.mjs && node scripts/test-legacy-read-model.mjs && node scripts/test-camera-spawn-failure.mjs && node scripts/test-path-checks.mjs && node scripts/test-research-api.mjs\n\nPASS all provenances round trip without changing live/replay identity\nPASS default source only applies to an explicit valid mission reference\nPASS invalid, duplicate, empty and cross-source identity query is rejected\nPASS explicit wrong run and mission fail without historical fallback\nPASS incremental stream sorts, deduplicates and preserves global sequence gaps\nPASS unknown/missing results remain unknown/missing and camera poses never create flight path\nPASS missing costs do not become zero and partial event window does not imply zero calls\nPASS analysis associates only exact mission/run/observation/version/hash identity\nPASS late perception without its frame cannot attach to latest other frame\nPASS malformed saved image/model shapes cannot crash typed presentation components\nPASS projection does not mutate saved mission, packets or events\nPASS configured observations and analyses cannot mix sensor/home/command epochs\n12 run identity/projection checks passed; no network, models or flight requested.\nPASS legacy read model: missing/invalid/bounded files, zeros, strict booleans, success isolation, hashes, directory constraints, stable IDs, list limit, offline HTTP and read-only/path guards\nPASS camera plugin: async/sync spawn errors contained, socket error status, HTTP survival, no startup retry loop, stale-child/retry isolation, normal frames and research WS 403\n{\"passed\":true,\"groups\":5,\"scope\":\"path input, identity, malformed data, run boundary and event-prefix isolation; synthetic only\"}\n{\"passed\":true,\"runtimeIndependentOfVite\":true,\"researchLegacyGuards\":true,\"scope\":\"temporary SQLite and HTTP validation; no flight, model requests, or image capture\"}\n"
+  },
+  "native": {
+    "name": "native",
+    "chunk_id": "1e25cf",
+    "wall_time_seconds": 1.5328104,
+    "exit_code": 0,
+    "original_token_count": 136,
+    "output": "usage: capture_worker.py [-h] --output OUTPUT --mission-id MISSION_ID --run-id\r\n                         RUN_ID --session-id SESSION_ID\r\n                         [--context-json CONTEXT_JSON] [--serve]\r\n                         [--worker-id WORKER_ID] [--data-root DATA_ROOT]\r\n\r\noptional arguments:\r\n  -h, --help            show this help message and exit\r\n  --output OUTPUT\r\n  --mission-id MISSION_ID\r\n  --run-id RUN_ID\r\n  --session-id SESSION_ID\r\n  --context-json CONTEXT_JSON\r\n  --serve\r\n  --worker-id WORKER_ID\r\n  --data-root DATA_ROOT\r\n"
+  },
+  "buildAndLint": {
+    "passed": true,
+    "output": "tsc -b; vite build; targeted ESLint passed"
+  },
+  "liveBrowser": {
+    "passed": true,
+    "missionId": "mission-585b0b7631f74e43b5921453f72bd806",
+    "runId": "run-4a3fb5757392468dac404aec47a5715f",
+    "draftPathId": "path-f37e70bff31f4d058e06e7f5bcf5e378",
+    "hypotheticalPathId": "path-3b51c1790bcf4c809ac635dfa9efcb35",
+    "recordedPathId": "path-ceda4eabb20f4fbaa3b924bd7ec0eded",
+    "states": [
+      "unknown",
+      "unknown",
+      "blocked"
+    ],
+    "bodyStart": {
+      "x": -4.5895575340182404e-08,
+      "y": -5.453824769574567e-08,
+      "z": 1.6036219596862793
+    },
+    "usage": {
+      "sensorFrameRequests": 3,
+      "sensorFramesPersisted": 3,
+      "acceptedObservations": 3,
+      "discardedObservations": 0,
+      "captureFailures": 0,
+      "featureEncodeRequests": 0,
+      "dinoRequests": 0,
+      "llmRequests": 0,
+      "geometryRequests": 0,
+      "pathCheckRequests": 3,
+      "perceptionRequests": 0,
+      "perceptionFailures": 0,
+      "artifactBytes": 4073819,
+      "elapsedSeconds": 3
+    },
+    "exitConfirmed": true,
+    "threePageIdentity": true,
+    "eventPrefixIsolation": true,
+    "viewport": {
+      "width": 390,
+      "scrollWidth": 375
+    },
+    "posts": [
+      {
+        "url": "/api/runtime/missions",
+        "body": {
+          "text": "检查施工路口，不要降落",
+          "parser": "offline",
+          "mode": "shadow",
+          "runConfigId": "city_local_geometry_shadow_v1",
+          "budget": {
+            "maxSensorFrames": 3,
+            "maxArtifactBytes": 67108864
+          }
+        }
+      },
+      {
+        "url": "/api/runtime/missions/mission-585b0b7631f74e43b5921453f72bd806/check-path",
+        "body": {
+          "startSource": "hypothetical",
+          "frame": "airsim_ned",
+          "waypoints": [
+            {
+              "x": 0,
+              "y": 0,
+              "z": -1.5
+            },
+            {
+              "x": 2,
+              "y": 0,
+              "z": -1.5
+            }
+          ]
+        }
+      },
+      {
+        "url": "/api/runtime/missions/mission-585b0b7631f74e43b5921453f72bd806/start",
+        "body": {}
+      },
+      {
+        "url": "/api/runtime/missions/mission-585b0b7631f74e43b5921453f72bd806/check-path",
+        "body": {
+          "startSource": "hypothetical",
+          "frame": "airsim_ned",
+          "waypoints": [
+            {
+              "x": 0,
+              "y": 0,
+              "z": -1.5
+            },
+            {
+              "x": 2,
+              "y": 0,
+              "z": -1.5
+            }
+          ]
+        }
+      },
+      {
+        "url": "/api/runtime/missions/mission-585b0b7631f74e43b5921453f72bd806/check-path",
+        "body": {
+          "startSource": "recorded_body",
+          "frame": "airsim_ned",
+          "waypoints": [
+            {
+              "x": 0,
+              "y": 0,
+              "z": -1.5
+            }
+          ],
+          "observationId": "obs-ff050786cd4c492d849964072136d216"
+        }
+      }
+    ],
+    "errors": []
+  },
+  "prefixFollowup": {
+    "passed": true,
+    "draftPrefixLabeled": true,
+    "draftExcludedAfterStart": true,
+    "currentRunLabeled": true,
+    "viewport": {
+      "width": 390,
+      "scrollWidth": 375
+    },
+    "posts": []
+  },
+  "finalBuildPassed": true,
+  "finalTargetLintPassed": true,
+  "finalPathProjectionGroupsPassed": 5
+}

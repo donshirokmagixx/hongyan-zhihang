@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0",
+  "observationId": "obs-86e723640ed346bbaeabf4311b1f82c2",
+  "candidatePoiId": "poi_construction_intersection_01",
+  "missionId": "",
+  "split": "reference",
+  "sessionId": "reference-20260911-a",
+  "sceneVersion": "city-v1",
+  "sourceMode": "airsim_live",
+  "receivedAt": "2026-09-11T10:29:22.057317+00:00",
+  "sensorTimestampNs": "1789122561659287040",
+  "sensorClockDomain": "airsim_simulation",
+  "requestDurationMs": 47.0,
+  "cameraId": "0",
+  "poseFrame": "airsim_ned",
+  "poseKind": "camera_pose_from_image_response",
+  "cameraPosition": {
+    "x": 223.29440307617188,
+    "y": 109.67361450195312,
+    "z": -43.740325927734375
+  },
+  "cameraOrientation": {
+    "w": 0.904930830001831,
+    "x": -6.239911272132304e-07,
+    "y": -1.1763255542973639e-06,
+    "z": 0.42555874586105347
+  },
+  "sha256": "fd9da13d59c1745e8f4736a0ed429735b7a937ed51e42ef42e56445c389bf9b4",
+  "quality": {
+    "width": 256,
+    "height": 144,
+    "keypoints": 272,
+    "laplacianVariance": 884.2519254088402
+  },
+  "review": {
+    "state": "pending",
+    "roi": null,
+    "reviewer": null
+  },
+  "note": "Selected POI is only a label candidate; camera proximity is not identity evidence.",
+  "acquisitionRunId": "20260911_182943",
+  "acquisitionRunProvenance": "backfilled from prior capture logs; initial ground diagnostics grouped with flight A"
+}

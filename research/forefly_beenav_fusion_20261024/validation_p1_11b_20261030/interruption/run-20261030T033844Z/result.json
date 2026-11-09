@@ -1,0 +1,72 @@
+{
+  "scope": "real_ledger_session_parent_death_only",
+  "runtimeHttpExercised": false,
+  "simulatorSdkCalls": 0,
+  "mainDataModified": false,
+  "mainServiceModified": false,
+  "controlApplied": false,
+  "checks": {
+    "request_charged_before_send": true,
+    "identity_registered_before_request": true,
+    "real_worker_lock_held": true,
+    "real_worker_request_once": true,
+    "exact_parent_exited": true,
+    "worker_eof_exit_confirmed": true,
+    "worker_did_not_replay": true,
+    "parent_cleanup_did_not_run": true,
+    "request_cost_preserved_once": true,
+    "partial_bytes_charged": true,
+    "orphan_not_adopted": true,
+    "reconciled_without_capture": true,
+    "worker_lock_released": true,
+    "capture_marker_released": true,
+    "repeat_is_byte_idempotent": true
+  },
+  "parentIdentity": {
+    "pid": 29628,
+    "creationTicks": "134378051240847476",
+    "executable": "C:\\Users\\35128\\AppData\\Local\\Programs\\Python\\Python311\\python.exe"
+  },
+  "workerIdentity": {
+    "creationTicks": "134378051250099087",
+    "executable": "C:\\Users\\35128\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "pid": 37552
+  },
+  "usage": {
+    "acceptedObservations": 0,
+    "artifactBytes": 42,
+    "discardedObservations": 0,
+    "partialArtifacts": 1,
+    "sensorFrameRequests": 1,
+    "sensorFramesPersisted": 0
+  },
+  "recovery": {
+    "state": "reconciled",
+    "reasons": [],
+    "evidenceAdopted": false,
+    "motionReplayAllowed": false,
+    "workerExitConfirmed": true,
+    "scope": "motion_trial_rgb_depth_metadata_only",
+    "observedArtifactBytes": 42,
+    "completeArtifacts": 0,
+    "partialArtifacts": 1,
+    "artifactIssues": [
+      "partial_temporary_artifact:obs-ffffffffffffffffffffffffffffffff/rgb.png.tmp",
+      "partial_observation:obs-ffffffffffffffffffffffffffffffff"
+    ],
+    "artifactBudgetExceeded": false,
+    "unconfirmedReasons": [
+      "recovery_never_adopts_unaccepted_observations",
+      "capture_result_missing",
+      "capture_worker_exit_receipt_missing"
+    ]
+  },
+  "journalEvents": 4,
+  "requestId": "interruption-request-a",
+  "markerBeforeSha256": "049aa37110c91954bf64ead2034c85cfd63c561c995ad8c593e5ebd5c5978159",
+  "journalAfterSha256": "7adfded315749acfc751eb6a7bc844601f63e1f776b2d5fef6898f26cab994e2",
+  "passed": true,
+  "workerFinalExitConfirmed": true,
+  "parentFinalExitConfirmed": true,
+  "cleanup": []
+}

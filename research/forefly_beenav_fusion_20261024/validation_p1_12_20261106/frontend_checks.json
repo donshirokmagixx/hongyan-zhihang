@@ -1,0 +1,11 @@
+{
+  "dateAsiaShanghai": "2026-11-06",
+  "scope": "Current frontend build and existing P0/observation-task regression; no simulator or model requests",
+  "passed": true,
+  "checks": [
+    {"command": "npm run build", "exitCode": 0, "typeScriptAndVite": true},
+    {"command": "npm run test:p0", "exitCode": 0, "observationTaskProjectionGroups": 11}
+  ],
+  "productionSourceChangesThisCloseout": false,
+  "fullRepositoryLintRerun": false
+}

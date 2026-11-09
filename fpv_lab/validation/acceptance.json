@@ -1,0 +1,46 @@
+{
+  "date": "2026-10-27",
+  "scope": "FPV F0/F0b first local workbench; no VIO or training",
+  "tests": {
+    "python": 24,
+    "build": true,
+    "existing_frontend_p0": true,
+    "browser_import_rmse_m": 1.0,
+    "replay_and_mobile": true,
+    "restart_persistence": true
+  },
+  "paired_observation_equal": true,
+  "naive": {
+    "runId": "fpv-d362aee5d4a14327",
+    "metrics": {
+      "rmseM": 2.129905925370962,
+      "p95ErrorM": 3.030788938783847,
+      "maxErrorM": 3.4931917705417783,
+      "failureDurationS": 28.919999999999998,
+      "failureRate": 0.964,
+      "recoveryTimeS": 9.0,
+      "meanComputeMs": 0.015667488343986857,
+      "p95ComputeMs": 0.06450000000768341,
+      "measurementCount": 251,
+      "droppedCount": 48,
+      "trajectoryLengthM": 293.96736006249046
+    }
+  },
+  "timestamp_replay": {
+    "runId": "fpv-71ec6a1573b94839",
+    "metrics": {
+      "rmseM": 0.20291255269417566,
+      "p95ErrorM": 0.27776338816476215,
+      "maxErrorM": 0.36888486838012746,
+      "failureDurationS": 0.0,
+      "failureRate": 0.0,
+      "recoveryTimeS": null,
+      "meanComputeMs": 0.023993337775134984,
+      "p95ComputeMs": 0.1190000000406144,
+      "measurementCount": 251,
+      "droppedCount": 48,
+      "trajectoryLengthM": 293.96736006249046
+    }
+  },
+  "external_api_hardware_cloud_incremental_cny": 0
+}

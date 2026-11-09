@@ -1,0 +1,450 @@
+{
+  "job": {
+    "id": "camera-737ffc15b6bb421d9ff36f7fa3883b5f",
+    "missionId": "mission-ca47cfcb785d4e6a9308a73bf3866a40",
+    "ownerInstance": "254755d6bcc247969d327f26bd3bffa5",
+    "plan": [
+      {
+        "yawDegrees": -130,
+        "pitchDegrees": 80
+      },
+      {
+        "yawDegrees": -12,
+        "pitchDegrees": 60
+      },
+      {
+        "yawDegrees": 100,
+        "pitchDegrees": 60
+      }
+    ],
+    "state": "completed",
+    "createdAt": "2026-10-25T17:02:42.224225+00:00",
+    "updatedAt": "2026-10-25T17:09:37.266295+00:00",
+    "cameraWrites": 3,
+    "recoveryAttempts": 1,
+    "restoreVerified": true,
+    "flightControlApplied": false,
+    "controlScope": "ground_camera_only",
+    "viewIndex": 0,
+    "pointingVerified": false,
+    "normalCameraWrites": 2,
+    "stableSnapshots": 3,
+    "executorInstance": "b0659bab25c24a808c0ac9062ff8357d",
+    "originalRelative": {
+      "pose": {
+        "x": 0.4600000012168878,
+        "y": -8.941463011669093e-08,
+        "z": -3.5762786865234375e-07
+      },
+      "orientation": {
+        "w": 0.9999999999999358,
+        "x": 1.953603137000467e-14,
+        "y": 3.5762783238337974e-07,
+        "z": -2.5190173169598044e-08
+      }
+    },
+    "originalCameraPose": {
+      "pose": {
+        "x": 0.2956802248954773,
+        "y": 0.352382093667984,
+        "z": 1.604778528213501
+      },
+      "orientation": {
+        "w": 0.9063065390255154,
+        "x": -1.5114100047111193e-07,
+        "y": 3.2412044747566676e-07,
+        "z": 0.42262093809874596
+      }
+    },
+    "bodyOrigin": {
+      "pose": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": 1.6047788858413696
+      },
+      "orientation": {
+        "w": 0.9063065283796784,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.4226209609287915
+      }
+    },
+    "settingsSha256": "0376e14c46ad1b0c22d9c3cabf974954f8f987c736db7d9ad229bb86fc512e1c",
+    "originalFovDegrees": 90.0,
+    "originalSensorTimestampNs": "1792947762180459264",
+    "pointSubmitted": true,
+    "verifiedCameraPose": null,
+    "pointedSensorTimestampNs": null,
+    "expectedCameraPose": {
+      "pose": {
+        "x": 0.2956802248954773,
+        "y": 0.352382093667984,
+        "z": 1.604778528213501
+      },
+      "orientation": {
+        "w": 0.9063065390255154,
+        "x": -1.5114100047111193e-07,
+        "y": 3.2412044747566676e-07,
+        "z": 0.42262093809874596
+      }
+    },
+    "lastSubmittedRelativePose": {
+      "pose": {
+        "x": -4.343083128424623e-08,
+        "y": 1.3706970431668053e-07,
+        "z": 2.8610241975420792e-08
+      },
+      "orientation": {
+        "w": 0.9999999999999998,
+        "x": -2.575878181336774e-14,
+        "y": 1.2011702081628929e-14,
+        "z": -2.519017316959804e-08
+      }
+    },
+    "lastCameraReceipt": {
+      "rpcReturned": true
+    },
+    "lastPoseComparison": {
+      "matches": true,
+      "positionErrorMeters": 1.228781230931777e-07,
+      "orientationErrorDegrees": 4.09811294875209e-05,
+      "positionToleranceMeters": 0.03,
+      "orientationToleranceDegrees": 1.0
+    },
+    "recoveryMode": true,
+    "restoreSubmitted": true,
+    "reason": "executor_restarted_explicit_camera_recovery_required",
+    "mountParent": {
+      "pose": {
+        "x": 0.46000004464769867,
+        "y": -2.264843344257799e-07,
+        "z": -3.862381416924621e-07
+      },
+      "orientation": {
+        "w": 0.999999999999936,
+        "x": 5.4303519882330765e-14,
+        "y": 3.5762782037167635e-07,
+        "z": -1.4038909356249983e-20
+      }
+    },
+    "originalCommand": {
+      "pose": {
+        "x": -4.343083128424623e-08,
+        "y": 1.3706970431668053e-07,
+        "z": 2.8610241975420792e-08
+      },
+      "orientation": {
+        "w": 0.9999999999999998,
+        "x": -2.575878181336774e-14,
+        "y": 1.2011702081628929e-14,
+        "z": -2.519017316959804e-08
+      }
+    },
+    "mountProfile": "city_builtin_front_center_child_v1",
+    "mountInference": {
+      "method": "fresh_readback_and_last_confirmed_api_command",
+      "cameraPose": {
+        "pose": {
+          "x": 0.5913606286048889,
+          "y": 0.704764187335968,
+          "z": 1.6047778129577637
+        },
+        "orientation": {
+          "w": 0.9063065390253416,
+          "x": -3.022819725204554e-07,
+          "y": 6.482408949512092e-07,
+          "z": 0.4226209380986649
+        }
+      },
+      "bodyPose": {
+        "pose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.6047788858413696
+        },
+        "orientation": {
+          "w": 0.9063065283796784,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209609287915
+        }
+      },
+      "lastApiCommand": {
+        "pose": {
+          "x": 0.4600000012168878,
+          "y": -8.941463011669093e-08,
+          "z": -3.5762786865234375e-07
+        },
+        "orientation": {
+          "w": 0.9999999999999358,
+          "x": 1.953603137000467e-14,
+          "y": 3.5762783238337974e-07,
+          "z": -2.5190173169598044e-08
+        }
+      },
+      "sensorTimestampNs": "1792948175835283712"
+    },
+    "finishedAt": "2026-10-25T17:09:37.264859+00:00",
+    "restoredCameraPose": {
+      "pose": {
+        "x": 0.29568010568618774,
+        "y": 0.3523821234703064,
+        "z": 1.604778528213501
+      },
+      "orientation": {
+        "w": 0.9063065390253416,
+        "x": -3.022819725204554e-07,
+        "y": 6.482408949512092e-07,
+        "z": 0.4226209380986649
+      }
+    },
+    "restoredSensorTimestampNs": "1792948176354294784"
+  },
+  "mission": {
+    "id": "mission-ca47cfcb785d4e6a9308a73bf3866a40",
+    "state": "failed",
+    "mode": "shadow",
+    "contract": {
+      "schemaVersion": "2.0",
+      "missionId": "mission-ca47cfcb785d4e6a9308a73bf3866a40",
+      "taskVersion": 1,
+      "originalText": "\u68c0\u67e5\u65bd\u5de5\u8def\u53e3\uff0c\u4e0d\u8981\u964d\u843d",
+      "sourceMode": "local_fallback",
+      "semanticReviewRequired": true,
+      "targets": [
+        {
+          "queryId": "query-b7543bedf41f454e843705fab03e69a3",
+          "description": "\u65bd\u5de5\u8def\u53e3",
+          "candidatePoiIds": [
+            "poi_construction_intersection_01"
+          ],
+          "attributes": [],
+          "relations": []
+        }
+      ],
+      "constraints": [
+        {
+          "kind": "no_landing",
+          "value": true,
+          "state": "unknown"
+        }
+      ],
+      "issues": [],
+      "verificationCriteria": [
+        "target_identity",
+        "required_region_visible",
+        "fresh_evidence",
+        "constraints_satisfied"
+      ],
+      "budget": {
+        "maxObservations": 3,
+        "maxSensorFrames": 3,
+        "maxSeconds": 90,
+        "maxModelCalls": 4,
+        "maxFeatureEncodes": 2,
+        "maxDinoCalls": 2,
+        "maxLlmCalls": 1,
+        "maxGeometryCalls": 10,
+        "maxPathChecks": 20,
+        "maxArtifactBytes": 67108864
+      },
+      "retrieval": [
+        {
+          "id": "poi_construction_intersection_01",
+          "text": "\u65bd\u5de5\u8def\u53e3 \u65bd\u5de5\u533a\u57df\u8def\u53e3 \u65bd\u5de5\u5730\u5e26\u8def\u53e3 \u65bd\u5de5\u53e3\u4ea4\u53c9\u70b9",
+          "source": "formal_poi_catalog",
+          "sceneVersion": "city_environ_v1",
+          "kind": "target",
+          "retrievalScore": 0.3333333333333333
+        },
+        {
+          "id": "poi_west_city_intersection_01",
+          "text": "\u897f\u57ce\u5341\u5b57\u8def\u53e3 \u897f\u57ce\u8def\u53e3 \u897f\u57ce\u533a\u5341\u5b57\u8def\u53e3 \u897f\u57ce\u4ea4\u901a\u8def\u53e3",
+          "source": "formal_poi_catalog",
+          "sceneVersion": "city_environ_v1",
+          "kind": "target",
+          "retrievalScore": 0.1111111111111111
+        }
+      ],
+      "createdAt": "2026-10-25T17:02:42.205299+00:00",
+      "planVersion": 1,
+      "sceneVersion": "city_environ_v1",
+      "mapVersion": "city_spawn_low_candidate_v1",
+      "sensorVersion": "front_rgbd640_v1",
+      "homeVersion": "home_unregistered_v1",
+      "runConfigId": "city_local_geometry_shadow_v1",
+      "runConfigDigest": "fe64287b41ff972beb1d0b8fe14a2c00fffe46a22e1c18a3e880ed381f123ccd",
+      "runConfiguration": {
+        "id": "city_local_geometry_shadow_v1",
+        "label": "\u4f4e\u7a7a\u5019\u9009\u533a\u57df\u4e0e\u8def\u5f84\u5f71\u5b50\u6838\u9a8c",
+        "sceneVersion": "city_environ_v1",
+        "mapVersion": "city_spawn_low_candidate_v1",
+        "planVersion": 1,
+        "sensorVersion": "front_rgbd640_v1",
+        "homeVersion": "home_unregistered_v1",
+        "executionScope": "read_only_shadow",
+        "mapReview": "not_reviewed_for_motion",
+        "homeRegistration": "not_registered",
+        "sensor": {
+          "cameraName": "0",
+          "vehicleName": "",
+          "width": 640,
+          "height": 360,
+          "horizontalFovDegrees": 90
+        },
+        "coordinateFrame": "airsim_ned",
+        "sceneIdentitySource": "declared_run_configuration_not_simulator_verified",
+        "regionId": "city_spawn_low_candidate_v1",
+        "regionSnapshot": {
+          "schemaVersion": "1.0",
+          "id": "city_spawn_low_candidate_v1",
+          "label": "\u57fa\u5730\u90bb\u57df\u4f4e\u7a7a\u5019\u9009\u533a\u57df\uff08\u5f85\u5ba1\u6838\uff09",
+          "sceneVersion": "city_environ_v1",
+          "mapVersion": "city_spawn_low_candidate_v1",
+          "frame": "airsim_ned",
+          "units": "meters",
+          "bounds": {
+            "min": [
+              -6,
+              -6,
+              -4
+            ],
+            "max": [
+              6,
+              6,
+              0.25
+            ]
+          },
+          "freeVolumes": [],
+          "obstacleVolumes": [],
+          "noEntryVolumes": [],
+          "unknownVolumes": [],
+          "unlistedSpace": "unknown",
+          "envelope": {
+            "bodyRadiusMeters": 0.5,
+            "localizationXYMeters": 0.5,
+            "localizationZMeters": 0.3,
+            "safetyMeters": 0.25,
+            "reviewState": "provisional"
+          },
+          "review": {
+            "state": "pending",
+            "evidenceRefs": []
+          },
+          "homeCandidate": {
+            "position": {
+              "x": 0,
+              "y": 0,
+              "z": 1.6036219596862793
+            },
+            "state": "unregistered",
+            "sourceMissionId": "mission-ca2e364f620e4ffaafd3f3bf3782dd53"
+          },
+          "observationCandidates": [
+            {
+              "id": "view-origin",
+              "position": {
+                "x": 0,
+                "y": 0,
+                "z": -1.5
+              },
+              "state": "unreviewed"
+            },
+            {
+              "id": "view-north",
+              "position": {
+                "x": 2,
+                "y": 0,
+                "z": -1.5
+              },
+              "state": "unreviewed"
+            },
+            {
+              "id": "view-east",
+              "position": {
+                "x": 0,
+                "y": 2,
+                "z": -1.5
+              },
+              "state": "unreviewed"
+            }
+          ],
+          "provenance": {
+            "kind": "candidate_only",
+            "basis": "recorded spawn body estimate and declared local extent; not collision survey",
+            "legacyMapNotImported": true
+          },
+          "notes": [
+            "\u6ca1\u6709\u6807\u8bb0\u5df2\u6838\u67e5\u81ea\u7531\u7a7a\u95f4\uff1b\u672a\u5217\u51fa\u7684\u7a7a\u95f4\u4fdd\u6301\u672a\u77e5\u3002",
+            "\u673a\u4f53\u5c3a\u5bf8\u548c\u5b9a\u4f4d\u8bef\u5dee\u662f\u5f85\u6d4b\u5047\u8bbe\uff0c\u4e0d\u6784\u6210\u5b89\u5168\u4fdd\u8bc1\u3002",
+            "NED \u7684\u6b63 z \u5411\u4e0b\uff1b\u672c\u5019\u9009\u533a\u57df\u4e0d\u5305\u542b\u5df2\u9a8c\u8bc1\u8d77\u98de\u8d70\u5eca\u3002",
+            "\u57fa\u5730\u53ca\u89c2\u5bdf\u70b9\u5c1a\u672a\u6ce8\u518c\u6216\u653e\u884c\u3002"
+          ]
+        },
+        "regionDigest": "d63bf7e4aeb1a04cd48a765c23b1a4ea99bbf4441be3400708106412c688a39d"
+      },
+      "observationSchemaVersion": "3.0"
+    },
+    "runId": "run-8ce4eb1d7b1f4d438b750cc9ad8b3ae7",
+    "runtimeVersion": "0.4.6",
+    "commandVersion": 0,
+    "createdAt": "2026-10-25T17:02:42.205299+00:00",
+    "updatedAt": "2026-10-25T17:09:51.191036+00:00",
+    "observationCount": 0,
+    "taskIndex": 0,
+    "capabilities": {
+      "flight": false,
+      "visualCompletion": false
+    },
+    "result": {
+      "navigation_success": "unknown",
+      "visual_goal_verified": "unknown",
+      "inspection_complete": "unknown",
+      "landing_success": "unknown",
+      "mission_success": "unknown"
+    },
+    "usageSchemaVersion": "1.0",
+    "usage": {
+      "sensorFrameRequests": 0,
+      "sensorFramesPersisted": 0,
+      "acceptedObservations": 0,
+      "discardedObservations": 0,
+      "captureFailures": 0,
+      "featureEncodeRequests": 0,
+      "dinoRequests": 0,
+      "llmRequests": 0,
+      "geometryRequests": 0,
+      "pathCheckRequests": 0,
+      "perceptionRequests": 0,
+      "perceptionFailures": 0,
+      "artifactBytes": 0
+    },
+    "cameraJobId": "camera-737ffc15b6bb421d9ff36f7fa3883b5f",
+    "captureLifecycle": {
+      "protocolVersion": "1.0",
+      "state": "exited",
+      "exitConfirmed": true
+    },
+    "error": "\u76f8\u673a\u6267\u884c\u72b6\u6001\u7b49\u5f85\u8d85\u65f6\u3002",
+    "captureSession": {
+      "processStarts": 0,
+      "exitConfirmed": true,
+      "scope": "injected_test_capture"
+    },
+    "usageRecovery": {
+      "state": "reconciled",
+      "reasons": [],
+      "workerId": null,
+      "evidenceAdopted": false,
+      "scope": "observation_rgb_depth_metadata_only",
+      "observedArtifactBytes": 0,
+      "completeArtifacts": 0,
+      "artifactIssues": [],
+      "registeredRequestIds": [],
+      "unansweredRequestIds": [],
+      "fingerprint": "6084381ceeaf75e8999060e19d314eb09ba5c4cf225ed879f99cf81b1c78e863",
+      "checkedAt": "2026-10-25T17:09:51.191036+00:00"
+    },
+    "pendingCaptureRequest": null
+  }
+}

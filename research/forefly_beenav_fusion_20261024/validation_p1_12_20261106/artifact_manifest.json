@@ -1,0 +1,213 @@
+{
+  "scope": "Fixed closeout evidence, screenshots and updated memory at this timestamp; active service logs excluded",
+  "files": {
+    "AGENTS.md": {
+      "bytes": 2609,
+      "sha256": "89b0f46e50b0f75a2b72d509f22975bac88367990cd084e43f833f51435ed373"
+    },
+    "docs/memory/ARCHITECTURE.md": {
+      "bytes": 3146,
+      "sha256": "52f7696fe5eb83f9441a759ccc277e4a0f56dbb25cebbf03b6ca3944dd5d9973"
+    },
+    "docs/memory/DECISIONS.md": {
+      "bytes": 8754,
+      "sha256": "ed6de187187e977336f4f1f7631f1e466e7976f5926b9a55214b7efb7befcf54"
+    },
+    "docs/memory/ENVIRONMENT.md": {
+      "bytes": 3189,
+      "sha256": "79e5f57adac12115f8846cd60224e7d8be46cb3243294ef69be8398d49edac2f"
+    },
+    "docs/memory/ISSUES.md": {
+      "bytes": 2831,
+      "sha256": "5140b4e0619120fb7c79122a08a30cd1dc4ba86d35bd923798775e7b72411f8b"
+    },
+    "docs/memory/LOGS/2026-11-05-memory-initialization.md": {
+      "bytes": 2356,
+      "sha256": "2c31f383b974e1912a069f5b525b4d96c71288ac57b14dbc3e0044f6c759c022"
+    },
+    "docs/memory/LOGS/2026-11-06-p112-closeout.md": {
+      "bytes": 1990,
+      "sha256": "e243d69c828823ebdf6830efba443c3810bc0bb70df0dab980c516d181444141"
+    },
+    "docs/memory/NEXT_STEPS.md": {
+      "bytes": 3804,
+      "sha256": "4d8e3e206c25f73f762bd887f9c63740a5fd8e55539552e2cca9a9afef0d0c5a"
+    },
+    "docs/memory/PROGRESS.md": {
+      "bytes": 7342,
+      "sha256": "39c4063fe52b706fdd51176a618f734dde8720d7aa36fe3828d9b24d4fd43fc6"
+    },
+    "docs/memory/PROJECT.md": {
+      "bytes": 4794,
+      "sha256": "0d4e205828fe28f1d3a8d97dd0cfb8d5be03a50c36afc4c1548a9ed4a44d7bd7"
+    },
+    "docs/memory/README.md": {
+      "bytes": 3275,
+      "sha256": "9b08773d858d66d101a5a8fd01beb83a2a9450efc72cb9074787586164f39014"
+    },
+    "output/playwright/p1_12_20261106/desktop-control.png": {
+      "bytes": 456260,
+      "sha256": "1afde17cc0f83d4cfad5b7c6d3f2a3837436e2a9d79565217a661b24b8d57866"
+    },
+    "output/playwright/p1_12_20261106/desktop-report.png": {
+      "bytes": 455759,
+      "sha256": "6fb05c3380677bb3b542cd7e9bca218ee2e521cdf4c3d42cf79edfbc7f53d882"
+    },
+    "output/playwright/p1_12_20261106/desktop-research.png": {
+      "bytes": 79726,
+      "sha256": "42567d5103029bbd2805c39545fa3fd096f7fab2f49ba63bf8bf90335fbf5fe8"
+    },
+    "output/playwright/p1_12_20261106/mobile-control.png": {
+      "bytes": 205423,
+      "sha256": "8942a6df5cc66f44517da39d02b006e5580d46e16ab2a34cff0e8006d5c6a99a"
+    },
+    "output/playwright/p1_12_20261106/mobile-disconnected.png": {
+      "bytes": 248745,
+      "sha256": "c8c8e246f5e37a99667eb3a1d164919cc544d391d4444186948d16a586894188"
+    },
+    "output/playwright/p1_12_20261106/mobile-missing-task.png": {
+      "bytes": 30326,
+      "sha256": "96a77c6d499cbc0994133ea9a46243faddcc0d4e32ed8ea776fe8397d783591c"
+    },
+    "output/playwright/p1_12_20261106/mobile-no-landing-empty.png": {
+      "bytes": 104527,
+      "sha256": "857c44221268fc968b48ea01af962175683201d3f10f05417986754db129deb3"
+    },
+    "output/playwright/p1_12_20261106/mobile-report.png": {
+      "bytes": 239181,
+      "sha256": "e48c62d8f756d589d69bbef1de2fa00c5cfc5eedb8648139542ce997091a554d"
+    },
+    "output/playwright/p1_12_20261106/mobile-research.png": {
+      "bytes": 323967,
+      "sha256": "6c67112ebc68f31eb58f194c45805f0e6c812393da47736d09885ea274ece03a"
+    },
+    "research/forefly_beenav_fusion_20261024/P1.12_统一有限观察任务与三页验收_20261106.md": {
+      "bytes": 6367,
+      "sha256": "7300e82f68b2bde973f4fa26470af371660854f98fb42d92ff60b61beaf7ab06"
+    },
+    "research/forefly_beenav_fusion_20261024/validation_p1_12_20261031/progress.json": {
+      "bytes": 4508,
+      "sha256": "8dadfde32463f16c0ec9ca6b974a619fce60a2cf88e2c1f05d22047d05220745"
+    },
+    "research/forefly_beenav_fusion_20261024/validation_p1_12_20261106/after_report.json": {
+      "bytes": 1347654,
+      "sha256": "47815f4f2d25e736252651c8d8fe5746db6471a77c5f6db585434357f7f69033"
+    },
+    "research/forefly_beenav_fusion_20261024/validation_p1_12_20261106/before_report.json": {
+      "bytes": 1346093,
+      "sha256": "d526f990c55beacd1be2b1725b6e0bdd608fc2fb62f961e29d1b8c550e5eebf9"
+    },
+    "research/forefly_beenav_fusion_20261024/validation_p1_12_20261106/browser_acceptance.json": {
+      "bytes": 13319,
+      "sha256": "d380bde31244d60356ecce19d6e502093744e1efd78ed96216d70a676d8c9e66"
+    },
+    "research/forefly_beenav_fusion_20261024/validation_p1_12_20261106/capture_before.json": {
+      "bytes": 14665,
+      "sha256": "69c74fef5c741f2695b6f7d1342796e0a51fc64dbfa2c60ac4c063523b9343d9"
+    },
+    "research/forefly_beenav_fusion_20261024/validation_p1_12_20261106/closeout.json": {
+      "bytes": 1201,
+      "sha256": "cc5a68396082bfe096833a4604068afc749630b085cf9bf953675a7f498389fd"
+    },
+    "research/forefly_beenav_fusion_20261024/validation_p1_12_20261106/final_health.json": {
+      "bytes": 1497,
+      "sha256": "0ccb9937a1047e754b65a53f5042acf31e6b056f6621611a18a5a92cca9d867a"
+    },
+    "research/forefly_beenav_fusion_20261024/validation_p1_12_20261106/finalize_closeout.py": {
+      "bytes": 6503,
+      "sha256": "356c6943e38826f7aafcce765755d63e6588f617984504ed0af14572ff78644a"
+    },
+    "research/forefly_beenav_fusion_20261024/validation_p1_12_20261106/frontend_checks.json": {
+      "bytes": 438,
+      "sha256": "f61f97faeac9c763aa21b81c01d55a86306b72eb4830ede354fb0ed9e46e9894"
+    },
+    "research/forefly_beenav_fusion_20261024/validation_p1_12_20261106/health_after.json": {
+      "bytes": 1237,
+      "sha256": "0038cc81f603789c6e521b6551bade3faaf13945491e9de47cfbd9ff5e4f07fe"
+    },
+    "research/forefly_beenav_fusion_20261024/validation_p1_12_20261106/http_artifacts.json": {
+      "bytes": 493,
+      "sha256": "6c9409ead7340c92713d8b6c63fdcda164b6928826fba4884892746502c622c3"
+    },
+    "research/forefly_beenav_fusion_20261024/validation_p1_12_20261106/marker_before.json": {
+      "bytes": 305,
+      "sha256": "e7a6aca0d5ae8334e6e128f54d3f6d4a0672250e379809f1c6d7bca557dc0dc1"
+    },
+    "research/forefly_beenav_fusion_20261024/validation_p1_12_20261106/memory_links.json": {
+      "bytes": 156,
+      "sha256": "4eefa248753997308593787e8eede6858b54be4270ceecb8ad3f38ec0d910dc8"
+    },
+    "research/forefly_beenav_fusion_20261024/validation_p1_12_20261106/native38_targeted.log": {
+      "bytes": 2125,
+      "sha256": "fcf787843247565eb66568b6981326bf09200bfc96eb7d03bd4f6e2e30d2e5c2"
+    },
+    "research/forefly_beenav_fusion_20261024/validation_p1_12_20261106/native38_targeted_recheck.log": {
+      "bytes": 232,
+      "sha256": "79773d8264e512126685921ed15c0c2c01022f6c983513967a1c72ffe06ba5c5"
+    },
+    "research/forefly_beenav_fusion_20261024/validation_p1_12_20261106/native_before.json": {
+      "bytes": 36237,
+      "sha256": "0622ebce376865e4268f6406fb9d15c3b6372c5d3bcab02e404459ce536985c7"
+    },
+    "research/forefly_beenav_fusion_20261024/validation_p1_12_20261106/preservation_audit.py": {
+      "bytes": 11291,
+      "sha256": "0a899b894e897a36f40c483f772b9ce108bc544948fc08fc2c680642d81a428e"
+    },
+    "research/forefly_beenav_fusion_20261024/validation_p1_12_20261106/preservation_report.json": {
+      "bytes": 6615,
+      "sha256": "ebb5e2a061ed55e8644dab3518424bcccd281b83853bd14acef06169be14afcf"
+    },
+    "research/forefly_beenav_fusion_20261024/validation_p1_12_20261106/progress.json": {
+      "bytes": 1201,
+      "sha256": "cc5a68396082bfe096833a4604068afc749630b085cf9bf953675a7f498389fd"
+    },
+    "research/forefly_beenav_fusion_20261024/validation_p1_12_20261106/python311_targeted.log": {
+      "bytes": 232,
+      "sha256": "8501f965847901feadfec0fa8641d948868f3b0253e4469dfeeef250e3cd61e1"
+    },
+    "research/forefly_beenav_fusion_20261024/validation_p1_12_20261106/reconcile_first.json": {
+      "bytes": 6588,
+      "sha256": "fde7f8de85fb40d05b93f68176df579c8442c575e989a8b0395d2ba2d37543c5"
+    },
+    "research/forefly_beenav_fusion_20261024/validation_p1_12_20261106/reconcile_second.json": {
+      "bytes": 6588,
+      "sha256": "e466d78ca30fe41ac7cf09d2d878271bb7599485d5704e7bb32687ba5c1a4538"
+    },
+    "research/forefly_beenav_fusion_20261024/validation_p1_12_20261106/reconcile_task.py": {
+      "bytes": 6691,
+      "sha256": "6a2f7b31787bfc957534d21eba1756b143a45991647457625a94f4b7858ccf11"
+    },
+    "research/forefly_beenav_fusion_20261024/validation_p1_12_20261106/reconciliation_checks.json": {
+      "bytes": 1419,
+      "sha256": "9c71684b88555c3d8cf828a3bd85d5de314cb49405b975118fe8bb1092fa8bfd"
+    },
+    "research/forefly_beenav_fusion_20261024/validation_p1_12_20261106/review_services.json": {
+      "bytes": 1366,
+      "sha256": "2f4be91b09286187798bd2405f1cb7510b15fdcb320f2fc46309292d1b8cb485"
+    },
+    "research/forefly_beenav_fusion_20261024/validation_p1_12_20261106/start_review.py": {
+      "bytes": 3732,
+      "sha256": "3bc990c97fa0f7fd42f363b120686a3510e2abf0334aaf3569a94c6dd84390c9"
+    },
+    "research/forefly_beenav_fusion_20261024/validation_p1_12_20261106/targeted_checks.json": {
+      "bytes": 14390,
+      "sha256": "1b144739e8eb7deb50b87ab191a5b8c7b974ca3f1cfda01571a6309041aa7727"
+    },
+    "research/forefly_beenav_fusion_20261024/validation_p1_12_20261106/targeted_checks_recheck.json": {
+      "bytes": 14270,
+      "sha256": "18f782bc1ac8bd6d10960f074df9f674d0e1db2ec02d355b6129cf1b601df675"
+    },
+    "research/forefly_beenav_fusion_20261024/validation_p1_12_20261106/task_before.json": {
+      "bytes": 3848,
+      "sha256": "05594a7eec20bc8f23d0024a718aafd22b7cb6788f3133810472f98c947843ed"
+    },
+    "research/forefly_beenav_fusion_20261024/validation_p1_12_20261106/verify_targeted.py": {
+      "bytes": 2419,
+      "sha256": "cffff35f15bb8fd67adf0eccc9d620f1a44d6cfea02e0857a48e0c9c44c0363c"
+    },
+    "research/mainline_20261020/实施进度.md": {
+      "bytes": 77435,
+      "sha256": "73f3d8d5176ea9efacc8878dab1993d3f80adb445da0cf26489eb6fc2b27f88a"
+    }
+  }
+}

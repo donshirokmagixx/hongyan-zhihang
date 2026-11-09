@@ -1,0 +1,142 @@
+{
+  "stage": "P0",
+  "date": "2026-10-24",
+  "files": [
+    {
+      "path": "E:\\AUTMS\\scripts\\demo_launcher.py",
+      "sha256": "001bea4911cf7b6214b7ceb77d55a4bc1cf3d7c8bb1f6cc1a94204907b4d345c"
+    },
+    {
+      "path": "E:\\AUTMS\\research\\mainline_20261020\\实施进度.md",
+      "sha256": "ec51c49711d31c0b8e09f8a8f7af07e6bc47961f0c795fa6b3ad349fd18df1bd"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\package.json",
+      "sha256": "7d904927176613770f0b8dcd6a614c71a731f9a44c8e59d893bbc48fea70f843"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\src\\components\\layout\\AppShell.tsx",
+      "sha256": "003bb434dd00add82df1552ca718ef2c86c642d111f6078d9f65b3ea32934036"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\src\\components\\layout\\TopStatusBar.tsx",
+      "sha256": "226541b7a414031d27cbf874873288456a2afd1a8049555babaf81f6c32963eb"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\src\\components\\layout\\LegacyDemoShell.tsx",
+      "sha256": "af0cc23a5b9da112f8143e1918e48598a2c06f5eec4f5c468bb6f0795ca6d0dd"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\src\\components\\layout\\runSelection.css",
+      "sha256": "1df645008d30823089ec554db4655402a9a3f05ae06e46c9e96d9a10e48ccd6d"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\src\\pages\\SelectedRunPage.tsx",
+      "sha256": "f238518b9fd090e877e71b8657287522bdcdfa4fceaa11b93ddbd24a298bab80"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\src\\pages\\ResearchRuntimePage.tsx",
+      "sha256": "24a29af190cec08554f93bfe7ea976dae409e7967712b7792c16efb20f3a25de"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\src\\pages\\MissionControlPage.tsx",
+      "sha256": "d41acbdfce9d8bce69b27df1c2e9cd4dd0a24f36eac0ee85da1e5086db8dcbb9"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\src\\pages\\MissionReportPage.tsx",
+      "sha256": "dde6ece910f5f9c63e73b7621fa9f3f75785ffe5c689242329ac4bbb29b38c5c"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\src\\services\\runtimeClient.ts",
+      "sha256": "ae01ae33d22b9a3ec0f1d20f111e120fc8f2ed7e0638cb3b1e5015cbaf3152c5"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\src\\services\\runProjection.ts",
+      "sha256": "0d3dc213bf0b20cb1923059479677e8e6f4eca202743f6cf13520f88709eee72"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\src\\types\\runView.ts",
+      "sha256": "8872d6e515e1d17e5dd500770a202eed7265c28851a6cc9257eb24e8337fc82f"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\src\\types\\legacyRecord.ts",
+      "sha256": "bfa9ddd3004a207468161239747444ce7054fada64a7069f5b62880db26f43d5"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\src\\routes\\router.tsx",
+      "sha256": "620a45557b20bff1fd97f8e834041aff30bc5292d8ec89996422ac3a0a4bafec"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\src\\routes\\IndexRedirect.tsx",
+      "sha256": "44dad4848c82f0ce738b8bc30b8fa5a6594b618b0707bcb04c99eef4a3fcc9ee"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\bff\\viteRuntimePlugin.ts",
+      "sha256": "5c71bd48946ce17db4e5cddfeeea7aac2c2047eed832fd5082133def837eac01"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\bff\\legacyReadModel.ts",
+      "sha256": "e487849487a6af8aaeafbaa0d538cd5e1453000ba52f8b693e2ba59ebbcf78e1"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\bff\\viteCameraStreamPlugin.ts",
+      "sha256": "8dab8ac1b55b82e24dffecc78597f32f24d0039d664196d385138802bf186482"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\src\\components\\runtime\\RuntimeEvidence.tsx",
+      "sha256": "6f3b11432e8413955658bd51485063cfa55a360f51d735bb4772d485a76cc9de"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\src\\components\\runtime\\RuntimeMissionControl.tsx",
+      "sha256": "f0368c6c091fb7c179359364c66371d2d1e0b58a171158fff483f495da800050"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\src\\components\\runtime\\RuntimeMissionReport.tsx",
+      "sha256": "70c01bd8acd078017c42a5f40dd0be066e2a37faf97a0532be025873b0d5e965"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\src\\components\\runtime\\runtimePresentation.ts",
+      "sha256": "19fd3571e02738769b150adc5c06c88e2e7c73263ebe731c5bcdec912722a91b"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\src\\components\\runtime\\runtimeViews.css",
+      "sha256": "0fc3894dd071c39d78352457cc9f718c00675059286633d7eee3833188960418"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\src\\hooks\\runSelectionContext.ts",
+      "sha256": "801874e7783b0d875580388048495329019ff9b2ae2fa90acadee4284d0dc8e7"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\src\\hooks\\RunSelectionProvider.tsx",
+      "sha256": "449cf5782b6fc9d7161d2534b33a33922d3dfc04604fea53ed32caacfd7d6306"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\src\\hooks\\useRunSelection.ts",
+      "sha256": "1486acc4b42a3f5ded9c36371a64b2302db446ea741f8bf26e90f2c9c3bbb472"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\src\\hooks\\runSelectionContext.ts",
+      "sha256": "801874e7783b0d875580388048495329019ff9b2ae2fa90acadee4284d0dc8e7"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\src\\hooks\\RunSelectionProvider.tsx",
+      "sha256": "449cf5782b6fc9d7161d2534b33a33922d3dfc04604fea53ed32caacfd7d6306"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\scripts\\test-run-projection.mjs",
+      "sha256": "b99ecbb6fbeeefad4533a93e2e743c38f87ec7f5f39c531375ead67e6047838c"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\scripts\\test-legacy-read-model.mjs",
+      "sha256": "d4d9d49403be688d3d074781c3fae939ac3540ca60b7ec3053e301c4d0a6fb9a"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\scripts\\test-camera-spawn-failure.mjs",
+      "sha256": "e0b3d96c22a84a8ee181fd7325f887806a07e9393fc01e343f41ec696b1894cf"
+    },
+    {
+      "path": "E:\\AUTMS\\uav_frontend_workspace\\frontend_app\\scripts\\check-p0-browser.mjs",
+      "sha256": "f4d1c88649cce6be25082a0dd69643695491839ebdbc81f5206e5a92afadb152"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Planning Response",
+  "type": "object",
+  "required": [
+    "schema_name",
+    "schema_version",
+    "plan_id",
+    "mission_id",
+    "planner_id",
+    "status",
+    "selected_altitude_m",
+    "route_world_xy_m",
+    "validation"
+  ],
+  "properties": {
+    "schema_name": {
+      "const": "planning_response"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "plan_id": {
+      "type": "string"
+    },
+    "mission_id": {
+      "type": "string"
+    },
+    "planner_id": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string"
+    },
+    "selected_altitude_m": {
+      "type": "number"
+    },
+    "route_world_xy_m": {
+      "type": "array",
+      "items": {
+        "type": "array",
+        "items": {
+          "type": "number"
+        },
+        "minItems": 2,
+        "maxItems": 2
+      }
+    },
+    "validation": {
+      "type": "object"
+    }
+  }
+}

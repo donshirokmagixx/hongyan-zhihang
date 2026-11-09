@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "python_regression",
+      "passed": true,
+      "testsRun": 923,
+      "skipped": 1,
+      "log": "diagnostic_full.log"
+    },
+    {
+      "name": "native_selected",
+      "passed": true,
+      "exitCode": 0
+    },
+    {
+      "name": "native_compile",
+      "passed": true,
+      "exitCode": 0
+    },
+    {
+      "name": "original_windows_permission_case",
+      "passed": true
+    },
+    {
+      "name": "implementation_unchanged_during_native_checks",
+      "passed": true
+    }
+  ]
+}

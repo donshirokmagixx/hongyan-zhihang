@@ -1,0 +1,63 @@
+{
+  "phase": "P1.2",
+  "date": "2026-10-25",
+  "timezone": "Asia/Shanghai",
+  "sourceVersion": "0.4.2",
+  "liveMainVersion": "0.4.1",
+  "status": "implemented_and_isolated_live_validation_passed; main_service_upgrade_pending",
+  "checks": {
+    "python": {
+      "fullSuiteCount": 79,
+      "fullSuitePassed": true,
+      "finalCaptureSuiteCount": 11,
+      "finalCaptureSuitePassed": true,
+      "distinctPassingCases": 80,
+      "singleFull80CaseRunClaimed": false
+    },
+    "frontendProjectionGroups": 12,
+    "frontendHttpBff": true,
+    "productionBuild": true,
+    "targetedEslint": true,
+    "python38Compile": true,
+    "browser": {
+      "passed": true,
+      "checks": [
+        "mission-control_640px_real_image",
+        "mission-report_640px_real_image",
+        "research_640px_real_image",
+        "new_body_camera_details"
+      ],
+      "zeroWriteRequests": true,
+      "noPageErrors": true
+    }
+  },
+  "live": {
+    "baseline": "baseline_041/result.json",
+    "stream": "live_042/three_frame_stream.json",
+    "storageGuard": "live_042/storage_guard.json",
+    "combined": "live_042/result.json",
+    "sameSceneGroundOnly": true,
+    "newFlight": false,
+    "newModelInference": false,
+    "streamProcessStarts": 1,
+    "streamRequests": 3,
+    "queueCapacity": 1,
+    "queueOverflows": 0,
+    "workerExitConfirmed": true,
+    "observationBytes": 4072929
+  },
+  "recordIntegrity": "original_records_unchanged.json",
+  "previewStartup": {
+    "automaticAttempt": "rejected_by_automatic_approval_blocked_by_policy",
+    "userStarted": true,
+    "connected": true,
+    "mainProcessNotReplaced": true
+  },
+  "limits": [
+    "no main-service 0.4.2 deployment yet",
+    "no flight-load throughput or control interference measurement",
+    "artifact byte cap covers observation RGB/depth/metadata only",
+    "active actions, panoramas and model preparation costs deferred",
+    "not a target identification or inspection success experiment"
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Map Layer Manifest",
+  "type": "object",
+  "required": [
+    "schema_name",
+    "schema_version",
+    "map_id",
+    "coordinate_contract_id",
+    "coordinate_contract_path",
+    "expected_altitudes_m",
+    "available_altitudes_m",
+    "missing_altitudes_m",
+    "bounds_world_xy_m",
+    "occupancy_layers",
+    "raster_layers",
+    "semantic_layers",
+    "site_annotation_paths"
+  ],
+  "properties": {
+    "schema_name": {
+      "const": "map_layer_manifest"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "map_id": {
+      "type": "string"
+    },
+    "coordinate_contract_id": {
+      "type": "string"
+    },
+    "coordinate_contract_path": {
+      "type": "string"
+    },
+    "expected_altitudes_m": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      }
+    },
+    "available_altitudes_m": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      }
+    },
+    "missing_altitudes_m": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      }
+    },
+    "bounds_world_xy_m": {
+      "type": "object",
+      "required": [
+        "x_min",
+        "x_max",
+        "y_min",
+        "y_max"
+      ],
+      "properties": {
+        "x_min": {
+          "type": "number"
+        },
+        "x_max": {
+          "type": "number"
+        },
+        "y_min": {
+          "type": "number"
+        },
+        "y_max": {
+          "type": "number"
+        }
+      }
+    },
+    "occupancy_layers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "layer_id",
+          "altitude_m",
+          "method",
+          "resolution_m",
+          "inflate_m",
+          "bounds_world_xy_m",
+          "grid_size_cells",
+          "occupied_ratio_final",
+          "usable_for_planning",
+          "recommended_for_altitude",
+          "artifact_paths"
+        ],
+        "properties": {
+          "layer_id": {
+            "type": "string"
+          },
+          "altitude_m": {
+            "type": "number"
+          },
+          "method": {
+            "type": "string"
+          },
+          "resolution_m": {
+            "type": "number"
+          },
+          "inflate_m": {
+            "type": "number"
+          },
+          "occupied_ratio_final": {
+            "type": "number"
+          },
+          "usable_for_planning": {
+            "type": "boolean"
+          },
+          "recommended_for_altitude": {
+            "type": "boolean"
+          },
+          "bounds_world_xy_m": {
+            "type": "object"
+          },
+          "grid_size_cells": {
+            "type": "object"
+          },
+          "artifact_paths": {
+            "type": "object"
+          }
+        }
+      }
+    },
+    "raster_layers": {
+      "type": "array"
+    },
+    "semantic_layers": {
+      "type": "array"
+    },
+    "site_annotation_paths": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

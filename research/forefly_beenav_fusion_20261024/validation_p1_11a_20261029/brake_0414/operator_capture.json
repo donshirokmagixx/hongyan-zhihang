@@ -1,0 +1,108 @@
+{
+  "runId": "vertical-d0f051b491054bbca811d649417c37c4",
+  "phase": "horizontal",
+  "stage": {
+    "scope": "native_horizontal_out_and_back_trial_only",
+    "phase": "outbound_stopping",
+    "binding": {
+      "executorInstance": "bebb38fe858f4058901e8d954c8efba0",
+      "runId": "vertical-d0f051b491054bbca811d649417c37c4",
+      "commandId": "command-d3f68e1360674590901f42c4f742d4cd",
+      "planSha256": "6d951af0555a8747c1e8311f28b81c4900ac1362e7bebff16fac8d83b6d2012f",
+      "sceneGeneration": {
+        "pid": 37480,
+        "creationTicks": "134377504329533437",
+        "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+      }
+    },
+    "pendingProposal": {
+      "id": "horizontal-proposal-0bcb28704842405db7b0c891cd2d9bb3",
+      "action": "brake_hold_z",
+      "parameters": {
+        "hold_z": -1.1967042684555054
+      }
+    },
+    "handoffReady": false,
+    "completed": false,
+    "quarantined": false,
+    "reason": null,
+    "firstReason": null,
+    "reasons": [],
+    "independentRecovery": false,
+    "heartbeatExpired": false,
+    "heartbeatDeadline": 33006.671,
+    "sourceValidUntilMonotonic": 33043.353747,
+    "checkpoint": {
+      "state": "pending",
+      "evidenceState": "not_collected"
+    },
+    "pulseCounts": {
+      "outbound": 12,
+      "returning": 0
+    },
+    "stopConfirmed": false,
+    "stopReceiptRecorded": false,
+    "brakeEpisode": 1,
+    "brakeAttempts": 1,
+    "maxBrakeAttemptsPerEpisode": 2,
+    "brakeDurationSeconds": 4.0,
+    "brakeDeadlineMonotonic": null,
+    "missionSuccess": "unknown",
+    "acceptedAsCompletionEvidence": false,
+    "retainOwnership": true,
+    "landingProposed": false,
+    "motionReplayAllowed": false
+  },
+  "recordedAt": "2026-10-29T12:35:05.110398+00:00",
+  "acceptedAsCompletionEvidence": false,
+  "window": {
+    "sceneProcessIdentity": {
+      "pid": 37480,
+      "creationTicks": "134377504329533437",
+      "executable": "E:\\AUTMS\\A_No_CNN 150K\\CityEnviron\\WindowsNoEditor\\CityEnviron\\Binaries\\Win64\\CityEnviron.exe"
+    },
+    "windowHandle": 2690554,
+    "windowTitle": "CityEnviron (64-bit Development PCD3D_SM5) ",
+    "windowClass": "UnrealWindow",
+    "windowRect": {
+      "left": 83,
+      "top": 66,
+      "right": 1379,
+      "bottom": 825,
+      "width": 1296,
+      "height": 759
+    },
+    "clientRect": {
+      "left": 0,
+      "top": 0,
+      "right": 1280,
+      "bottom": 720,
+      "width": 1280,
+      "height": 720
+    },
+    "normalRect": {
+      "left": 83,
+      "top": 66,
+      "right": 1379,
+      "bottom": 825,
+      "width": 1296,
+      "height": 759
+    },
+    "windowVisible": true,
+    "minimized": false,
+    "cloaked": false,
+    "ownerWindowHandle": 0,
+    "foregroundWindowHandle": 1773306,
+    "foregroundPid": 28904,
+    "foregroundIsScene": false,
+    "focusRequested": true,
+    "focusApiReturned": false,
+    "focusConfirmed": false,
+    "windowPresentationAttempted": true,
+    "flightControlApplied": false,
+    "simulatorRpcApplied": false,
+    "scope": "window_presentation_only"
+  },
+  "captured": false,
+  "reason": "scene_window_not_foreground"
+}

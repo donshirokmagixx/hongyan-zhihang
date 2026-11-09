@@ -1,0 +1,14 @@
+{
+  "vertical-trials": {
+    "status": 409,
+    "body": {
+      "error": "Admission observation expired; collect a fresh collision attribution"
+    }
+  },
+  "vertical-trials/vertical-0a00bdd90fb4493187d0e7d3e0ca4962/recover-ground": {
+    "status": 409,
+    "body": {
+      "error": "Ground recovery requires this quarantined run and an available sole executor"
+    }
+  }
+}

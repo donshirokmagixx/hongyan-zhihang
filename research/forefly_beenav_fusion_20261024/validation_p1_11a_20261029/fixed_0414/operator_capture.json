@@ -1,0 +1,97 @@
+{
+  "runId": "vertical-7ca6494c43b94e4897ac44a07147f69d",
+  "phase": "horizontal",
+  "stage": {
+    "scope": "native_horizontal_out_and_back_trial_only",
+    "phase": "outbound_stopping",
+    "binding": {
+      "executorInstance": "9304d8c25df543209b51004609277dd4",
+      "runId": "vertical-7ca6494c43b94e4897ac44a07147f69d",
+      "commandId": "command-48eeae13664e4fb0bb6060c474e42d42",
+      "planSha256": "f8ca9e394eaf62b69ae1fb0475307be1bcaae9a8614927c0d64a6187ca9534d8",
+      "sceneGeneration": {
+        "pid": 34776,
+        "creationTicks": "134377483636627522",
+        "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+      }
+    },
+    "pendingProposal": null,
+    "handoffReady": false,
+    "completed": false,
+    "quarantined": false,
+    "reason": null,
+    "firstReason": null,
+    "reasons": [],
+    "independentRecovery": false,
+    "heartbeatExpired": false,
+    "heartbeatDeadline": 31987.015,
+    "sourceValidUntilMonotonic": 32023.675438000002,
+    "checkpoint": {
+      "state": "pending",
+      "evidenceState": "not_collected"
+    },
+    "pulseCounts": {
+      "outbound": 13,
+      "returning": 0
+    },
+    "stopConfirmed": false,
+    "stopReceiptRecorded": true,
+    "missionSuccess": "unknown",
+    "acceptedAsCompletionEvidence": false,
+    "retainOwnership": true,
+    "landingProposed": false,
+    "motionReplayAllowed": false
+  },
+  "recordedAt": "2026-10-29T12:18:05.775595+00:00",
+  "acceptedAsCompletionEvidence": false,
+  "window": {
+    "sceneProcessIdentity": {
+      "pid": 34776,
+      "creationTicks": "134377483636627522",
+      "executable": "E:\\AUTMS\\A_No_CNN 150K\\CityEnviron\\WindowsNoEditor\\CityEnviron\\Binaries\\Win64\\CityEnviron.exe"
+    },
+    "windowHandle": 265864,
+    "windowTitle": "CityEnviron (64-bit Development PCD3D_SM5) ",
+    "windowClass": "UnrealWindow",
+    "windowRect": {
+      "left": -1,
+      "top": 56,
+      "right": 1295,
+      "bottom": 815,
+      "width": 1296,
+      "height": 759
+    },
+    "clientRect": {
+      "left": 0,
+      "top": 0,
+      "right": 1280,
+      "bottom": 720,
+      "width": 1280,
+      "height": 720
+    },
+    "normalRect": {
+      "left": -1,
+      "top": 56,
+      "right": 1295,
+      "bottom": 815,
+      "width": 1296,
+      "height": 759
+    },
+    "windowVisible": true,
+    "minimized": false,
+    "cloaked": false,
+    "ownerWindowHandle": 0,
+    "foregroundWindowHandle": 1117572,
+    "foregroundPid": 34084,
+    "foregroundIsScene": false,
+    "focusRequested": false,
+    "focusApiReturned": null,
+    "focusConfirmed": false,
+    "windowPresentationAttempted": false,
+    "flightControlApplied": false,
+    "simulatorRpcApplied": false,
+    "scope": "window_presentation_only"
+  },
+  "captured": false,
+  "reason": "scene_window_not_foreground"
+}

@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "python_regression",
+      "passed": true,
+      "exitCode": 0
+    },
+    {
+      "name": "native_vertical",
+      "passed": true,
+      "exitCode": 0
+    },
+    {
+      "name": "native_compile",
+      "passed": true,
+      "exitCode": 0
+    },
+    {
+      "name": "original_windows_permission_case",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "phase": "P1.10c2",
+  "state": "engineering_and_recovery_verified_full_vertical_retest_pending",
+  "recordedAt": "2026-10-28T17:26:18.094176+00:00",
+  "sourceVersion": "0.4.11",
+  "liveVersion": "0.4.11",
+  "servicesCurrentlyStopped": false,
+  "actualRun": "vertical-0a00bdd90fb4493187d0e7d3e0ca4962",
+  "actualResult": "landing_not_confirmed",
+  "historicalFinalState": "interrupted_scene_ended",
+  "originalNativeGroundVerified": false,
+  "originalApiReleaseConfirmed": false,
+  "metrics": {
+    "maxHeightMeters": 2.8134031295776367,
+    "maxHorizontalDriftMeters": 0.0,
+    "maxSpeedMetersPerSecond": 1.00581693649292,
+    "maxTiltDegrees": 0.0,
+    "maxPairSkewSeconds": 0.01600000000325963,
+    "maxXYReferenceDiscrepancyMeters": 0.0,
+    "maxZReferenceDiscrepancyMeters": 0.036055438220500946,
+    "durationSeconds": 30.921000000002095,
+    "telemetrySamples": 241,
+    "correctionPulses": 6,
+    "controlIntents": 13,
+    "actions": [
+      "enable",
+      "takeoff",
+      "climb",
+      "end_position_control",
+      "nudge_vertical",
+      "nudge_vertical",
+      "nudge_vertical",
+      "nudge_vertical",
+      "nudge_vertical",
+      "nudge_vertical",
+      "stop",
+      "hover",
+      "land"
+    ],
+    "lastOriginalTelemetry": {
+      "sensorTimestampNs": "1793193703418155264",
+      "landed": false,
+      "position": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": 1.6127327680587769
+      },
+      "speed": 0.0,
+      "orientation": {
+        "w": 0.9063064455986023,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.42262089252471924
+      },
+      "tiltDeg": 0.0,
+      "collisionTimestampNs": "1793193694801971456",
+      "hasCollided": false,
+      "apiControl": true,
+      "referencePosition": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": 1.6127327680587769
+      },
+      "positionSampleSkewSeconds": 0.0,
+      "simulatorPaused": false,
+      "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+    }
+  },
+  "completed": [
+    "versioned base admission and provenance revalidation",
+    "sole worker guarded vertical trial and private background heartbeat",
+    "one real trial recorded, failure preserved",
+    "impact contact candidate fix and ground-only archived-proof recovery",
+    "old simulator absence verified with dual locks, exclusive port, immutable originals and idempotent retirement",
+    "657 normal tests:656 passed;1 permission case complemented at same source",
+    "184 native Python3.8 tests and compile passed",
+    "40 preservation and live audit checks passed",
+    "fresh demo scene idle/grounded/APIreleased, no unresolved ownership"
+  ],
+  "services": {
+    "runtime": {
+      "pid": 11808,
+      "instanceId": "bb44885d6a4949b788392006c3e48ff2",
+      "version": "0.4.11",
+      "phase": null,
+      "connected": null
+    },
+    "executor": {
+      "pid": 20060,
+      "instanceId": "9bda1623bad849d6a008710cd53375ad",
+      "version": "0.4.11",
+      "phase": "idle",
+      "connected": true
+    },
+    "perception": {
+      "pid": 2128,
+      "instanceId": null,
+      "version": null,
+      "phase": null,
+      "connected": null
+    }
+  },
+  "completedReadOnlyRestartLog": "demo_logs/20261029_012010_950662/status.json",
+  "next": [
+    "refresh necessary runtime component/envelope/base registration evidence in current scene; reuse unchanged static fingerprint where valid",
+    "fresh bounded vertical end-to-end retest including actual contact, stop, nativeLanded, API release",
+    "only after that, bounded horizontal/path/observation-point work"
+  ],
+  "doNotReplay": "Do not rerun old live_trial.py or bind old profile to the new scene. Old flight result remains unconfirmed, not success.",
+  "verification": "recovery_20261029/checks.json",
+  "audit": "recovery_20261029/preservation_and_live_audit.json",
+  "acceptance": "../P1.10c2_基地准入与受限垂直实测_20261029.md",
+  "flightAppliedThisPhase": true,
+  "additionalFlightAfterFix": false,
+  "manualUserActionRequired": false
+}

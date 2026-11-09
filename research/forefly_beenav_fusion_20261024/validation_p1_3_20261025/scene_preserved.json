@@ -1,0 +1,9 @@
+{
+  "rpcOwnerPid": 15020,
+  "name": "CityEnviron.exe",
+  "creationUtc": "2026-10-25T04:19:15.4007400Z",
+  "upgradeStartedUtc": "2026-10-25T05:02:47.901853Z",
+  "processPredatesUpgrade": true,
+  "executable": "E:/AUTMS/A_No_CNN 150K/CityEnviron/WindowsNoEditor/CityEnviron/Binaries/Win64/CityEnviron.exe",
+  "scope": "RPC port owner observed after upgrade; existing scene process survived the upgrade"
+}

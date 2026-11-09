@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "checks": {
+    "liveCurrentRecord": true,
+    "surface604Columns": true,
+    "surfaceRefinedInterval": true,
+    "undersizedEnvelopeBlocksHandover": true,
+    "oldMissionRemainsUnconfirmed": true,
+    "thirteenConditionalChecks": true,
+    "collisionGapRetained": true,
+    "mobileNoOverflow": true,
+    "assetRadiusShown": true,
+    "failureRetainsRecord": true,
+    "failureFreshnessReset": true,
+    "falseClearanceRejected": true,
+    "emptyNoFakeNumbers": true,
+    "staleProcessNotCurrent": true,
+    "restoredRealRecord": true,
+    "readOnlyNoPosts": true,
+    "noPageErrors": true,
+    "noUnexpectedConsoleErrors": true
+  },
+  "errors": [],
+  "consoleErrors": [],
+  "posts": [],
+  "recordId": "contact-21f5d6fe3dcc46db84e74e3f12645bde",
+  "screenshots": "E:/AUTMS/output/playwright/p1_8_20261026"
+}

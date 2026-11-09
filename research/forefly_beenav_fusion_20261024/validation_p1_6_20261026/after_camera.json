@@ -1,0 +1,46 @@
+{
+  "bodyPose": {
+    "pose": {
+      "x": -4.5895575340182404e-08,
+      "y": -5.4836270635405526e-08,
+      "z": 1.6047788858413696
+    },
+    "orientation": {
+      "w": 0.9063064455986023,
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.4226209223270416
+    }
+  },
+  "cameraPose": {
+    "pose": {
+      "x": 0.29568010568618774,
+      "y": 0.3523821234703064,
+      "z": 1.604778528213501
+    },
+    "orientation": {
+      "w": 0.9063065390250518,
+      "x": -4.5342302983481436e-07,
+      "y": 9.72361285583082e-07,
+      "z": 0.4226209380985298
+    }
+  },
+  "settingsSha256": "0376e14c46ad1b0c22d9c3cabf974954f8f987c736db7d9ad229bb86fc512e1c",
+  "fovDegrees": 90.0,
+  "sensorTimestampNs": "1792948604784434432",
+  "mountParent": {
+    "pose": {
+      "x": 0.46,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "orientation": {
+      "w": 1.0,
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    }
+  },
+  "mountProfile": "city_builtin_front_center_child_v1",
+  "mountProfileBasis": "FlyingPawn child-actor hierarchy plus local command/readback; verify every world-pose result"
+}

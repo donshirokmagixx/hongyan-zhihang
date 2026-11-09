@@ -1,0 +1,143 @@
+{
+  "passed": true,
+  "checks": {
+    "unchanged_missions": true,
+    "unchanged_events": true,
+    "unchanged_execution_diagnostics": true,
+    "unchanged_geometry_surveys": true,
+    "unchanged_artifactHashes": true,
+    "unchanged_cameraJobs": true,
+    "global_settings_unchanged": true,
+    "no_capture_or_camera_lease": true,
+    "versions_047": true,
+    "maintenance_cleared": true,
+    "idle_ground_api_released": true,
+    "models_not_loaded": true,
+    "same_rpc_process_generation": true,
+    "live_reader_identity": true,
+    "inventory_complete": true,
+    "inventory_byte_accounting": true,
+    "paired_frame_registration": true,
+    "sensor_time_order": true,
+    "bound_original_artifacts": true,
+    "grid_73728_cells": true,
+    "recomputed_view-origin": true,
+    "recomputed_view-north": true,
+    "recomputed_view-east": true,
+    "recomputed_takeoff-transition": true,
+    "recomputed_connection-1": true,
+    "recomputed_connection-2": true,
+    "five_sampled_free_one_blocked": true,
+    "blocked_transition_not_obstacle_attribution": true,
+    "region_not_promoted": true,
+    "no_clearance_or_mission_evidence": true,
+    "no_images_or_models_in_probe": true,
+    "browser_acceptance": true
+  },
+  "evidenceId": "environment-01ece81781bd4f0c8de909543405f715",
+  "artifactSha256": "2d8863c383e8c57e86d3c7ea61534c1bccea42ff9a86c425c9920a2cd9d0ec26",
+  "inventoryDigest": "e1af1727464b69cdfd80f154d05d412475d440711375a9445a5fa489fd896ee8",
+  "usage": {
+    "buildRequests": 1,
+    "imagesRequested": 0,
+    "modelRequests": 0,
+    "computeMilliseconds": 31375
+  },
+  "globalMinusVehicleNed": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.14649617671966553
+  },
+  "collisionResults": [
+    {
+      "candidateId": "view-origin",
+      "frame": "vehicle_local_ned",
+      "status": "free_sampled",
+      "coverageComplete": true,
+      "intersectingCellCount": 1440,
+      "occupiedIntersectionCount": 0,
+      "reasons": [
+        "no_pawn_blocking_overlap_in_sampled_cells",
+        "snapshot_only_not_a_motion_authorization"
+      ],
+      "executionEligible": false,
+      "acceptedAsCompletionEvidence": false,
+      "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+    },
+    {
+      "candidateId": "view-north",
+      "frame": "vehicle_local_ned",
+      "status": "free_sampled",
+      "coverageComplete": true,
+      "intersectingCellCount": 1440,
+      "occupiedIntersectionCount": 0,
+      "reasons": [
+        "no_pawn_blocking_overlap_in_sampled_cells",
+        "snapshot_only_not_a_motion_authorization"
+      ],
+      "executionEligible": false,
+      "acceptedAsCompletionEvidence": false,
+      "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+    },
+    {
+      "candidateId": "view-east",
+      "frame": "vehicle_local_ned",
+      "status": "free_sampled",
+      "coverageComplete": true,
+      "intersectingCellCount": 1440,
+      "occupiedIntersectionCount": 0,
+      "reasons": [
+        "no_pawn_blocking_overlap_in_sampled_cells",
+        "snapshot_only_not_a_motion_authorization"
+      ],
+      "executionEligible": false,
+      "acceptedAsCompletionEvidence": false,
+      "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+    },
+    {
+      "candidateId": "takeoff-transition",
+      "frame": "vehicle_local_ned",
+      "status": "blocked",
+      "coverageComplete": true,
+      "intersectingCellCount": 3168,
+      "occupiedIntersectionCount": 336,
+      "reasons": [
+        "sampled_pawn_blocking_collision_intersection"
+      ],
+      "executionEligible": false,
+      "acceptedAsCompletionEvidence": false,
+      "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+    },
+    {
+      "candidateId": "connection-1",
+      "frame": "vehicle_local_ned",
+      "status": "free_sampled",
+      "coverageComplete": true,
+      "intersectingCellCount": 2400,
+      "occupiedIntersectionCount": 0,
+      "reasons": [
+        "no_pawn_blocking_overlap_in_sampled_cells",
+        "snapshot_only_not_a_motion_authorization"
+      ],
+      "executionEligible": false,
+      "acceptedAsCompletionEvidence": false,
+      "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+    },
+    {
+      "candidateId": "connection-2",
+      "frame": "vehicle_local_ned",
+      "status": "free_sampled",
+      "coverageComplete": true,
+      "intersectingCellCount": 4000,
+      "occupiedIntersectionCount": 0,
+      "reasons": [
+        "no_pawn_blocking_overlap_in_sampled_cells",
+        "snapshot_only_not_a_motion_authorization"
+      ],
+      "executionEligible": false,
+      "acceptedAsCompletionEvidence": false,
+      "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+    }
+  ],
+  "scope": "new independent environment record; all historical mission data unchanged"
+}

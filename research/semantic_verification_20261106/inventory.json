@@ -1,0 +1,298 @@
+{
+  "recordedAt": "2026-11-06T20:00:17.389254+08:00",
+  "stage": "P2.1",
+  "status": "read_only_inventory_complete",
+  "target": {
+    "id": "poi_construction_intersection_01",
+    "name": "施工路口",
+    "userStatement": "确认是施工路口",
+    "confirmationSource": "research/vln_integration_20260910/m1_validation_confirmed/user-confirmation.json",
+    "catalog": {
+      "id": "poi_construction_intersection_01",
+      "display_name": "施工路口",
+      "scenario_name": "施工路口",
+      "aliases": [
+        "施工区域路口",
+        "施工地带路口",
+        "施工口交叉点"
+      ],
+      "feature_type": "observation_point",
+      "coord_xy_m": [
+        223.05570578691186,
+        109.29150892374264
+      ],
+      "preferred_strategy": "A*",
+      "supported_strategies": [
+        "A*",
+        "RL"
+      ],
+      "altitude_profiles": {
+        "astar": 80.0,
+        "rl": 90.0
+      },
+      "surface_role": "intersection",
+      "allowed_mission_types": [
+        "inspection",
+        "traffic",
+        "demonstration"
+      ],
+      "capabilities": {
+        "can_launch_astar": false,
+        "can_land_astar": false,
+        "can_launch_rl": false,
+        "can_land_rl": false
+      },
+      "status": "formal"
+    },
+    "catalogPath": "uav_frontend_workspace/city_environ_poi_catalog.v1.json",
+    "catalogStatus": "draft_v1",
+    "targetIdentityConfirmed": true,
+    "sufficientEvidenceLabelsConfirmed": false
+  },
+  "scope": {
+    "metadataRoots": [
+      "research/vln_integration_20260910/m1_visual/observations",
+      "research/mainline_20261020/runtime_data/missions",
+      "research/mainline_20261020/runtime_data/motion_captures"
+    ],
+    "database": "research/mainline_20261020/runtime_data/runtime.sqlite3",
+    "sqliteMode": "ro+query_only",
+    "excluded": [
+      "CityEnviron binaries/maps/textures",
+      "model weights/cache",
+      "backups",
+      "generated UI images"
+    ],
+    "servicesUsed": false,
+    "apiCalls": 0,
+    "sensorCalls": 0,
+    "modelCalls": 0,
+    "originalWrites": 0
+  },
+  "counts": {
+    "observations": 74,
+    "byKind": {
+      "legacy_m1": 42,
+      "runtime_mission": 30,
+      "motion_capture": 2
+    },
+    "imageResolution": {
+      "256x144": 57,
+      "640x360": 17
+    },
+    "approvedReferenceIdentities": 3,
+    "rgbd": 32,
+    "rgbdResolution": {
+      "640x360": 17,
+      "256x144": 15
+    },
+    "recordedDepthHashMissing": 12,
+    "perceptionSidecars": 6,
+    "featureVectors": 3,
+    "observationsWithFeatures": 3,
+    "observationsWithCandidateBoxes": 1,
+    "completeRunGroups": 14,
+    "runtimeMetadataExactlyMatchesRecordedEvent": 21,
+    "runtimeMetadataDiffersFromRecordedEvent": 9,
+    "nativeObservationTaskRecords": 5,
+    "readSourceFiles": 209,
+    "readSourceBytes": 29414394
+  },
+  "referenceIds": [
+    "obs-6627c591c35a482ab02f47742b87257b",
+    "obs-ed66816bbe7646bca4727f090d01d853",
+    "obs-9bfb0f0811d94fa5837ce17e9252c99f"
+  ],
+  "priorQueryResults": [
+    {
+      "schemaVersion": "1.0",
+      "evidenceId": "evidence-443d52707d7a4d61bba05c1c52abfe66",
+      "observationId": "obs-2e364a14fcd2472d832b68e361beb248",
+      "requestedPoiId": "poi_construction_intersection_01",
+      "missionId": "",
+      "createdAt": "2026-09-11T11:02:16.579202+00:00",
+      "state": "unknown",
+      "verified": false,
+      "sourceMode": "offline_replay",
+      "backend": "orb_hamming_ransac_v1",
+      "calibration": "not_calibrated",
+      "reasonCodes": [
+        "uncalibrated_local_feature_baseline",
+        "no_live_completion_monitor"
+      ],
+      "candidates": [
+        {
+          "poiId": "poi_construction_intersection_01",
+          "referenceId": "obs-6627c591c35a482ab02f47742b87257b",
+          "inliers": 19,
+          "goodMatches": 21,
+          "inlierRatio": 0.9047619047619048,
+          "quality": {
+            "width": 256,
+            "height": 144,
+            "keypoints": 373,
+            "laplacianVariance": 1345.383751762502
+          }
+        }
+      ],
+      "excluded": [],
+      "note": "Scores are geometric support counts, not confidence probabilities. No flight action or mission completion is authorized."
+    },
+    {
+      "schemaVersion": "1.0",
+      "evidenceId": "evidence-0a1c9196aa7a47548d354030484aa72b",
+      "observationId": "obs-8120b4574be34eeb8e2f3c51757fcf60",
+      "requestedPoiId": "poi_construction_intersection_01",
+      "missionId": "",
+      "createdAt": "2026-09-11T11:02:17.673293+00:00",
+      "state": "unknown",
+      "verified": false,
+      "sourceMode": "offline_replay",
+      "backend": "orb_hamming_ransac_v1",
+      "calibration": "not_calibrated",
+      "reasonCodes": [
+        "uncalibrated_local_feature_baseline",
+        "no_live_completion_monitor"
+      ],
+      "candidates": [
+        {
+          "poiId": "poi_construction_intersection_01",
+          "referenceId": "obs-9bfb0f0811d94fa5837ce17e9252c99f",
+          "inliers": 18,
+          "goodMatches": 23,
+          "inlierRatio": 0.782608695652174,
+          "quality": {
+            "width": 256,
+            "height": 144,
+            "keypoints": 448,
+            "laplacianVariance": 1284.9636098808712
+          }
+        }
+      ],
+      "excluded": [],
+      "note": "Scores are geometric support counts, not confidence probabilities. No flight action or mission completion is authorized."
+    },
+    {
+      "schemaVersion": "1.0",
+      "evidenceId": "evidence-9ff0fb8b03214a878c990916cdccd6a3",
+      "observationId": "obs-095bbcec04f4499096c1d13603b10a4e",
+      "requestedPoiId": "poi_construction_intersection_01",
+      "missionId": "",
+      "createdAt": "2026-09-11T11:02:18.769107+00:00",
+      "state": "unknown",
+      "verified": false,
+      "sourceMode": "offline_replay",
+      "backend": "orb_hamming_ransac_v1",
+      "calibration": "not_calibrated",
+      "reasonCodes": [
+        "uncalibrated_local_feature_baseline",
+        "no_live_completion_monitor"
+      ],
+      "candidates": [
+        {
+          "poiId": "poi_construction_intersection_01",
+          "referenceId": "obs-ed66816bbe7646bca4727f090d01d853",
+          "inliers": 25,
+          "goodMatches": 31,
+          "inlierRatio": 0.8064516129032258,
+          "quality": {
+            "width": 256,
+            "height": 144,
+            "keypoints": 371,
+            "laplacianVariance": 1333.7167766175153
+          }
+        }
+      ],
+      "excluded": [],
+      "note": "Scores are geometric support counts, not confidence probabilities. No flight action or mission completion is authorized."
+    }
+  ],
+  "forwardDiagnostic": {
+    "schemaVersion": "1.0",
+    "evidenceId": "evidence-5828a5635fee43aaa18816bdfe568a7c",
+    "observationId": "obs-53ff2eb7bc934b4db115c2d95d0cc651",
+    "requestedPoiId": "poi_construction_intersection_01",
+    "missionId": "",
+    "createdAt": "2026-09-11T11:02:50.119155+00:00",
+    "state": "unknown",
+    "verified": false,
+    "sourceMode": "offline_replay",
+    "backend": "orb_hamming_ransac_v1",
+    "calibration": "not_calibrated",
+    "reasonCodes": [
+      "uncalibrated_local_feature_baseline",
+      "no_live_completion_monitor",
+      "insufficient_geometric_support"
+    ],
+    "candidates": [
+      {
+        "poiId": "poi_construction_intersection_01",
+        "referenceId": "obs-6627c591c35a482ab02f47742b87257b",
+        "inliers": 0,
+        "goodMatches": 1,
+        "inlierRatio": 0.0,
+        "quality": {
+          "width": 256,
+          "height": 144,
+          "keypoints": 230,
+          "laplacianVariance": 631.3226233934179
+        }
+      }
+    ],
+    "excluded": [],
+    "note": "Scores are geometric support counts, not confidence probabilities. No flight action or mission completion is authorized."
+  },
+  "legacyIndexStatus": "awaiting_real_reference_capture",
+  "staleReviewManifest": [
+    {
+      "observationId": "obs-6627c591c35a482ab02f47742b87257b",
+      "oldManifestState": "pending",
+      "currentMetadataState": "approved"
+    },
+    {
+      "observationId": "obs-9bfb0f0811d94fa5837ce17e9252c99f",
+      "oldManifestState": "pending",
+      "currentMetadataState": "approved"
+    },
+    {
+      "observationId": "obs-ed66816bbe7646bca4727f090d01d853",
+      "oldManifestState": "pending",
+      "currentMetadataState": "approved"
+    }
+  ],
+  "gaps": [
+    "Only reference target identity is human-confirmed; ROI boxes were selected by Codex.",
+    "Three approved 256x144 references lack depth/numeric intrinsics and have one overlapping capture run.",
+    "Three historic query views and one forward facade diagnostic lack independent per-condition labels.",
+    "No similar-intersection hard negatives, occlusion labels, necessary-region definitions or independent calibration/test set.",
+    "Modern 256x144/640x360 RGBD mainly documents ground/home-region runs; requested target names do not confirm what is in the image.",
+    "Existing 512-D OpenCLIP features cover three frames from one ground run; two DINO sidecars repeat five boxes on one frame (tree/building), not construction-target labels.",
+    "Legacy and modern scene/config versions cannot be silently merged; no verified same-view cross-version bridge.",
+    "Stored model/ORB diagnostics are not calibrated semantic truth; no production threshold selected."
+  ],
+  "assetsRead": [
+    "research/mainline_20261020/assets/run_configurations.json"
+  ],
+  "integrityIssues": [],
+  "preservation": {
+    "allReadSourcesByteIdentical": true,
+    "databaseLogicalRowsUnchanged": true,
+    "databaseFingerprintsBefore": {
+      "missions": "be024396497258b810f22283463032fe2b501114cdb5e94a8725cb2f34d6471c",
+      "events": "2e672bf215257dd28417a1312422ab30d0a77312ceddb4a73b26d0466fd2ac69",
+      "leases": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "databaseFingerprintsAfter": {
+      "missions": "be024396497258b810f22283463032fe2b501114cdb5e94a8725cb2f34d6471c",
+      "events": "2e672bf215257dd28417a1312422ab30d0a77312ceddb4a73b26d0466fd2ac69",
+      "leases": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  },
+  "outputs": [
+    "inventory.json",
+    "source_observations.json",
+    "group_candidates.json",
+    "source_manifest.json",
+    "diagnostic_inventory.json"
+  ]
+}

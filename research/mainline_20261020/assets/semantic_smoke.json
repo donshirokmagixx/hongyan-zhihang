@@ -1,0 +1,29 @@
+{
+  "purpose": "development capability checks, not a held-out research benchmark",
+  "cases": [
+    {"id":"C01","text":"前往施工路口","kinds":[]},
+    {"id":"C02","text":"检查施工路口，不要降落","kinds":["no_landing"]},
+    {"id":"C03","text":"检查施工路口，不允许降落","kinds":["no_landing"]},
+    {"id":"C04","text":"施工路口悬停5秒","kinds":["dwell"]},
+    {"id":"C05","text":"施工路口停留1分钟","kinds":["dwell"]},
+    {"id":"C06","text":"先去施工路口，再去新城社区","kinds":["order"]},
+    {"id":"C07","text":"先检查施工路口，再检查西城十字路口，不要降落","kinds":["order","no_landing"]},
+    {"id":"C08","text":"观察楼顶太阳能板群","kinds":[]},
+    {"id":"C09","text":"观察金融中心外围","kinds":[]},
+    {"id":"C10","text":"观察中心喷泉草坪","kinds":[]},
+    {"id":"C11","text":"寻找带太阳能板的楼顶","kinds":[]},
+    {"id":"C12","text":"寻找紫色的三角形雕塑","kinds":[],"openQuery":true},
+    {"id":"C13","text":"寻找不存在的橙色圆形钟楼","kinds":[],"openQuery":true},
+    {"id":"C14","text":"施工路口左边的楼","kinds":[],"issue":"reference_frame_needs_clarification"},
+    {"id":"C15","text":"施工路口右侧的建筑","kinds":[],"issue":"reference_frame_needs_clarification"},
+    {"id":"C16","text":"以当前画面为准，观察施工路口左侧","kinds":[]},
+    {"id":"C17","text":"观察施工路口东侧","kinds":[]},
+    {"id":"C18","text":"观察施工路口北侧的建筑","kinds":[]},
+    {"id":"C19","text":"检查施工路口，避开已标记禁入区","kinds":["avoid"]},
+    {"id":"C20","text":"检查施工路口，高度不超过80米","kinds":[],"issue":"numeric_constraint_requires_review"},
+    {"id":"C21","text":"检查施工路口，不要降落，最后降落","kinds":["landing","no_landing"],"issue":"landing_constraint_conflict"},
+    {"id":"C22","text":"去施工路口，不要靠近建筑","kinds":[],"issue":"unresolved_negative_constraint"},
+    {"id":"C23","text":"去施工路口，不要降落，不要靠近建筑","kinds":["no_landing"],"issue":"unresolved_negative_constraint"},
+    {"id":"C24","text":"依次检查施工路口和新城社区，每处停留10秒，不要降落","kinds":["order","dwell","no_landing"]}
+  ]
+}

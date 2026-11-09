@@ -1,0 +1,8 @@
+{
+  "dateAsiaShanghai": "2026-11-08",
+  "status": "result_interrupted_by_expected_beforeunload_during_cleanup",
+  "scope": "First browser batch created screenshots and one actual assistant draft. No real human approval was produced.",
+  "cause": "The test left an edited draft dirty before its final reload; the browser tool yielded to the expected beforeunload dialog before returning aggregate results.",
+  "correction": "The final cleanup explicitly saves the test draft first, restores the exact original localStorage value, then reloads without leaving unsaved changes.",
+  "productionUiChangedForThisCorrection": false
+}

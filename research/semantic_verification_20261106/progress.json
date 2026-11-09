@@ -1,0 +1,43 @@
+{
+  "stage": "P2.1A",
+  "dateAsiaShanghai": "2026-11-06",
+  "state": "preparation_complete_calibration_pending",
+  "runtimeVersion": "0.4.17",
+  "priorStage": "P2.0 complete, verified without rerunning acceptance",
+  "work": [
+    "Read-only inventory",
+    "Condition-label protocol",
+    "Global split leakage checks",
+    "Offline baseline and conservative calibration/evaluation preparation"
+  ],
+  "boundaries": {
+    "newFlight": false,
+    "newCapture": false,
+    "paidApi": false,
+    "training": false,
+    "runtimeEvidence": false
+  },
+  "resume": [
+    "Keep P2.0 and dataset_v1 immutable; use handoff and fresh runtime identity",
+    "Review initial image-condition examples and region definition; create a new label/data version with independent reviewer basis",
+    "Review spatial/template/near-neighbor grouping; acquire additional independent coverage only under the applicable new request/validation scope",
+    "Use calibration data only to freeze verifier/scope/thresholds, then evaluate independent test; preserve unknown if insufficient",
+    "After semantic production/source adapter validation, continue P2.2 software review and bounded recapture; Q13 component remains to be selected"
+  ],
+  "completedAt": "2026-11-06T12:15:20.841864+00:00",
+  "overallP21": "in_progress_not_calibrated",
+  "checks": {
+    "python311": 36,
+    "native38": 36,
+    "packageChecks": 10,
+    "preservation": true
+  },
+  "evidence": [
+    "context_audit.json",
+    "inventory.json",
+    "offline_audit_final.json",
+    "checks_final/checks.json",
+    "package_checks.json",
+    "closeout.json"
+  ]
+}

@@ -1,0 +1,356 @@
+{
+  "schemaVersion": "1.0",
+  "ruleVersion": "p20-evidence-r1",
+  "verificationId": "verification-c93f7d4c34dab925962e7633694ed134",
+  "createdAt": "2026-11-06T04:00:40.099562+00:00",
+  "asOf": "2026-11-06T04:00:40.099562+00:00",
+  "source": {
+    "kind": "observation_task",
+    "id": "observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf",
+    "runId": "vertical-ed66cab6882046958ca15cad6ab45c7a"
+  },
+  "subject": "operational_flow",
+  "contractSha256": "57f910500c7431e603dc3ea4d2aaccdf0a63cfd3cda930922b948fdc8ea517e6",
+  "sourceFingerprint": "74fe26fb7c7cbfb8fb765135c616d9c83d13ab032fb0204b84f94b8ed84030bc",
+  "sourceSummary": {
+    "sourceRecordSha256": "7370f9821c51fff08192190452e9e92da29cd31e3b310e1d7e7b19f98b39a2e8",
+    "eventPrefix": 449,
+    "eventPrefixKind": "native_event_count",
+    "eventPrefixSha256": "7e93921a9363fcdfa5f7b0399ce6c57e0854b3fd6dcf508909d964470b3046b3",
+    "files": {
+      "observation_tasks/observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf.json": "7370f9821c51fff08192190452e9e92da29cd31e3b310e1d7e7b19f98b39a2e8",
+      "vertical_trials/vertical-ed66cab6882046958ca15cad6ab45c7a/state.json": "0622ebce376865e4268f6406fb9d15c3b6372c5d3bcab02e404459ce536985c7",
+      "vertical_trials/vertical-ed66cab6882046958ca15cad6ab45c7a/events.jsonl": "4f0647019215dfce4134d7589dfb5209b1ecbcace2857ac51db29427c6e54fbf",
+      "motion_captures/vertical-ed66cab6882046958ca15cad6ab45c7a/events.jsonl": "a03956ff495b79c4f385f2c3f21c5c0d75f7856da38cbad8cfc0bcdcc144f4b2",
+      "motion_captures/vertical-ed66cab6882046958ca15cad6ab45c7a/state.json": "69c74fef5c741f2695b6f7d1342796e0a51fc64dbfa2c60ac4c063523b9343d9",
+      "motion_captures/vertical-ed66cab6882046958ca15cad6ab45c7a/observations/obs-2ba0bfb46e044e85bad6a6c23c667c0f/rgb.png": "b6b328387f4b8b8a7fc02c2823b2eb13322632ddec8fc590e98cba9fc31bc923",
+      "motion_captures/vertical-ed66cab6882046958ca15cad6ab45c7a/observations/obs-2ba0bfb46e044e85bad6a6c23c667c0f/depth_planar.npy": "a39aea52b662ff9eb34641bdcd22962c74b5993cbb8ffe3527d4a544e7de6f01",
+      "motion_captures/vertical-ed66cab6882046958ca15cad6ab45c7a/observations/obs-2ba0bfb46e044e85bad6a6c23c667c0f/metadata.json": "ad26ee3a6aa857e8c0e7210810b483e100209fd1f70afceca9d278d44a3650ff"
+    },
+    "contractSha256": "57f910500c7431e603dc3ea4d2aaccdf0a63cfd3cda930922b948fdc8ea517e6"
+  },
+  "graph": {
+    "schemaVersion": "1.0",
+    "source": {
+      "kind": "observation_task",
+      "id": "observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf",
+      "runId": "vertical-ed66cab6882046958ca15cad6ab45c7a"
+    },
+    "nodes": [
+      {
+        "nodeId": "checkpoint",
+        "label": "观察点已实际到访",
+        "predicate": "checkpoint_visited",
+        "temporalScope": "historical_fact",
+        "requiresCalibration": false,
+        "requiredBindings": [
+          "profileSha256",
+          "sceneGenerationSha256",
+          "planSha256",
+          "settingsSha256",
+          "commandId"
+        ],
+        "hardConstraint": false
+      },
+      {
+        "nodeId": "rgbd",
+        "label": "同一次观察的RGBD工件已保存",
+        "predicate": "rgbd_recorded",
+        "temporalScope": "historical_fact",
+        "requiresCalibration": false,
+        "requiredBindings": [
+          "profileSha256",
+          "sceneGenerationSha256",
+          "planSha256",
+          "settingsSha256",
+          "commandId"
+        ],
+        "hardConstraint": false
+      },
+      {
+        "nodeId": "return",
+        "label": "已返回原基地",
+        "predicate": "original_home_reached",
+        "temporalScope": "historical_fact",
+        "requiresCalibration": false,
+        "requiredBindings": [
+          "profileSha256",
+          "sceneGenerationSha256",
+          "planSha256",
+          "settingsSha256",
+          "commandId"
+        ],
+        "hardConstraint": false
+      },
+      {
+        "nodeId": "release",
+        "label": "已接地、停止并释放控制",
+        "predicate": "native_ground_and_api_release",
+        "temporalScope": "historical_fact",
+        "requiresCalibration": false,
+        "requiredBindings": [
+          "profileSha256",
+          "sceneGenerationSha256",
+          "planSha256",
+          "settingsSha256",
+          "commandId"
+        ],
+        "hardConstraint": false
+      }
+    ],
+    "edges": [
+      {
+        "from": "checkpoint",
+        "to": "rgbd",
+        "kind": "order"
+      },
+      {
+        "from": "rgbd",
+        "to": "return",
+        "kind": "order"
+      },
+      {
+        "from": "return",
+        "to": "release",
+        "kind": "order"
+      }
+    ],
+    "requiredNodeIds": [
+      "checkpoint",
+      "rgbd",
+      "return",
+      "release"
+    ],
+    "graphId": "graph-e16f306477b3a471cd5c89f9e8e17dc6"
+  },
+  "context": {
+    "source": {
+      "kind": "observation_task",
+      "id": "observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf",
+      "runId": "vertical-ed66cab6882046958ca15cad6ab45c7a"
+    },
+    "bindings": {
+      "contractSha256": "57f910500c7431e603dc3ea4d2aaccdf0a63cfd3cda930922b948fdc8ea517e6",
+      "profileSha256": "dc661fe3ec0f85f8b54fe1b5656cbacb42d8e84fafec98f886b041929ce11803",
+      "sceneGenerationSha256": "4efe3e9f2364dc5dca792aa654e88d7fde3f0a822f77380ca877b0486f8a8040",
+      "planSha256": "7fc532124fece6c480cc6793a7fd836878a554e0b5f2c305cc8e531551647f4c",
+      "settingsSha256": "0376e14c46ad1b0c22d9c3cabf974954f8f987c736db7d9ad229bb86fc512e1c",
+      "commandId": "command-9e276a137ef249d7860b30bf656b75f9"
+    }
+  },
+  "evidence": [
+    {
+      "evidenceId": "native-checkpoint",
+      "nodeId": "checkpoint",
+      "source": {
+        "kind": "observation_task",
+        "id": "observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf",
+        "runId": "vertical-ed66cab6882046958ca15cad6ab45c7a"
+      },
+      "bindings": {
+        "contractSha256": "57f910500c7431e603dc3ea4d2aaccdf0a63cfd3cda930922b948fdc8ea517e6",
+        "profileSha256": "dc661fe3ec0f85f8b54fe1b5656cbacb42d8e84fafec98f886b041929ce11803",
+        "sceneGenerationSha256": "4efe3e9f2364dc5dca792aa654e88d7fde3f0a822f77380ca877b0486f8a8040",
+        "planSha256": "7fc532124fece6c480cc6793a7fd836878a554e0b5f2c305cc8e531551647f4c",
+        "settingsSha256": "0376e14c46ad1b0c22d9c3cabf974954f8f987c736db7d9ad229bb86fc512e1c",
+        "commandId": "command-9e276a137ef249d7860b30bf656b75f9"
+      },
+      "verdict": "satisfied",
+      "authority": "verified_execution",
+      "availableAt": "2026-10-31T04:12:17.883724+00:00",
+      "occurredAt": "2026-10-31T04:12:17.883724+00:00",
+      "artifactRefs": [
+        {
+          "kind": "native_event",
+          "runId": "vertical-ed66cab6882046958ca15cad6ab45c7a",
+          "event": "capture_window_opened"
+        }
+      ]
+    },
+    {
+      "evidenceId": "native-rgbd",
+      "nodeId": "rgbd",
+      "source": {
+        "kind": "observation_task",
+        "id": "observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf",
+        "runId": "vertical-ed66cab6882046958ca15cad6ab45c7a"
+      },
+      "bindings": {
+        "contractSha256": "57f910500c7431e603dc3ea4d2aaccdf0a63cfd3cda930922b948fdc8ea517e6",
+        "profileSha256": "dc661fe3ec0f85f8b54fe1b5656cbacb42d8e84fafec98f886b041929ce11803",
+        "sceneGenerationSha256": "4efe3e9f2364dc5dca792aa654e88d7fde3f0a822f77380ca877b0486f8a8040",
+        "planSha256": "7fc532124fece6c480cc6793a7fd836878a554e0b5f2c305cc8e531551647f4c",
+        "settingsSha256": "0376e14c46ad1b0c22d9c3cabf974954f8f987c736db7d9ad229bb86fc512e1c",
+        "commandId": "command-9e276a137ef249d7860b30bf656b75f9"
+      },
+      "verdict": "satisfied",
+      "authority": "verified_artifact",
+      "availableAt": "2026-10-31T04:12:18.267596+00:00",
+      "occurredAt": "2026-10-31T04:12:18.267596+00:00",
+      "artifactRefs": [
+        {
+          "kind": "motion_artifact",
+          "observationId": "obs-2ba0bfb46e044e85bad6a6c23c667c0f",
+          "name": "rgb.png",
+          "sha256": "b6b328387f4b8b8a7fc02c2823b2eb13322632ddec8fc590e98cba9fc31bc923"
+        },
+        {
+          "kind": "motion_artifact",
+          "observationId": "obs-2ba0bfb46e044e85bad6a6c23c667c0f",
+          "name": "depth_planar.npy",
+          "sha256": "a39aea52b662ff9eb34641bdcd22962c74b5993cbb8ffe3527d4a544e7de6f01"
+        },
+        {
+          "kind": "motion_artifact",
+          "observationId": "obs-2ba0bfb46e044e85bad6a6c23c667c0f",
+          "name": "metadata.json",
+          "sha256": "ad26ee3a6aa857e8c0e7210810b483e100209fd1f70afceca9d278d44a3650ff"
+        }
+      ]
+    },
+    {
+      "evidenceId": "native-home-return",
+      "nodeId": "return",
+      "source": {
+        "kind": "observation_task",
+        "id": "observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf",
+        "runId": "vertical-ed66cab6882046958ca15cad6ab45c7a"
+      },
+      "bindings": {
+        "contractSha256": "57f910500c7431e603dc3ea4d2aaccdf0a63cfd3cda930922b948fdc8ea517e6",
+        "profileSha256": "dc661fe3ec0f85f8b54fe1b5656cbacb42d8e84fafec98f886b041929ce11803",
+        "sceneGenerationSha256": "4efe3e9f2364dc5dca792aa654e88d7fde3f0a822f77380ca877b0486f8a8040",
+        "planSha256": "7fc532124fece6c480cc6793a7fd836878a554e0b5f2c305cc8e531551647f4c",
+        "settingsSha256": "0376e14c46ad1b0c22d9c3cabf974954f8f987c736db7d9ad229bb86fc512e1c",
+        "commandId": "command-9e276a137ef249d7860b30bf656b75f9"
+      },
+      "verdict": "satisfied",
+      "authority": "verified_execution",
+      "availableAt": "2026-10-31T04:12:27.134682+00:00",
+      "occurredAt": "2026-10-31T04:12:27.134682+00:00",
+      "artifactRefs": [
+        {
+          "kind": "native_event",
+          "runId": "vertical-ed66cab6882046958ca15cad6ab45c7a",
+          "event": "horizontal_handoff"
+        }
+      ]
+    },
+    {
+      "evidenceId": "native-ground-release",
+      "nodeId": "release",
+      "source": {
+        "kind": "observation_task",
+        "id": "observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf",
+        "runId": "vertical-ed66cab6882046958ca15cad6ab45c7a"
+      },
+      "bindings": {
+        "contractSha256": "57f910500c7431e603dc3ea4d2aaccdf0a63cfd3cda930922b948fdc8ea517e6",
+        "profileSha256": "dc661fe3ec0f85f8b54fe1b5656cbacb42d8e84fafec98f886b041929ce11803",
+        "sceneGenerationSha256": "4efe3e9f2364dc5dca792aa654e88d7fde3f0a822f77380ca877b0486f8a8040",
+        "planSha256": "7fc532124fece6c480cc6793a7fd836878a554e0b5f2c305cc8e531551647f4c",
+        "settingsSha256": "0376e14c46ad1b0c22d9c3cabf974954f8f987c736db7d9ad229bb86fc512e1c",
+        "commandId": "command-9e276a137ef249d7860b30bf656b75f9"
+      },
+      "verdict": "satisfied",
+      "authority": "verified_execution",
+      "availableAt": "2026-10-31T04:12:47.963611+00:00",
+      "occurredAt": "2026-10-31T04:12:47.963611+00:00",
+      "artifactRefs": [
+        {
+          "kind": "native_event",
+          "runId": "vertical-ed66cab6882046958ca15cad6ab45c7a",
+          "event": "trial_finished"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "schemaVersion": "1.0",
+    "source": {
+      "kind": "observation_task",
+      "id": "observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf",
+      "runId": "vertical-ed66cab6882046958ca15cad6ab45c7a"
+    },
+    "asOf": "2026-11-06T04:00:40.099562+00:00",
+    "nodes": [
+      {
+        "nodeId": "checkpoint",
+        "state": "satisfied",
+        "factState": "satisfied",
+        "reasons": [],
+        "acceptedEvidenceIds": [
+          "native-checkpoint"
+        ],
+        "rejectedEvidence": [],
+        "occurredAt": "2026-10-31T04:12:17.883724+00:00"
+      },
+      {
+        "nodeId": "rgbd",
+        "state": "satisfied",
+        "factState": "satisfied",
+        "reasons": [],
+        "acceptedEvidenceIds": [
+          "native-rgbd"
+        ],
+        "rejectedEvidence": [],
+        "occurredAt": "2026-10-31T04:12:18.267596+00:00"
+      },
+      {
+        "nodeId": "return",
+        "state": "satisfied",
+        "factState": "satisfied",
+        "reasons": [],
+        "acceptedEvidenceIds": [
+          "native-home-return"
+        ],
+        "rejectedEvidence": [],
+        "occurredAt": "2026-10-31T04:12:27.134682+00:00"
+      },
+      {
+        "nodeId": "release",
+        "state": "satisfied",
+        "factState": "satisfied",
+        "reasons": [],
+        "acceptedEvidenceIds": [
+          "native-ground-release"
+        ],
+        "rejectedEvidence": [],
+        "occurredAt": "2026-10-31T04:12:47.963611+00:00"
+      }
+    ],
+    "overallState": "satisfied",
+    "missingNodeIds": [],
+    "violatedNodeIds": [],
+    "executionEligible": false,
+    "acceptedAsCompletionEvidence": false
+  },
+  "semanticSummary": {
+    "state": "unknown",
+    "reason": "semantic_target_not_defined_in_fixed_template"
+  },
+  "sourceIssues": [],
+  "comparison": {
+    "previousVerificationId": "verification-d3ea98662707435b2f40b28a2bff771b",
+    "changedNodeIds": [],
+    "impact": {
+      "changedNodeIds": [],
+      "evidenceAffectedNodeIds": [],
+      "orderRecheckNodeIds": [],
+      "unaffectedNodeIds": [
+        "checkpoint",
+        "rgbd",
+        "return",
+        "release"
+      ],
+      "executionEligible": false,
+      "actionsSelected": []
+    }
+  },
+  "snapshotOnly": true,
+  "executionEligible": false,
+  "acceptedAsCompletionEvidence": false,
+  "newSensorRequests": 0,
+  "newInferenceRequests": 0,
+  "artifactBytesRead": 2336201
+}

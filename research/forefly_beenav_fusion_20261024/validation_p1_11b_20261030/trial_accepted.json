@@ -1,0 +1,9 @@
+{
+  "runId": "vertical-9f992824323c475089219fc9751f81d7",
+  "executorInstance": "1a855a25aef24b5aa7e5c689f1744c4d",
+  "ttlSeconds": 3.0,
+  "state": "queued",
+  "profileAgeSeconds": 6.023615,
+  "scope": "native_horizontal_out_and_back_trial_only",
+  "captureMode": "checkpoint_rgbd_once"
+}

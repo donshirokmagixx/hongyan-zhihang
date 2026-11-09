@@ -1,0 +1,145 @@
+{
+  "passed": true,
+  "missionId": "mission-22cc2425e7d74b31b5c08c93eeaca8ba",
+  "runId": "run-2ca311549a39456a83a97a8b0ad121df",
+  "runtimeVersion": "0.3.0",
+  "observations": 3,
+  "rgbAndDepth": [
+    640,
+    360
+  ],
+  "sensorSkewNs": [
+    3000064,
+    3000064,
+    0
+  ],
+  "globalSettingsUnchanged": true,
+  "geometryReprojection": {
+    "u": 320.0,
+    "v": 269.99999999999994,
+    "depthPlanar": 0.8232421875000001
+  },
+  "encodings": [
+    {
+      "observationId": "obs-f274e65ea07641d39ae957082afe3c84",
+      "elapsedMs": 29734.0,
+      "encoderVersion": "openclip:1a25a446712ba5ee05982a381eed697ef9b435cf",
+      "ranking": [
+        {
+          "text": "a city street",
+          "cosineSimilarity": 0.2890576422214508
+        },
+        {
+          "text": "a fountain",
+          "cosineSimilarity": 0.17394231259822845
+        },
+        {
+          "text": "a rooftop with solar panels",
+          "cosineSimilarity": 0.12652626633644104
+        }
+      ]
+    },
+    {
+      "observationId": "obs-b33477aa0c724e4ebc609a49965384c3",
+      "elapsedMs": 313.0,
+      "encoderVersion": "openclip:1a25a446712ba5ee05982a381eed697ef9b435cf",
+      "ranking": [
+        {
+          "text": "a city street",
+          "cosineSimilarity": 0.28802910447120667
+        },
+        {
+          "text": "a fountain",
+          "cosineSimilarity": 0.19302858412265778
+        },
+        {
+          "text": "a rooftop with solar panels",
+          "cosineSimilarity": 0.1352252960205078
+        }
+      ]
+    },
+    {
+      "observationId": "obs-2991ab13a30544bda5db70b15a122fd0",
+      "elapsedMs": 297.0,
+      "encoderVersion": "openclip:1a25a446712ba5ee05982a381eed697ef9b435cf",
+      "ranking": [
+        {
+          "text": "a city street",
+          "cosineSimilarity": 0.29228806495666504
+        },
+        {
+          "text": "a fountain",
+          "cosineSimilarity": 0.1800020933151245
+        },
+        {
+          "text": "a rooftop with solar panels",
+          "cosineSimilarity": 0.1399966925382614
+        }
+      ]
+    }
+  ],
+  "detector": {
+    "encoderVersion": "grounding_dino:a2bb814dd30d776dcf7e30523b00659f4f141c71",
+    "elapsedMs": 13860.0,
+    "count": 5,
+    "detections": [
+      {
+        "label": "tree",
+        "score": 0.6917192935943604,
+        "box": [
+          193.64105224609375,
+          40.16261291503906,
+          284.79400634765625,
+          177.41781616210938
+        ]
+      },
+      {
+        "label": "building",
+        "score": 0.36621126532554626,
+        "box": [
+          9.107446670532227,
+          48.73448944091797,
+          222.1479034423828,
+          181.02015686035156
+        ]
+      },
+      {
+        "label": "tree",
+        "score": 0.38164907693862915,
+        "box": [
+          0.16206979751586914,
+          42.61363220214844,
+          30.615203857421875,
+          168.499267578125
+        ]
+      },
+      {
+        "label": "building",
+        "score": 0.3741220533847809,
+        "box": [
+          335.78668212890625,
+          0.11183202266693115,
+          482.44024658203125,
+          178.82240295410156
+        ]
+      },
+      {
+        "label": "building",
+        "score": 0.3676674962043762,
+        "box": [
+          581.7022094726562,
+          0.06817102432250977,
+          639.52587890625,
+          185.6937713623047
+        ]
+      }
+    ]
+  },
+  "exportedFeatures": 3,
+  "datasetSplit": "unassigned",
+  "futureLabels": "not_reviewed",
+  "flightExecuted": false,
+  "onlineModelRequests": 0,
+  "trainedModels": 0,
+  "scope": "same-session ground data and frozen-model plumbing, not recognition accuracy or mission success"
+}

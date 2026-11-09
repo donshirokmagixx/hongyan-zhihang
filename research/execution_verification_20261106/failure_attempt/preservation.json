@@ -1,0 +1,36 @@
+{
+  "recordedAt": "2026-11-06T11:54:33.138740+08:00",
+  "baselineUnchanged": true,
+  "changedBaselineKeys": [],
+  "checkedBaselineKeys": [
+    "workspace",
+    "missions",
+    "events",
+    "execution_diagnostics",
+    "geometry_surveys",
+    "leaseCount",
+    "cameraJobs",
+    "artifactHashes",
+    "globalSettingsSha256",
+    "scene",
+    "previousArchiveHashes"
+  ],
+  "fileDelta": {
+    "changed": [],
+    "removed": [],
+    "added": [
+      "task_verifications/verification-d3ea98662707435b2f40b28a2bff771b.json"
+    ]
+  },
+  "unexpectedNewFiles": [],
+  "expectedNewSidecars": [
+    "task_verifications/verification-d3ea98662707435b2f40b28a2bff771b.json"
+  ],
+  "excludedVolatilePhysicalFiles": [
+    "runtime.sqlite3-shm",
+    "runtime.sqlite3-wal"
+  ],
+  "databaseScope": "all baseline logical rows and primary database bytes",
+  "ownershipLocks": "existing size checked; live Windows byte-range locks are not read",
+  "sourceRecordsUnchanged": true
+}

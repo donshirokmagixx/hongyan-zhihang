@@ -1,0 +1,20 @@
+[
+  {
+    "name": "rgb.png",
+    "status": 200,
+    "bytes": 441954,
+    "sha256": "b6b328387f4b8b8a7fc02c2823b2eb13322632ddec8fc590e98cba9fc31bc923"
+  },
+  {
+    "name": "depth_planar.npy",
+    "status": 200,
+    "bytes": 921728,
+    "sha256": "a39aea52b662ff9eb34641bdcd22962c74b5993cbb8ffe3527d4a544e7de6f01"
+  },
+  {
+    "name": "metadata.json",
+    "status": 200,
+    "bytes": 6625,
+    "sha256": "ad26ee3a6aa857e8c0e7210810b483e100209fd1f70afceca9d278d44a3650ff"
+  }
+]

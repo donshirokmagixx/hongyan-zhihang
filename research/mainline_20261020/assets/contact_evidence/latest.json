@@ -1,0 +1,1165 @@
+{
+  "id": "contact-21f5d6fe3dcc46db84e74e3f12645bde",
+  "recordedAt": "2026-10-26T12:49:13.295963+00:00",
+  "artifactSha256": "ff0183917ade226dc2f272c1b891022e461a6c8edf3546ac62018e5dc99c984e",
+  "scope": "ground_contact_diagnostic_only",
+  "executionEligible": false,
+  "summary": {
+    "sourceEnvironmentId": "environment-01ece81781bd4f0c8de909543405f715",
+    "probeMode": "refined_current",
+    "resolutionMeters": 0.125,
+    "supportCandidate": {
+      "state": "candidate",
+      "scope": "annular_surface_candidate_not_registered_ground",
+      "annulusInnerRadiusMeters": 1.0,
+      "annulusOuterRadiusMeters": 2.0,
+      "expectedColumns": 604,
+      "coveredColumns": 604,
+      "supportedColumns": 604,
+      "supportRatio": 1.0,
+      "resolutionUncertaintyMeters": 0.125,
+      "coverageComplete": true,
+      "topFaceRangeNed": {
+        "min": 1.75,
+        "max": 1.75
+      },
+      "terrainSurfaceIntervalNed": [
+        1.75,
+        1.875
+      ],
+      "bodyAltitudeIntervalMeters": {
+        "min": 0.1398768424987793,
+        "max": 0.2648768424987793
+      },
+      "planeSpreadMeters": 0.0,
+      "minimumPlaneClearRiseMeters": 0.9101231575012205,
+      "reasons": [
+        "flat_annular_surface_candidate_only",
+        "ground_and_own_vehicle_attribution_unverified"
+      ],
+      "executionEligible": false,
+      "searchBandNed": {
+        "min": 1.1101231575012207,
+        "max": 2.6101231575012207
+      }
+    },
+    "handoverSuggestion": {
+      "state": "unknown",
+      "minimumTestedRiseMeters": null,
+      "pose": null,
+      "result": null,
+      "contactPhaseGap": null,
+      "completeTakeoffPathVerified": false,
+      "executionEligible": false,
+      "reason": "当前临时半径小于资产局部凸包参考；原假设下的高度只保留为诊断对照"
+    },
+    "contactStatus": "blocked",
+    "airborneCandidates": [
+      {
+        "phase": "airborne_candidate",
+        "riseMeters": 0.0,
+        "centerPose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.6101231575012207
+        },
+        "sweptBounds": {
+          "id": "airborne-rise-0.0",
+          "min": [
+            -1.2500000458955753,
+            -1.2500000548362706,
+            -2.55
+          ],
+          "max": [
+            1.25,
+            1.25,
+            2.6601231575012205
+          ]
+        },
+        "result": {
+          "candidateId": "airborne-rise-0.0",
+          "frame": "vehicle_local_ned",
+          "status": "blocked",
+          "coverageComplete": true,
+          "intersectingCellCount": 20812,
+          "occupiedIntersectionCount": 2152,
+          "reasons": [
+            "sampled_pawn_blocking_collision_intersection"
+          ],
+          "executionEligible": false,
+          "acceptedAsCompletionEvidence": false,
+          "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+        },
+        "clearsSupportInterval": false,
+        "supportClearanceIntervalMeters": {
+          "min": -0.9101231575012205,
+          "max": -0.7851231575012205
+        },
+        "overshootsTarget": false,
+        "omittedContactSegment": {
+          "startPose": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.4836270635405526e-08,
+            "z": 1.6101231575012207
+          },
+          "endPose": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.4836270635405526e-08,
+            "z": 1.6101231575012207
+          },
+          "sweptBounds": {
+            "id": "contact-gap-0.0",
+            "min": [
+              -1.2500000458955753,
+              -1.2500000548362706,
+              0.5601231575012207
+            ],
+            "max": [
+              1.2499999541044247,
+              1.2499999451637294,
+              2.6601231575012205
+            ]
+          },
+          "result": {
+            "candidateId": "contact-gap-0.0",
+            "frame": "vehicle_local_ned",
+            "status": "blocked",
+            "coverageComplete": true,
+            "intersectingCellCount": 7938,
+            "occupiedIntersectionCount": 1980,
+            "reasons": [
+              "sampled_pawn_blocking_collision_intersection"
+            ],
+            "executionEligible": false,
+            "acceptedAsCompletionEvidence": false,
+            "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+          },
+          "unresolved": true
+        },
+        "executionEligible": false
+      },
+      {
+        "phase": "airborne_candidate",
+        "riseMeters": 0.25,
+        "centerPose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.3601231575012207
+        },
+        "sweptBounds": {
+          "id": "airborne-rise-0.25",
+          "min": [
+            -1.2500000458955753,
+            -1.2500000548362706,
+            -2.55
+          ],
+          "max": [
+            1.25,
+            1.25,
+            2.4101231575012205
+          ]
+        },
+        "result": {
+          "candidateId": "airborne-rise-0.25",
+          "frame": "vehicle_local_ned",
+          "status": "blocked",
+          "coverageComplete": true,
+          "intersectingCellCount": 19844,
+          "occupiedIntersectionCount": 2152,
+          "reasons": [
+            "sampled_pawn_blocking_collision_intersection"
+          ],
+          "executionEligible": false,
+          "acceptedAsCompletionEvidence": false,
+          "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+        },
+        "clearsSupportInterval": false,
+        "supportClearanceIntervalMeters": {
+          "min": -0.6601231575012205,
+          "max": -0.5351231575012205
+        },
+        "overshootsTarget": false,
+        "omittedContactSegment": {
+          "startPose": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.4836270635405526e-08,
+            "z": 1.6101231575012207
+          },
+          "endPose": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.4836270635405526e-08,
+            "z": 1.3601231575012207
+          },
+          "sweptBounds": {
+            "id": "contact-gap-0.25",
+            "min": [
+              -1.2500000458955753,
+              -1.2500000548362706,
+              0.31012315750122066
+            ],
+            "max": [
+              1.2499999541044247,
+              1.2499999451637294,
+              2.6601231575012205
+            ]
+          },
+          "result": {
+            "candidateId": "contact-gap-0.25",
+            "frame": "vehicle_local_ned",
+            "status": "blocked",
+            "coverageComplete": true,
+            "intersectingCellCount": 8820,
+            "occupiedIntersectionCount": 1980,
+            "reasons": [
+              "sampled_pawn_blocking_collision_intersection"
+            ],
+            "executionEligible": false,
+            "acceptedAsCompletionEvidence": false,
+            "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+          },
+          "unresolved": true
+        },
+        "executionEligible": false
+      },
+      {
+        "phase": "airborne_candidate",
+        "riseMeters": 0.5,
+        "centerPose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.1101231575012207
+        },
+        "sweptBounds": {
+          "id": "airborne-rise-0.5",
+          "min": [
+            -1.2500000458955753,
+            -1.2500000548362706,
+            -2.55
+          ],
+          "max": [
+            1.25,
+            1.25,
+            2.1601231575012205
+          ]
+        },
+        "result": {
+          "candidateId": "airborne-rise-0.5",
+          "frame": "vehicle_local_ned",
+          "status": "blocked",
+          "coverageComplete": true,
+          "intersectingCellCount": 18876,
+          "occupiedIntersectionCount": 2152,
+          "reasons": [
+            "sampled_pawn_blocking_collision_intersection"
+          ],
+          "executionEligible": false,
+          "acceptedAsCompletionEvidence": false,
+          "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+        },
+        "clearsSupportInterval": false,
+        "supportClearanceIntervalMeters": {
+          "min": -0.4101231575012205,
+          "max": -0.2851231575012205
+        },
+        "overshootsTarget": false,
+        "omittedContactSegment": {
+          "startPose": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.4836270635405526e-08,
+            "z": 1.6101231575012207
+          },
+          "endPose": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.4836270635405526e-08,
+            "z": 1.1101231575012207
+          },
+          "sweptBounds": {
+            "id": "contact-gap-0.5",
+            "min": [
+              -1.2500000458955753,
+              -1.2500000548362706,
+              0.06012315750122066
+            ],
+            "max": [
+              1.2499999541044247,
+              1.2499999451637294,
+              2.6601231575012205
+            ]
+          },
+          "result": {
+            "candidateId": "contact-gap-0.5",
+            "frame": "vehicle_local_ned",
+            "status": "blocked",
+            "coverageComplete": true,
+            "intersectingCellCount": 9702,
+            "occupiedIntersectionCount": 1980,
+            "reasons": [
+              "sampled_pawn_blocking_collision_intersection"
+            ],
+            "executionEligible": false,
+            "acceptedAsCompletionEvidence": false,
+            "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+          },
+          "unresolved": true
+        },
+        "executionEligible": false
+      },
+      {
+        "phase": "airborne_candidate",
+        "riseMeters": 0.75,
+        "centerPose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.8601231575012207
+        },
+        "sweptBounds": {
+          "id": "airborne-rise-0.75",
+          "min": [
+            -1.2500000458955753,
+            -1.2500000548362706,
+            -2.55
+          ],
+          "max": [
+            1.25,
+            1.25,
+            1.9101231575012207
+          ]
+        },
+        "result": {
+          "candidateId": "airborne-rise-0.75",
+          "frame": "vehicle_local_ned",
+          "status": "blocked",
+          "coverageComplete": true,
+          "intersectingCellCount": 17908,
+          "occupiedIntersectionCount": 1184,
+          "reasons": [
+            "sampled_pawn_blocking_collision_intersection"
+          ],
+          "executionEligible": false,
+          "acceptedAsCompletionEvidence": false,
+          "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+        },
+        "clearsSupportInterval": false,
+        "supportClearanceIntervalMeters": {
+          "min": -0.16012315750122075,
+          "max": -0.03512315750122075
+        },
+        "overshootsTarget": false,
+        "omittedContactSegment": {
+          "startPose": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.4836270635405526e-08,
+            "z": 1.6101231575012207
+          },
+          "endPose": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.4836270635405526e-08,
+            "z": 0.8601231575012207
+          },
+          "sweptBounds": {
+            "id": "contact-gap-0.75",
+            "min": [
+              -1.2500000458955753,
+              -1.2500000548362706,
+              -0.18987684249877934
+            ],
+            "max": [
+              1.2499999541044247,
+              1.2499999451637294,
+              2.6601231575012205
+            ]
+          },
+          "result": {
+            "candidateId": "contact-gap-0.75",
+            "frame": "vehicle_local_ned",
+            "status": "blocked",
+            "coverageComplete": true,
+            "intersectingCellCount": 10584,
+            "occupiedIntersectionCount": 1980,
+            "reasons": [
+              "sampled_pawn_blocking_collision_intersection"
+            ],
+            "executionEligible": false,
+            "acceptedAsCompletionEvidence": false,
+            "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+          },
+          "unresolved": true
+        },
+        "executionEligible": false
+      },
+      {
+        "phase": "airborne_candidate",
+        "riseMeters": 1.0,
+        "centerPose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.6101231575012207
+        },
+        "sweptBounds": {
+          "id": "airborne-rise-1.0",
+          "min": [
+            -1.2500000458955753,
+            -1.2500000548362706,
+            -2.55
+          ],
+          "max": [
+            1.25,
+            1.25,
+            1.6601231575012207
+          ]
+        },
+        "result": {
+          "candidateId": "airborne-rise-1.0",
+          "frame": "vehicle_local_ned",
+          "status": "blocked",
+          "coverageComplete": true,
+          "intersectingCellCount": 16940,
+          "occupiedIntersectionCount": 216,
+          "reasons": [
+            "sampled_pawn_blocking_collision_intersection"
+          ],
+          "executionEligible": false,
+          "acceptedAsCompletionEvidence": false,
+          "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+        },
+        "clearsSupportInterval": true,
+        "supportClearanceIntervalMeters": {
+          "min": 0.08987684249877925,
+          "max": 0.21487684249877925
+        },
+        "overshootsTarget": false,
+        "omittedContactSegment": {
+          "startPose": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.4836270635405526e-08,
+            "z": 1.6101231575012207
+          },
+          "endPose": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.4836270635405526e-08,
+            "z": 0.6101231575012207
+          },
+          "sweptBounds": {
+            "id": "contact-gap-1.0",
+            "min": [
+              -1.2500000458955753,
+              -1.2500000548362706,
+              -0.43987684249877934
+            ],
+            "max": [
+              1.2499999541044247,
+              1.2499999451637294,
+              2.6601231575012205
+            ]
+          },
+          "result": {
+            "candidateId": "contact-gap-1.0",
+            "frame": "vehicle_local_ned",
+            "status": "blocked",
+            "coverageComplete": true,
+            "intersectingCellCount": 11466,
+            "occupiedIntersectionCount": 1980,
+            "reasons": [
+              "sampled_pawn_blocking_collision_intersection"
+            ],
+            "executionEligible": false,
+            "acceptedAsCompletionEvidence": false,
+            "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+          },
+          "unresolved": true
+        },
+        "executionEligible": false
+      },
+      {
+        "phase": "airborne_candidate",
+        "riseMeters": 1.25,
+        "centerPose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.3601231575012207
+        },
+        "sweptBounds": {
+          "id": "airborne-rise-1.25",
+          "min": [
+            -1.2500000458955753,
+            -1.2500000548362706,
+            -2.55
+          ],
+          "max": [
+            1.25,
+            1.25,
+            1.4101231575012207
+          ]
+        },
+        "result": {
+          "candidateId": "airborne-rise-1.25",
+          "frame": "vehicle_local_ned",
+          "status": "blocked",
+          "coverageComplete": true,
+          "intersectingCellCount": 15972,
+          "occupiedIntersectionCount": 64,
+          "reasons": [
+            "sampled_pawn_blocking_collision_intersection"
+          ],
+          "executionEligible": false,
+          "acceptedAsCompletionEvidence": false,
+          "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+        },
+        "clearsSupportInterval": true,
+        "supportClearanceIntervalMeters": {
+          "min": 0.33987684249877925,
+          "max": 0.46487684249877925
+        },
+        "overshootsTarget": false,
+        "omittedContactSegment": {
+          "startPose": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.4836270635405526e-08,
+            "z": 1.6101231575012207
+          },
+          "endPose": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.4836270635405526e-08,
+            "z": 0.3601231575012207
+          },
+          "sweptBounds": {
+            "id": "contact-gap-1.25",
+            "min": [
+              -1.2500000458955753,
+              -1.2500000548362706,
+              -0.6898768424987793
+            ],
+            "max": [
+              1.2499999541044247,
+              1.2499999451637294,
+              2.6601231575012205
+            ]
+          },
+          "result": {
+            "candidateId": "contact-gap-1.25",
+            "frame": "vehicle_local_ned",
+            "status": "blocked",
+            "coverageComplete": true,
+            "intersectingCellCount": 12348,
+            "occupiedIntersectionCount": 1980,
+            "reasons": [
+              "sampled_pawn_blocking_collision_intersection"
+            ],
+            "executionEligible": false,
+            "acceptedAsCompletionEvidence": false,
+            "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+          },
+          "unresolved": true
+        },
+        "executionEligible": false
+      },
+      {
+        "phase": "airborne_candidate",
+        "riseMeters": 1.5,
+        "centerPose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 0.1101231575012207
+        },
+        "sweptBounds": {
+          "id": "airborne-rise-1.5",
+          "min": [
+            -1.2500000458955753,
+            -1.2500000548362706,
+            -2.55
+          ],
+          "max": [
+            1.25,
+            1.25,
+            1.1601231575012207
+          ]
+        },
+        "result": {
+          "candidateId": "airborne-rise-1.5",
+          "frame": "vehicle_local_ned",
+          "status": "free_sampled",
+          "coverageComplete": true,
+          "intersectingCellCount": 15004,
+          "occupiedIntersectionCount": 0,
+          "reasons": [
+            "no_pawn_blocking_overlap_in_sampled_cells",
+            "snapshot_only_not_a_motion_authorization"
+          ],
+          "executionEligible": false,
+          "acceptedAsCompletionEvidence": false,
+          "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+        },
+        "clearsSupportInterval": true,
+        "supportClearanceIntervalMeters": {
+          "min": 0.5898768424987793,
+          "max": 0.7148768424987793
+        },
+        "overshootsTarget": false,
+        "omittedContactSegment": {
+          "startPose": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.4836270635405526e-08,
+            "z": 1.6101231575012207
+          },
+          "endPose": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.4836270635405526e-08,
+            "z": 0.1101231575012207
+          },
+          "sweptBounds": {
+            "id": "contact-gap-1.5",
+            "min": [
+              -1.2500000458955753,
+              -1.2500000548362706,
+              -0.9398768424987793
+            ],
+            "max": [
+              1.2499999541044247,
+              1.2499999451637294,
+              2.6601231575012205
+            ]
+          },
+          "result": {
+            "candidateId": "contact-gap-1.5",
+            "frame": "vehicle_local_ned",
+            "status": "blocked",
+            "coverageComplete": true,
+            "intersectingCellCount": 13230,
+            "occupiedIntersectionCount": 1980,
+            "reasons": [
+              "sampled_pawn_blocking_collision_intersection"
+            ],
+            "executionEligible": false,
+            "acceptedAsCompletionEvidence": false,
+            "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+          },
+          "unresolved": true
+        },
+        "executionEligible": false
+      },
+      {
+        "phase": "airborne_candidate",
+        "riseMeters": 1.75,
+        "centerPose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.1398768424987793
+        },
+        "sweptBounds": {
+          "id": "airborne-rise-1.75",
+          "min": [
+            -1.2500000458955753,
+            -1.2500000548362706,
+            -2.55
+          ],
+          "max": [
+            1.25,
+            1.25,
+            0.9101231575012207
+          ]
+        },
+        "result": {
+          "candidateId": "airborne-rise-1.75",
+          "frame": "vehicle_local_ned",
+          "status": "free_sampled",
+          "coverageComplete": true,
+          "intersectingCellCount": 14036,
+          "occupiedIntersectionCount": 0,
+          "reasons": [
+            "no_pawn_blocking_overlap_in_sampled_cells",
+            "snapshot_only_not_a_motion_authorization"
+          ],
+          "executionEligible": false,
+          "acceptedAsCompletionEvidence": false,
+          "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+        },
+        "clearsSupportInterval": true,
+        "supportClearanceIntervalMeters": {
+          "min": 0.8398768424987793,
+          "max": 0.9648768424987793
+        },
+        "overshootsTarget": false,
+        "omittedContactSegment": {
+          "startPose": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.4836270635405526e-08,
+            "z": 1.6101231575012207
+          },
+          "endPose": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.4836270635405526e-08,
+            "z": -0.1398768424987793
+          },
+          "sweptBounds": {
+            "id": "contact-gap-1.75",
+            "min": [
+              -1.2500000458955753,
+              -1.2500000548362706,
+              -1.1898768424987793
+            ],
+            "max": [
+              1.2499999541044247,
+              1.2499999451637294,
+              2.6601231575012205
+            ]
+          },
+          "result": {
+            "candidateId": "contact-gap-1.75",
+            "frame": "vehicle_local_ned",
+            "status": "blocked",
+            "coverageComplete": true,
+            "intersectingCellCount": 14112,
+            "occupiedIntersectionCount": 1980,
+            "reasons": [
+              "sampled_pawn_blocking_collision_intersection"
+            ],
+            "executionEligible": false,
+            "acceptedAsCompletionEvidence": false,
+            "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+          },
+          "unresolved": true
+        },
+        "executionEligible": false
+      },
+      {
+        "phase": "airborne_candidate",
+        "riseMeters": 2.0,
+        "centerPose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.3898768424987793
+        },
+        "sweptBounds": {
+          "id": "airborne-rise-2.0",
+          "min": [
+            -1.2500000458955753,
+            -1.2500000548362706,
+            -2.55
+          ],
+          "max": [
+            1.25,
+            1.25,
+            0.6601231575012207
+          ]
+        },
+        "result": {
+          "candidateId": "airborne-rise-2.0",
+          "frame": "vehicle_local_ned",
+          "status": "free_sampled",
+          "coverageComplete": true,
+          "intersectingCellCount": 13068,
+          "occupiedIntersectionCount": 0,
+          "reasons": [
+            "no_pawn_blocking_overlap_in_sampled_cells",
+            "snapshot_only_not_a_motion_authorization"
+          ],
+          "executionEligible": false,
+          "acceptedAsCompletionEvidence": false,
+          "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+        },
+        "clearsSupportInterval": true,
+        "supportClearanceIntervalMeters": {
+          "min": 1.0898768424987793,
+          "max": 1.2148768424987793
+        },
+        "overshootsTarget": false,
+        "omittedContactSegment": {
+          "startPose": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.4836270635405526e-08,
+            "z": 1.6101231575012207
+          },
+          "endPose": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.4836270635405526e-08,
+            "z": -0.3898768424987793
+          },
+          "sweptBounds": {
+            "id": "contact-gap-2.0",
+            "min": [
+              -1.2500000458955753,
+              -1.2500000548362706,
+              -1.4398768424987793
+            ],
+            "max": [
+              1.2499999541044247,
+              1.2499999451637294,
+              2.6601231575012205
+            ]
+          },
+          "result": {
+            "candidateId": "contact-gap-2.0",
+            "frame": "vehicle_local_ned",
+            "status": "blocked",
+            "coverageComplete": true,
+            "intersectingCellCount": 14994,
+            "occupiedIntersectionCount": 1980,
+            "reasons": [
+              "sampled_pawn_blocking_collision_intersection"
+            ],
+            "executionEligible": false,
+            "acceptedAsCompletionEvidence": false,
+            "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+          },
+          "unresolved": true
+        },
+        "executionEligible": false
+      },
+      {
+        "phase": "airborne_candidate",
+        "riseMeters": 2.25,
+        "centerPose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.6398768424987793
+        },
+        "sweptBounds": {
+          "id": "airborne-rise-2.25",
+          "min": [
+            -1.2500000458955753,
+            -1.2500000548362706,
+            -2.55
+          ],
+          "max": [
+            1.25,
+            1.25,
+            0.41012315750122075
+          ]
+        },
+        "result": {
+          "candidateId": "airborne-rise-2.25",
+          "frame": "vehicle_local_ned",
+          "status": "free_sampled",
+          "coverageComplete": true,
+          "intersectingCellCount": 12100,
+          "occupiedIntersectionCount": 0,
+          "reasons": [
+            "no_pawn_blocking_overlap_in_sampled_cells",
+            "snapshot_only_not_a_motion_authorization"
+          ],
+          "executionEligible": false,
+          "acceptedAsCompletionEvidence": false,
+          "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+        },
+        "clearsSupportInterval": true,
+        "supportClearanceIntervalMeters": {
+          "min": 1.3398768424987793,
+          "max": 1.4648768424987793
+        },
+        "overshootsTarget": false,
+        "omittedContactSegment": {
+          "startPose": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.4836270635405526e-08,
+            "z": 1.6101231575012207
+          },
+          "endPose": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.4836270635405526e-08,
+            "z": -0.6398768424987793
+          },
+          "sweptBounds": {
+            "id": "contact-gap-2.25",
+            "min": [
+              -1.2500000458955753,
+              -1.2500000548362706,
+              -1.6898768424987793
+            ],
+            "max": [
+              1.2499999541044247,
+              1.2499999451637294,
+              2.6601231575012205
+            ]
+          },
+          "result": {
+            "candidateId": "contact-gap-2.25",
+            "frame": "vehicle_local_ned",
+            "status": "blocked",
+            "coverageComplete": true,
+            "intersectingCellCount": 15876,
+            "occupiedIntersectionCount": 1980,
+            "reasons": [
+              "sampled_pawn_blocking_collision_intersection"
+            ],
+            "executionEligible": false,
+            "acceptedAsCompletionEvidence": false,
+            "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+          },
+          "unresolved": true
+        },
+        "executionEligible": false
+      },
+      {
+        "phase": "airborne_candidate",
+        "riseMeters": 2.5,
+        "centerPose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -0.8898768424987793
+        },
+        "sweptBounds": {
+          "id": "airborne-rise-2.5",
+          "min": [
+            -1.2500000458955753,
+            -1.2500000548362706,
+            -2.55
+          ],
+          "max": [
+            1.25,
+            1.25,
+            0.16012315750122075
+          ]
+        },
+        "result": {
+          "candidateId": "airborne-rise-2.5",
+          "frame": "vehicle_local_ned",
+          "status": "free_sampled",
+          "coverageComplete": true,
+          "intersectingCellCount": 11132,
+          "occupiedIntersectionCount": 0,
+          "reasons": [
+            "no_pawn_blocking_overlap_in_sampled_cells",
+            "snapshot_only_not_a_motion_authorization"
+          ],
+          "executionEligible": false,
+          "acceptedAsCompletionEvidence": false,
+          "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+        },
+        "clearsSupportInterval": true,
+        "supportClearanceIntervalMeters": {
+          "min": 1.5898768424987793,
+          "max": 1.7148768424987793
+        },
+        "overshootsTarget": false,
+        "omittedContactSegment": {
+          "startPose": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.4836270635405526e-08,
+            "z": 1.6101231575012207
+          },
+          "endPose": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.4836270635405526e-08,
+            "z": -0.8898768424987793
+          },
+          "sweptBounds": {
+            "id": "contact-gap-2.5",
+            "min": [
+              -1.2500000458955753,
+              -1.2500000548362706,
+              -1.9398768424987793
+            ],
+            "max": [
+              1.2499999541044247,
+              1.2499999451637294,
+              2.6601231575012205
+            ]
+          },
+          "result": {
+            "candidateId": "contact-gap-2.5",
+            "frame": "vehicle_local_ned",
+            "status": "blocked",
+            "coverageComplete": true,
+            "intersectingCellCount": 16758,
+            "occupiedIntersectionCount": 1980,
+            "reasons": [
+              "sampled_pawn_blocking_collision_intersection"
+            ],
+            "executionEligible": false,
+            "acceptedAsCompletionEvidence": false,
+            "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+          },
+          "unresolved": true
+        },
+        "executionEligible": false
+      },
+      {
+        "phase": "airborne_candidate",
+        "riseMeters": 2.75,
+        "centerPose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -1.1398768424987793
+        },
+        "sweptBounds": {
+          "id": "airborne-rise-2.75",
+          "min": [
+            -1.2500000458955753,
+            -1.2500000548362706,
+            -2.55
+          ],
+          "max": [
+            1.25,
+            1.25,
+            -0.08987684249877925
+          ]
+        },
+        "result": {
+          "candidateId": "airborne-rise-2.75",
+          "frame": "vehicle_local_ned",
+          "status": "free_sampled",
+          "coverageComplete": true,
+          "intersectingCellCount": 10164,
+          "occupiedIntersectionCount": 0,
+          "reasons": [
+            "no_pawn_blocking_overlap_in_sampled_cells",
+            "snapshot_only_not_a_motion_authorization"
+          ],
+          "executionEligible": false,
+          "acceptedAsCompletionEvidence": false,
+          "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+        },
+        "clearsSupportInterval": true,
+        "supportClearanceIntervalMeters": {
+          "min": 1.8398768424987793,
+          "max": 1.9648768424987793
+        },
+        "overshootsTarget": false,
+        "omittedContactSegment": {
+          "startPose": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.4836270635405526e-08,
+            "z": 1.6101231575012207
+          },
+          "endPose": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.4836270635405526e-08,
+            "z": -1.1398768424987793
+          },
+          "sweptBounds": {
+            "id": "contact-gap-2.75",
+            "min": [
+              -1.2500000458955753,
+              -1.2500000548362706,
+              -2.189876842498779
+            ],
+            "max": [
+              1.2499999541044247,
+              1.2499999451637294,
+              2.6601231575012205
+            ]
+          },
+          "result": {
+            "candidateId": "contact-gap-2.75",
+            "frame": "vehicle_local_ned",
+            "status": "blocked",
+            "coverageComplete": true,
+            "intersectingCellCount": 17640,
+            "occupiedIntersectionCount": 1980,
+            "reasons": [
+              "sampled_pawn_blocking_collision_intersection"
+            ],
+            "executionEligible": false,
+            "acceptedAsCompletionEvidence": false,
+            "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+          },
+          "unresolved": true
+        },
+        "executionEligible": false
+      },
+      {
+        "phase": "airborne_candidate",
+        "riseMeters": 3.0,
+        "centerPose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": -1.3898768424987793
+        },
+        "sweptBounds": {
+          "id": "airborne-rise-3.0",
+          "min": [
+            -1.2500000458955753,
+            -1.2500000548362706,
+            -2.55
+          ],
+          "max": [
+            1.25,
+            1.25,
+            -0.33987684249877925
+          ]
+        },
+        "result": {
+          "candidateId": "airborne-rise-3.0",
+          "frame": "vehicle_local_ned",
+          "status": "free_sampled",
+          "coverageComplete": true,
+          "intersectingCellCount": 9196,
+          "occupiedIntersectionCount": 0,
+          "reasons": [
+            "no_pawn_blocking_overlap_in_sampled_cells",
+            "snapshot_only_not_a_motion_authorization"
+          ],
+          "executionEligible": false,
+          "acceptedAsCompletionEvidence": false,
+          "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+        },
+        "clearsSupportInterval": true,
+        "supportClearanceIntervalMeters": {
+          "min": 2.0898768424987795,
+          "max": 2.2148768424987795
+        },
+        "overshootsTarget": false,
+        "omittedContactSegment": {
+          "startPose": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.4836270635405526e-08,
+            "z": 1.6101231575012207
+          },
+          "endPose": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.4836270635405526e-08,
+            "z": -1.3898768424987793
+          },
+          "sweptBounds": {
+            "id": "contact-gap-3.0",
+            "min": [
+              -1.2500000458955753,
+              -1.2500000548362706,
+              -2.439876842498779
+            ],
+            "max": [
+              1.2499999541044247,
+              1.2499999451637294,
+              2.6601231575012205
+            ]
+          },
+          "result": {
+            "candidateId": "contact-gap-3.0",
+            "frame": "vehicle_local_ned",
+            "status": "blocked",
+            "coverageComplete": true,
+            "intersectingCellCount": 18522,
+            "occupiedIntersectionCount": 1980,
+            "reasons": [
+              "sampled_pawn_blocking_collision_intersection"
+            ],
+            "executionEligible": false,
+            "acceptedAsCompletionEvidence": false,
+            "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+          },
+          "unresolved": true
+        },
+        "executionEligible": false
+      }
+    ],
+    "unresolved": [
+      "ground_attribution",
+      "own_vehicle_collision",
+      "deployed_collision_envelope",
+      "motion_localization_bounds",
+      "contact_and_liftoff_dynamics"
+    ],
+    "envelopeReviewState": "provisional",
+    "vehicleEnvelope": {
+      "originalRadiusMeters": 0.5,
+      "assetLocalRadiusXYMeters": 0.613894877489921,
+      "actorScale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "reviewState": "provisional",
+      "reason": "部署资产局部凸包与Actor缩放资料单列；组件变换和旋翼扫掠未核对前不自动修改旧包络 原 0.5m 假设下的后段对照起点为上移 1.5m，不作为当前接管许可。 以局部凸包向上取整为 0.65m 球半径的未审核对照，后段起点为 1.5m；组件与旋翼条件仍需核对。"
+    }
+  }
+}

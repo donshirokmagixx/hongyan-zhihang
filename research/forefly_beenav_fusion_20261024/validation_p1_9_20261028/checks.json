@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "name": "python_regression",
+      "exitCode": 0,
+      "expectedExitCode": 0,
+      "passed": true
+    },
+    {
+      "name": "native_compile",
+      "exitCode": 0,
+      "expectedExitCode": 0,
+      "passed": true
+    },
+    {
+      "name": "launcher_reject_nonresearch",
+      "exitCode": 2,
+      "expectedExitCode": 2,
+      "passed": true
+    },
+    {
+      "name": "launcher_reject_check_only",
+      "exitCode": 2,
+      "expectedExitCode": 2,
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "executor": {
+    "service": "autms-executor",
+    "version": "0.4.12",
+    "workspace": "E:\\AUTMS",
+    "pid": 39412,
+    "pythonVersion": "3.8.20",
+    "storageSqliteVersion": "3.51.0",
+    "instanceId": "8634e99251ac41738fe0f206902fec6f",
+    "connected": true,
+    "quarantined": false,
+    "diagnosticId": null,
+    "phase": "idle",
+    "telemetry": {
+      "sensorTimestampNs": "1793211028602359040",
+      "landed": true,
+      "position": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.453824769574567e-08,
+        "z": 1.6127333641052246
+      },
+      "speed": 0.0,
+      "orientation": {
+        "w": 0.9063064455986023,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.42262089252471924
+      },
+      "tiltDeg": 0.0,
+      "collisionTimestampNs": "1793210098945526784",
+      "hasCollided": false,
+      "apiControl": false,
+      "referencePosition": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.453824769574567e-08,
+        "z": 1.6127333641052246
+      },
+      "positionSampleSkewSeconds": 0.0,
+      "simulatorPaused": false,
+      "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+    },
+    "activeCameraJobId": null,
+    "cameraJob": null,
+    "cameraQuarantined": false,
+    "cameraHeartbeatTtlSeconds": 3.0,
+    "verticalPreflightPending": false,
+    "collisionProbePending": false,
+    "verticalTrialPending": false,
+    "verticalTrialId": "vertical-ffd41236e1564b81a1e2a46cf08ffc59",
+    "verticalTrialReconcilePending": false,
+    "verticalTrialReconcileError": null,
+    "heartbeatTtlSeconds": 3.0,
+    "controlScope": "in_place_diagnostic_only",
+    "generalFlightEnabled": false,
+    "available": true
+  },
+  "diagnostics": [
+    {
+      "id": "diagnostic-e60fbe6d9e9c45c3a7f1bd2df9c5c584",
+      "ownerInstance": "3faeab99cba146a592fc32f7ade1f672",
+      "state": "passed",
+      "createdAt": "2026-10-23T13:38:38.763432+00:00",
+      "landingAllowed": true,
+      "missionSuccess": "unknown",
+      "scope": "in-place dynamics diagnostic; not an inspection mission",
+      "executorInstance": "b5e55fdc158f4a8488e9229c953ac646",
+      "reason": null,
+      "updatedAt": "2026-10-23T13:39:02.356784+00:00",
+      "origin": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": 1.6127327680587769
+      },
+      "initialCollisionTimestampNs": "1792762158032862976",
+      "initialSensorTimestampNs": "1792762717475797504",
+      "startedMonotonicSeconds": 40650.89,
+      "maxHeight": 2.615723967552185,
+      "maxHorizontalDrift": 0,
+      "groundSupport": {
+        "nativeLandedBeforeDisarm": false,
+        "returnedToOriginGround": true,
+        "stableSeconds": 1.014999999999418,
+        "deltaHeight": 1.1920928955078125e-06,
+        "horizontalDrift": 0.0,
+        "telemetry": {
+          "sensorTimestampNs": "1792762740339285248",
+          "landed": false,
+          "position": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.4836270635405526e-08,
+            "z": 1.6127315759658813
+          },
+          "speed": 0.0,
+          "tiltDeg": 0.0,
+          "collisionTimestampNs": "1792762739298263040",
+          "hasCollided": false,
+          "apiControl": true
+        }
+      },
+      "finishedAt": "2026-10-23T13:39:02.342676+00:00",
+      "finalTelemetry": {
+        "sensorTimestampNs": "1792762740618291200",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.6127315759658813
+        },
+        "speed": 0.0,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762739298263040",
+        "hasCollided": false,
+        "apiControl": false
+      }
+    },
+    {
+      "id": "diagnostic-6e52627d82ae4815938bedda02926365",
+      "ownerInstance": "4e6a0b4daf604ca2a5320d6053a435ee",
+      "state": "failed_landed",
+      "createdAt": "2026-10-23T13:28:58.179213+00:00",
+      "landingAllowed": true,
+      "missionSuccess": "unknown",
+      "scope": "in-place dynamics diagnostic; not an inspection mission",
+      "executorInstance": "e9659f6b06e240a9bf06dbc28c4b7a01",
+      "reason": "runtime_heartbeat_lost",
+      "updatedAt": "2026-10-23T13:29:20.480733+00:00",
+      "origin": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": 1.612732172012329
+      },
+      "initialCollisionTimestampNs": "1792761997916447232",
+      "initialSensorTimestampNs": "1792762137614427392",
+      "startedMonotonicSeconds": 40070.406,
+      "maxHeight": 2.617516040802002,
+      "maxHorizontalDrift": 0,
+      "groundSupport": {
+        "nativeLandedBeforeDisarm": false,
+        "returnedToOriginGround": true,
+        "stableSeconds": 1.0,
+        "deltaHeight": -5.960464477539062e-07,
+        "horizontalDrift": 0.0,
+        "telemetry": {
+          "sensorTimestampNs": "1792762159088885504",
+          "landed": false,
+          "position": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.4836270635405526e-08,
+            "z": 1.6127327680587769
+          },
+          "speed": 0.0,
+          "tiltDeg": 0.0,
+          "collisionTimestampNs": "1792762158032862976",
+          "hasCollided": false,
+          "apiControl": true
+        }
+      },
+      "finishedAt": "2026-10-23T13:29:20.466042+00:00",
+      "finalTelemetry": {
+        "sensorTimestampNs": "1792762159355891200",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.6127327680587769
+        },
+        "speed": 0.0,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": false
+      }
+    },
+    {
+      "id": "diagnostic-47ede27cefa14acfa799804214f9a890",
+      "ownerInstance": "ea7345aafce7488e899e36431f0e1631",
+      "state": "passed",
+      "createdAt": "2026-10-23T13:26:16.304870+00:00",
+      "landingAllowed": true,
+      "missionSuccess": "unknown",
+      "scope": "in-place dynamics diagnostic; not an inspection mission",
+      "executorInstance": "98a9e4ed951549bea02d5115aa196334",
+      "reason": null,
+      "updatedAt": "2026-10-23T13:26:40.150127+00:00",
+      "origin": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": 1.6127309799194336
+      },
+      "initialCollisionTimestampNs": "1792761947473371136",
+      "initialSensorTimestampNs": "1792761975895977472",
+      "startedMonotonicSeconds": 39908.484,
+      "maxHeight": 2.630893349647522,
+      "maxHorizontalDrift": 0,
+      "groundSupport": {
+        "nativeLandedBeforeDisarm": false,
+        "returnedToOriginGround": true,
+        "stableSeconds": 1.0,
+        "deltaHeight": -1.1920928955078125e-06,
+        "horizontalDrift": 0.0,
+        "telemetry": {
+          "sensorTimestampNs": "1792761998954469376",
+          "landed": false,
+          "position": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.4836270635405526e-08,
+            "z": 1.612732172012329
+          },
+          "speed": 0.0,
+          "tiltDeg": 0.0,
+          "collisionTimestampNs": "1792761997916447232",
+          "hasCollided": false,
+          "apiControl": true
+        }
+      },
+      "finishedAt": "2026-10-23T13:26:40.137164+00:00",
+      "finalTelemetry": {
+        "sensorTimestampNs": "1792761999218475008",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.612732172012329
+        },
+        "speed": 0.0,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792761997916447232",
+        "hasCollided": false,
+        "apiControl": false
+      }
+    },
+    {
+      "id": "diagnostic-1819fab19c094cf3a98e9b5d6ff097e1",
+      "ownerInstance": "ea7345aafce7488e899e36431f0e1631",
+      "state": "passed",
+      "createdAt": "2026-10-23T13:25:26.169237+00:00",
+      "landingAllowed": true,
+      "missionSuccess": "unknown",
+      "scope": "in-place dynamics diagnostic; not an inspection mission",
+      "executorInstance": "98a9e4ed951549bea02d5115aa196334",
+      "reason": null,
+      "updatedAt": "2026-10-23T13:25:49.672199+00:00",
+      "origin": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": 1.6127327680587769
+      },
+      "initialCollisionTimestampNs": "1792761577439477248",
+      "initialSensorTimestampNs": "1792761925575904000",
+      "startedMonotonicSeconds": 39858.109,
+      "maxHeight": 2.6352221965789795,
+      "maxHorizontalDrift": 0,
+      "groundSupport": {
+        "nativeLandedBeforeDisarm": false,
+        "returnedToOriginGround": true,
+        "stableSeconds": 1.0160000000032596,
+        "deltaHeight": 1.7881393432617188e-06,
+        "horizontalDrift": 0.0,
+        "telemetry": {
+          "sensorTimestampNs": "1792761948520393472",
+          "landed": false,
+          "position": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.4836270635405526e-08,
+            "z": 1.6127309799194336
+          },
+          "speed": 0.0,
+          "tiltDeg": 0.0,
+          "collisionTimestampNs": "1792761947473371136",
+          "hasCollided": false,
+          "apiControl": true
+        }
+      },
+      "finishedAt": "2026-10-23T13:25:49.652442+00:00",
+      "finalTelemetry": {
+        "sensorTimestampNs": "1792761948799399424",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.6127309799194336
+        },
+        "speed": 0.0,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792761947473371136",
+        "hasCollided": false,
+        "apiControl": false
+      }
+    },
+    {
+      "id": "diagnostic-196ba51e17e1414b992407d3a67d457f",
+      "ownerInstance": "ed2026256f7a4cf583a52a0cecb690f3",
+      "state": "failed_landed",
+      "createdAt": "2026-10-23T13:19:13.919632+00:00",
+      "landingAllowed": true,
+      "missionSuccess": "unknown",
+      "scope": "in-place dynamics diagnostic; not an inspection mission",
+      "executorInstance": "c880c8c62ae74314ba0b22a38dd78021",
+      "reason": "executor_rpc_or_storage_failure",
+      "updatedAt": "2026-10-23T13:24:38.223185+00:00",
+      "origin": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": 1.6101237535476685
+      },
+      "initialCollisionTimestampNs": "1792761520726267392",
+      "startedMonotonicSeconds": 39485.687,
+      "maxHeight": 1.538536548614502,
+      "maxHorizontalDrift": 0,
+      "coordinatorError": "Conflict",
+      "groundSupport": {
+        "nativeLandedBeforeDisarm": true,
+        "returnedToOriginGround": true,
+        "stableSeconds": 1.0,
+        "deltaHeight": -0.0026090145111083984,
+        "horizontalDrift": 0.0,
+        "telemetry": {
+          "sensorTimestampNs": "1792761877169871360",
+          "landed": true,
+          "position": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.4836270635405526e-08,
+            "z": 1.6127327680587769
+          },
+          "speed": 0.0,
+          "tiltDeg": 0.0,
+          "collisionTimestampNs": "1792761577439477248",
+          "hasCollided": false,
+          "apiControl": true
+        }
+      },
+      "error": "RuntimeError",
+      "finishedAt": "2026-10-23T13:24:38.208151+00:00",
+      "finalTelemetry": {
+        "sensorTimestampNs": "1792761877433876992",
+        "landed": true,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.6127327680587769
+        },
+        "speed": 0.0,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792761577439477248",
+        "hasCollided": false,
+        "apiControl": false
+      }
+    }
+  ],
+  "activeDiagnosticId": null
+}

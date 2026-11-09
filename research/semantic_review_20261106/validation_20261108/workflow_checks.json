@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "recordedAt": "2026-11-07T16:37:20.253405+00:00",
+  "mode": "real_assistant_draft_only",
+  "firstImport": {
+    "path": "E:\\AUTMS\\research\\semantic_review_20261106\\review_versions\\dataset-f632c45d64ab53476d6630ca84a19123",
+    "repeated": false,
+    "mode": "draft"
+  },
+  "repeatedImport": {
+    "path": "E:\\AUTMS\\research\\semantic_review_20261106\\review_versions\\dataset-f632c45d64ab53476d6630ca84a19123",
+    "repeated": true,
+    "mode": "draft"
+  },
+  "versionFilesSha256": {
+    "label_audit.json": "d66cff9d6cfe094d42013780fd46b464aa648b7100be1c15e66e77b169998801",
+    "labels.json": "a9758dd0675b3e5468e15ea13f8d618d028c72a4aab4fe46eb6c7ee6e09651c9",
+    "manifest.json": "badcefea262b982c9bb7bfbc0a5986cc66119f37c193cf6f46bd27f62c11c237",
+    "partition_audit.json": "8e183eac02348ce8d11a1a13dcbf9e131f433312f18bd8fc70dbf28bbb41d249",
+    "review_record.json": "b91016ff0a7765e3a22c24497a91d2bd107bc86fb71acb07d8de562c8b192ffd",
+    "source_files.json": "88b19da33ffe3e788a8cf32963cdb6f510a2066c439298a5c9944ab83dca6753",
+    "source_index.json": "2313942ab83c4ad4b1b12fee810a3beff3e6048c8a0fef4e923e511aa2aefae8",
+    "target_spec.json": "e8dd3e2beffc249375a6fb1a044564828be837820c68ef47762a0e49be755b88",
+    "version.json": "1e60b745798373ddeafccec1f43c19bb35a344f29a1e33e4108082150dc6106d"
+  },
+  "annotations": 21,
+  "labels": 222,
+  "effectiveUnknown": 222,
+  "approvedHumanLabels": 0,
+  "partitionsUnchanged": true,
+  "originalSourcesPreserved": true,
+  "originalBusinessRecordsPreserved": true,
+  "paidModelCalls": 0,
+  "newCaptures": 0,
+  "newFlights": 0,
+  "calibrated": false,
+  "scope": "Actual old images and assistant proposals; no real human approval was fabricated"
+}

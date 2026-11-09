@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "sourceBytesVerified": true,
+  "sourceSha256": {
+    "research/semantic_review_20261106/assistant_review_draft.json": "3956fd6473be53354b2e14c59ea59d1e79e762d87aacf814326e0f3b2a37cd41",
+    "research/semantic_review_20261106/human_review_20261108/user_confirmation.json": "5533578819a9f515a33b53b51fa26d3da3d8c7bd341e70fc9f14d8180bd1f2ee",
+    "research/semantic_verification_20261106/source_observations.json": "ccfef46f3a799df1e65dfa9fc65d2217a8fb1736ef3bfbe311bf5311cf5b2ce4"
+  },
+  "groupAuditSha256": "a3cc60466d7e59233755744ce3bdaa28c029372b0fcd8e9eb142a41d7e5f4429",
+  "sourceVersionReceiptSha256": "be8a9ade005b13efa783537a0f20b82a5f5eb81dbc109f39a83ef1164195e8d2",
+  "sourceManifestSha256": "d4df604ef558a968c6e1038b0a431a029928e17584f45fdb860510cbb5210fc3",
+  "actualLabelApprovalsUnchanged": true,
+  "geometryRegistrationClaimed": false,
+  "scope": "Verified actual bytes of conservative visual-overlap basis; no claim of test independence"
+}

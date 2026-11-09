@@ -1,0 +1,38 @@
+{
+  "riseMeters": 3.0,
+  "facts": {
+    "sceneGeneration": {
+      "pid": 46212,
+      "creationTicks": "134378924714176831",
+      "executable": "E:\\AUTMS\\A_No_CNN 150K\\CityEnviron\\WindowsNoEditor\\CityEnviron\\Binaries\\Win64\\CityEnviron.exe"
+    },
+    "gridSceneGeneration": {
+      "pid": 46212,
+      "creationTicks": "134378924714176831",
+      "executable": "E:\\AUTMS\\A_No_CNN 150K\\CityEnviron\\WindowsNoEditor\\CityEnviron\\Binaries\\Win64\\CityEnviron.exe"
+    },
+    "envelopeSceneGeneration": {
+      "pid": 46212,
+      "creationTicks": "134378924714176831",
+      "executable": "E:\\AUTMS\\A_No_CNN 150K\\CityEnviron\\WindowsNoEditor\\CityEnviron\\Binaries\\Win64\\CityEnviron.exe"
+    },
+    "gridDigest": "4fee84be124eaaa3206f9181ae4ac61ddfecd1f5b003168334fb510deba214e5",
+    "configurationSha256": "0376e14c46ad1b0c22d9c3cabf974954f8f987c736db7d9ad229bb86fc512e1c",
+    "gridSensorTimestampNs": "1793418953492785664",
+    "evaluatedSensorTimestampNs": "1793418953966795776",
+    "maxObservationAgeSeconds": 5.0,
+    "checks": {
+      "singleControlOwnerVerified": false,
+      "homeRegistered": false,
+      "envelopeReviewed": false,
+      "localizationBoundsReviewed": false,
+      "corridorReviewed": false,
+      "dynamicsStopPolicyReviewed": false,
+      "telemetryGrounded": true,
+      "telemetryStationary": true,
+      "apiReleased": true,
+      "currentVehicleBinding": false
+    },
+    "contactSupport": null
+  }
+}

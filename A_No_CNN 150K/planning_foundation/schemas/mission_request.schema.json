@@ -1,0 +1,51 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Mission Request",
+  "type": "object",
+  "required": [
+    "schema_name",
+    "schema_version",
+    "mission_id",
+    "mission_type",
+    "map_id",
+    "planner_profile",
+    "start",
+    "goal",
+    "constraints"
+  ],
+  "properties": {
+    "schema_name": {
+      "const": "mission_request"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "mission_id": {
+      "type": "string"
+    },
+    "mission_type": {
+      "type": "string"
+    },
+    "map_id": {
+      "type": "string"
+    },
+    "planner_profile": {
+      "type": "string"
+    },
+    "start": {
+      "type": "object"
+    },
+    "goal": {
+      "type": "object"
+    },
+    "constraints": {
+      "type": "object"
+    },
+    "event_context": {
+      "type": "object"
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}

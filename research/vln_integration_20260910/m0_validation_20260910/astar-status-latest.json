@@ -1,0 +1,20 @@
+{
+  "strategy": "astar",
+  "ue4": {
+    "state": "live",
+    "note": "城市任务环境已就绪。",
+    "processId": 43576
+  },
+  "astar": {
+    "state": "running",
+    "note": "A* 演示已开始执行，系统正在同步路径结果。",
+    "missionId": "m0-ea1ed747-b123-4cf8-9330-4c1796c8ac1e",
+    "currentTaskTitle": "前往 施工路口",
+    "goalPoiId": "poi_construction_intersection_01",
+    "startedAt": "2026-09-10T14:45:33.249Z",
+    "completedAt": null,
+    "reportReady": false,
+    "lastError": null,
+    "latestResult": null
+  }
+}

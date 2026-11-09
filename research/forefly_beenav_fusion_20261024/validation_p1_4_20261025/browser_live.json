@@ -1,0 +1,114 @@
+{
+  "passed": true,
+  "missionId": "mission-585b0b7631f74e43b5921453f72bd806",
+  "runId": "run-4a3fb5757392468dac404aec47a5715f",
+  "draftPathId": "path-f37e70bff31f4d058e06e7f5bcf5e378",
+  "hypotheticalPathId": "path-3b51c1790bcf4c809ac635dfa9efcb35",
+  "recordedPathId": "path-ceda4eabb20f4fbaa3b924bd7ec0eded",
+  "states": [
+    "unknown",
+    "unknown",
+    "blocked"
+  ],
+  "bodyStart": {
+    "x": -4.5895575340182404e-8,
+    "y": -5.453824769574567e-8,
+    "z": 1.6036219596862793
+  },
+  "usage": {
+    "sensorFrameRequests": 3,
+    "sensorFramesPersisted": 3,
+    "acceptedObservations": 3,
+    "discardedObservations": 0,
+    "captureFailures": 0,
+    "featureEncodeRequests": 0,
+    "dinoRequests": 0,
+    "llmRequests": 0,
+    "geometryRequests": 0,
+    "pathCheckRequests": 3,
+    "perceptionRequests": 0,
+    "perceptionFailures": 0,
+    "artifactBytes": 4073819,
+    "elapsedSeconds": 3
+  },
+  "exitConfirmed": true,
+  "threePageIdentity": true,
+  "eventPrefixIsolation": true,
+  "viewport": {
+    "width": 390,
+    "scrollWidth": 375
+  },
+  "posts": [
+    {
+      "url": "/api/runtime/missions",
+      "body": {
+        "text": "检查施工路口，不要降落",
+        "parser": "offline",
+        "mode": "shadow",
+        "runConfigId": "city_local_geometry_shadow_v1",
+        "budget": {
+          "maxSensorFrames": 3,
+          "maxArtifactBytes": 67108864
+        }
+      }
+    },
+    {
+      "url": "/api/runtime/missions/mission-585b0b7631f74e43b5921453f72bd806/check-path",
+      "body": {
+        "startSource": "hypothetical",
+        "frame": "airsim_ned",
+        "waypoints": [
+          {
+            "x": 0,
+            "y": 0,
+            "z": -1.5
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "z": -1.5
+          }
+        ]
+      }
+    },
+    {
+      "url": "/api/runtime/missions/mission-585b0b7631f74e43b5921453f72bd806/start",
+      "body": {}
+    },
+    {
+      "url": "/api/runtime/missions/mission-585b0b7631f74e43b5921453f72bd806/check-path",
+      "body": {
+        "startSource": "hypothetical",
+        "frame": "airsim_ned",
+        "waypoints": [
+          {
+            "x": 0,
+            "y": 0,
+            "z": -1.5
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "z": -1.5
+          }
+        ]
+      }
+    },
+    {
+      "url": "/api/runtime/missions/mission-585b0b7631f74e43b5921453f72bd806/check-path",
+      "body": {
+        "startSource": "recorded_body",
+        "frame": "airsim_ned",
+        "waypoints": [
+          {
+            "x": 0,
+            "y": 0,
+            "z": -1.5
+          }
+        ],
+        "observationId": "obs-ff050786cd4c492d849964072136d216"
+      }
+    }
+  ],
+  "errors": []
+}

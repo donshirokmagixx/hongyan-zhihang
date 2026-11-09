@@ -1,0 +1,340 @@
+{
+  "acceptedAsCompletionEvidence": false,
+  "artifactBytesRead": 2336201,
+  "asOf": "2026-11-06T03:54:27.348101+00:00",
+  "comparison": null,
+  "context": {
+    "bindings": {
+      "commandId": "command-9e276a137ef249d7860b30bf656b75f9",
+      "contractSha256": "57f910500c7431e603dc3ea4d2aaccdf0a63cfd3cda930922b948fdc8ea517e6",
+      "planSha256": "7fc532124fece6c480cc6793a7fd836878a554e0b5f2c305cc8e531551647f4c",
+      "profileSha256": "dc661fe3ec0f85f8b54fe1b5656cbacb42d8e84fafec98f886b041929ce11803",
+      "sceneGenerationSha256": "4efe3e9f2364dc5dca792aa654e88d7fde3f0a822f77380ca877b0486f8a8040",
+      "settingsSha256": "0376e14c46ad1b0c22d9c3cabf974954f8f987c736db7d9ad229bb86fc512e1c"
+    },
+    "source": {
+      "id": "observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf",
+      "kind": "observation_task",
+      "runId": "vertical-ed66cab6882046958ca15cad6ab45c7a"
+    }
+  },
+  "contractSha256": "57f910500c7431e603dc3ea4d2aaccdf0a63cfd3cda930922b948fdc8ea517e6",
+  "createdAt": "2026-11-06T03:54:27.348101+00:00",
+  "evaluation": {
+    "acceptedAsCompletionEvidence": false,
+    "asOf": "2026-11-06T03:54:27.348101+00:00",
+    "executionEligible": false,
+    "missingNodeIds": [],
+    "nodes": [
+      {
+        "acceptedEvidenceIds": [
+          "native-checkpoint"
+        ],
+        "factState": "satisfied",
+        "nodeId": "checkpoint",
+        "occurredAt": "2026-10-31T04:12:17.883724+00:00",
+        "reasons": [],
+        "rejectedEvidence": [],
+        "state": "satisfied"
+      },
+      {
+        "acceptedEvidenceIds": [
+          "native-rgbd"
+        ],
+        "factState": "satisfied",
+        "nodeId": "rgbd",
+        "occurredAt": "2026-10-31T04:12:18.267596+00:00",
+        "reasons": [],
+        "rejectedEvidence": [],
+        "state": "satisfied"
+      },
+      {
+        "acceptedEvidenceIds": [
+          "native-home-return"
+        ],
+        "factState": "satisfied",
+        "nodeId": "return",
+        "occurredAt": "2026-10-31T04:12:27.134682+00:00",
+        "reasons": [],
+        "rejectedEvidence": [],
+        "state": "satisfied"
+      },
+      {
+        "acceptedEvidenceIds": [
+          "native-ground-release"
+        ],
+        "factState": "satisfied",
+        "nodeId": "release",
+        "occurredAt": "2026-10-31T04:12:47.963611+00:00",
+        "reasons": [],
+        "rejectedEvidence": [],
+        "state": "satisfied"
+      }
+    ],
+    "overallState": "satisfied",
+    "schemaVersion": "1.0",
+    "source": {
+      "id": "observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf",
+      "kind": "observation_task",
+      "runId": "vertical-ed66cab6882046958ca15cad6ab45c7a"
+    },
+    "violatedNodeIds": []
+  },
+  "evidence": [
+    {
+      "artifactRefs": [
+        {
+          "event": "capture_window_opened",
+          "kind": "native_event",
+          "runId": "vertical-ed66cab6882046958ca15cad6ab45c7a"
+        }
+      ],
+      "authority": "verified_execution",
+      "availableAt": "2026-10-31T04:12:17.883724+00:00",
+      "bindings": {
+        "commandId": "command-9e276a137ef249d7860b30bf656b75f9",
+        "contractSha256": "57f910500c7431e603dc3ea4d2aaccdf0a63cfd3cda930922b948fdc8ea517e6",
+        "planSha256": "7fc532124fece6c480cc6793a7fd836878a554e0b5f2c305cc8e531551647f4c",
+        "profileSha256": "dc661fe3ec0f85f8b54fe1b5656cbacb42d8e84fafec98f886b041929ce11803",
+        "sceneGenerationSha256": "4efe3e9f2364dc5dca792aa654e88d7fde3f0a822f77380ca877b0486f8a8040",
+        "settingsSha256": "0376e14c46ad1b0c22d9c3cabf974954f8f987c736db7d9ad229bb86fc512e1c"
+      },
+      "evidenceId": "native-checkpoint",
+      "nodeId": "checkpoint",
+      "occurredAt": "2026-10-31T04:12:17.883724+00:00",
+      "source": {
+        "id": "observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf",
+        "kind": "observation_task",
+        "runId": "vertical-ed66cab6882046958ca15cad6ab45c7a"
+      },
+      "verdict": "satisfied"
+    },
+    {
+      "artifactRefs": [
+        {
+          "kind": "motion_artifact",
+          "name": "rgb.png",
+          "observationId": "obs-2ba0bfb46e044e85bad6a6c23c667c0f",
+          "sha256": "b6b328387f4b8b8a7fc02c2823b2eb13322632ddec8fc590e98cba9fc31bc923"
+        },
+        {
+          "kind": "motion_artifact",
+          "name": "depth_planar.npy",
+          "observationId": "obs-2ba0bfb46e044e85bad6a6c23c667c0f",
+          "sha256": "a39aea52b662ff9eb34641bdcd22962c74b5993cbb8ffe3527d4a544e7de6f01"
+        },
+        {
+          "kind": "motion_artifact",
+          "name": "metadata.json",
+          "observationId": "obs-2ba0bfb46e044e85bad6a6c23c667c0f",
+          "sha256": "ad26ee3a6aa857e8c0e7210810b483e100209fd1f70afceca9d278d44a3650ff"
+        }
+      ],
+      "authority": "verified_artifact",
+      "availableAt": "2026-10-31T04:12:18.267596+00:00",
+      "bindings": {
+        "commandId": "command-9e276a137ef249d7860b30bf656b75f9",
+        "contractSha256": "57f910500c7431e603dc3ea4d2aaccdf0a63cfd3cda930922b948fdc8ea517e6",
+        "planSha256": "7fc532124fece6c480cc6793a7fd836878a554e0b5f2c305cc8e531551647f4c",
+        "profileSha256": "dc661fe3ec0f85f8b54fe1b5656cbacb42d8e84fafec98f886b041929ce11803",
+        "sceneGenerationSha256": "4efe3e9f2364dc5dca792aa654e88d7fde3f0a822f77380ca877b0486f8a8040",
+        "settingsSha256": "0376e14c46ad1b0c22d9c3cabf974954f8f987c736db7d9ad229bb86fc512e1c"
+      },
+      "evidenceId": "native-rgbd",
+      "nodeId": "rgbd",
+      "occurredAt": "2026-10-31T04:12:18.267596+00:00",
+      "source": {
+        "id": "observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf",
+        "kind": "observation_task",
+        "runId": "vertical-ed66cab6882046958ca15cad6ab45c7a"
+      },
+      "verdict": "satisfied"
+    },
+    {
+      "artifactRefs": [
+        {
+          "event": "horizontal_handoff",
+          "kind": "native_event",
+          "runId": "vertical-ed66cab6882046958ca15cad6ab45c7a"
+        }
+      ],
+      "authority": "verified_execution",
+      "availableAt": "2026-10-31T04:12:27.134682+00:00",
+      "bindings": {
+        "commandId": "command-9e276a137ef249d7860b30bf656b75f9",
+        "contractSha256": "57f910500c7431e603dc3ea4d2aaccdf0a63cfd3cda930922b948fdc8ea517e6",
+        "planSha256": "7fc532124fece6c480cc6793a7fd836878a554e0b5f2c305cc8e531551647f4c",
+        "profileSha256": "dc661fe3ec0f85f8b54fe1b5656cbacb42d8e84fafec98f886b041929ce11803",
+        "sceneGenerationSha256": "4efe3e9f2364dc5dca792aa654e88d7fde3f0a822f77380ca877b0486f8a8040",
+        "settingsSha256": "0376e14c46ad1b0c22d9c3cabf974954f8f987c736db7d9ad229bb86fc512e1c"
+      },
+      "evidenceId": "native-home-return",
+      "nodeId": "return",
+      "occurredAt": "2026-10-31T04:12:27.134682+00:00",
+      "source": {
+        "id": "observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf",
+        "kind": "observation_task",
+        "runId": "vertical-ed66cab6882046958ca15cad6ab45c7a"
+      },
+      "verdict": "satisfied"
+    },
+    {
+      "artifactRefs": [
+        {
+          "event": "trial_finished",
+          "kind": "native_event",
+          "runId": "vertical-ed66cab6882046958ca15cad6ab45c7a"
+        }
+      ],
+      "authority": "verified_execution",
+      "availableAt": "2026-10-31T04:12:47.963611+00:00",
+      "bindings": {
+        "commandId": "command-9e276a137ef249d7860b30bf656b75f9",
+        "contractSha256": "57f910500c7431e603dc3ea4d2aaccdf0a63cfd3cda930922b948fdc8ea517e6",
+        "planSha256": "7fc532124fece6c480cc6793a7fd836878a554e0b5f2c305cc8e531551647f4c",
+        "profileSha256": "dc661fe3ec0f85f8b54fe1b5656cbacb42d8e84fafec98f886b041929ce11803",
+        "sceneGenerationSha256": "4efe3e9f2364dc5dca792aa654e88d7fde3f0a822f77380ca877b0486f8a8040",
+        "settingsSha256": "0376e14c46ad1b0c22d9c3cabf974954f8f987c736db7d9ad229bb86fc512e1c"
+      },
+      "evidenceId": "native-ground-release",
+      "nodeId": "release",
+      "occurredAt": "2026-10-31T04:12:47.963611+00:00",
+      "source": {
+        "id": "observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf",
+        "kind": "observation_task",
+        "runId": "vertical-ed66cab6882046958ca15cad6ab45c7a"
+      },
+      "verdict": "satisfied"
+    }
+  ],
+  "executionEligible": false,
+  "graph": {
+    "edges": [
+      {
+        "from": "checkpoint",
+        "kind": "order",
+        "to": "rgbd"
+      },
+      {
+        "from": "rgbd",
+        "kind": "order",
+        "to": "return"
+      },
+      {
+        "from": "return",
+        "kind": "order",
+        "to": "release"
+      }
+    ],
+    "graphId": "graph-e16f306477b3a471cd5c89f9e8e17dc6",
+    "nodes": [
+      {
+        "hardConstraint": false,
+        "label": "观察点已实际到访",
+        "nodeId": "checkpoint",
+        "predicate": "checkpoint_visited",
+        "requiredBindings": [
+          "profileSha256",
+          "sceneGenerationSha256",
+          "planSha256",
+          "settingsSha256",
+          "commandId"
+        ],
+        "requiresCalibration": false,
+        "temporalScope": "historical_fact"
+      },
+      {
+        "hardConstraint": false,
+        "label": "同一次观察的RGBD工件已保存",
+        "nodeId": "rgbd",
+        "predicate": "rgbd_recorded",
+        "requiredBindings": [
+          "profileSha256",
+          "sceneGenerationSha256",
+          "planSha256",
+          "settingsSha256",
+          "commandId"
+        ],
+        "requiresCalibration": false,
+        "temporalScope": "historical_fact"
+      },
+      {
+        "hardConstraint": false,
+        "label": "已返回原基地",
+        "nodeId": "return",
+        "predicate": "original_home_reached",
+        "requiredBindings": [
+          "profileSha256",
+          "sceneGenerationSha256",
+          "planSha256",
+          "settingsSha256",
+          "commandId"
+        ],
+        "requiresCalibration": false,
+        "temporalScope": "historical_fact"
+      },
+      {
+        "hardConstraint": false,
+        "label": "已接地、停止并释放控制",
+        "nodeId": "release",
+        "predicate": "native_ground_and_api_release",
+        "requiredBindings": [
+          "profileSha256",
+          "sceneGenerationSha256",
+          "planSha256",
+          "settingsSha256",
+          "commandId"
+        ],
+        "requiresCalibration": false,
+        "temporalScope": "historical_fact"
+      }
+    ],
+    "requiredNodeIds": [
+      "checkpoint",
+      "rgbd",
+      "return",
+      "release"
+    ],
+    "schemaVersion": "1.0",
+    "source": {
+      "id": "observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf",
+      "kind": "observation_task",
+      "runId": "vertical-ed66cab6882046958ca15cad6ab45c7a"
+    }
+  },
+  "newInferenceRequests": 0,
+  "newSensorRequests": 0,
+  "ruleVersion": "p20-evidence-r1",
+  "schemaVersion": "1.0",
+  "semanticSummary": {
+    "reason": "semantic_target_not_defined_in_fixed_template",
+    "state": "unknown"
+  },
+  "snapshotOnly": true,
+  "source": {
+    "id": "observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf",
+    "kind": "observation_task",
+    "runId": "vertical-ed66cab6882046958ca15cad6ab45c7a"
+  },
+  "sourceFingerprint": "74fe26fb7c7cbfb8fb765135c616d9c83d13ab032fb0204b84f94b8ed84030bc",
+  "sourceIssues": [],
+  "sourceSummary": {
+    "contractSha256": "57f910500c7431e603dc3ea4d2aaccdf0a63cfd3cda930922b948fdc8ea517e6",
+    "eventPrefix": 449,
+    "eventPrefixKind": "native_event_count",
+    "eventPrefixSha256": "7e93921a9363fcdfa5f7b0399ce6c57e0854b3fd6dcf508909d964470b3046b3",
+    "files": {
+      "motion_captures/vertical-ed66cab6882046958ca15cad6ab45c7a/events.jsonl": "a03956ff495b79c4f385f2c3f21c5c0d75f7856da38cbad8cfc0bcdcc144f4b2",
+      "motion_captures/vertical-ed66cab6882046958ca15cad6ab45c7a/observations/obs-2ba0bfb46e044e85bad6a6c23c667c0f/depth_planar.npy": "a39aea52b662ff9eb34641bdcd22962c74b5993cbb8ffe3527d4a544e7de6f01",
+      "motion_captures/vertical-ed66cab6882046958ca15cad6ab45c7a/observations/obs-2ba0bfb46e044e85bad6a6c23c667c0f/metadata.json": "ad26ee3a6aa857e8c0e7210810b483e100209fd1f70afceca9d278d44a3650ff",
+      "motion_captures/vertical-ed66cab6882046958ca15cad6ab45c7a/observations/obs-2ba0bfb46e044e85bad6a6c23c667c0f/rgb.png": "b6b328387f4b8b8a7fc02c2823b2eb13322632ddec8fc590e98cba9fc31bc923",
+      "motion_captures/vertical-ed66cab6882046958ca15cad6ab45c7a/state.json": "69c74fef5c741f2695b6f7d1342796e0a51fc64dbfa2c60ac4c063523b9343d9",
+      "observation_tasks/observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf.json": "7370f9821c51fff08192190452e9e92da29cd31e3b310e1d7e7b19f98b39a2e8",
+      "vertical_trials/vertical-ed66cab6882046958ca15cad6ab45c7a/events.jsonl": "4f0647019215dfce4134d7589dfb5209b1ecbcace2857ac51db29427c6e54fbf",
+      "vertical_trials/vertical-ed66cab6882046958ca15cad6ab45c7a/state.json": "0622ebce376865e4268f6406fb9d15c3b6372c5d3bcab02e404459ce536985c7"
+    },
+    "sourceRecordSha256": "7370f9821c51fff08192190452e9e92da29cd31e3b310e1d7e7b19f98b39a2e8"
+  },
+  "subject": "operational_flow",
+  "verificationId": "verification-d3ea98662707435b2f40b28a2bff771b"
+}

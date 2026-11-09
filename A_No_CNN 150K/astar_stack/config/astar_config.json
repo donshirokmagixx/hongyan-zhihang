@@ -1,0 +1,22 @@
+{
+  "map_profile": "city",
+  "fixed_altitude_m": 80.0,
+  "grid_resolution_m": 2.0,
+  "obstacle_inflate_m": 3.0,
+  "goal_distance_m": {
+    "min": 200.0,
+    "max": 250.0
+  },
+  "goal_los_ratio": 0.35,
+  "controller": {
+    "lookahead_m": 15.0,
+    "speed_mps": 6.0,
+    "dt_s": 0.2,
+    "accept_radius_m": 5.0
+  },
+  "local_policy": {
+    "mode": "rule",
+    "trigger": "near_obstacle_or_path_deviation"
+  }
+}
+

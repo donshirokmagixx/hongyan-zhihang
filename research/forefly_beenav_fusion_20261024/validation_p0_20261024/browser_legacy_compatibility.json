@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "scope": "browser-only old-mode UI fixture; actual BFF research mode; all writes intercepted; no legacy flight",
+  "checks": [
+    "legacy_control_compatible",
+    "legacy_report_requires_explicit_ai_request",
+    "bff_remains_available"
+  ],
+  "writes": []
+}

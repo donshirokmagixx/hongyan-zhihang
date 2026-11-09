@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "1.0",
+  "requestId": "review-fe7a327b6cef3cacc823c108c6845992",
+  "requestSha256": "5949bedcc9f47dfbc28c4d5c6565340093ccdb709d78b8cb9228ebf004b7ab04",
+  "parentPackageSha256": "94772e1517aefe5471886181d5857d203100d0ec4b2547583c2aec02266fccc9",
+  "mode": "human_review",
+  "files": {
+    "manifest.json": "fd081b8abb2ceda12af2896937585c43050c2d0ccd4081d4f01270372b61cac1",
+    "labels.json": "331b043324d69659a064c874c73a5e388404e677cfee83aa33ce2f8607fd0c5a",
+    "target_spec.json": "e8dd3e2beffc249375a6fb1a044564828be837820c68ef47762a0e49be755b88",
+    "partition_audit.json": "2f1b399ed757a8dc1b9a4888f6053db84ccf105e255752d3fbec79b4a3db8c0b",
+    "label_audit.json": "18843f8adb2bcb43738d1ff1d9ed03f302b5eb8244ea9801b0b527a157d55032",
+    "review_record.json": "805880c5eaa276098d67f76e1640a07e02848099681c4f126e8dad96d88120cd",
+    "source_index.json": "2313942ab83c4ad4b1b12fee810a3beff3e6048c8a0fef4e923e511aa2aefae8",
+    "source_files.json": "88b19da33ffe3e788a8cf32963cdb6f510a2066c439298a5c9944ab83dca6753"
+  },
+  "offlineOnly": true,
+  "acceptedAsCompletionEvidence": false,
+  "calibrationEligible": false
+}

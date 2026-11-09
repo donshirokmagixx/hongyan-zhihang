@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "context": "After the 384-case full regression, added the same-job foreign-owner cleanup guard and its regression case.",
+  "checks": [
+    {"python": "3.11", "command": "-m unittest discover -s tests -p test_vehicle*.py -q", "tests": 65, "exitCode": 0, "seconds": 0.941},
+    {"python": "3.8", "command": "-m unittest discover -s tests -p test_vehicle*.py -q", "tests": 65, "exitCode": 0, "seconds": 0.972}
+  ],
+  "distinctCurrentCases": 385,
+  "distinctPassedAcrossRecordedRuns": 384,
+  "windowsSymlinkPrivilegeSkip": 1,
+  "singleFullRunOf385Claimed": false,
+  "liveAuditChecks": 36,
+  "liveAuditPassed": true,
+  "flightOrModelRequestsAdded": 0
+}

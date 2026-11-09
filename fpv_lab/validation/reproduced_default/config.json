@@ -1,0 +1,13 @@
+{
+  "templateId": "slalom",
+  "algorithm": "naive",
+  "durationS": 30.0,
+  "seed": 42,
+  "delayMs": 180.0,
+  "dropoutRate": 0.15,
+  "positionNoiseM": 0.15,
+  "accelNoiseMps2": 0.15,
+  "accelBiasMps2": 0.08,
+  "failureThresholdM": 1.0,
+  "blackout": false
+}

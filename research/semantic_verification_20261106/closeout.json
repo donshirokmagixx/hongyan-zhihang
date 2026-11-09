@@ -1,0 +1,42 @@
+{
+  "recordedAt": "2026-11-06T12:15:20.841864+00:00",
+  "stage": "P2.1A",
+  "status": "preparation_complete_calibration_not_released",
+  "priorStage": "P2.0 complete and preserved",
+  "sourceVersion": "0.4.17 service unchanged; p21 offline protocol v1",
+  "rows": 74,
+  "pendingConditions": 222,
+  "runCandidateComponents": 14,
+  "reviewedComponents": 0,
+  "sourceFilesVerified": 209,
+  "checks": [
+    {
+      "name": "python311",
+      "interpreter": "C:\\Users\\35128\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+      "passed": true,
+      "exitCode": 0,
+      "testsRun": 36
+    },
+    {
+      "name": "native38",
+      "interpreter": "E:/anaconda/envs/airsim_drl/python.exe",
+      "passed": true,
+      "exitCode": 0,
+      "testsRun": 36
+    }
+  ],
+  "packageChecks": 10,
+  "independentReview": "Two findings fixed and original reproductions rejected",
+  "priorBusinessArtifactsUnchanged": true,
+  "newPackageStillImmutable": true,
+  "calibration": "blocked_by_review_and_independent_coverage",
+  "formalEvaluation": "not_run",
+  "thresholdsSelected": false,
+  "runtimeEvidenceProduced": false,
+  "newServices": 0,
+  "newFlights": 0,
+  "newCaptures": 0,
+  "paidApiCalls": 0,
+  "trainingRuns": 0,
+  "scope": "Offline data/protocol/tool preparation; no P2.0 replay or model-effect claim"
+}

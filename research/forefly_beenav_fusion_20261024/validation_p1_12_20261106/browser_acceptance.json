@@ -1,0 +1,259 @@
+{
+  "recordedAt": "2026-11-05T18:12:05.456Z",
+  "evidenceLabel": "已核实（本次浏览器与历史运行工件）；移动端为390px浏览器模拟",
+  "scope": "Read-only replay acceptance. Runtime and BFF only; no executor, AirSim scene, capture, LLM or training. No business POST requests.",
+  "taskId": "observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf",
+  "runId": "vertical-ed66cab6882046958ca15cad6ab45c7a",
+  "runtimeVersion": "0.4.16",
+  "checkCount": 42,
+  "passed": true,
+  "checks": {
+    "desktop_report_no_horizontal_overflow": true,
+    "desktop_report_exact_original_image": true,
+    "replay_mutation_buttons_disabled": true,
+    "honest_separate_result_text": true,
+    "image_dialog_open": true,
+    "image_dialog_escape_focus_restore": true,
+    "contract_drawer_exact_task_and_run": true,
+    "drawer_escape_focus_restore": true,
+    "desktop_control_exact_task_run_in_url": true,
+    "desktop_control_same_nav_identity": true,
+    "desktop_control_no_horizontal_overflow": true,
+    "desktop_control_exact_image": true,
+    "desktop_research_exact_task_run_in_url": true,
+    "desktop_research_same_nav_identity": true,
+    "desktop_research_no_horizontal_overflow": true,
+    "desktop_report_exact_task_run_in_url": true,
+    "desktop_report_same_nav_identity": true,
+    "desktop_report_exact_image": true,
+    "refresh_preserves_task_and_run": true,
+    "mobile_control_exact_task_run_in_url": true,
+    "mobile_control_same_nav_identity": true,
+    "mobile_control_no_horizontal_overflow": true,
+    "mobile_control_exact_image": true,
+    "mobile_research_exact_task_run_in_url": true,
+    "mobile_research_same_nav_identity": true,
+    "mobile_research_no_horizontal_overflow": true,
+    "mobile_report_exact_task_run_in_url": true,
+    "mobile_report_same_nav_identity": true,
+    "mobile_report_no_horizontal_overflow": true,
+    "mobile_report_exact_image": true,
+    "report_dialogs_do_not_change_pathname": true,
+    "no_landing_keeps_requirement_and_empty_observation": true,
+    "no_landing_start_disabled": true,
+    "missing_task_shows_error_without_historical_fallback": true,
+    "basic_report_semantics": true,
+    "disconnect_keeps_confirmed_image_and_result": true,
+    "disconnect_mutation_buttons_disabled": true,
+    "connection_recovers_same_record": true,
+    "final_screenshots_wait_for_confirmed_connection": true,
+    "no_business_post_requests": true,
+    "no_unexpected_console_errors": true,
+    "research_shows_same_four_results": true
+  },
+  "pages": [
+    {
+      "url": "http://127.0.0.1:5174/mission-report?source=observation_task&view=replay&taskId=observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf&runId=vertical-ed66cab6882046958ca15cad6ab45c7a",
+      "title": "受限观察任务报告",
+      "viewport": 1440,
+      "scrollWidth": 1425,
+      "images": [
+        {
+          "src": "/api/runtime/horizontal-observation-trials/vertical-ed66cab6882046958ca15cad6ab45c7a/artifacts/obs-2ba0bfb46e044e85bad6a6c23c667c0f/rgb.png",
+          "width": 640,
+          "height": 360,
+          "complete": true
+        }
+      ]
+    },
+    {
+      "url": "http://127.0.0.1:5174/mission-control?source=observation_task&view=replay&taskId=observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf&runId=vertical-ed66cab6882046958ca15cad6ab45c7a",
+      "title": "单点观察与实际执行",
+      "viewport": 1440,
+      "scrollWidth": 1425,
+      "images": [
+        {
+          "src": "/api/runtime/horizontal-observation-trials/vertical-ed66cab6882046958ca15cad6ab45c7a/artifacts/obs-2ba0bfb46e044e85bad6a6c23c667c0f/rgb.png",
+          "width": 640,
+          "height": 360
+        }
+      ],
+      "nav": [
+        "/mission-control?source=observation_task&view=replay&taskId=observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf&runId=vertical-ed66cab6882046958ca15cad6ab45c7a",
+        "/mission-report?source=observation_task&view=replay&taskId=observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf&runId=vertical-ed66cab6882046958ca15cad6ab45c7a",
+        "/research?source=observation_task&view=replay&taskId=observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf&runId=vertical-ed66cab6882046958ca15cad6ab45c7a"
+      ]
+    },
+    {
+      "url": "http://127.0.0.1:5174/research?source=observation_task&view=replay&taskId=observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf&runId=vertical-ed66cab6882046958ca15cad6ab45c7a",
+      "title": "任务证据与观察记录",
+      "viewport": 1440,
+      "scrollWidth": 1425,
+      "images": [],
+      "nav": [
+        "/mission-control?source=observation_task&view=replay&taskId=observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf&runId=vertical-ed66cab6882046958ca15cad6ab45c7a",
+        "/mission-report?source=observation_task&view=replay&taskId=observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf&runId=vertical-ed66cab6882046958ca15cad6ab45c7a",
+        "/research?source=observation_task&view=replay&taskId=observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf&runId=vertical-ed66cab6882046958ca15cad6ab45c7a"
+      ]
+    },
+    {
+      "url": "http://127.0.0.1:5174/mission-report?source=observation_task&view=replay&taskId=observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf&runId=vertical-ed66cab6882046958ca15cad6ab45c7a",
+      "title": "受限观察任务报告",
+      "viewport": 1440,
+      "scrollWidth": 1425,
+      "images": [
+        {
+          "src": "/api/runtime/horizontal-observation-trials/vertical-ed66cab6882046958ca15cad6ab45c7a/artifacts/obs-2ba0bfb46e044e85bad6a6c23c667c0f/rgb.png",
+          "width": 640,
+          "height": 360
+        }
+      ],
+      "nav": [
+        "/mission-control?source=observation_task&view=replay&taskId=observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf&runId=vertical-ed66cab6882046958ca15cad6ab45c7a",
+        "/mission-report?source=observation_task&view=replay&taskId=observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf&runId=vertical-ed66cab6882046958ca15cad6ab45c7a",
+        "/research?source=observation_task&view=replay&taskId=observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf&runId=vertical-ed66cab6882046958ca15cad6ab45c7a"
+      ]
+    },
+    {
+      "url": "http://127.0.0.1:5174/mission-control?source=observation_task&view=replay&taskId=observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf&runId=vertical-ed66cab6882046958ca15cad6ab45c7a",
+      "title": "单点观察与实际执行",
+      "viewport": 390,
+      "scrollWidth": 375,
+      "images": [
+        {
+          "src": "/api/runtime/horizontal-observation-trials/vertical-ed66cab6882046958ca15cad6ab45c7a/artifacts/obs-2ba0bfb46e044e85bad6a6c23c667c0f/rgb.png",
+          "width": 640,
+          "height": 360
+        }
+      ],
+      "nav": [
+        "/mission-control?source=observation_task&view=replay&taskId=observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf&runId=vertical-ed66cab6882046958ca15cad6ab45c7a",
+        "/mission-report?source=observation_task&view=replay&taskId=observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf&runId=vertical-ed66cab6882046958ca15cad6ab45c7a",
+        "/research?source=observation_task&view=replay&taskId=observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf&runId=vertical-ed66cab6882046958ca15cad6ab45c7a"
+      ]
+    },
+    {
+      "url": "http://127.0.0.1:5174/research?source=observation_task&view=replay&taskId=observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf&runId=vertical-ed66cab6882046958ca15cad6ab45c7a",
+      "title": "任务证据与观察记录",
+      "viewport": 390,
+      "scrollWidth": 375,
+      "images": [],
+      "nav": [
+        "/mission-control?source=observation_task&view=replay&taskId=observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf&runId=vertical-ed66cab6882046958ca15cad6ab45c7a",
+        "/mission-report?source=observation_task&view=replay&taskId=observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf&runId=vertical-ed66cab6882046958ca15cad6ab45c7a",
+        "/research?source=observation_task&view=replay&taskId=observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf&runId=vertical-ed66cab6882046958ca15cad6ab45c7a"
+      ]
+    },
+    {
+      "url": "http://127.0.0.1:5174/mission-report?source=observation_task&view=replay&taskId=observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf&runId=vertical-ed66cab6882046958ca15cad6ab45c7a",
+      "title": "受限观察任务报告",
+      "viewport": 390,
+      "scrollWidth": 375,
+      "images": [
+        {
+          "src": "/api/runtime/horizontal-observation-trials/vertical-ed66cab6882046958ca15cad6ab45c7a/artifacts/obs-2ba0bfb46e044e85bad6a6c23c667c0f/rgb.png",
+          "width": 640,
+          "height": 360
+        }
+      ],
+      "nav": [
+        "/mission-control?source=observation_task&view=replay&taskId=observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf&runId=vertical-ed66cab6882046958ca15cad6ab45c7a",
+        "/mission-report?source=observation_task&view=replay&taskId=observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf&runId=vertical-ed66cab6882046958ca15cad6ab45c7a",
+        "/research?source=observation_task&view=replay&taskId=observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf&runId=vertical-ed66cab6882046958ca15cad6ab45c7a"
+      ]
+    }
+  ],
+  "finalScreenshotStates": [
+    {
+      "path": "/mission-control",
+      "task": "observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf",
+      "run": "vertical-ed66cab6882046958ca15cad6ab45c7a",
+      "connected": true,
+      "width": 1440,
+      "scrollWidth": 1425
+    },
+    {
+      "path": "/research",
+      "task": "observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf",
+      "run": "vertical-ed66cab6882046958ca15cad6ab45c7a",
+      "connected": true,
+      "width": 1440,
+      "scrollWidth": 1425
+    },
+    {
+      "path": "/mission-report",
+      "task": "observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf",
+      "run": "vertical-ed66cab6882046958ca15cad6ab45c7a",
+      "connected": true,
+      "width": 1440,
+      "scrollWidth": 1425
+    },
+    {
+      "path": "/mission-control",
+      "task": "observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf",
+      "run": "vertical-ed66cab6882046958ca15cad6ab45c7a",
+      "connected": true,
+      "width": 390,
+      "scrollWidth": 375
+    },
+    {
+      "path": "/research",
+      "task": "observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf",
+      "run": "vertical-ed66cab6882046958ca15cad6ab45c7a",
+      "connected": true,
+      "width": 390,
+      "scrollWidth": 375
+    },
+    {
+      "path": "/mission-report",
+      "task": "observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf",
+      "run": "vertical-ed66cab6882046958ca15cad6ab45c7a",
+      "connected": true,
+      "width": 390,
+      "scrollWidth": 375
+    }
+  ],
+  "screenshots": [
+    "E:/AUTMS/output/playwright/p1_12_20261106/desktop-report.png",
+    "E:/AUTMS/output/playwright/p1_12_20261106/desktop-control.png",
+    "E:/AUTMS/output/playwright/p1_12_20261106/desktop-research.png",
+    "E:/AUTMS/output/playwright/p1_12_20261106/mobile-control.png",
+    "E:/AUTMS/output/playwright/p1_12_20261106/mobile-research.png",
+    "E:/AUTMS/output/playwright/p1_12_20261106/mobile-report.png",
+    "E:/AUTMS/output/playwright/p1_12_20261106/mobile-no-landing-empty.png",
+    "E:/AUTMS/output/playwright/p1_12_20261106/mobile-missing-task.png",
+    "E:/AUTMS/output/playwright/p1_12_20261106/mobile-disconnected.png"
+  ],
+  "visuallyReviewed": [
+    "desktop-report.png",
+    "mobile-control.png",
+    "desktop-research.png",
+    "mobile-missing-task.png"
+  ],
+  "dialogNavigationTrace": [
+    "http://127.0.0.1:5174/mission-report?source=observation_task&view=replay&taskId=observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf&runId=vertical-ed66cab6882046958ca15cad6ab45c7a",
+    "http://127.0.0.1:5174/mission-report?source=observation_task&view=replay&taskId=observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf&runId=vertical-ed66cab6882046958ca15cad6ab45c7a",
+    "http://127.0.0.1:5174/mission-report?source=observation_task&view=replay&taskId=observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf&runId=vertical-ed66cab6882046958ca15cad6ab45c7a",
+    "http://127.0.0.1:5174/mission-report?source=observation_task&view=replay&taskId=observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf&runId=vertical-ed66cab6882046958ca15cad6ab45c7a",
+    "http://127.0.0.1:5174/mission-report?source=observation_task&view=replay&taskId=observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf&runId=vertical-ed66cab6882046958ca15cad6ab45c7a"
+  ],
+  "basicAccessibility": {
+    "h1": 1,
+    "unnamedButtons": 0,
+    "imagesMissingAlt": 0,
+    "duplicateIds": []
+  },
+  "businessPostRequests": [],
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "expectedConsoleErrors": "Only intentionally missing task HTTP404 and browser-only injected HTTP503 are expected.",
+  "sourceChanges": [],
+  "notes": [
+    "No code changes or new builds were required by this browser pass.",
+    "Initial captures included a connection-loading transient; final screenshots were confirmed after the runtime-connected state.",
+    "One initial tool URL summary differed from report metrics; a dedicated five-step dialog trace did not reproduce a pathname change.",
+    "Evidence establishes historical replay and basic semantics, not new flight, target verification, physical mobile or complete WCAG certification."
+  ]
+}

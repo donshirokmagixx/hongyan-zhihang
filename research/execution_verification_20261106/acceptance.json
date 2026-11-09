@@ -1,0 +1,271 @@
+{
+  "recordedAt": "2026-11-06T12:00:34.349253+08:00",
+  "stage": "P2.0",
+  "status": "passed",
+  "scope": "existing_record_snapshot_only",
+  "baselineSha256": "c1490b034499c98159ed93c761a334c1d4b16abdeec8be9dd5d6d052ff9d4465",
+  "sources": {
+    "native": {
+      "source": {
+        "kind": "observation_task",
+        "id": "observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf",
+        "runId": "vertical-ed66cab6882046958ca15cad6ab45c7a"
+      },
+      "verificationId": "verification-d3ea98662707435b2f40b28a2bff771b",
+      "comparisonId": "verification-c93f7d4c34dab925962e7633694ed134",
+      "subject": "operational_flow",
+      "nodes": {
+        "checkpoint": "satisfied",
+        "rgbd": "satisfied",
+        "return": "satisfied",
+        "release": "satisfied"
+      },
+      "overallState": "satisfied",
+      "semanticState": "unknown",
+      "canonicalResponseSha256": "50990c2ebffc7b55b69a28af8c768921020cc7336f5684bd4731feac74ca10da",
+      "idempotencyScope": "equivalent JSON response and byte-identical persisted snapshot",
+      "snapshotSha256": "ab80474c27b16495c02478838b98a33b1cc672562da25763e06aa817ad52d6d6",
+      "changedNodeIds": [],
+      "newSensorRequests": 0,
+      "newInferenceRequests": 0,
+      "executionEligible": false,
+      "acceptedAsCompletionEvidence": false
+    },
+    "mission": {
+      "source": {
+        "kind": "mission",
+        "id": "mission-91d2d68719514b4aa61dc97c617c36db",
+        "runId": "run-2a016cf165d64cbda6995f78297b872c"
+      },
+      "verificationId": "verification-1f3d96264c4f62b2a37d6c6e0e341a73",
+      "comparisonId": "verification-a67f96af4f3b41e5cd49c0af3717f4d3",
+      "subject": "semantic_requirements",
+      "nodes": {
+        "capture": "satisfied",
+        "current_observation": "unknown",
+        "target-e2867a3470e3f7a4-identity": "unknown",
+        "target-e2867a3470e3f7a4-visible": "unknown",
+        "target-e2867a3470e3f7a4-fresh": "unknown",
+        "target-e2867a3470e3f7a4-inspection": "blocked",
+        "constraint-0": "unknown"
+      },
+      "overallState": "unknown",
+      "semanticState": "unknown",
+      "canonicalResponseSha256": "1ec77ae638e6e87a5d8ed3c114ae837dcb815aa6e6762ff0b6a9cdbc8f5fce8e",
+      "idempotencyScope": "equivalent JSON response and byte-identical persisted snapshot",
+      "snapshotSha256": "3b6b1d45ced67f79f3398b2fd16ffb35ab451e56ff15734419f03bff0ff05283",
+      "changedNodeIds": [],
+      "newSensorRequests": 0,
+      "newInferenceRequests": 0,
+      "executionEligible": false,
+      "acceptedAsCompletionEvidence": false
+    }
+  },
+  "sensorRequests": 0,
+  "modelRequests": 0,
+  "executionRequests": 0,
+  "freshServiceIdentity": {
+    "runtimeInstance": "9bd773bab50540ec816e037e0e5fb4cb",
+    "processes": {
+      "runtime": {
+        "pid": 35800,
+        "creationTicks": "134384107751389331",
+        "executable": "C:\\Users\\35128\\AppData\\Local\\Programs\\Python\\Python311\\python.exe"
+      },
+      "web": {
+        "pid": 18904,
+        "creationTicks": "134384107758767159",
+        "executable": "C:\\Program Files\\nodejs\\node.exe"
+      }
+    },
+    "reviewServicesSha256": "65873167d7f8d9b314fd5d4765cc76d3d4d3824e8d92de49325c0eaa4db1d8ef"
+  },
+  "health": {
+    "service": "autms-research-runtime",
+    "version": "0.4.17",
+    "schemaVersion": "2.0",
+    "observationSchemaVersion": "3.0",
+    "instanceId": "9bd773bab50540ec816e037e0e5fb4cb",
+    "pid": 35800,
+    "workspace": "E:\\AUTMS",
+    "activeMissionId": null,
+    "dataRoot": "E:\\AUTMS\\research\\mainline_20261020\\runtime_data",
+    "maintenance": false,
+    "activeCameraJobId": null,
+    "verticalPreflightPending": false,
+    "verticalTrialPending": false,
+    "motionCapturePending": false,
+    "motionCaptureRecoveryPending": [],
+    "observationTaskPending": false,
+    "observationTaskRecoveryPending": [],
+    "captureRecoveryPending": [],
+    "surveyPending": [],
+    "capabilities": {
+      "capture": true,
+      "flight": false,
+      "inPlaceFlightDiagnostic": true,
+      "visualCompletion": false,
+      "foresightCheckpoint": false,
+      "pathCheck": true,
+      "geometrySurvey": true,
+      "groundCameraCollection": true,
+      "environmentEvidence": true,
+      "contactEvidence": true,
+      "verticalPreflight": true,
+      "baseAdmission": true,
+      "guardedVerticalTrial": true,
+      "horizontalAdmission": true,
+      "boundedHorizontalTrial": true,
+      "airborneCheckpointCapture": true,
+      "boundedObservationTasks": true,
+      "taskEvidenceVerification": true
+    }
+  },
+  "finishedAt": "2026-11-06T12:00:46.599672+08:00",
+  "calls": [
+    {
+      "method": "GET",
+      "route": "health",
+      "status": 200,
+      "responseSha256": "1f4a5cd89c8d1b4f213ff8704928a984949517b878c6505cec09d76414abcdf7"
+    },
+    {
+      "method": "GET",
+      "route": "observation-tasks/observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf",
+      "status": 200,
+      "responseSha256": "9423705d51bbac3a04bff4f5cd6914764de206cc258fa5b56940cfdb8f83b511"
+    },
+    {
+      "method": "GET",
+      "route": "missions",
+      "status": 200,
+      "responseSha256": "cd173fdce39817e0b57f063549cd7fc005c55769ef3a4c107375a303c3b2bfce"
+    },
+    {
+      "method": "GET",
+      "route": "missions/mission-91d2d68719514b4aa61dc97c617c36db/events",
+      "status": 200,
+      "responseSha256": "ada8b5a3cc445652c1158d01351bcf2d55c8db866cb6f6935eb79d76fbaf5742"
+    },
+    {
+      "method": "POST",
+      "route": "task-verifications",
+      "status": 201,
+      "responseSha256": "50990c2ebffc7b55b69a28af8c768921020cc7336f5684bd4731feac74ca10da"
+    },
+    {
+      "method": "POST",
+      "route": "task-verifications",
+      "status": 201,
+      "responseSha256": "50990c2ebffc7b55b69a28af8c768921020cc7336f5684bd4731feac74ca10da"
+    },
+    {
+      "method": "GET",
+      "route": "task-verifications/verification-d3ea98662707435b2f40b28a2bff771b",
+      "status": 200,
+      "responseSha256": "50990c2ebffc7b55b69a28af8c768921020cc7336f5684bd4731feac74ca10da"
+    },
+    {
+      "method": "POST",
+      "route": "task-verifications",
+      "status": 201,
+      "responseSha256": "adbdee40eec517e3fbc50c936402d759301d8405241223d7d738c203c6e528ca"
+    },
+    {
+      "method": "GET",
+      "route": "task-verifications?kind=observation_task&sourceId=observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf&runId=vertical-ed66cab6882046958ca15cad6ab45c7a",
+      "status": 200,
+      "responseSha256": "4c57b186dacfa6109719e416ed97590d8fc74cf07b6ab072864dc26647d8cd28"
+    },
+    {
+      "method": "POST",
+      "route": "task-verifications",
+      "status": 201,
+      "responseSha256": "0ddc37de177bbde6874641700ca16a0ba37264c0e55f4df4854c8dd436eef625"
+    },
+    {
+      "method": "POST",
+      "route": "task-verifications",
+      "status": 201,
+      "responseSha256": "1ec77ae638e6e87a5d8ed3c114ae837dcb815aa6e6762ff0b6a9cdbc8f5fce8e"
+    },
+    {
+      "method": "GET",
+      "route": "task-verifications/verification-1f3d96264c4f62b2a37d6c6e0e341a73",
+      "status": 200,
+      "responseSha256": "1ec77ae638e6e87a5d8ed3c114ae837dcb815aa6e6762ff0b6a9cdbc8f5fce8e"
+    },
+    {
+      "method": "POST",
+      "route": "task-verifications",
+      "status": 201,
+      "responseSha256": "e19a539bb15f74eb9eaf0efb485fc426b054435fabfde06733135a857e1858b9"
+    },
+    {
+      "method": "GET",
+      "route": "task-verifications?kind=mission&sourceId=mission-91d2d68719514b4aa61dc97c617c36db&runId=run-2a016cf165d64cbda6995f78297b872c",
+      "status": 200,
+      "responseSha256": "98e9a53e7af7dd88a0fda28a8d14259dbff95619a3fdd1ac756bb85a9cf23ffc"
+    },
+    {
+      "method": "GET",
+      "route": "observation-tasks/observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf",
+      "status": 200,
+      "responseSha256": "9423705d51bbac3a04bff4f5cd6914764de206cc258fa5b56940cfdb8f83b511"
+    },
+    {
+      "method": "GET",
+      "route": "missions/mission-91d2d68719514b4aa61dc97c617c36db",
+      "status": 200,
+      "responseSha256": "5ae6c8583d2cfa7355e4c920da021551f213051b0e24051d0515626f83202f2b"
+    },
+    {
+      "method": "GET",
+      "route": "missions/mission-91d2d68719514b4aa61dc97c617c36db/events",
+      "status": 200,
+      "responseSha256": "ada8b5a3cc445652c1158d01351bcf2d55c8db866cb6f6935eb79d76fbaf5742"
+    }
+  ],
+  "preservation": {
+    "recordedAt": "2026-11-06T12:00:46.598506+08:00",
+    "baselineUnchanged": true,
+    "changedBaselineKeys": [],
+    "checkedBaselineKeys": [
+      "workspace",
+      "missions",
+      "events",
+      "execution_diagnostics",
+      "geometry_surveys",
+      "leaseCount",
+      "cameraJobs",
+      "artifactHashes",
+      "globalSettingsSha256",
+      "scene",
+      "previousArchiveHashes"
+    ],
+    "fileDelta": {
+      "changed": [],
+      "removed": [],
+      "added": [
+        "task_verifications/verification-1f3d96264c4f62b2a37d6c6e0e341a73.json",
+        "task_verifications/verification-a67f96af4f3b41e5cd49c0af3717f4d3.json",
+        "task_verifications/verification-c93f7d4c34dab925962e7633694ed134.json",
+        "task_verifications/verification-d3ea98662707435b2f40b28a2bff771b.json"
+      ]
+    },
+    "unexpectedNewFiles": [],
+    "expectedNewSidecars": [
+      "task_verifications/verification-1f3d96264c4f62b2a37d6c6e0e341a73.json",
+      "task_verifications/verification-a67f96af4f3b41e5cd49c0af3717f4d3.json",
+      "task_verifications/verification-c93f7d4c34dab925962e7633694ed134.json",
+      "task_verifications/verification-d3ea98662707435b2f40b28a2bff771b.json"
+    ],
+    "excludedVolatilePhysicalFiles": [
+      "runtime.sqlite3-shm",
+      "runtime.sqlite3-wal"
+    ],
+    "databaseScope": "all baseline logical rows and primary database bytes",
+    "ownershipLocks": "existing size checked; live Windows byte-range locks are not read",
+    "sourceRecordsUnchanged": true
+  }
+}

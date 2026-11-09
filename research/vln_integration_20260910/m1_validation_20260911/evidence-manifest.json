@@ -1,0 +1,333 @@
+{
+  "observations": [
+    {
+      "observationId": "obs-0614ebf450a54ff3b812ebc0394e2854",
+      "sessionId": "reference-20260911-a",
+      "sourceMode": "airsim_live",
+      "sha256": "aba72e7b719658f46e9e349ada525afe30dbe65566944747a253da2559afb2f2",
+      "reviewState": "pending",
+      "acquisitionGroup": "flight-a-including-ground-diagnostics"
+    },
+    {
+      "observationId": "obs-24d258576f7d47bdb64629eb4719dcb0",
+      "sessionId": "reference-20260911-a",
+      "sourceMode": "airsim_live",
+      "sha256": "f700feb3490782ebb55d6ac871d4369c2e8b08a915ca99a1732aadcea813c25c",
+      "reviewState": "pending",
+      "acquisitionGroup": "flight-a-including-ground-diagnostics"
+    },
+    {
+      "observationId": "obs-32c195f668e44acaa5bfd014439b069c",
+      "sessionId": "reference-20260911-a",
+      "sourceMode": "airsim_live",
+      "sha256": "47d066f173b8fcdc16da681d93b7408425a9f91c920be147ea4ae41d87250510",
+      "reviewState": "pending",
+      "acquisitionGroup": "flight-a-including-ground-diagnostics"
+    },
+    {
+      "observationId": "obs-37c76e4eebf74ff5b46f64fbb332bcee",
+      "sessionId": "reference-20260911-a",
+      "sourceMode": "airsim_live",
+      "sha256": "0269c49480c31ad0458b9f1fd973bb09e8457fe9ec4d955a1bf956ed27c97959",
+      "reviewState": "pending",
+      "acquisitionGroup": "flight-a-including-ground-diagnostics"
+    },
+    {
+      "observationId": "obs-388e69f8cb6f429ab275a1d4bcf66afe",
+      "sessionId": "reference-20260911-a",
+      "sourceMode": "airsim_live",
+      "sha256": "ab6f61df4f7ac8c3e5d189a5a0d5a082e27f115ca03c3d5469edd1f03e8bb3cc",
+      "reviewState": "pending",
+      "acquisitionGroup": "flight-a-including-ground-diagnostics"
+    },
+    {
+      "observationId": "obs-3c6f3fa00cfb4463826e1777828683ea",
+      "sessionId": "reference-20260911-a",
+      "sourceMode": "airsim_live",
+      "sha256": "8350211e77b7809b5242d43845cd67b03924e99de0542da95a4dd6ff2660ab92",
+      "reviewState": "pending",
+      "acquisitionGroup": "flight-a-including-ground-diagnostics"
+    },
+    {
+      "observationId": "obs-3ed9ce3b92bc4314b405ae19e2e79b1a",
+      "sessionId": "reference-20260911-a",
+      "sourceMode": "airsim_live",
+      "sha256": "a7b43ef8534c336b783f9cdfca4d1392e6664d0970565a66cd5d100536f28cbd",
+      "reviewState": "pending",
+      "acquisitionGroup": "flight-a-including-ground-diagnostics"
+    },
+    {
+      "observationId": "obs-6627c591c35a482ab02f47742b87257b",
+      "sessionId": "reference-20260911-b",
+      "sourceMode": "airsim_live",
+      "sha256": "cc7a1ae387666c8a2085b0da0f15c79962599cb6e52cac7887527e5cca286dd0",
+      "reviewState": "pending",
+      "acquisitionGroup": "flight-b"
+    },
+    {
+      "observationId": "obs-67c65f875e38474490cf38ce1748678f",
+      "sessionId": "reference-20260911-a",
+      "sourceMode": "airsim_live",
+      "sha256": "8cc4e53197b58bc1ef865d3cec2094975281c41dd9a98323dd84262db86f87f7",
+      "reviewState": "pending",
+      "acquisitionGroup": "flight-a-including-ground-diagnostics"
+    },
+    {
+      "observationId": "obs-695dfb26a90e4403ab1078fed7eaa250",
+      "sessionId": "reference-20260911-a",
+      "sourceMode": "airsim_live",
+      "sha256": "8f52209e17fac0029c0c086a696cc2db328c196c4e5b44eda5c9715bba43dd8c",
+      "reviewState": "pending",
+      "acquisitionGroup": "flight-a-including-ground-diagnostics"
+    },
+    {
+      "observationId": "obs-6e39de4eb56b4b038f70a934432387cf",
+      "sessionId": "reference-20260911-a",
+      "sourceMode": "airsim_live",
+      "sha256": "3b31340b9773c07f137993c07ed30a427828a926b0e5fa2817f78c4dba60adcb",
+      "reviewState": "pending",
+      "acquisitionGroup": "flight-a-including-ground-diagnostics"
+    },
+    {
+      "observationId": "obs-7598a62ddaee4721ab1682a76dab6de6",
+      "sessionId": "reference-20260911-a",
+      "sourceMode": "airsim_live",
+      "sha256": "906423b080034aab0dc48136e056e1a4ae9b1d05ba68873c5630914361826b7a",
+      "reviewState": "pending",
+      "acquisitionGroup": "flight-a-including-ground-diagnostics"
+    },
+    {
+      "observationId": "obs-77fc09304ac7402a95a4a03a517bf1ca",
+      "sessionId": "reference-20260911-a",
+      "sourceMode": "airsim_live",
+      "sha256": "1fa7a81405a078598e0297a81f912a82d15380f8e50c01dca98c2cfb26349c7b",
+      "reviewState": "pending",
+      "acquisitionGroup": "flight-a-including-ground-diagnostics"
+    },
+    {
+      "observationId": "obs-7821031be54d49e9854584db4b2b7d0d",
+      "sessionId": "reference-20260911-a",
+      "sourceMode": "airsim_live",
+      "sha256": "2e2fce673ab2de117ad38443356aadbf3c7cdd33602d70c06549b86613cfe5f6",
+      "reviewState": "pending",
+      "acquisitionGroup": "flight-a-including-ground-diagnostics"
+    },
+    {
+      "observationId": "obs-7b21130a05bc4639b0aeef929d428297",
+      "sessionId": "reference-20260911-a",
+      "sourceMode": "airsim_live",
+      "sha256": "54992d95332ff7628f8fdd282ce311f1fdbd8d8842c95304775c1bfaf9f0760b",
+      "reviewState": "pending",
+      "acquisitionGroup": "flight-a-including-ground-diagnostics"
+    },
+    {
+      "observationId": "obs-834ecfbba9174c0aa94ca44cfba5d705",
+      "sessionId": "reference-20260911-a",
+      "sourceMode": "airsim_live",
+      "sha256": "6d610e1ca373ae267680e4a1c297dbc486cf31b7fd9c3255706ac3264d999847",
+      "reviewState": "pending",
+      "acquisitionGroup": "flight-a-including-ground-diagnostics"
+    },
+    {
+      "observationId": "obs-863595b3bf204747bdc2b716b22977af",
+      "sessionId": "reference-20260911-a",
+      "sourceMode": "airsim_live",
+      "sha256": "53de8721dc431cc7035e8c1943fd38069ff156f9500f0891f7c131af052d253a",
+      "reviewState": "pending",
+      "acquisitionGroup": "flight-a-including-ground-diagnostics"
+    },
+    {
+      "observationId": "obs-86e723640ed346bbaeabf4311b1f82c2",
+      "sessionId": "reference-20260911-a",
+      "sourceMode": "airsim_live",
+      "sha256": "fd9da13d59c1745e8f4736a0ed429735b7a937ed51e42ef42e56445c389bf9b4",
+      "reviewState": "pending",
+      "acquisitionGroup": "flight-a-including-ground-diagnostics"
+    },
+    {
+      "observationId": "obs-8c805f7ede3e4243bcfe424ddf3135a7",
+      "sessionId": "reference-20260911-a",
+      "sourceMode": "airsim_live",
+      "sha256": "681725c75cd0bab780543dc5dd187c16dd47b37c88e227d7383d4ee242046d20",
+      "reviewState": "pending",
+      "acquisitionGroup": "flight-a-including-ground-diagnostics"
+    },
+    {
+      "observationId": "obs-8e379df26c664718bf2eef8d352d78b0",
+      "sessionId": "reference-20260911-b",
+      "sourceMode": "airsim_live",
+      "sha256": "9e6073851f07c35d3e758400d16a15da94c491f88c4d18442dbb9e0f754ebba8",
+      "reviewState": "pending",
+      "acquisitionGroup": "flight-b"
+    },
+    {
+      "observationId": "obs-90a462c68d5c42d2bd85df68519d5fd5",
+      "sessionId": "reference-20260911-a",
+      "sourceMode": "airsim_live",
+      "sha256": "2ec459843b944e21956c59d89d79661b75f67b034e7aad889f80826f761b25c4",
+      "reviewState": "pending",
+      "acquisitionGroup": "flight-a-including-ground-diagnostics"
+    },
+    {
+      "observationId": "obs-969c090713624b48855ed7560a249093",
+      "sessionId": "reference-20260911-a",
+      "sourceMode": "airsim_live",
+      "sha256": "7c95c136de230b8902389a1b1229728e77eec41a0057846281e3bfe8a29db783",
+      "reviewState": "pending",
+      "acquisitionGroup": "flight-a-including-ground-diagnostics"
+    },
+    {
+      "observationId": "obs-98036256373a4faa957531efad906245",
+      "sessionId": "reference-20260911-a",
+      "sourceMode": "airsim_live",
+      "sha256": "d54567443603c258d70ff8789693a2b75239bf802e3d81a641c353a1b1f2ec86",
+      "reviewState": "pending",
+      "acquisitionGroup": "flight-a-including-ground-diagnostics"
+    },
+    {
+      "observationId": "obs-9805a1ab19994c5882291c420016ae56",
+      "sessionId": "reference-20260911-a",
+      "sourceMode": "airsim_live",
+      "sha256": "afb5ec903d79bb246f00fedb727a27588ec70da81eb68979a19343f67de8e488",
+      "reviewState": "pending",
+      "acquisitionGroup": "flight-a-including-ground-diagnostics"
+    },
+    {
+      "observationId": "obs-9bfb0f0811d94fa5837ce17e9252c99f",
+      "sessionId": "reference-20260911-b",
+      "sourceMode": "airsim_live",
+      "sha256": "91a9348afd1b55e6e872c2b4c115e2a813898f2fafee7fb1fe2b8e1c393ab478",
+      "reviewState": "pending",
+      "acquisitionGroup": "flight-b"
+    },
+    {
+      "observationId": "obs-ab89dee64d7f4300ad542de4fb113e6e",
+      "sessionId": "diagnostic-20260911-a",
+      "sourceMode": "airsim_live",
+      "sha256": "355cf63e373fd1aea67fd910e4c19e13489ffc432d9abf2002baf53d7118742a",
+      "reviewState": "pending",
+      "acquisitionGroup": "flight-a-including-ground-diagnostics"
+    },
+    {
+      "observationId": "obs-c85fb680b61d44cab02427e15ca0049f",
+      "sessionId": "reference-20260911-a",
+      "sourceMode": "airsim_live",
+      "sha256": "068c7308cead0db94323b5e573d490cd5b6ea6d71ea5cc38e850d39c1f8489c7",
+      "reviewState": "pending",
+      "acquisitionGroup": "flight-a-including-ground-diagnostics"
+    },
+    {
+      "observationId": "obs-cbcb8b4bc69d47cca80621c1f766047e",
+      "sessionId": "reference-20260911-a",
+      "sourceMode": "airsim_live",
+      "sha256": "95a71a32aa99178005cde1d0b824b95ea0111b83176a32459aa532cb1ec9bfb0",
+      "reviewState": "pending",
+      "acquisitionGroup": "flight-a-including-ground-diagnostics"
+    },
+    {
+      "observationId": "obs-cef7b914484648f9ac89c16694c7c6f7",
+      "sessionId": "reference-20260911-a",
+      "sourceMode": "airsim_live",
+      "sha256": "5266498b344a4b866ea4a8dc2cc13732a79c260356391e01b46a348605683dac",
+      "reviewState": "pending",
+      "acquisitionGroup": "flight-a-including-ground-diagnostics"
+    },
+    {
+      "observationId": "obs-d4ce89691f0143149b0d7734512c6fa3",
+      "sessionId": "reference-20260911-a",
+      "sourceMode": "airsim_live",
+      "sha256": "50b46c74bbd404ed5d803afd000877b4f1c8ca299fca98df051f77de0af56196",
+      "reviewState": "pending",
+      "acquisitionGroup": "flight-a-including-ground-diagnostics"
+    },
+    {
+      "observationId": "obs-d6c744693b2e41ccb44f954737491ea0",
+      "sessionId": "reference-20260911-a",
+      "sourceMode": "airsim_live",
+      "sha256": "81d9c27b23bb4e06adaecda78d54993e6a45f3e2177165e8d9eb627ef1d3bbe9",
+      "reviewState": "pending",
+      "acquisitionGroup": "flight-a-including-ground-diagnostics"
+    },
+    {
+      "observationId": "obs-da899fae8f9b4d7998d104d8dfb5e204",
+      "sessionId": "reference-20260911-a",
+      "sourceMode": "airsim_live",
+      "sha256": "16df4407f6415be7ce77661e333c78d100fa1667d6adac62bb1fcf7f94f55b9b",
+      "reviewState": "pending",
+      "acquisitionGroup": "flight-a-including-ground-diagnostics"
+    },
+    {
+      "observationId": "obs-e5725a9d29274667b21c838cb8c22cfb",
+      "sessionId": "reference-20260911-a",
+      "sourceMode": "airsim_live",
+      "sha256": "01a1d26c43431e4fa2ca52f67af61ea3a9c6361e143bfe20ef19dc4deab7d14b",
+      "reviewState": "pending",
+      "acquisitionGroup": "flight-a-including-ground-diagnostics"
+    },
+    {
+      "observationId": "obs-e67a0c22833f4720805d6cf7c6124ba2",
+      "sessionId": "reference-20260911-a",
+      "sourceMode": "airsim_live",
+      "sha256": "cf154974a67ff9ad4136ee4e8c90da9f5ee0c09dddab52644a079b1a5835be84",
+      "reviewState": "pending",
+      "acquisitionGroup": "flight-a-including-ground-diagnostics"
+    },
+    {
+      "observationId": "obs-ebf430a52be041ed93279a854aaf55f9",
+      "sessionId": "reference-20260911-a",
+      "sourceMode": "airsim_live",
+      "sha256": "d904e5c32b7b7cefb42460a995f61cedc02420102ed917a393ae91ee46512597",
+      "reviewState": "pending",
+      "acquisitionGroup": "flight-a-including-ground-diagnostics"
+    },
+    {
+      "observationId": "obs-ed66816bbe7646bca4727f090d01d853",
+      "sessionId": "reference-20260911-b",
+      "sourceMode": "airsim_live",
+      "sha256": "5f015912d62cc41a07c2fd87ff541a9688c5e35432334e78b9a4ddc0a9a8a09f",
+      "reviewState": "pending",
+      "acquisitionGroup": "flight-b"
+    },
+    {
+      "observationId": "obs-fa3de6efc0ad469587f6f727e3756ff3",
+      "sessionId": "reference-20260911-a",
+      "sourceMode": "airsim_live",
+      "sha256": "6d6335b9f9271d4d6385abff38b03e07046bd91087fdff3dfa3e84273ef55a43",
+      "reviewState": "pending",
+      "acquisitionGroup": "flight-a-including-ground-diagnostics"
+    },
+    {
+      "observationId": "obs-fb1a2cd17b834d7c8c06ee1b1ed15315",
+      "sessionId": "reference-20260911-a",
+      "sourceMode": "airsim_live",
+      "sha256": "56a6c981db8a57f16229c9c7f2b0b07128199abae5a598e952bde737c90ae0b8",
+      "reviewState": "pending",
+      "acquisitionGroup": "flight-a-including-ground-diagnostics"
+    }
+  ],
+  "count": 38,
+  "approved": 0,
+  "runs": [
+    {
+      "runId": "20260911_182943",
+      "metricsSha256": "73df08faec9f27c7adcd829c9f4754c4423df8da50ef9f8ff78ff332128dc9ab",
+      "navigationSuccess": true,
+      "runtimeSec": 62.3752863407135,
+      "finalDistanceM": 0.06133253879797018,
+      "landingEnabled": true,
+      "altitudeMode": "clamp"
+    },
+    {
+      "runId": "20260911_183203",
+      "metricsSha256": "32e3c1b8d2b78f782040731977c5b944b3ff9916319a55e55592ffb3bbe732f2",
+      "navigationSuccess": true,
+      "runtimeSec": 19.212028980255127,
+      "finalDistanceM": 4.389733394032447,
+      "landingEnabled": false,
+      "altitudeMode": "clamp"
+    }
+  ],
+  "settingsSemanticallyEqualToTemplate": true,
+  "visualGoalVerified": false,
+  "warning": "Acquisition groups override session labels for independence; ground diagnostic is not an independent evaluation flight."
+}

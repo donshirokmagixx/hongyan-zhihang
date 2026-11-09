@@ -1,0 +1,498 @@
+{
+  "acceptedAsCompletionEvidence": false,
+  "binding": {
+    "commandId": "command-42b37e3db1b6403ea2ba0df8f999c800",
+    "executorInstance": "1a855a25aef24b5aa7e5c689f1744c4d",
+    "planSha256": "e86495767689949094de0c05daa0a3f15e7491bc70f4ab567c00b967e17860c4",
+    "runId": "vertical-9f992824323c475089219fc9751f81d7",
+    "sceneGeneration": {
+      "creationTicks": "134378050859088797",
+      "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe",
+      "pid": 21212
+    }
+  },
+  "budget": {
+    "maxArtifactBytes": 8388608,
+    "maxFrames": 1,
+    "maxRequestSeconds": 0.8
+  },
+  "finalized": true,
+  "missionSuccess": "unknown",
+  "motionReplayAllowed": false,
+  "ownerInstance": "0b50d5929c2f47d09a4c19e94b05dac5",
+  "ownerKind": "motion_trial",
+  "packet": {
+    "acceptedAsCompletionEvidence": false,
+    "artifactBytes": 1365645,
+    "binding": {
+      "commandId": "command-42b37e3db1b6403ea2ba0df8f999c800",
+      "executorInstance": "1a855a25aef24b5aa7e5c689f1744c4d",
+      "planSha256": "e86495767689949094de0c05daa0a3f15e7491bc70f4ab567c00b967e17860c4",
+      "runId": "vertical-9f992824323c475089219fc9751f81d7",
+      "sceneGeneration": {
+        "creationTicks": "134378050859088797",
+        "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe",
+        "pid": 21212
+      }
+    },
+    "bodyEstimateAfter": {
+      "apiControl": true,
+      "available": true,
+      "frame": "vehicle_local_ned",
+      "landedState": 1,
+      "linearVelocity": {
+        "x": 0.010009035468101501,
+        "y": -8.037990482989699e-06,
+        "z": 3.685792762553319e-05
+      },
+      "orientation": {
+        "w": 0.9063084125518799,
+        "x": 0.00025484059005975723,
+        "y": 0.0005449785385280848,
+        "z": 0.42261648178100586
+      },
+      "pose": {
+        "x": 0.4242912232875824,
+        "y": -0.00020311340631451458,
+        "z": -1.1984913349151611
+      },
+      "receivedMonotonicNs": 7936375000000,
+      "requestStartedMonotonicNs": 7936375000000,
+      "sensorTimestampNs": "1793331735441632768",
+      "source": "getMultirotorState.kinematics_estimated",
+      "speedMetersPerSecond": 0.010009106559420462,
+      "synchronizedWithImage": false,
+      "timestampDeltaToRgbNs": 48001024
+    },
+    "bodyEstimateBefore": {
+      "apiControl": true,
+      "available": true,
+      "frame": "vehicle_local_ned",
+      "landedState": 1,
+      "linearVelocity": {
+        "x": 0.011618037708103657,
+        "y": -9.806951311475132e-06,
+        "z": 4.065744724357501e-05
+      },
+      "orientation": {
+        "w": 0.9063083529472351,
+        "x": 0.00029581825947389007,
+        "y": 0.0006325416034087539,
+        "z": 0.42261645197868347
+      },
+      "pose": {
+        "x": 0.4229311943054199,
+        "y": -0.00020199261780362576,
+        "z": -1.1984963417053223
+      },
+      "receivedMonotonicNs": 7936250000000,
+      "requestStartedMonotonicNs": 7936250000000,
+      "sensorTimestampNs": "1793331735315630080",
+      "source": "getMultirotorState.kinematics_estimated",
+      "speedMetersPerSecond": 0.01161811298753928,
+      "synchronizedWithImage": false,
+      "timestampDeltaToRgbNs": -78001664
+    },
+    "calibration": "not_calibrated",
+    "cameraExtrinsics": {
+      "reason": "bracketing_body_estimates_are_not_image_synchronized_calibration",
+      "state": "unknown"
+    },
+    "captureRequestId": "motion-capture-20680f0cbd63435b876c6a7c6fd9b227",
+    "captureTiming": {
+      "imagesReceivedMonotonicNs": 7936359000000,
+      "packetPreparedMonotonicNs": 7936390000000,
+      "startedMonotonicNs": 7936234000000,
+      "stateReadsSynchronizedWithImage": false
+    },
+    "clockDomain": "airsim_sensor_ns+capture_worker_monotonic_ns",
+    "clockSessionId": "0b50d5929c2f47d09a4c19e94b05dac5",
+    "commandVersion": 0,
+    "controlApplied": false,
+    "depth": {
+      "available": true,
+      "height": 360,
+      "registeredShape": true,
+      "type": "DepthPlanar",
+      "validFraction": 1.0,
+      "width": 640
+    },
+    "depthOrientation": {
+      "w": 0.9063083529472351,
+      "x": 0.0002979279088322073,
+      "y": 0.0006370400660671294,
+      "z": 0.42261651158332825
+    },
+    "depthPose": {
+      "x": 0.7185444235801697,
+      "y": 0.3521774113178253,
+      "z": -1.1989119052886963
+    },
+    "depthRef": "E:\\AUTMS\\research\\mainline_20261020\\runtime_data\\motion_captures\\vertical-9f992824323c475089219fc9751f81d7\\observations\\obs-aab23438d1554dc49bb5813ebc5cee53\\depth_planar.npy",
+    "depthSha256": "e1c01ac9322492d58c70cfb9375cd483d62ad90762de1c8540c7bf8d3bc5e988",
+    "depthTimestampNs": "1793331735393631744",
+    "evidenceState": "unknown",
+    "flightControlApplied": false,
+    "frame": "vehicle_local_ned",
+    "geometryInputCheck": {
+      "eligible": true,
+      "maxSkewNs": 20000000,
+      "reasons": [],
+      "scope": "pinhole input consistency; not empirical calibration or flight clearance"
+    },
+    "homeVersion": "admission-3158f80200d33fa1321aaddc79ff3fa1",
+    "imageRef": "E:\\AUTMS\\research\\mainline_20261020\\runtime_data\\motion_captures\\vertical-9f992824323c475089219fc9751f81d7\\observations\\obs-aab23438d1554dc49bb5813ebc5cee53\\rgb.png",
+    "intrinsics": {
+      "cx": 319.5,
+      "cy": 179.5,
+      "fovDegrees": 90.0,
+      "fx": 320.00000000000006,
+      "fy": 320.00000000000006,
+      "height": 360,
+      "pixelConvention": "integer_pixel_centres",
+      "source": "configured_pinhole",
+      "width": 640
+    },
+    "intrinsicsAssumption": "post_capture_horizontal_FOV; square pixels; no distortion correction",
+    "landedState": 1,
+    "mapVersion": "B-grid-b18a6703fa01554596927139",
+    "missionSuccess": "unknown",
+    "observationId": "obs-aab23438d1554dc49bb5813ebc5cee53",
+    "orientation": {
+      "w": 0.9063083529472351,
+      "x": 0.0002979279088322073,
+      "y": 0.0006370400660671294,
+      "z": 0.42261651158332825
+    },
+    "ownerInstance": "0b50d5929c2f47d09a4c19e94b05dac5",
+    "ownerKind": "motion_trial",
+    "planVersion": 1,
+    "pose": {
+      "x": 0.7185444235801697,
+      "y": 0.3521774113178253,
+      "z": -1.1989119052886963
+    },
+    "poseSource": "rgb_image_response",
+    "receivedMonotonicNs": 7936359000000,
+    "requestDurationNs": 109000000,
+    "requestStartedMonotonicNs": 7936250000000,
+    "runConfigDigest": "02b11b93f2338cb8a3b28375043a2bef81e653b8e1faace26dd294e982c3a09b",
+    "runConfigId": "horizontal-6659baa6663a6207b69813e30acc235a",
+    "runId": "vertical-9f992824323c475089219fc9751f81d7",
+    "sceneCheck": {
+      "after": {
+        "creationTicks": "134378050859088797",
+        "executable": "E:\\AUTMS\\A_No_CNN 150K\\CityEnviron\\WindowsNoEditor\\CityEnviron\\Binaries\\Win64\\CityEnviron.exe",
+        "pid": 21212
+      },
+      "before": {
+        "creationTicks": "134378050859088797",
+        "executable": "E:\\AUTMS\\A_No_CNN 150K\\CityEnviron\\WindowsNoEditor\\CityEnviron\\Binaries\\Win64\\CityEnviron.exe",
+        "pid": 21212
+      },
+      "settingsSha256": "0376e14c46ad1b0c22d9c3cabf974954f8f987c736db7d9ad229bb86fc512e1c"
+    },
+    "sceneVersion": "scene-6da65922ce7de7d4c0369110",
+    "schemaVersion": "3.0",
+    "sensorProfileCheck": {
+      "cameraName": "0",
+      "matched": true,
+      "scope": "measured_dimensions_FOV_settings_and_scene_generation",
+      "vehicleName": ""
+    },
+    "sensorSkewNs": 0,
+    "sensorTimestampNs": "1793331735393631744",
+    "sensorVersion": "rgbd640-0376e14c46ad1b0c22d9c3ca",
+    "sha256": "6519edf97fd2b12b66d2190a40afa01658b6643824561561ce7b190d2bb048fb",
+    "sourceMode": "airsim_live",
+    "taskIndex": 0,
+    "taskVersion": 1,
+    "windowId": "capture-window-9f992824323c475089219fc9751f81d7",
+    "workerId": "motion-worker-00ed2a6746b64e548b29bdf078415021"
+  },
+  "reason": null,
+  "request": {
+    "candidate": {
+      "acceptedAsCompletionEvidence": false,
+      "artifactBytes": 1365645,
+      "binding": {
+        "commandId": "command-42b37e3db1b6403ea2ba0df8f999c800",
+        "executorInstance": "1a855a25aef24b5aa7e5c689f1744c4d",
+        "planSha256": "e86495767689949094de0c05daa0a3f15e7491bc70f4ab567c00b967e17860c4",
+        "runId": "vertical-9f992824323c475089219fc9751f81d7",
+        "sceneGeneration": {
+          "creationTicks": "134378050859088797",
+          "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe",
+          "pid": 21212
+        }
+      },
+      "bodyEstimateAfter": {
+        "apiControl": true,
+        "available": true,
+        "frame": "vehicle_local_ned",
+        "landedState": 1,
+        "linearVelocity": {
+          "x": 0.010009035468101501,
+          "y": -8.037990482989699e-06,
+          "z": 3.685792762553319e-05
+        },
+        "orientation": {
+          "w": 0.9063084125518799,
+          "x": 0.00025484059005975723,
+          "y": 0.0005449785385280848,
+          "z": 0.42261648178100586
+        },
+        "pose": {
+          "x": 0.4242912232875824,
+          "y": -0.00020311340631451458,
+          "z": -1.1984913349151611
+        },
+        "receivedMonotonicNs": 7936375000000,
+        "requestStartedMonotonicNs": 7936375000000,
+        "sensorTimestampNs": "1793331735441632768",
+        "source": "getMultirotorState.kinematics_estimated",
+        "speedMetersPerSecond": 0.010009106559420462,
+        "synchronizedWithImage": false,
+        "timestampDeltaToRgbNs": 48001024
+      },
+      "bodyEstimateBefore": {
+        "apiControl": true,
+        "available": true,
+        "frame": "vehicle_local_ned",
+        "landedState": 1,
+        "linearVelocity": {
+          "x": 0.011618037708103657,
+          "y": -9.806951311475132e-06,
+          "z": 4.065744724357501e-05
+        },
+        "orientation": {
+          "w": 0.9063083529472351,
+          "x": 0.00029581825947389007,
+          "y": 0.0006325416034087539,
+          "z": 0.42261645197868347
+        },
+        "pose": {
+          "x": 0.4229311943054199,
+          "y": -0.00020199261780362576,
+          "z": -1.1984963417053223
+        },
+        "receivedMonotonicNs": 7936250000000,
+        "requestStartedMonotonicNs": 7936250000000,
+        "sensorTimestampNs": "1793331735315630080",
+        "source": "getMultirotorState.kinematics_estimated",
+        "speedMetersPerSecond": 0.01161811298753928,
+        "synchronizedWithImage": false,
+        "timestampDeltaToRgbNs": -78001664
+      },
+      "calibration": "not_calibrated",
+      "cameraExtrinsics": {
+        "reason": "bracketing_body_estimates_are_not_image_synchronized_calibration",
+        "state": "unknown"
+      },
+      "captureRequestId": "motion-capture-20680f0cbd63435b876c6a7c6fd9b227",
+      "captureTiming": {
+        "imagesReceivedMonotonicNs": 7936359000000,
+        "packetPreparedMonotonicNs": 7936390000000,
+        "startedMonotonicNs": 7936234000000,
+        "stateReadsSynchronizedWithImage": false
+      },
+      "clockDomain": "airsim_sensor_ns+capture_worker_monotonic_ns",
+      "clockSessionId": "0b50d5929c2f47d09a4c19e94b05dac5",
+      "commandVersion": 0,
+      "controlApplied": false,
+      "depth": {
+        "available": true,
+        "height": 360,
+        "registeredShape": true,
+        "type": "DepthPlanar",
+        "validFraction": 1.0,
+        "width": 640
+      },
+      "depthOrientation": {
+        "w": 0.9063083529472351,
+        "x": 0.0002979279088322073,
+        "y": 0.0006370400660671294,
+        "z": 0.42261651158332825
+      },
+      "depthPose": {
+        "x": 0.7185444235801697,
+        "y": 0.3521774113178253,
+        "z": -1.1989119052886963
+      },
+      "depthRef": "E:\\AUTMS\\research\\mainline_20261020\\runtime_data\\motion_captures\\vertical-9f992824323c475089219fc9751f81d7\\observations\\obs-aab23438d1554dc49bb5813ebc5cee53\\depth_planar.npy",
+      "depthSha256": "e1c01ac9322492d58c70cfb9375cd483d62ad90762de1c8540c7bf8d3bc5e988",
+      "depthTimestampNs": "1793331735393631744",
+      "evidenceState": "unknown",
+      "flightControlApplied": false,
+      "frame": "vehicle_local_ned",
+      "geometryInputCheck": {
+        "eligible": true,
+        "maxSkewNs": 20000000,
+        "reasons": [],
+        "scope": "pinhole input consistency; not empirical calibration or flight clearance"
+      },
+      "homeVersion": "admission-3158f80200d33fa1321aaddc79ff3fa1",
+      "imageRef": "E:\\AUTMS\\research\\mainline_20261020\\runtime_data\\motion_captures\\vertical-9f992824323c475089219fc9751f81d7\\observations\\obs-aab23438d1554dc49bb5813ebc5cee53\\rgb.png",
+      "intrinsics": {
+        "cx": 319.5,
+        "cy": 179.5,
+        "fovDegrees": 90.0,
+        "fx": 320.00000000000006,
+        "fy": 320.00000000000006,
+        "height": 360,
+        "pixelConvention": "integer_pixel_centres",
+        "source": "configured_pinhole",
+        "width": 640
+      },
+      "intrinsicsAssumption": "post_capture_horizontal_FOV; square pixels; no distortion correction",
+      "landedState": 1,
+      "mapVersion": "B-grid-b18a6703fa01554596927139",
+      "missionSuccess": "unknown",
+      "observationId": "obs-aab23438d1554dc49bb5813ebc5cee53",
+      "orientation": {
+        "w": 0.9063083529472351,
+        "x": 0.0002979279088322073,
+        "y": 0.0006370400660671294,
+        "z": 0.42261651158332825
+      },
+      "ownerInstance": "0b50d5929c2f47d09a4c19e94b05dac5",
+      "ownerKind": "motion_trial",
+      "planVersion": 1,
+      "pose": {
+        "x": 0.7185444235801697,
+        "y": 0.3521774113178253,
+        "z": -1.1989119052886963
+      },
+      "poseSource": "rgb_image_response",
+      "receivedMonotonicNs": 7936359000000,
+      "requestDurationNs": 109000000,
+      "requestStartedMonotonicNs": 7936250000000,
+      "runConfigDigest": "02b11b93f2338cb8a3b28375043a2bef81e653b8e1faace26dd294e982c3a09b",
+      "runConfigId": "horizontal-6659baa6663a6207b69813e30acc235a",
+      "runId": "vertical-9f992824323c475089219fc9751f81d7",
+      "sceneCheck": {
+        "after": {
+          "creationTicks": "134378050859088797",
+          "executable": "E:\\AUTMS\\A_No_CNN 150K\\CityEnviron\\WindowsNoEditor\\CityEnviron\\Binaries\\Win64\\CityEnviron.exe",
+          "pid": 21212
+        },
+        "before": {
+          "creationTicks": "134378050859088797",
+          "executable": "E:\\AUTMS\\A_No_CNN 150K\\CityEnviron\\WindowsNoEditor\\CityEnviron\\Binaries\\Win64\\CityEnviron.exe",
+          "pid": 21212
+        },
+        "settingsSha256": "0376e14c46ad1b0c22d9c3cabf974954f8f987c736db7d9ad229bb86fc512e1c"
+      },
+      "sceneVersion": "scene-6da65922ce7de7d4c0369110",
+      "schemaVersion": "3.0",
+      "sensorProfileCheck": {
+        "cameraName": "0",
+        "matched": true,
+        "scope": "measured_dimensions_FOV_settings_and_scene_generation",
+        "vehicleName": ""
+      },
+      "sensorSkewNs": 0,
+      "sensorTimestampNs": "1793331735393631744",
+      "sensorVersion": "rgbd640-0376e14c46ad1b0c22d9c3ca",
+      "sha256": "6519edf97fd2b12b66d2190a40afa01658b6643824561561ce7b190d2bb048fb",
+      "sourceMode": "airsim_live",
+      "taskIndex": 0,
+      "taskVersion": 1,
+      "windowId": "capture-window-9f992824323c475089219fc9751f81d7",
+      "workerId": "motion-worker-00ed2a6746b64e548b29bdf078415021"
+    },
+    "error": null,
+    "requestId": "motion-capture-20680f0cbd63435b876c6a7c6fd9b227",
+    "requestedAtMonotonic": 7936.234,
+    "resultReceivedAtMonotonic": 7936.406,
+    "state": "received",
+    "window": {
+      "acceptedAsCompletionEvidence": false,
+      "anchorZ": -1.2004773616790771,
+      "binding": {
+        "commandId": "command-42b37e3db1b6403ea2ba0df8f999c800",
+        "executorInstance": "1a855a25aef24b5aa7e5c689f1744c4d",
+        "planSha256": "e86495767689949094de0c05daa0a3f15e7491bc70f4ab567c00b967e17860c4",
+        "runId": "vertical-9f992824323c475089219fc9751f81d7",
+        "sceneGeneration": {
+          "creationTicks": "134378050859088797",
+          "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe",
+          "pid": 21212
+        }
+      },
+      "evidenceState": "not_collected",
+      "openedSensorTimestampNs": "1793331735249628672",
+      "origin": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": 1.603619933128357
+      },
+      "profileReference": {
+        "artifactSha256": "02b11b93f2338cb8a3b28375043a2bef81e653b8e1faace26dd294e982c3a09b",
+        "id": "horizontal-6659baa6663a6207b69813e30acc235a"
+      },
+      "remainingSeconds": 0.9690000000000509,
+      "runtimeDeadlineMonotonic": 7937.018,
+      "settingsSha256": "0376e14c46ad1b0c22d9c3cabf974954f8f987c736db7d9ad229bb86fc512e1c",
+      "state": "open",
+      "windowId": "capture-window-9f992824323c475089219fc9751f81d7"
+    }
+  },
+  "reservationId": "capture-reservation-1294efe7dcb84901912f9cf118f58efa",
+  "runId": "vertical-9f992824323c475089219fc9751f81d7",
+  "schemaVersion": "1.0",
+  "seq": 5,
+  "state": "captured_unverified",
+  "updatedAt": "2026-10-30T03:42:19.842620+00:00",
+  "usage": {
+    "acceptedObservations": 1,
+    "artifactBytes": 1365645,
+    "discardedObservations": 0,
+    "partialArtifacts": 0,
+    "sensorFrameRequests": 1,
+    "sensorFramesPersisted": 1
+  },
+  "usageRecovery": {
+    "artifactBudgetExceeded": false,
+    "artifactIssues": [],
+    "completeArtifacts": 1,
+    "evidenceAdopted": false,
+    "motionReplayAllowed": false,
+    "observedArtifactBytes": 1365645,
+    "partialArtifacts": 0,
+    "reasons": [],
+    "scope": "motion_trial_rgb_depth_metadata_only",
+    "state": "reconciled",
+    "unconfirmedReasons": [],
+    "workerExitConfirmed": true
+  },
+  "worker": {
+    "activationProtocol": "identity_before_activate_v1",
+    "processIdentity": {
+      "creationTicks": "134378053227238272",
+      "executable": "E:\\anaconda\\envs\\airsim_drl\\python.exe",
+      "pid": 36148
+    },
+    "workerId": "motion-worker-00ed2a6746b64e548b29bdf078415021"
+  },
+  "workerStats": {
+    "bytesObserved": 1365645,
+    "exitConfirmed": true,
+    "ownerInstance": "0b50d5929c2f47d09a4c19e94b05dac5",
+    "processIdentity": {
+      "creationTicks": "134378053227238272",
+      "executable": "E:\\anaconda\\envs\\airsim_drl\\python.exe",
+      "pid": 36148
+    },
+    "processStarts": 1,
+    "protocolFault": null,
+    "queueCapacity": 1,
+    "queueOverflows": 0,
+    "replies": 1,
+    "requests": 1,
+    "runId": "vertical-9f992824323c475089219fc9751f81d7",
+    "scope": "motion_trial_read_only_capture",
+    "workerId": "motion-worker-00ed2a6746b64e548b29bdf078415021",
+    "workerPid": 36148
+  }
+}

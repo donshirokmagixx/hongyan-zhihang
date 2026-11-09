@@ -1,0 +1,148 @@
+{
+  "before": {
+    "pose": {
+      "x": -4.5895575340182404e-08,
+      "y": -5.4836270635405526e-08,
+      "z": 1.6101231575012207
+    },
+    "orientation": {
+      "w": 0.9063065283796784,
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.4226209609287915
+    },
+    "sensorTimestampNs": "1793009527973336576",
+    "landed": true,
+    "apiControl": false,
+    "speed": 0.0,
+    "linearVelocity": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "source": "getMultirotorState.kinematics_estimated",
+    "frame": "vehicle_local_ned"
+  },
+  "after": {
+    "pose": {
+      "x": -4.5895575340182404e-08,
+      "y": -5.4836270635405526e-08,
+      "z": 1.6101231575012207
+    },
+    "orientation": {
+      "w": 0.9063065283796784,
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.4226209609287915
+    },
+    "sensorTimestampNs": "1793009528063338496",
+    "landed": true,
+    "apiControl": false,
+    "speed": 0.0,
+    "linearVelocity": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "source": "getMultirotorState.kinematics_estimated",
+    "frame": "vehicle_local_ned"
+  },
+  "poseComparison": {
+    "matches": true,
+    "positionErrorMeters": 0.0,
+    "orientationErrorDegrees": 0.0,
+    "positionToleranceMeters": 0.01,
+    "orientationToleranceDegrees": 0.2
+  },
+  "bracketingReadsSynchronized": false,
+  "vehiclePoseSamples": {
+    "before": {
+      "defaultVehiclePose": {
+        "pose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.6101231575012207
+        },
+        "orientation": {
+          "w": 0.9063065390255154,
+          "x": -1.5114100047111193e-07,
+          "y": 3.2412044747566676e-07,
+          "z": 0.42262093809874596
+        }
+      },
+      "reasons": [],
+      "vehicleName": "SimpleFlight",
+      "namedVehiclePose": {
+        "pose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.6101231575012207
+        },
+        "orientation": {
+          "w": 0.9063065390255154,
+          "x": -1.5114100047111193e-07,
+          "y": 3.2412044747566676e-07,
+          "z": 0.42262093809874596
+        }
+      },
+      "actorName": "SimpleFlight",
+      "globalBodyPose": {
+        "pose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.7566193342208862
+        },
+        "orientation": {
+          "w": 0.9063065390255154,
+          "x": -1.5114100047111193e-07,
+          "y": 3.2412044747566676e-07,
+          "z": 0.42262093809874596
+        }
+      }
+    },
+    "after": {
+      "defaultVehiclePose": {
+        "pose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.6101231575012207
+        },
+        "orientation": {
+          "w": 0.9063065390255154,
+          "x": -1.5114100047111193e-07,
+          "y": 3.2412044747566676e-07,
+          "z": 0.42262093809874596
+        }
+      },
+      "reasons": [],
+      "vehicleName": "SimpleFlight",
+      "namedVehiclePose": {
+        "pose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.6101231575012207
+        },
+        "orientation": {
+          "w": 0.9063065390255154,
+          "x": -1.5114100047111193e-07,
+          "y": 3.2412044747566676e-07,
+          "z": 0.42262093809874596
+        }
+      },
+      "actorName": "SimpleFlight",
+      "globalBodyPose": {
+        "pose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.7566193342208862
+        },
+        "orientation": {
+          "w": 0.9063065390255154,
+          "x": -1.5114100047111193e-07,
+          "y": 3.2412044747566676e-07,
+          "z": 0.42262093809874596
+        }
+      }
+    }
+  }
+}

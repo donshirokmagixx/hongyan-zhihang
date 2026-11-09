@@ -1,0 +1,74 @@
+{
+  "stage": "P1.11A",
+  "state": "complete",
+  "sourceVersion": "0.4.14",
+  "liveVersion": "0.4.14",
+  "flightSubmitted": true,
+  "scope": "Fixed +X 0.4m airborne out-and-back, original-home native landing",
+  "evidenceState": "not_collected",
+  "resume": "P1.11A complete. Read latest health/current trial; never rerun any live_trial.py from this folder. Next P1.11B: independent airborne RGB/depth worker at the same reviewed checkpoint, exact observation ownership/timestamps/pose/budget; no blocking image RPC on control thread. Require fresh scene-bound admissions and new run ID for new motion.",
+  "firstRun": "vertical-9b496f27299a427490699d4c7d6a53c5",
+  "firstOutcome": "failed_landed",
+  "reason": "Invalid hold altitude; stable height 2.795m is inside existing reviewed 2.6–3m band",
+  "secondRun": "vertical-7ca6494c43b94e4897ac44a07147f69d",
+  "secondOutcome": "interrupted_scene_ended",
+  "secondReason": "checkpoint_drift_after_stop",
+  "retirementProofSha256": "06656b710aa01ecc1041eb79576e5ada3b2f8624cf0973045ec7a1e84288aa63",
+  "thirdRun": "vertical-d0f051b491054bbca811d649417c37c4",
+  "thirdOutcome": "interrupted_scene_ended",
+  "thirdReason": "checkpoint_drift_after_stop; finite brake reduced lateral orbit but observed coast .129m",
+  "thirdRetirementProofSha256": "680b88bf1c9ead187670c305f74e9f36e021df8be5c07b44ead15c23548d43d1",
+  "completedAt": "2026-10-29T20:46:46.634026+08:00",
+  "successfulRun": "vertical-a0f0a518ff214672a19a36696da428c8",
+  "outcome": "passed",
+  "metrics": {
+    "runId": "vertical-a0f0a518ff214672a19a36696da428c8",
+    "outcome": "passed",
+    "durationSeconds": 47.23500000000058,
+    "maxRiseMeters": 2.803884267807007,
+    "maxPositiveXMeters": 0.430875168442725,
+    "maxAbsYMeters": 0.0003054190555147329,
+    "horizontalMaxSpeed": 0.07307374835391696,
+    "maxTelemetryGapSeconds": 0.1870000000053551,
+    "firstWorkerSeconds": 0.01600000000325963,
+    "samples": 328,
+    "horizontalSamples": 117,
+    "controlIntents": 63,
+    "outboundPulses": 20,
+    "returnPulses": 22,
+    "checkpointPosition": {
+      "x": 0.4225921630859375,
+      "y": -0.0002994569658767432,
+      "z": -1.190665602684021
+    },
+    "homeReturnPosition": {
+      "x": -0.02369934692978859,
+      "y": 7.065210229484364e-05,
+      "z": -1.1906753778457642
+    },
+    "finalPosition": {
+      "x": -0.03401027247309685,
+      "y": 7.913172157714143e-05,
+      "z": 1.613402009010315
+    }
+  },
+  "auditPassed": true,
+  "auditChecks": 47,
+  "ordinaryRegression": {
+    "total": 787,
+    "passed": 786,
+    "skipped": 1,
+    "permissionSupplementVerified": true
+  },
+  "nativeRegression": {
+    "total": 314,
+    "passed": 314
+  },
+  "finalVelocitySupplement": {
+    "python311": 75,
+    "native38": 75,
+    "passed": true
+  },
+  "missionSuccess": "unknown",
+  "currentState": "grounded_idle_api_released_no_unresolved_markers"
+}

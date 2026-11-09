@@ -1,0 +1,10 @@
+{
+  "stage": "finished",
+  "runtimeVersion": "0.4.2",
+  "controlRequests": 0,
+  "modelRequests": 0,
+  "missionId": "mission-37cf6dd73a81455b9538ee2b6c74f32a",
+  "dataRoot": "E:\\AUTMS\\research\\forefly_beenav_fusion_20261024\\validation_p1_2_20261025\\live_042\\runtime_data",
+  "observations": 0,
+  "passed": true
+}

@@ -1,0 +1,25 @@
+{
+  "offlineOnly": true,
+  "acceptedAsCompletionEvidence": false,
+  "calibrated": false,
+  "status": "completed",
+  "recordedAt": "2026-11-07T17:32:31.144677+00:00",
+  "comparisons": 12,
+  "rejectedPairs": 0,
+  "sourceImagesUnchanged": true,
+  "sourceCodeUnchanged": true,
+  "parentIntegrityRechecked": true,
+  "sourceSha256": {
+    "uav_frontend_workspace\\frontend_app\\bff\\visual_evidence.py": "9c6a838c869c088ef2fe340bc13e16facbc5c4013a2b7ac0e4b52614b373eae0",
+    "research\\semantic_review_20261106\\workspace.py": "5c0687f140056c112ecd66210146db47817ce770a31e178e722e95aa6f229de1",
+    "research\\semantic_review_20261106\\assistant_review_draft.json": "3956fd6473be53354b2e14c59ea59d1e79e762d87aacf814326e0f3b2a37cd41",
+    "research\\semantic_diagnostics_20261108\\orb_baseline.py": "75d1aed46dc09f067063765df0a034393bf7169dc607bd9a597fb09c9d84f13e"
+  },
+  "rawResultsSha256": "8e588b8c2e840444378ddef9bd0828772ebf4a75ca4ef781fb704ce2858ab6c8",
+  "humanComparisonSha256": "174ed6dd04c0f6f4ee07bfcbe0bef9932dc773dc68afbb6f5ed8354abfb801be",
+  "newFlight": false,
+  "newCapture": false,
+  "newModelRequest": false,
+  "newTraining": false,
+  "thresholdFitted": false
+}

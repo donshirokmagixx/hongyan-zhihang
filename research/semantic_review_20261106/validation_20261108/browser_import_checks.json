@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "source": "Actual browser draft export",
+  "requestId": "review-fff68662cb1e2c5e9ada8f07577cf356",
+  "importResult": {
+    "path": "E:\\AUTMS\\research\\semantic_review_20261106\\review_versions\\dataset-fff68662cb1e2c5e9ada8f07577cf356",
+    "repeated": false,
+    "mode": "draft"
+  },
+  "repeatedResult": {
+    "path": "E:\\AUTMS\\research\\semantic_review_20261106\\review_versions\\dataset-fff68662cb1e2c5e9ada8f07577cf356",
+    "repeated": true,
+    "mode": "draft"
+  },
+  "annotations": 2,
+  "labels": 222,
+  "allEffectiveUnknown": true,
+  "realHumanApprovals": 0,
+  "versionFilesSha256": {
+    "labels.json": "0082c13a32e47a1d105295ce1a6b0a6f4789ea26b9603ccf8f57a1f839761013",
+    "label_audit.json": "e9cf8de8427eb311aa68b679b3ad2158a2eb6fbba60726542647e277d23037f7",
+    "manifest.json": "e6cc3da1252d0e86cb6c92271b85cea180fde096feb83bfd2dc2fb4f95362f2b",
+    "partition_audit.json": "6f625d68030527c5a09a8d855d94691c5b92f90e02f453e7a7a4be43722bcc80",
+    "review_record.json": "4ce3625e4f0cd8c96b0e8b111fd0e6c5726608161f3fedb191739e920880bdff",
+    "source_files.json": "88b19da33ffe3e788a8cf32963cdb6f510a2066c439298a5c9944ab83dca6753",
+    "source_index.json": "2313942ab83c4ad4b1b12fee810a3beff3e6048c8a0fef4e923e511aa2aefae8",
+    "target_spec.json": "e8dd3e2beffc249375a6fb1a044564828be837820c68ef47762a0e49be755b88",
+    "version.json": "94234abd178fe49685a35ce67e574c1737cadac2fa31a390f9b60326336797ff"
+  },
+  "sourceExportSha256": "57f2d09df37df3ed1f49145600e6e22ed3f88631d99bde53cec5a82f1485fe8f"
+}

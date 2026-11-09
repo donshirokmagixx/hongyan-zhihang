@@ -1,0 +1,847 @@
+{
+  "schemaVersion": "1.0",
+  "state": "asset_local_evidence",
+  "units": "Unreal_centimeters",
+  "sourceFiles": [
+    {
+      "relativePath": "A_No_CNN 150K\\CityEnviron\\WindowsNoEditor\\CityEnviron\\Plugins\\AirSim\\Content\\Blueprints\\BP_FlyingPawn.uasset",
+      "bytes": 10608,
+      "sha256": "8fc8ae64478044693d97bcf77de1d03d3360dc51d6e3d3d813037ad969167828"
+    },
+    {
+      "relativePath": "A_No_CNN 150K\\CityEnviron\\WindowsNoEditor\\CityEnviron\\Plugins\\AirSim\\Content\\Blueprints\\BP_FlyingPawn.uexp",
+      "bytes": 7249,
+      "sha256": "acc98fdec1177548f5a6f843ae1f3130e9d450c5ef6c6a67897b71c37e5d788c"
+    },
+    {
+      "relativePath": "A_No_CNN 150K\\CityEnviron\\WindowsNoEditor\\CityEnviron\\Plugins\\AirSim\\Content\\Models\\QuadRotor1\\Quadrotor1.uasset",
+      "bytes": 2627,
+      "sha256": "6bf0c721e58755b7191cd462dde3fb05aafac14b6aa4bf8b9e12e6aaa98e7caf"
+    },
+    {
+      "relativePath": "A_No_CNN 150K\\CityEnviron\\WindowsNoEditor\\CityEnviron\\Plugins\\AirSim\\Content\\Models\\QuadRotor1\\Quadrotor1.uexp",
+      "bytes": 1226498,
+      "sha256": "f08cd4d215aa47e5c21c3a50e63dfc68fd899c42ee48428283e564cb2a102b47"
+    },
+    {
+      "relativePath": "A_No_CNN 150K\\CityEnviron\\WindowsNoEditor\\CityEnviron\\Plugins\\AirSim\\Content\\Models\\QuadRotor1\\Propeller.uasset",
+      "bytes": 2394,
+      "sha256": "50e16fb6469e3ab1dc3901f037c510564abe6699f053d042129af8b231da9375"
+    },
+    {
+      "relativePath": "A_No_CNN 150K\\CityEnviron\\WindowsNoEditor\\CityEnviron\\Plugins\\AirSim\\Content\\Models\\QuadRotor1\\Propeller.uexp",
+      "bytes": 216891,
+      "sha256": "883181988c5aab3c010ee378b43cd8b7504de7036e7239aa6cef224fb7a51235"
+    }
+  ],
+  "assetLocalRadiusXYMeters": 0.613894877489921,
+  "parserScope": "bounded UE4 cooked package tables and typed property tags; no float/string guessing",
+  "blueprint": {
+    "bodyComponent": {
+      "name": "BodyMesh_GEN_VARIABLE",
+      "exportIndex": 32,
+      "meshReference": {
+        "value": "/AirSim/Models/QuadRotor1/Quadrotor1.Quadrotor1",
+        "uexpTagOffset": 6311,
+        "uexpDataOffset": 6336,
+        "serializedBytes": 4
+      },
+      "serializedTransform": {
+        "RelativeLocation": {
+          "state": "not_serialized",
+          "value": null
+        },
+        "RelativeRotation": {
+          "state": "not_serialized",
+          "value": null
+        },
+        "RelativeScale3D": {
+          "state": "not_serialized",
+          "value": null
+        }
+      },
+      "serializedCollisionSettings": {
+        "useDefaultCollision": {
+          "value": true,
+          "uexpTagOffset": 6340,
+          "uexpDataOffset": 6366,
+          "serializedBytes": 0
+        },
+        "collisionProfileName": {
+          "value": "Custom",
+          "uexpTagOffset": 6467,
+          "uexpDataOffset": 6492,
+          "serializedBytes": 8
+        },
+        "physicalMaterial": {
+          "value": "/AirSim/Models/QuadBodyPhysicsMaterial.QuadBodyPhysicsMaterial",
+          "uexpTagOffset": 6500,
+          "uexpDataOffset": 6525,
+          "serializedBytes": 4
+        }
+      },
+      "effectiveRuntimeCollisionResponsesVerified": false
+    },
+    "propellerComponents": [
+      {
+        "name": "Prop0_GEN_VARIABLE",
+        "exportIndex": 33,
+        "meshReference": {
+          "value": "/AirSim/Models/QuadRotor1/Propeller.Propeller",
+          "uexpTagOffset": 6553,
+          "uexpDataOffset": 6578,
+          "serializedBytes": 4
+        },
+        "serializedTransform": {
+          "RelativeLocation": {
+            "state": "recorded",
+            "value": [
+              25.0,
+              25.0,
+              0.10000000149011612
+            ],
+            "uexpTagOffset": 6649,
+            "uexpDataOffset": 6698,
+            "serializedBytes": 12
+          },
+          "RelativeRotation": {
+            "state": "not_serialized",
+            "value": null
+          },
+          "RelativeScale3D": {
+            "state": "not_serialized",
+            "value": null
+          }
+        },
+        "serializedCollisionSettings": {},
+        "effectiveRuntimeCollisionResponsesVerified": false
+      },
+      {
+        "name": "Prop1_GEN_VARIABLE",
+        "exportIndex": 34,
+        "meshReference": {
+          "value": "/AirSim/Models/QuadRotor1/Propeller.Propeller",
+          "uexpTagOffset": 6726,
+          "uexpDataOffset": 6751,
+          "serializedBytes": 4
+        },
+        "serializedTransform": {
+          "RelativeLocation": {
+            "state": "recorded",
+            "value": [
+              -25.0,
+              -25.0,
+              0.10000000149011612
+            ],
+            "uexpTagOffset": 6822,
+            "uexpDataOffset": 6871,
+            "serializedBytes": 12
+          },
+          "RelativeRotation": {
+            "state": "not_serialized",
+            "value": null
+          },
+          "RelativeScale3D": {
+            "state": "not_serialized",
+            "value": null
+          }
+        },
+        "serializedCollisionSettings": {},
+        "effectiveRuntimeCollisionResponsesVerified": false
+      },
+      {
+        "name": "Prop2_GEN_VARIABLE",
+        "exportIndex": 35,
+        "meshReference": {
+          "value": "/AirSim/Models/QuadRotor1/Propeller.Propeller",
+          "uexpTagOffset": 6899,
+          "uexpDataOffset": 6924,
+          "serializedBytes": 4
+        },
+        "serializedTransform": {
+          "RelativeLocation": {
+            "state": "recorded",
+            "value": [
+              25.0,
+              -25.0,
+              0.10000000149011612
+            ],
+            "uexpTagOffset": 6995,
+            "uexpDataOffset": 7044,
+            "serializedBytes": 12
+          },
+          "RelativeRotation": {
+            "state": "not_serialized",
+            "value": null
+          },
+          "RelativeScale3D": {
+            "state": "not_serialized",
+            "value": null
+          }
+        },
+        "serializedCollisionSettings": {},
+        "effectiveRuntimeCollisionResponsesVerified": false
+      },
+      {
+        "name": "Prop3_GEN_VARIABLE",
+        "exportIndex": 36,
+        "meshReference": {
+          "value": "/AirSim/Models/QuadRotor1/Propeller.Propeller",
+          "uexpTagOffset": 7072,
+          "uexpDataOffset": 7097,
+          "serializedBytes": 4
+        },
+        "serializedTransform": {
+          "RelativeLocation": {
+            "state": "recorded",
+            "value": [
+              -25.0,
+              25.0,
+              0.10000000149011612
+            ],
+            "uexpTagOffset": 7168,
+            "uexpDataOffset": 7217,
+            "serializedBytes": 12
+          },
+          "RelativeRotation": {
+            "state": "not_serialized",
+            "value": null
+          },
+          "RelativeScale3D": {
+            "state": "not_serialized",
+            "value": null
+          }
+        },
+        "serializedCollisionSettings": {},
+        "effectiveRuntimeCollisionResponsesVerified": false
+      }
+    ],
+    "constructionGraph": {
+      "rootNodeIndices": [
+        17,
+        18,
+        20,
+        21,
+        22
+      ],
+      "rootComponentTemplateIndices": [
+        32,
+        12,
+        14,
+        11,
+        13
+      ],
+      "rootTemplateClasses": [
+        "/Script/Engine.StaticMeshComponent",
+        "/Script/Engine.RotatingMovementComponent",
+        "/Script/Engine.RotatingMovementComponent",
+        "/Script/Engine.RotatingMovementComponent",
+        "/Script/Engine.RotatingMovementComponent"
+      ],
+      "rootComponentTemplateIndex": 32,
+      "nodes": {
+        "16": {
+          "componentTemplateIndex": 15,
+          "childNodes": []
+        },
+        "17": {
+          "componentTemplateIndex": 32,
+          "childNodes": [
+            23,
+            25,
+            27,
+            28,
+            29,
+            30,
+            24,
+            26,
+            19
+          ]
+        },
+        "18": {
+          "componentTemplateIndex": 12,
+          "childNodes": []
+        },
+        "19": {
+          "componentTemplateIndex": 7,
+          "childNodes": []
+        },
+        "20": {
+          "componentTemplateIndex": 14,
+          "childNodes": []
+        },
+        "21": {
+          "componentTemplateIndex": 11,
+          "childNodes": []
+        },
+        "22": {
+          "componentTemplateIndex": 13,
+          "childNodes": []
+        },
+        "23": {
+          "componentTemplateIndex": 10,
+          "childNodes": []
+        },
+        "24": {
+          "componentTemplateIndex": 8,
+          "childNodes": []
+        },
+        "25": {
+          "componentTemplateIndex": 9,
+          "childNodes": []
+        },
+        "26": {
+          "componentTemplateIndex": 6,
+          "childNodes": []
+        },
+        "27": {
+          "componentTemplateIndex": 36,
+          "childNodes": []
+        },
+        "28": {
+          "componentTemplateIndex": 35,
+          "childNodes": []
+        },
+        "29": {
+          "componentTemplateIndex": 33,
+          "childNodes": []
+        },
+        "30": {
+          "componentTemplateIndex": 34,
+          "childNodes": []
+        }
+      },
+      "bodyMeshIsSerializedConstructionRoot": true,
+      "runtimeConstructionScriptOverridesChecked": false
+    },
+    "rotationComponents": [
+      {
+        "name": "Rotation0_GEN_VARIABLE",
+        "runtimeUpdatedComponentBindingVerified": false,
+        "RotationRate": {
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "uexpTagOffset": 2295,
+          "uexpDataOffset": 2344,
+          "serializedBytes": 12
+        },
+        "PlaneConstraintNormal": {
+          "value": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "uexpTagOffset": 2356,
+          "uexpDataOffset": 2405,
+          "serializedBytes": 12
+        }
+      },
+      {
+        "name": "Rotation1_GEN_VARIABLE",
+        "runtimeUpdatedComponentBindingVerified": false,
+        "RotationRate": {
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "uexpTagOffset": 2600,
+          "uexpDataOffset": 2649,
+          "serializedBytes": 12
+        },
+        "PlaneConstraintNormal": {
+          "value": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "uexpTagOffset": 2661,
+          "uexpDataOffset": 2710,
+          "serializedBytes": 12
+        }
+      },
+      {
+        "name": "Rotation2_GEN_VARIABLE",
+        "runtimeUpdatedComponentBindingVerified": false,
+        "RotationRate": {
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "uexpTagOffset": 2905,
+          "uexpDataOffset": 2954,
+          "serializedBytes": 12
+        },
+        "PlaneConstraintNormal": {
+          "value": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "uexpTagOffset": 2966,
+          "uexpDataOffset": 3015,
+          "serializedBytes": 12
+        }
+      },
+      {
+        "name": "Rotation3_GEN_VARIABLE",
+        "runtimeUpdatedComponentBindingVerified": false,
+        "RotationRate": {
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "uexpTagOffset": 3210,
+          "uexpDataOffset": 3259,
+          "serializedBytes": 12
+        },
+        "PlaneConstraintNormal": {
+          "value": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "uexpTagOffset": 3271,
+          "uexpDataOffset": 3320,
+          "serializedBytes": 12
+        }
+      }
+    ],
+    "missingTransformPolicy": "not_serialized means inherited/default/constructed value unknown; no identity assumed"
+  },
+  "assetLocal": {
+    "body": {
+      "collision": {
+        "convexElementCount": 1,
+        "convexElements": [
+          {
+            "vertexCount": 32,
+            "vertexData": {
+              "value": [
+                [
+                  50.250003814697266,
+                  35.25,
+                  -2.4908809661865234
+                ],
+                [
+                  50.250003814697266,
+                  -35.25,
+                  -2.490882396697998
+                ],
+                [
+                  50.250003814697266,
+                  -35.25,
+                  3.5031769275665283
+                ],
+                [
+                  50.250003814697266,
+                  35.25,
+                  3.503178358078003
+                ],
+                [
+                  -50.267356872558594,
+                  -35.23264694213867,
+                  -2.4735188484191895
+                ],
+                [
+                  -50.267356872558594,
+                  35.23264694213867,
+                  -2.473520278930664
+                ],
+                [
+                  -50.267356872558594,
+                  35.23264694213867,
+                  3.4858109951019287
+                ],
+                [
+                  -50.267356872558594,
+                  -35.23264694213867,
+                  3.4858129024505615
+                ],
+                [
+                  -35.21528625488281,
+                  50.28471755981445,
+                  -2.456169605255127
+                ],
+                [
+                  35.21528625488281,
+                  50.28471755981445,
+                  -2.456169605255127
+                ],
+                [
+                  35.21528625488281,
+                  50.28471755981445,
+                  3.4684598445892334
+                ],
+                [
+                  -35.21528625488281,
+                  50.28471755981445,
+                  3.468463659286499
+                ],
+                [
+                  35.21528625488281,
+                  -50.28471755981445,
+                  -2.456165313720703
+                ],
+                [
+                  -35.21528625488281,
+                  -50.28471755981445,
+                  -2.456169605255127
+                ],
+                [
+                  -35.21528625488281,
+                  -50.28471755981445,
+                  3.4684627056121826
+                ],
+                [
+                  35.21528625488281,
+                  -50.28471755981445,
+                  3.4684627056121826
+                ],
+                [
+                  -41.46900177001953,
+                  41.222190856933594,
+                  12.530989646911621
+                ],
+                [
+                  41.46901321411133,
+                  41.222190856933594,
+                  12.530989646911621
+                ],
+                [
+                  41.4690055847168,
+                  -41.22218704223633,
+                  12.530989646911621
+                ],
+                [
+                  -41.4690055847168,
+                  -41.22218704223633,
+                  12.530989646911621
+                ],
+                [
+                  -33.33180618286133,
+                  -33.572696685791016,
+                  -19.168184280395508
+                ],
+                [
+                  33.572696685791016,
+                  -33.331809997558594,
+                  -19.168184280395508
+                ],
+                [
+                  33.331809997558594,
+                  33.572696685791016,
+                  -19.168184280395508
+                ],
+                [
+                  -33.331809997558594,
+                  33.57270050048828,
+                  -19.16818618774414
+                ],
+                [
+                  -42.749996185302734,
+                  42.75000762939453,
+                  11.003172874450684
+                ],
+                [
+                  42.75,
+                  42.75,
+                  11.003175735473633
+                ],
+                [
+                  42.75,
+                  -42.75,
+                  -9.990883827209473
+                ],
+                [
+                  -42.749996185302734,
+                  -42.75000762939453,
+                  -9.990880012512207
+                ],
+                [
+                  -42.75,
+                  42.75,
+                  -9.990880966186523
+                ],
+                [
+                  42.75,
+                  42.75,
+                  -9.990884780883789
+                ],
+                [
+                  -42.749996185302734,
+                  -42.75000762939453,
+                  11.003172874450684
+                ],
+                [
+                  42.75,
+                  -42.75,
+                  11.003175735473633
+                ]
+              ],
+              "uexpTagOffset": 135,
+              "uexpDataOffset": 168,
+              "serializedBytes": 437
+            },
+            "elemBox": {
+              "value": {
+                "min": [
+                  -50.267356872558594,
+                  -50.28471755981445,
+                  -19.16818618774414
+                ],
+                "max": [
+                  50.250003814697266,
+                  50.28471755981445,
+                  12.530989646911621
+                ]
+              },
+              "uexpTagOffset": 642,
+              "uexpDataOffset": 691,
+              "serializedBytes": 25
+            },
+            "transform": {
+              "rotationXYZW": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "translationCm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ]
+            }
+          }
+        ],
+        "bodySetupBinding": "BodySetup_export_outer_is_StaticMesh; native_collision_pointer_not_parsed",
+        "buildScale3D": [
+          12.0,
+          12.0,
+          12.0
+        ],
+        "aabbCm": {
+          "min": [
+            -50.267356872558594,
+            -50.28471755981445,
+            -19.16818618774414
+          ],
+          "max": [
+            50.250003814697266,
+            50.28471755981445,
+            12.530989646911621
+          ]
+        },
+        "maxXYRadiusMeters": 0.613894877489921,
+        "source": "BodySetup.AggGeom.ConvexElems; asset local, before runtime transforms"
+      },
+      "renderBounds": {
+        "originCm": {
+          "value": [
+            0.0,
+            0.0,
+            -3.3185977935791016
+          ],
+          "uexpTagOffset": 354601,
+          "uexpDataOffset": 354650,
+          "serializedBytes": 12
+        },
+        "boxExtentCm": {
+          "value": [
+            49.08470916748047,
+            49.084716796875,
+            14.649587631225586
+          ],
+          "uexpTagOffset": 354662,
+          "uexpDataOffset": 354711,
+          "serializedBytes": 12
+        },
+        "sphereRadiusCm": {
+          "value": 59.85431671142578,
+          "uexpTagOffset": 354723,
+          "uexpDataOffset": 354748,
+          "serializedBytes": 4
+        },
+        "source": "StaticMesh.ExtendedBounds; distinct from collision geometry"
+      }
+    },
+    "propeller": {
+      "collision": {
+        "convexElementCount": 1,
+        "convexElements": [
+          {
+            "vertexCount": 10,
+            "vertexData": {
+              "value": [
+                [
+                  9.412842750549316,
+                  -14.52789306640625,
+                  -1.6345930099487305
+                ],
+                [
+                  9.6875,
+                  -14.680788040161133,
+                  3.75
+                ],
+                [
+                  9.6875,
+                  14.733410835266113,
+                  3.125
+                ],
+                [
+                  9.6875,
+                  14.733410835266113,
+                  -1.6345930099487305
+                ],
+                [
+                  -2.667112350463867,
+                  14.733410835266113,
+                  -1.7468007802963257
+                ],
+                [
+                  -2.667112350463867,
+                  14.733410835266113,
+                  3.4167134761810303
+                ],
+                [
+                  -2.9843437671661377,
+                  -14.521388053894043,
+                  3.3108837604522705
+                ],
+                [
+                  -2.8249454498291016,
+                  -14.680788040161133,
+                  -1.761358618736267
+                ],
+                [
+                  -16.782451629638672,
+                  0.6180739402770996,
+                  3.3108837604522705
+                ],
+                [
+                  -16.782451629638672,
+                  0.6180731654167175,
+                  -1.6345932483673096
+                ]
+              ],
+              "uexpTagOffset": 135,
+              "uexpDataOffset": 168,
+              "serializedBytes": 173
+            },
+            "elemBox": {
+              "value": {
+                "min": [
+                  -16.782451629638672,
+                  -14.680788040161133,
+                  -1.761358618736267
+                ],
+                "max": [
+                  9.6875,
+                  14.733410835266113,
+                  3.75
+                ]
+              },
+              "uexpTagOffset": 378,
+              "uexpDataOffset": 427,
+              "serializedBytes": 25
+            },
+            "transform": {
+              "rotationXYZW": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "translationCm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ]
+            }
+          }
+        ],
+        "bodySetupBinding": "BodySetup_export_outer_is_StaticMesh; native_collision_pointer_not_parsed",
+        "buildScale3D": [
+          10.0,
+          10.0,
+          10.0
+        ],
+        "aabbCm": {
+          "min": [
+            -16.782451629638672,
+            -14.680788040161133,
+            -1.761358618736267
+          ],
+          "max": [
+            9.6875,
+            14.733410835266113,
+            3.75
+          ]
+        },
+        "maxXYRadiusMeters": 0.17632953555508984,
+        "source": "BodySetup.AggGeom.ConvexElems; asset local, before runtime transforms"
+      },
+      "renderBounds": {
+        "originCm": {
+          "value": [
+            -3.6385297775268555,
+            0.026311874389648438,
+            0.83814537525177
+          ],
+          "uexpTagOffset": 62754,
+          "uexpDataOffset": 62803,
+          "serializedBytes": 12
+        },
+        "boxExtentCm": {
+          "value": [
+            12.051372528076172,
+            13.707098960876465,
+            1.47273850440979
+          ],
+          "uexpTagOffset": 62815,
+          "uexpDataOffset": 62864,
+          "serializedBytes": 12
+        },
+        "sphereRadiusCm": {
+          "value": 17.820375442504883,
+          "uexpTagOffset": 62876,
+          "uexpDataOffset": 62901,
+          "serializedBytes": 4
+        },
+        "source": "StaticMesh.ExtendedBounds; distinct from collision geometry"
+      }
+    }
+  },
+  "assumptions": [
+    "One Unreal coordinate unit is interpreted as one centimetre, following the current AirSim source convention.",
+    "Recorded asset-local convex geometry precedes Actor/component transforms and runtime collision settings.",
+    "BodySetup.BuildScale3D is retained as cooking metadata; it is not blindly multiplied into already serialized vertices.",
+    "Render bounds are recorded separately and are not collision or rotor-swept bounds."
+  ],
+  "unknowns": [
+    "runtime_actor_scale_not_queried",
+    "runtime_component_transforms_and_construction_overrides_not_checked",
+    "native_StaticMesh_collision_pointer_and_cooked_PhysX_shape_usage_not_parsed",
+    "rotor_axis_and_full_rotation_sweep_not_measured",
+    "deployed_binary_to_source_build_correspondence_not_certified"
+  ],
+  "executionEligible": false,
+  "acceptedAsCompletionEvidence": false,
+  "controlApplied": false
+}

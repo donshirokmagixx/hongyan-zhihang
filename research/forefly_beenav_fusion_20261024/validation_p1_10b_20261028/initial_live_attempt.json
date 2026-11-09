@@ -1,0 +1,7 @@
+{
+  "stage": "stale",
+  "status": 409,
+  "response": {
+    "error": "Vertical preflight context unavailable: Read-only preflight refresh failed: ValueError"
+  }
+}

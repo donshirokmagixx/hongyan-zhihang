@@ -1,0 +1,37 @@
+{
+  "date": "2026-10-23",
+  "timezone": "Asia/Shanghai",
+  "runtimeVersion": "0.2.0",
+  "stage": "S0 read-only software integration; full S0 not accepted",
+  "checks": {
+    "runtimeUnitAndHttpTests": {"passed": 28, "fixtures": "temporary synthetic data"},
+    "legacyM0NodeTests": {"passed": 7},
+    "legacyM1PythonTests": {"passed": 5},
+    "researchBffIntegration": "passed",
+    "legacyM0Http": "passed",
+    "legacyM1Http": "passed",
+    "typescriptAndBuild": "passed; existing main bundle size warning remains",
+    "browser": "offline task creation, read-only capture, image display and reload recovery verified",
+    "causalReplay": "passed on mission-8638adc06c3c4ea0baec430de32eca5f"
+  },
+  "liveData": {
+    "sessionType": "same ground scene session",
+    "observationCounts": [3, 6, 3],
+    "rgbDimensions": [256, 144],
+    "depthPlanarDimensions": [256, 144],
+    "latestMission": "mission-8638adc06c3c4ea0baec430de32eca5f",
+    "latestRun": "run-5258d6a3edd0411386440b7e65594b16",
+    "flightExecuted": false,
+    "onlineModelRequests": 0,
+    "recognitionOrInspectionPerformanceClaim": false
+  },
+  "remaining": [
+    "640x360 calibration and geometry",
+    "complete cross-process control ownership and normal dynamics/landing verification",
+    "isolated perception environment and OpenCLIP/Grounding DINO integration",
+    "online LLM integration verification",
+    "reviewed viewpoints and positive/negative data",
+    "trained dual-horizon model, active execution and research experiments"
+  ],
+  "servicesAtHandoff": "Research runtime, web and CityEnviron retained; no active task. Test browser and temporary test services closed. Recheck health before using historical PIDs."
+}

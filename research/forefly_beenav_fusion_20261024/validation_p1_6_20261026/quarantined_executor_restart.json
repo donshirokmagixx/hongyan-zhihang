@@ -1,0 +1,319 @@
+{
+  "before": {
+    "service": "autms-executor",
+    "version": "0.4.6",
+    "workspace": "E:\\AUTMS",
+    "pid": 14940,
+    "pythonVersion": "3.8.20",
+    "storageSqliteVersion": "3.51.0",
+    "instanceId": "9020346eda8b4cb090279a296573b41e",
+    "connected": true,
+    "quarantined": false,
+    "diagnosticId": null,
+    "phase": "idle",
+    "telemetry": {
+      "sensorTimestampNs": "1792948162743004416",
+      "landed": true,
+      "position": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": 1.6047788858413696
+      },
+      "speed": 0.0,
+      "orientation": {
+        "w": 0.9063064455986023,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.4226209223270416
+      },
+      "tiltDeg": 0.0,
+      "collisionTimestampNs": "1792947708164306944",
+      "hasCollided": false,
+      "apiControl": false
+    },
+    "activeCameraJobId": "camera-737ffc15b6bb421d9ff36f7fa3883b5f",
+    "cameraJob": {
+      "id": "camera-737ffc15b6bb421d9ff36f7fa3883b5f",
+      "missionId": "mission-ca47cfcb785d4e6a9308a73bf3866a40",
+      "ownerInstance": "254755d6bcc247969d327f26bd3bffa5",
+      "plan": [
+        {
+          "yawDegrees": -130,
+          "pitchDegrees": 80
+        },
+        {
+          "yawDegrees": -12,
+          "pitchDegrees": 60
+        },
+        {
+          "yawDegrees": 100,
+          "pitchDegrees": 60
+        }
+      ],
+      "state": "quarantined",
+      "createdAt": "2026-10-25T17:02:42.224225+00:00",
+      "updatedAt": "2026-10-25T17:03:01.060030+00:00",
+      "cameraWrites": 2,
+      "recoveryAttempts": 0,
+      "restoreVerified": false,
+      "flightControlApplied": false,
+      "controlScope": "ground_camera_only",
+      "viewIndex": 0,
+      "pointingVerified": false,
+      "normalCameraWrites": 2,
+      "stableSnapshots": 0,
+      "executorInstance": "9020346eda8b4cb090279a296573b41e",
+      "originalRelative": {
+        "pose": {
+          "x": 0.4600000012168878,
+          "y": -8.941463011669093e-08,
+          "z": -3.5762786865234375e-07
+        },
+        "orientation": {
+          "w": 0.9999999999999358,
+          "x": 1.953603137000467e-14,
+          "y": 3.5762783238337974e-07,
+          "z": -2.5190173169598044e-08
+        }
+      },
+      "originalCameraPose": {
+        "pose": {
+          "x": 0.2956802248954773,
+          "y": 0.352382093667984,
+          "z": 1.604778528213501
+        },
+        "orientation": {
+          "w": 0.9063065390255154,
+          "x": -1.5114100047111193e-07,
+          "y": 3.2412044747566676e-07,
+          "z": 0.42262093809874596
+        }
+      },
+      "bodyOrigin": {
+        "pose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.6047788858413696
+        },
+        "orientation": {
+          "w": 0.9063065283796784,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209609287915
+        }
+      },
+      "settingsSha256": "0376e14c46ad1b0c22d9c3cabf974954f8f987c736db7d9ad229bb86fc512e1c",
+      "originalFovDegrees": 90.0,
+      "originalSensorTimestampNs": "1792947762180459264",
+      "pointSubmitted": true,
+      "verifiedCameraPose": null,
+      "pointedSensorTimestampNs": null,
+      "expectedCameraPose": {
+        "pose": {
+          "x": 0.2956802248954773,
+          "y": 0.352382093667984,
+          "z": 1.604778528213501
+        },
+        "orientation": {
+          "w": 0.9063065390255154,
+          "x": -1.5114100047111193e-07,
+          "y": 3.2412044747566676e-07,
+          "z": 0.42262093809874596
+        }
+      },
+      "lastSubmittedRelativePose": {
+        "pose": {
+          "x": 0.4600000012168878,
+          "y": -8.941463011669093e-08,
+          "z": -3.5762786865234375e-07
+        },
+        "orientation": {
+          "w": 0.9999999999999358,
+          "x": 1.953603137000467e-14,
+          "y": 3.5762783238337974e-07,
+          "z": -2.5190173169598044e-08
+        }
+      },
+      "lastCameraReceipt": {
+        "rpcReturned": true
+      },
+      "lastPoseComparison": {
+        "matches": false,
+        "positionErrorMeters": 0.46000004464793703,
+        "orientationErrorDegrees": 4.09811294875209e-05,
+        "positionToleranceMeters": 0.03,
+        "orientationToleranceDegrees": 1.0
+      },
+      "recoveryMode": false,
+      "restoreSubmitted": true,
+      "reason": "TimeoutError: Camera verification phase timed out"
+    },
+    "cameraQuarantined": true,
+    "cameraHeartbeatTtlSeconds": 3.0,
+    "heartbeatTtlSeconds": 3.0,
+    "controlScope": "in_place_diagnostic_only",
+    "generalFlightEnabled": false
+  },
+  "processIdentity": {
+    "pid": 14940,
+    "creationTicks": "134374212832700930",
+    "executable": "E:\\anaconda\\envs\\airsim_drl\\python.exe"
+  },
+  "scope": "identified quarantined executor only; scene retained",
+  "after": {
+    "service": "autms-executor",
+    "version": "0.4.6",
+    "workspace": "E:\\AUTMS",
+    "pid": 40472,
+    "pythonVersion": "3.8.20",
+    "storageSqliteVersion": "3.51.0",
+    "instanceId": "b0659bab25c24a808c0ac9062ff8357d",
+    "connected": true,
+    "quarantined": false,
+    "diagnosticId": null,
+    "phase": "idle",
+    "telemetry": {
+      "sensorTimestampNs": "1792948164828048896",
+      "landed": true,
+      "position": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": 1.6047788858413696
+      },
+      "speed": 0.0,
+      "orientation": {
+        "w": 0.9063064455986023,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.4226209223270416
+      },
+      "tiltDeg": 0.0,
+      "collisionTimestampNs": "1792947708164306944",
+      "hasCollided": false,
+      "apiControl": false
+    },
+    "activeCameraJobId": "camera-737ffc15b6bb421d9ff36f7fa3883b5f",
+    "cameraJob": {
+      "id": "camera-737ffc15b6bb421d9ff36f7fa3883b5f",
+      "missionId": "mission-ca47cfcb785d4e6a9308a73bf3866a40",
+      "ownerInstance": "254755d6bcc247969d327f26bd3bffa5",
+      "plan": [
+        {
+          "yawDegrees": -130,
+          "pitchDegrees": 80
+        },
+        {
+          "yawDegrees": -12,
+          "pitchDegrees": 60
+        },
+        {
+          "yawDegrees": 100,
+          "pitchDegrees": 60
+        }
+      ],
+      "state": "quarantined",
+      "createdAt": "2026-10-25T17:02:42.224225+00:00",
+      "updatedAt": "2026-10-25T17:09:25.259085+00:00",
+      "cameraWrites": 2,
+      "recoveryAttempts": 0,
+      "restoreVerified": false,
+      "flightControlApplied": false,
+      "controlScope": "ground_camera_only",
+      "viewIndex": 0,
+      "pointingVerified": false,
+      "normalCameraWrites": 2,
+      "stableSnapshots": 0,
+      "executorInstance": "b0659bab25c24a808c0ac9062ff8357d",
+      "originalRelative": {
+        "pose": {
+          "x": 0.4600000012168878,
+          "y": -8.941463011669093e-08,
+          "z": -3.5762786865234375e-07
+        },
+        "orientation": {
+          "w": 0.9999999999999358,
+          "x": 1.953603137000467e-14,
+          "y": 3.5762783238337974e-07,
+          "z": -2.5190173169598044e-08
+        }
+      },
+      "originalCameraPose": {
+        "pose": {
+          "x": 0.2956802248954773,
+          "y": 0.352382093667984,
+          "z": 1.604778528213501
+        },
+        "orientation": {
+          "w": 0.9063065390255154,
+          "x": -1.5114100047111193e-07,
+          "y": 3.2412044747566676e-07,
+          "z": 0.42262093809874596
+        }
+      },
+      "bodyOrigin": {
+        "pose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.6047788858413696
+        },
+        "orientation": {
+          "w": 0.9063065283796784,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.4226209609287915
+        }
+      },
+      "settingsSha256": "0376e14c46ad1b0c22d9c3cabf974954f8f987c736db7d9ad229bb86fc512e1c",
+      "originalFovDegrees": 90.0,
+      "originalSensorTimestampNs": "1792947762180459264",
+      "pointSubmitted": true,
+      "verifiedCameraPose": null,
+      "pointedSensorTimestampNs": null,
+      "expectedCameraPose": {
+        "pose": {
+          "x": 0.2956802248954773,
+          "y": 0.352382093667984,
+          "z": 1.604778528213501
+        },
+        "orientation": {
+          "w": 0.9063065390255154,
+          "x": -1.5114100047111193e-07,
+          "y": 3.2412044747566676e-07,
+          "z": 0.42262093809874596
+        }
+      },
+      "lastSubmittedRelativePose": {
+        "pose": {
+          "x": 0.4600000012168878,
+          "y": -8.941463011669093e-08,
+          "z": -3.5762786865234375e-07
+        },
+        "orientation": {
+          "w": 0.9999999999999358,
+          "x": 1.953603137000467e-14,
+          "y": 3.5762783238337974e-07,
+          "z": -2.5190173169598044e-08
+        }
+      },
+      "lastCameraReceipt": {
+        "rpcReturned": true
+      },
+      "lastPoseComparison": {
+        "matches": false,
+        "positionErrorMeters": 0.46000004464793703,
+        "orientationErrorDegrees": 4.09811294875209e-05,
+        "positionToleranceMeters": 0.03,
+        "orientationToleranceDegrees": 1.0
+      },
+      "recoveryMode": false,
+      "restoreSubmitted": true,
+      "reason": "executor_restarted_explicit_camera_recovery_required"
+    },
+    "cameraQuarantined": true,
+    "cameraHeartbeatTtlSeconds": 3.0,
+    "heartbeatTtlSeconds": 3.0,
+    "controlScope": "in_place_diagnostic_only",
+    "generalFlightEnabled": false
+  },
+  "replayedCommands": false
+}

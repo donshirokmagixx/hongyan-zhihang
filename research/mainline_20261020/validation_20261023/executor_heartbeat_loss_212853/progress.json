@@ -1,0 +1,14 @@
+{
+  "case": "heartbeat_loss",
+  "scope": "local simulation in-place flight; not an inspection task",
+  "stage": "passed",
+  "updatedAt": "2026-10-23T21:29:20+0800",
+  "runtimePid": 34256,
+  "runtimeInstance": "4e6a0b4daf604ca2a5320d6053a435ee",
+  "diagnosticId": "diagnostic-6e52627d82ae4815938bedda02926365",
+  "phase": "failed_landed",
+  "reason": "runtime_heartbeat_lost",
+  "pid": 34256,
+  "terminatedAtMonotonicSeconds": 40074.843,
+  "output": "E:\\AUTMS\\research\\mainline_20261020\\validation_20261023\\executor_heartbeat_loss_212853"
+}

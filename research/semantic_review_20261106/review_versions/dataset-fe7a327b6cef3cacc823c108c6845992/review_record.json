@@ -1,0 +1,256 @@
+{
+  "offlineOnly": true,
+  "acceptedAsCompletionEvidence": false,
+  "schemaVersion": "1.0",
+  "requestId": "review-fe7a327b6cef3cacc823c108c6845992",
+  "mode": "human_review",
+  "reviewedAt": "2026-11-07T17:14:08.483208+00:00",
+  "parentPackageSha256": "94772e1517aefe5471886181d5857d203100d0ec4b2547583c2aec02266fccc9",
+  "parentTargetSpecHash": "e63a11502542602c5a55548343ea3aa4e8b3f2a08839b00861c6afe1ff6c2ff0",
+  "parentLabelsSha256": "d3428d21798469d4c051bd1cc791590dd9820d1e947193e0d21a5088a8e07307",
+  "criterionSha256": "34159f9a98d1bc4ebd10d39bfba9b582953ab65bcdd4c653ef180655ad1d493e",
+  "payloadSha256": "5949bedcc9f47dfbc28c4d5c6565340093ccdb709d78b8cb9228ebf004b7ab04",
+  "payload": {
+    "schemaVersion": "1.0",
+    "requestId": "review-fe7a327b6cef3cacc823c108c6845992",
+    "parentPackageSha256": "94772e1517aefe5471886181d5857d203100d0ec4b2547583c2aec02266fccc9",
+    "parentTargetSpecHash": "e63a11502542602c5a55548343ea3aa4e8b3f2a08839b00861c6afe1ff6c2ff0",
+    "criterionSha256": "34159f9a98d1bc4ebd10d39bfba9b582953ab65bcdd4c653ef180655ad1d493e",
+    "mode": "human_review",
+    "reviewer": {
+      "kind": "human",
+      "id": "project-user-via-conversation",
+      "reviewedAt": "2026-11-07T17:14:08.483208+00:00"
+    },
+    "reviewAcknowledged": true,
+    "annotations": [
+      {
+        "rowId": "obs-095bbcec04f4499096c1d13603b10a4e",
+        "imageSha256": "09c2a759738f66fa5243513a73d1598c3b3e50f7969d20b823c4e66576de1242",
+        "condition": "target_identity",
+        "verdict": "satisfied",
+        "reason": "根据用户已逐图审核、除第3张外均符合要求的明确确认，代录本图目标身份有支持；不额外编写具体视觉事实。",
+        "evidenceSufficient": true,
+        "roi": null
+      },
+      {
+        "rowId": "obs-095bbcec04f4499096c1d13603b10a4e",
+        "imageSha256": "09c2a759738f66fa5243513a73d1598c3b3e50f7969d20b823c4e66576de1242",
+        "condition": "required_region",
+        "verdict": "satisfied",
+        "reason": "用户确认本图符合已定道路汇合核心、最近斑马线和相邻路缘可辨的要求；整图矩形是代录核对覆盖，非用户手工框选。",
+        "evidenceSufficient": true,
+        "roi": [
+          0,
+          0,
+          256,
+          144
+        ]
+      },
+      {
+        "rowId": "obs-095bbcec04f4499096c1d13603b10a4e",
+        "imageSha256": "09c2a759738f66fa5243513a73d1598c3b3e50f7969d20b823c4e66576de1242",
+        "condition": "image_quality",
+        "verdict": "satisfied",
+        "reason": "根据用户对本图符合既定审核要求的明确确认，记录画面足以完成当前取证判断。",
+        "evidenceSufficient": true,
+        "roi": null
+      },
+      {
+        "rowId": "obs-2e364a14fcd2472d832b68e361beb248",
+        "imageSha256": "fd5b6bcf5eaac1b0c090bd55a885ab6d6301e3bff0400c92ea58a85935c7e2a4",
+        "condition": "target_identity",
+        "verdict": "satisfied",
+        "reason": "根据用户已逐图审核、除第3张外均符合要求的明确确认，代录本图目标身份有支持；不额外编写具体视觉事实。",
+        "evidenceSufficient": true,
+        "roi": null
+      },
+      {
+        "rowId": "obs-2e364a14fcd2472d832b68e361beb248",
+        "imageSha256": "fd5b6bcf5eaac1b0c090bd55a885ab6d6301e3bff0400c92ea58a85935c7e2a4",
+        "condition": "required_region",
+        "verdict": "satisfied",
+        "reason": "用户确认本图符合已定道路汇合核心、最近斑马线和相邻路缘可辨的要求；整图矩形是代录核对覆盖，非用户手工框选。",
+        "evidenceSufficient": true,
+        "roi": [
+          0,
+          0,
+          256,
+          144
+        ]
+      },
+      {
+        "rowId": "obs-2e364a14fcd2472d832b68e361beb248",
+        "imageSha256": "fd5b6bcf5eaac1b0c090bd55a885ab6d6301e3bff0400c92ea58a85935c7e2a4",
+        "condition": "image_quality",
+        "verdict": "satisfied",
+        "reason": "根据用户对本图符合既定审核要求的明确确认，记录画面足以完成当前取证判断。",
+        "evidenceSufficient": true,
+        "roi": null
+      },
+      {
+        "rowId": "obs-53ff2eb7bc934b4db115c2d95d0cc651",
+        "imageSha256": "16e7ec45e52a6576b2e58b2a19681d912e24a009923daf55f2503549c44a5a58",
+        "condition": "required_region",
+        "verdict": "violated",
+        "reason": "用户明确指出第3张只有周围大楼侧面，并将其排除于符合要求的照片；未拍到约定路口取证区域。",
+        "evidenceSufficient": true,
+        "roi": null
+      },
+      {
+        "rowId": "obs-6627c591c35a482ab02f47742b87257b",
+        "imageSha256": "cc7a1ae387666c8a2085b0da0f15c79962599cb6e52cac7887527e5cca286dd0",
+        "condition": "target_identity",
+        "verdict": "satisfied",
+        "reason": "根据用户已逐图审核、除第3张外均符合要求的明确确认，代录本图目标身份有支持；不额外编写具体视觉事实。",
+        "evidenceSufficient": true,
+        "roi": null
+      },
+      {
+        "rowId": "obs-6627c591c35a482ab02f47742b87257b",
+        "imageSha256": "cc7a1ae387666c8a2085b0da0f15c79962599cb6e52cac7887527e5cca286dd0",
+        "condition": "required_region",
+        "verdict": "satisfied",
+        "reason": "用户确认本图符合已定道路汇合核心、最近斑马线和相邻路缘可辨的要求；整图矩形是代录核对覆盖，非用户手工框选。",
+        "evidenceSufficient": true,
+        "roi": [
+          0,
+          0,
+          256,
+          144
+        ]
+      },
+      {
+        "rowId": "obs-6627c591c35a482ab02f47742b87257b",
+        "imageSha256": "cc7a1ae387666c8a2085b0da0f15c79962599cb6e52cac7887527e5cca286dd0",
+        "condition": "image_quality",
+        "verdict": "satisfied",
+        "reason": "根据用户对本图符合既定审核要求的明确确认，记录画面足以完成当前取证判断。",
+        "evidenceSufficient": true,
+        "roi": null
+      },
+      {
+        "rowId": "obs-8120b4574be34eeb8e2f3c51757fcf60",
+        "imageSha256": "8e5ca694c1f93afedc27118695062053b6ba9aa8276602534daa8f92ff8775d0",
+        "condition": "target_identity",
+        "verdict": "satisfied",
+        "reason": "根据用户已逐图审核、除第3张外均符合要求的明确确认，代录本图目标身份有支持；不额外编写具体视觉事实。",
+        "evidenceSufficient": true,
+        "roi": null
+      },
+      {
+        "rowId": "obs-8120b4574be34eeb8e2f3c51757fcf60",
+        "imageSha256": "8e5ca694c1f93afedc27118695062053b6ba9aa8276602534daa8f92ff8775d0",
+        "condition": "required_region",
+        "verdict": "satisfied",
+        "reason": "用户确认本图符合已定道路汇合核心、最近斑马线和相邻路缘可辨的要求；整图矩形是代录核对覆盖，非用户手工框选。",
+        "evidenceSufficient": true,
+        "roi": [
+          0,
+          0,
+          256,
+          144
+        ]
+      },
+      {
+        "rowId": "obs-8120b4574be34eeb8e2f3c51757fcf60",
+        "imageSha256": "8e5ca694c1f93afedc27118695062053b6ba9aa8276602534daa8f92ff8775d0",
+        "condition": "image_quality",
+        "verdict": "satisfied",
+        "reason": "根据用户对本图符合既定审核要求的明确确认，记录画面足以完成当前取证判断。",
+        "evidenceSufficient": true,
+        "roi": null
+      },
+      {
+        "rowId": "obs-9bfb0f0811d94fa5837ce17e9252c99f",
+        "imageSha256": "91a9348afd1b55e6e872c2b4c115e2a813898f2fafee7fb1fe2b8e1c393ab478",
+        "condition": "target_identity",
+        "verdict": "satisfied",
+        "reason": "根据用户已逐图审核、除第3张外均符合要求的明确确认，代录本图目标身份有支持；不额外编写具体视觉事实。",
+        "evidenceSufficient": true,
+        "roi": null
+      },
+      {
+        "rowId": "obs-9bfb0f0811d94fa5837ce17e9252c99f",
+        "imageSha256": "91a9348afd1b55e6e872c2b4c115e2a813898f2fafee7fb1fe2b8e1c393ab478",
+        "condition": "required_region",
+        "verdict": "satisfied",
+        "reason": "用户确认本图符合已定道路汇合核心、最近斑马线和相邻路缘可辨的要求；整图矩形是代录核对覆盖，非用户手工框选。",
+        "evidenceSufficient": true,
+        "roi": [
+          0,
+          0,
+          256,
+          144
+        ]
+      },
+      {
+        "rowId": "obs-9bfb0f0811d94fa5837ce17e9252c99f",
+        "imageSha256": "91a9348afd1b55e6e872c2b4c115e2a813898f2fafee7fb1fe2b8e1c393ab478",
+        "condition": "image_quality",
+        "verdict": "satisfied",
+        "reason": "根据用户对本图符合既定审核要求的明确确认，记录画面足以完成当前取证判断。",
+        "evidenceSufficient": true,
+        "roi": null
+      },
+      {
+        "rowId": "obs-ed66816bbe7646bca4727f090d01d853",
+        "imageSha256": "5f015912d62cc41a07c2fd87ff541a9688c5e35432334e78b9a4ddc0a9a8a09f",
+        "condition": "target_identity",
+        "verdict": "satisfied",
+        "reason": "根据用户已逐图审核、除第3张外均符合要求的明确确认，代录本图目标身份有支持；不额外编写具体视觉事实。",
+        "evidenceSufficient": true,
+        "roi": null
+      },
+      {
+        "rowId": "obs-ed66816bbe7646bca4727f090d01d853",
+        "imageSha256": "5f015912d62cc41a07c2fd87ff541a9688c5e35432334e78b9a4ddc0a9a8a09f",
+        "condition": "required_region",
+        "verdict": "satisfied",
+        "reason": "用户确认本图符合已定道路汇合核心、最近斑马线和相邻路缘可辨的要求；整图矩形是代录核对覆盖，非用户手工框选。",
+        "evidenceSufficient": true,
+        "roi": [
+          0,
+          0,
+          256,
+          144
+        ]
+      },
+      {
+        "rowId": "obs-ed66816bbe7646bca4727f090d01d853",
+        "imageSha256": "5f015912d62cc41a07c2fd87ff541a9688c5e35432334e78b9a4ddc0a9a8a09f",
+        "condition": "image_quality",
+        "verdict": "satisfied",
+        "reason": "根据用户对本图符合既定审核要求的明确确认，记录画面足以完成当前取证判断。",
+        "evidenceSufficient": true,
+        "roi": null
+      }
+    ]
+  },
+  "targetSpecHash": "456e374b4edf5e181175923e25f1f497b67a01e81887ed5f24b7c5eb78e31a57",
+  "labelVersion": "p21-review-5949bedcc9f47dfb",
+  "reviewedLabelIds": [
+    "pending-77d4ac2f6c79cb26062236ef",
+    "pending-98a6f0c1ef069d117df40edf",
+    "pending-5b00b82df586541f53089ecf",
+    "pending-1d939540840fb8511a95c637",
+    "pending-818d37fff1348077819054b3",
+    "pending-cc9560dc5037a71fad56c933",
+    "pending-d71694c8bbbfe00ad662e9cb",
+    "pending-67d82c54c76424d7b4acf9e3",
+    "pending-4349adcff16225e28eaf4374",
+    "pending-3e4cdb3613113b012c691a27",
+    "pending-8675cf9e1a231222c3dec517",
+    "pending-fdf10ca0d5591e4de6375e89",
+    "pending-a9642e17d28435580f3a091c",
+    "pending-ae0b2a6ce6540e943805d3f2",
+    "pending-5a235d10835b84f9489929d2",
+    "pending-d75b3ec9c10075de8196846b",
+    "pending-5019f4413bb4612c4e132b2e",
+    "pending-7d6b53a37b993f57848eb015",
+    "pending-41c11a08a714e01b4bdbfcb7"
+  ],
+  "inheritedApprovalRetained": false,
+  "groupsAndPartitionsChanged": false,
+  "runtimeEvidenceProduced": false
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "1.0",
+  "evidenceId": "evidence-83f64e76f6fc4db891a2b70d5d782d91",
+  "observationId": "obs-ab89dee64d7f4300ad542de4fb113e6e",
+  "requestedPoiId": "poi_construction_intersection_01",
+  "missionId": "",
+  "createdAt": "2026-09-11T10:34:54.606962+00:00",
+  "state": "unknown",
+  "verified": false,
+  "sourceMode": "offline_replay",
+  "backend": "orb_hamming_ransac_v1",
+  "calibration": "not_calibrated",
+  "reasonCodes": [
+    "uncalibrated_local_feature_baseline",
+    "no_live_completion_monitor",
+    "no_eligible_reference"
+  ],
+  "candidates": [],
+  "excluded": [],
+  "note": "Scores are geometric support counts, not confidence probabilities. No flight action or mission completion is authorized."
+}

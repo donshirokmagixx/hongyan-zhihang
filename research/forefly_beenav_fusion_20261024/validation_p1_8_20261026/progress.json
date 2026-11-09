@@ -1,0 +1,9 @@
+{
+  "phase": "P1.8",
+  "status": "complete",
+  "version": "0.4.8",
+  "primaryPlanComplete": false,
+  "recordId": "contact-21f5d6fe3dcc46db84e74e3f12645bde",
+  "flightEnabled": false,
+  "next": "Runtime collision/component and rotor sweep binding before versioned envelope and limited actions"
+}

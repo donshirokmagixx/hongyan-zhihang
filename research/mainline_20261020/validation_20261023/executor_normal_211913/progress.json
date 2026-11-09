@@ -1,0 +1,13 @@
+{
+  "case": "normal",
+  "scope": "local simulation in-place flight; not an inspection task",
+  "stage": "failed",
+  "updatedAt": "2026-10-23T21:19:53+0800",
+  "runtimePid": 36580,
+  "runtimeInstance": "ed2026256f7a4cf583a52a0cecb690f3",
+  "diagnosticId": "diagnostic-196ba51e17e1414b992407d3a67d457f",
+  "phase": "quarantined",
+  "reason": "takeoff_timeout",
+  "error": "AssertionError",
+  "detail": "{'id': 'diagnostic-196ba51e17e1414b992407d3a67d457f', 'ownerInstance': 'ed2026256f7a4cf583a52a0cecb690f3', 'state': 'quarantined', 'createdAt': '2026-10-23T13:19:13.919632+00:00', 'landingAllowed': True, 'missionSuccess': 'unknown', 'scope': 'in-place dynamics diagnostic; not an inspection mission', 'executorInstance': 'c880c8c62ae74314ba0b22a38dd78021', 'reason': 'takeoff_timeout', 'updatedAt': '2026-10-23T13:19:52.927874+00:00', 'origin': {'x': -4.5895575340182404e-08, 'y': -5.4836270635405526e-08, 'z': 1.6101237535476685}, 'initialCollisionTimestampNs': '1792761520726267392', 'startedMonotonicSeconds': 39485.687, 'maxHeight': 1.538536548614502, 'maxHorizontalDrift': 0, 'coordinatorError': 'Conflict'}"
+}

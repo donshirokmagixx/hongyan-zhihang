@@ -1,0 +1,32 @@
+{
+  "offlineOnly": true,
+  "acceptedAsCompletionEvidence": false,
+  "calibrated": false,
+  "interpreters": [
+    {
+      "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+      "executable": "C:\\Users\\35128\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+      "cv2": {
+        "available": false,
+        "reason": "ModuleNotFoundError"
+      },
+      "numpy": {
+        "available": true,
+        "version": "1.26.4"
+      }
+    },
+    {
+      "python": "3.8.20 (default, Oct  3 2024, 15:19:54) [MSC v.1929 64 bit (AMD64)]",
+      "executable": "E:\\anaconda\\envs\\airsim_drl\\python.exe",
+      "cv2": {
+        "available": true,
+        "version": "4.7.0"
+      },
+      "numpy": {
+        "available": true,
+        "version": "1.24.3"
+      }
+    }
+  ],
+  "installationPerformed": false
+}

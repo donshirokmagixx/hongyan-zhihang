@@ -1,0 +1,92 @@
+{
+  "runtime": {
+    "service": "autms-research-runtime",
+    "version": "0.4.14",
+    "schemaVersion": "2.0",
+    "observationSchemaVersion": "3.0",
+    "instanceId": "f2cbf25cb2104db18089f619ad346b1e",
+    "pid": 26160,
+    "workspace": "E:\\AUTMS",
+    "activeMissionId": null,
+    "dataRoot": "E:\\AUTMS\\research\\mainline_20261020\\runtime_data",
+    "maintenance": false,
+    "activeCameraJobId": null,
+    "verticalPreflightPending": false,
+    "verticalTrialPending": true,
+    "captureRecoveryPending": [],
+    "surveyPending": [],
+    "capabilities": {
+      "capture": true,
+      "flight": false,
+      "inPlaceFlightDiagnostic": true,
+      "visualCompletion": false,
+      "foresightCheckpoint": false,
+      "pathCheck": true,
+      "geometrySurvey": true,
+      "groundCameraCollection": true,
+      "environmentEvidence": true,
+      "contactEvidence": true,
+      "verticalPreflight": true,
+      "baseAdmission": true,
+      "guardedVerticalTrial": true,
+      "horizontalAdmission": true,
+      "boundedHorizontalTrial": true
+    }
+  },
+  "executor": {
+    "service": "autms-executor",
+    "version": "0.4.14",
+    "workspace": "E:\\AUTMS",
+    "pid": 37792,
+    "pythonVersion": "3.8.20",
+    "storageSqliteVersion": "3.51.0",
+    "instanceId": "bebb38fe858f4058901e8d954c8efba0",
+    "connected": true,
+    "quarantined": true,
+    "diagnosticId": null,
+    "phase": "vertical_trial:quarantined",
+    "telemetry": {
+      "sensorTimestampNs": "1793277302946443776",
+      "landed": false,
+      "position": {
+        "x": 0.4786859154701233,
+        "y": -0.0008368626004084945,
+        "z": -1.1947236061096191
+      },
+      "speed": 0.010319577065806473,
+      "orientation": {
+        "w": 0.9063263535499573,
+        "x": 0.0002640426973812282,
+        "y": 0.0005616798298433423,
+        "z": 0.42257800698280334
+      },
+      "tiltDeg": 0.07112091916412576,
+      "collisionTimestampNs": "1793276839892565504",
+      "hasCollided": false,
+      "apiControl": true,
+      "referencePosition": {
+        "x": 0.478370726108551,
+        "y": -0.0008359568892046809,
+        "z": -1.1947247982025146
+      },
+      "positionSampleSkewSeconds": 0.0,
+      "simulatorPaused": false,
+      "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+    },
+    "activeCameraJobId": null,
+    "cameraJob": null,
+    "cameraQuarantined": false,
+    "cameraHeartbeatTtlSeconds": 3.0,
+    "verticalPreflightPending": false,
+    "collisionProbePending": false,
+    "verticalTrialPending": true,
+    "verticalTrialId": "vertical-d0f051b491054bbca811d649417c37c4",
+    "verticalTrialReconcilePending": false,
+    "verticalTrialReconcileError": null,
+    "heartbeatTtlSeconds": 3.0,
+    "controlScope": "native_horizontal_out_and_back_trial_only",
+    "boundedHorizontalTrial": true,
+    "generalFlightEnabled": false,
+    "available": true
+  }
+}

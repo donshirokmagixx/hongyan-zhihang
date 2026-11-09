@@ -1,0 +1,14 @@
+{
+  "active": false,
+  "processIdentity": {
+    "pid": 25636,
+    "creationTicks": "134385431333977602",
+    "executable": "C:\\Users\\35128\\AppData\\Local\\Programs\\Python\\Python311\\python.exe"
+  },
+  "url": "http://127.0.0.1:59226",
+  "htmlSha256": "178000b8d3b00364467a7b5294bc0666f8316dfb9d4a94895374fec0b4d4d673",
+  "scope": "GET/HEAD one embedded review page only",
+  "runtimeAccess": false,
+  "workspaceFileAccess": false,
+  "exitConfirmed": true
+}

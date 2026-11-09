@@ -1,0 +1,33 @@
+{
+  "recordedAt": "2026-11-05T18:03:36.000513+00:00",
+  "scope": "historical completed run reconciliation and HTTP artifacts; no new simulator/model requests",
+  "passed": true,
+  "checkCount": 25,
+  "checks": {
+    "workspace_version_and_instance": true,
+    "exact_task_and_run": true,
+    "historical_native_motion_passed": true,
+    "actual_ground_and_release_recorded": true,
+    "native_archive_not_rewritten_on_runtime_restart": true,
+    "capture_archive_not_rewritten_on_runtime_restart": true,
+    "capture_finalized_and_reconciled": true,
+    "old_worker_generation_is_not_alive_now": true,
+    "capture_lock_is_free_now": true,
+    "one_original_request_and_reply": true,
+    "observation_is_exact_and_semantically_unknown": true,
+    "task_explicitly_reconciled": true,
+    "contract_and_prior_events_preserved": true,
+    "task_marker_removed": true,
+    "repeated_reconciliation_changes_no_bytes_or_events": true,
+    "separate_results_remain_honest": true,
+    "derived_completed_unverified": true,
+    "http_rgb.png_exact": true,
+    "http_depth_planar.npy_exact": true,
+    "http_metadata.json_exact": true,
+    "all_native_and_capture_artifacts_unchanged": true,
+    "capture_costs_unchanged": true,
+    "no_task_or_capture_recovery_pending": true,
+    "no_new_motion_or_capture_ownership": true,
+    "general_flight_and_semantic_completion_still_disabled": true
+  }
+}

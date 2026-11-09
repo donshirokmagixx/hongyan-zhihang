@@ -1,0 +1,13 @@
+{
+  "recordedAt": "2026-11-07T17:39:07.876315+00:00",
+  "humanVersion": "research\\semantic_review_20261106\\review_versions\\dataset-fe7a327b6cef3cacc823c108c6845992",
+  "humanVersionReceiptSha256": "be8a9ade005b13efa783537a0f20b82a5f5eb81dbc109f39a83ef1164195e8d2",
+  "originalHumanReviewChecksSha256": "5fae952954e612ec705d3fc6ff81d58277ce58a574c33d5090fe9ce4035ccce9",
+  "groupingAuditSha256": "a3cc60466d7e59233755744ce3bdaa28c029372b0fcd8e9eb142a41d7e5f4429",
+  "rawMatchesSha256": "8e588b8c2e840444378ddef9bd0828772ebf4a75ca4ef781fb704ce2858ab6c8",
+  "matcherCompletionSha256": "bfa3d3f00a84613b3900663eb4b146ac90012b93fcc1f9c50b67d9295698e2c0",
+  "reportSha256": "7dfe9c0a05b50197a3284b9fdf5bdf97c11c4c04ce08236199d4df3aabe2142f",
+  "sourceLabelsAndPartitionsChanged": false,
+  "calibrationReleased": false,
+  "runtimeEvidenceProduced": false
+}

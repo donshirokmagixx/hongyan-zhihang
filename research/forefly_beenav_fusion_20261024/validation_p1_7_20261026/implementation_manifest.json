@@ -1,0 +1,19 @@
+{
+  "autms_runtime\\__init__.py": "13e18f08eb5ca91645341eb24340e8717a21479ac2c075d9d2daa75c37bd951f",
+  "autms_runtime\\idle_upgrade.py": "16af336f4020e12daa11a5d16c85cc5bd01b09c62898eb80e4c59178aceaed81",
+  "autms_runtime\\server.py": "06a23d873607247d3c4558262af8c34f2d193d3b2a8b9a392e50782ecbbffda8",
+  "autms_runtime\\deployment_fingerprint.py": "eb067306745dcc83e3afc8e5fc8018cc40d26dd8df382623c0abc90d59e9f399",
+  "autms_runtime\\environment_scene_probe.py": "dbcf716de97264083feb7b48e257214b69990f3eaef5c7a21ede43727c8aeddd",
+  "autms_runtime\\environment_evidence.py": "8533bd7f39aa9a4cd76349b4f7e70d9bd854ba1fcc8f80c7fefef6559641961c",
+  "autms_runtime\\environment_probe.py": "7a017a6b1db28856d81fe41fe4c92e8a35fb297cae3d40ff8900401ff8e4026e",
+  "autms_runtime\\voxel_geometry.py": "a97052f7378223b9c137862c2c6e7921da7eb5f7253f9894f76c61b214a06387",
+  "scripts\\demo_launcher.py": "45070d089e556b5c4dbb82084bbdd69fdee47df36b774d4798f1fbc1eb0275b2",
+  "tests\\test_voxel_geometry.py": "8fce30c15a9eb8aa4af693e45c19dd6d99dc0df9e30d4c4221aeaa7851d32c86",
+  "tests\\test_deployment_fingerprint.py": "cea29e7c60e9b0437a72c62fdffd4d330ffee65f0e95a6a43d6321b268e7a823",
+  "tests\\test_environment_scene_probe.py": "293eb63b5e2b99c93f9db08d7176e9aa2e9a32aabc4cd09a925f6cff2f25f0f7",
+  "tests\\test_environment_evidence.py": "662add078a5bec0c2d64772eab12a450e0ef3ba5fa012799333aa08d69c15b5c",
+  "tests\\test_environment_probe.py": "f429ae7dcdf8dd0e7cb7948be30c1bb00615cdfcaf57e06488d62164a7e63675",
+  "uav_frontend_workspace\\frontend_app\\src\\components\\runtime\\EnvironmentEvidence.tsx": "330738d8151c002297313197a35498136679581283a682ab55b9037b3c943713",
+  "uav_frontend_workspace\\frontend_app\\src\\components\\runtime\\EnvironmentEvidence.css": "baf744255aec777e5bb95079802aac3c49f59701c54707ec9d3ecea0d1f82b5e",
+  "uav_frontend_workspace\\frontend_app\\src\\pages\\ResearchRuntimePage.tsx": "bb656b1d6f4a9177d49d8ab4a7e24ca00c8f17ff8f235833e92a997271756ae3"
+}

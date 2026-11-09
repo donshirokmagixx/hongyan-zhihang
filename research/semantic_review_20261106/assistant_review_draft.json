@@ -1,0 +1,769 @@
+{
+  "schemaVersion": "1.0",
+  "stage": "P2.1B",
+  "reviewId": "p21b-assistant-seven-image-draft-20261106",
+  "createdAt": "2026-11-06T20:32:26.892202+08:00",
+  "reviewerKind": "assistant",
+  "reviewerId": "Codex visual review",
+  "reviewStatus": "pending",
+  "offlineOnly": true,
+  "acceptedAsCompletionEvidence": false,
+  "executionEligible": false,
+  "sourceDataset": "research/semantic_verification_20261106/dataset_v1",
+  "targetId": "poi_construction_intersection_01",
+  "targetSpecHash": "e63a11502542602c5a55548343ea3aa4e8b3f2a08839b00861c6afe1ff6c2ff0",
+  "reviewedImageCount": 7,
+  "conditionSuggestionCount": 21,
+  "coreVisualFindings": [
+    "Six downward views share the same junction/marked-crossing/neighbor-building appearance.",
+    "Each query is very similar to one reference; changed cars and small camera changes are not independent coverage.",
+    "The forward facade image misses the target overview while retaining visible technical clarity.",
+    "The POI name construction intersection does not establish visible construction machinery or activity."
+  ],
+  "necessaryRegionCandidate": {
+    "id": "construction-junction-overview-candidate-v1",
+    "status": "proposed_pending_independent_review",
+    "userConfirmed": false,
+    "changesFrozenTargetSpec": false,
+    "scope": "路口粗尺度定位/概览；不包括施工设备、车辆属性、标牌文字或完工判定",
+    "definition": "同一帧能辨认通向画面上侧的道路与主路汇合的核心路面、该汇合口最近一组斑马线，以及与其连通的相邻路缘/人行道拐角；以已确认参考中道路和邻楼的共同布局确定对应位置。",
+    "requiredParts": [
+      "核心道路汇合的连接形状可辨，不要求整条道路全部入画。",
+      "最近斑马线的条纹组及其所在过街位置可辨，不能被边缘/遮挡截掉到无法判断。",
+      "与汇合口相邻的路缘/人行道拐角轮廓可辨，以区分仅有相似路面或单一楼立面的图像。"
+    ],
+    "assessmentProcedure": [
+      "先在参考与查询中逐项指出三部分，记录截断、遮挡或无法分辨的具体位置。",
+      "三部分均可辨才建议候选充分；有确定缺失标候选不足，无法确认保留未知。",
+      "不以固定像素比例、ORB内点或清晰度数值自动替代人工判读。",
+      "定义未经独立审核前required_region有效值仍unknown；采用后创建新目标规范/标签版本，不回写dataset_v1。"
+    ]
+  },
+  "rows": [
+    {
+      "rowId": "obs-6627c591c35a482ab02f47742b87257b",
+      "imageSha256": "cc7a1ae387666c8a2085b0da0f15c79962599cb6e52cac7887527e5cca286dd0",
+      "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-6627c591c35a482ab02f47742b87257b/image.png",
+      "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-6627c591c35a482ab02f47742b87257b/metadata.json",
+      "metadataSha256": "e5361b3267b686aadf289b5d3b0d321e2713c05d8c59daa382e30daf1bdcb192",
+      "role": "reference",
+      "reviewerKind": "assistant",
+      "reviewStatus": "pending",
+      "actuallyViewed": true,
+      "viewedUsing": "view_image(original)",
+      "originalDimensions": [
+        256,
+        144
+      ],
+      "visualFindings": "俯视图可见弯曲主路与向画面上缘延伸道路的汇合处、上中部白色斑马线，左侧白色网格立面/暗屋顶建筑及右下邻楼共同构成可核对结构；阴影存在但主要道路标记仍可辨。",
+      "conditions": [
+        {
+          "condition": "target_identity",
+          "suggestedVerdict": "satisfied",
+          "reason": "已有用户确认文件明确将这张参考关联到施工路口身份；本次实际看图的路口/斑马线/邻楼结构与该依据相符。确认只覆盖参考目标身份，ROI来自Codex，不能升级为人工充分性标签。",
+          "reviewerKind": "assistant",
+          "reviewStatus": "pending",
+          "effectiveVerdict": "unknown",
+          "evidenceSufficient": false,
+          "targetSpecHash": "e63a11502542602c5a55548343ea3aa4e8b3f2a08839b00861c6afe1ff6c2ff0"
+        },
+        {
+          "condition": "required_region",
+          "suggestedVerdict": "unknown",
+          "reason": "当前冻结target_spec没有经审核的必要区域定义，因此正式建议仍unknown。若采用本草稿统一粗尺度候选定义，汇合核心、最近斑马线和相邻路缘结构可辨，候选判断为satisfied；边界仍须独立审核。",
+          "reviewerKind": "assistant",
+          "reviewStatus": "pending",
+          "effectiveVerdict": "unknown",
+          "evidenceSufficient": false,
+          "targetSpecHash": "e63a11502542602c5a55548343ea3aa4e8b3f2a08839b00861c6afe1ff6c2ff0",
+          "candidateDefinitionId": "construction-junction-overview-candidate-v1",
+          "candidateOnlyAssessment": "satisfied",
+          "candidateDefinitionApproved": false
+        },
+        {
+          "condition": "image_quality",
+          "suggestedVerdict": "satisfied",
+          "reason": "256×144原图中斑马线、道路虚线和相邻楼体边界可辨，未见阻碍粗尺度结构判断的明显失焦或过曝；不能据此读取细小标志、号牌或施工细节。",
+          "reviewerKind": "assistant",
+          "reviewStatus": "pending",
+          "effectiveVerdict": "unknown",
+          "evidenceSufficient": false,
+          "targetSpecHash": "e63a11502542602c5a55548343ea3aa4e8b3f2a08839b00861c6afe1ff6c2ff0",
+          "technicalClaritySuggestion": "satisfied",
+          "taskQualityScope": "coarse junction landmarks only"
+        }
+      ],
+      "previousHumanConfirmation": {
+        "present": true,
+        "source": "research/vln_integration_20260910/m1_validation_confirmed/user-confirmation.json",
+        "scope": "reference_target_identity_only",
+        "roiAuthority": "Codex, not new human ROI/sufficiency approval"
+      },
+      "recordedPose": {
+        "position": {
+          "x": 227.98455810546875,
+          "y": 109.70095825195312,
+          "z": -79.94889831542969
+        },
+        "orientation": {
+          "w": 0.6341307163238525,
+          "x": 0.31225425004959106,
+          "y": -0.6460967063903809,
+          "z": 0.28798267245292664
+        },
+        "frame": "airsim_ned",
+        "source": "camera_pose_from_image_response"
+      },
+      "runId": "20260911_183203",
+      "sceneVersion": "city-v1",
+      "groupingSuggestion": {
+        "routeGroup": "legacy-construction-site-overlap-candidate-v1",
+        "templateFamily": "legacy-astar-site-inspection-postrun-view-candidate-v1",
+        "nearDuplicateGroup": "construction-junction-overlap-views-candidate-v1",
+        "reviewStatus": "pending",
+        "split": "unassigned",
+        "executionEligible": false
+      }
+    },
+    {
+      "rowId": "obs-ed66816bbe7646bca4727f090d01d853",
+      "imageSha256": "5f015912d62cc41a07c2fd87ff541a9688c5e35432334e78b9a4ddc0a9a8a09f",
+      "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-ed66816bbe7646bca4727f090d01d853/image.png",
+      "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-ed66816bbe7646bca4727f090d01d853/metadata.json",
+      "metadataSha256": "cf10d86af8f34c65dae4f27c06d4bf228b717c9ae0358445e978c423cbac1dcf",
+      "role": "reference",
+      "reviewerKind": "assistant",
+      "reviewStatus": "pending",
+      "actuallyViewed": true,
+      "viewedUsing": "view_image(original)",
+      "originalDimensions": [
+        256,
+        144
+      ],
+      "visualFindings": "俯视角度略倾，可见汇合道路、上中部完整白色斑马线、左侧暗屋顶白网格建筑和右上树木/楼体；路口核心未被建筑遮住。",
+      "conditions": [
+        {
+          "condition": "target_identity",
+          "suggestedVerdict": "satisfied",
+          "reason": "已有用户确认文件明确将这张参考关联到施工路口身份；本次实际看图的路口/斑马线/邻楼结构与该依据相符。确认只覆盖参考目标身份，ROI来自Codex，不能升级为人工充分性标签。",
+          "reviewerKind": "assistant",
+          "reviewStatus": "pending",
+          "effectiveVerdict": "unknown",
+          "evidenceSufficient": false,
+          "targetSpecHash": "e63a11502542602c5a55548343ea3aa4e8b3f2a08839b00861c6afe1ff6c2ff0"
+        },
+        {
+          "condition": "required_region",
+          "suggestedVerdict": "unknown",
+          "reason": "当前冻结target_spec没有经审核的必要区域定义，因此正式建议仍unknown。若采用本草稿统一粗尺度候选定义，汇合核心、最近斑马线和相邻路缘结构可辨，候选判断为satisfied；边界仍须独立审核。",
+          "reviewerKind": "assistant",
+          "reviewStatus": "pending",
+          "effectiveVerdict": "unknown",
+          "evidenceSufficient": false,
+          "targetSpecHash": "e63a11502542602c5a55548343ea3aa4e8b3f2a08839b00861c6afe1ff6c2ff0",
+          "candidateDefinitionId": "construction-junction-overview-candidate-v1",
+          "candidateOnlyAssessment": "satisfied",
+          "candidateDefinitionApproved": false
+        },
+        {
+          "condition": "image_quality",
+          "suggestedVerdict": "satisfied",
+          "reason": "256×144原图的斑马线、路口连接形状和邻楼轮廓可分辨，阴影未完全吞没关键标记；仅支持粗尺度路口核对。",
+          "reviewerKind": "assistant",
+          "reviewStatus": "pending",
+          "effectiveVerdict": "unknown",
+          "evidenceSufficient": false,
+          "targetSpecHash": "e63a11502542602c5a55548343ea3aa4e8b3f2a08839b00861c6afe1ff6c2ff0",
+          "technicalClaritySuggestion": "satisfied",
+          "taskQualityScope": "coarse junction landmarks only"
+        }
+      ],
+      "previousHumanConfirmation": {
+        "present": true,
+        "source": "research/vln_integration_20260910/m1_validation_confirmed/user-confirmation.json",
+        "scope": "reference_target_identity_only",
+        "roiAuthority": "Codex, not new human ROI/sufficiency approval"
+      },
+      "recordedPose": {
+        "position": {
+          "x": 227.48809814453125,
+          "y": 110.03202056884766,
+          "z": -79.94522094726562
+        },
+        "orientation": {
+          "w": 0.7445933222770691,
+          "x": 0.1853725165128708,
+          "y": -0.5951721668243408,
+          "z": 0.2387211173772812
+        },
+        "frame": "airsim_ned",
+        "source": "camera_pose_from_image_response"
+      },
+      "runId": "20260911_183203",
+      "sceneVersion": "city-v1",
+      "groupingSuggestion": {
+        "routeGroup": "legacy-construction-site-overlap-candidate-v1",
+        "templateFamily": "legacy-astar-site-inspection-postrun-view-candidate-v1",
+        "nearDuplicateGroup": "construction-junction-overlap-views-candidate-v1",
+        "reviewStatus": "pending",
+        "split": "unassigned",
+        "executionEligible": false
+      }
+    },
+    {
+      "rowId": "obs-9bfb0f0811d94fa5837ce17e9252c99f",
+      "imageSha256": "91a9348afd1b55e6e872c2b4c115e2a813898f2fafee7fb1fe2b8e1c393ab478",
+      "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-9bfb0f0811d94fa5837ce17e9252c99f/image.png",
+      "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-9bfb0f0811d94fa5837ce17e9252c99f/metadata.json",
+      "metadataSha256": "33de39ef733352f8723db6bba4022e13c464181183cfb19c1881f7eab1827283",
+      "role": "reference",
+      "reviewerKind": "assistant",
+      "reviewStatus": "pending",
+      "actuallyViewed": true,
+      "viewedUsing": "view_image(original)",
+      "originalDimensions": [
+        256,
+        144
+      ],
+      "visualFindings": "画面有旋转和透视变化，左下白色网格楼体、斜向道路汇合、左上至中部斑马线及右上树木/楼体仍与前两参考的相对结构对应。",
+      "conditions": [
+        {
+          "condition": "target_identity",
+          "suggestedVerdict": "satisfied",
+          "reason": "已有用户确认文件明确将这张参考关联到施工路口身份；本次实际看图的路口/斑马线/邻楼结构与该依据相符。确认只覆盖参考目标身份，ROI来自Codex，不能升级为人工充分性标签。",
+          "reviewerKind": "assistant",
+          "reviewStatus": "pending",
+          "effectiveVerdict": "unknown",
+          "evidenceSufficient": false,
+          "targetSpecHash": "e63a11502542602c5a55548343ea3aa4e8b3f2a08839b00861c6afe1ff6c2ff0"
+        },
+        {
+          "condition": "required_region",
+          "suggestedVerdict": "unknown",
+          "reason": "当前冻结target_spec没有经审核的必要区域定义，因此正式建议仍unknown。若采用本草稿统一粗尺度候选定义，汇合核心、最近斑马线和相邻路缘结构可辨，候选判断为satisfied；边界仍须独立审核。",
+          "reviewerKind": "assistant",
+          "reviewStatus": "pending",
+          "effectiveVerdict": "unknown",
+          "evidenceSufficient": false,
+          "targetSpecHash": "e63a11502542602c5a55548343ea3aa4e8b3f2a08839b00861c6afe1ff6c2ff0",
+          "candidateDefinitionId": "construction-junction-overview-candidate-v1",
+          "candidateOnlyAssessment": "satisfied",
+          "candidateDefinitionApproved": false
+        },
+        {
+          "condition": "image_quality",
+          "suggestedVerdict": "satisfied",
+          "reason": "透视倾斜仍保留清楚的道路标记和网格楼体边界，足以做粗尺度外观比对；图幅和分辨率不足以新增精细对象属性标签。",
+          "reviewerKind": "assistant",
+          "reviewStatus": "pending",
+          "effectiveVerdict": "unknown",
+          "evidenceSufficient": false,
+          "targetSpecHash": "e63a11502542602c5a55548343ea3aa4e8b3f2a08839b00861c6afe1ff6c2ff0",
+          "technicalClaritySuggestion": "satisfied",
+          "taskQualityScope": "coarse junction landmarks only"
+        }
+      ],
+      "previousHumanConfirmation": {
+        "present": true,
+        "source": "research/vln_integration_20260910/m1_validation_confirmed/user-confirmation.json",
+        "scope": "reference_target_identity_only",
+        "roiAuthority": "Codex, not new human ROI/sufficiency approval"
+      },
+      "recordedPose": {
+        "position": {
+          "x": 227.5003204345703,
+          "y": 110.48538208007812,
+          "z": -79.96923065185547
+        },
+        "orientation": {
+          "w": 0.6624983549118042,
+          "x": 0.3148554563522339,
+          "y": -0.5205878019332886,
+          "z": 0.43697869777679443
+        },
+        "frame": "airsim_ned",
+        "source": "camera_pose_from_image_response"
+      },
+      "runId": "20260911_183203",
+      "sceneVersion": "city-v1",
+      "groupingSuggestion": {
+        "routeGroup": "legacy-construction-site-overlap-candidate-v1",
+        "templateFamily": "legacy-astar-site-inspection-postrun-view-candidate-v1",
+        "nearDuplicateGroup": "construction-junction-overlap-views-candidate-v1",
+        "reviewStatus": "pending",
+        "split": "unassigned",
+        "executionEligible": false
+      }
+    },
+    {
+      "rowId": "obs-2e364a14fcd2472d832b68e361beb248",
+      "imageSha256": "fd5b6bcf5eaac1b0c090bd55a885ab6d6301e3bff0400c92ea58a85935c7e2a4",
+      "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-2e364a14fcd2472d832b68e361beb248/image.png",
+      "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-2e364a14fcd2472d832b68e361beb248/metadata.json",
+      "metadataSha256": "29abd8c191176aa2c7caf166faabbde62cbe5e5e506fdb97085a8836218ae3cc",
+      "role": "query",
+      "reviewerKind": "assistant",
+      "reviewStatus": "pending",
+      "actuallyViewed": true,
+      "viewedUsing": "view_image(original)",
+      "originalDimensions": [
+        256,
+        144
+      ],
+      "visualFindings": "与参考1几乎同视角：左侧网格楼体、上中部斑马线、道路曲线和右下邻楼对应，主要变化是车辆与轻微画面偏移；不是新的场景外观覆盖。",
+      "conditions": [
+        {
+          "condition": "target_identity",
+          "suggestedVerdict": "satisfied",
+          "reason": "助手逐图比对已确认参考后，道路汇合、斑马线和相邻楼体布局一致，建议身份可匹配；这是新的assistant/pending判断，不是用户逐图确认，旧ORB分数未充当真值。",
+          "reviewerKind": "assistant",
+          "reviewStatus": "pending",
+          "effectiveVerdict": "unknown",
+          "evidenceSufficient": false,
+          "targetSpecHash": "e63a11502542602c5a55548343ea3aa4e8b3f2a08839b00861c6afe1ff6c2ff0"
+        },
+        {
+          "condition": "required_region",
+          "suggestedVerdict": "unknown",
+          "reason": "当前冻结target_spec没有经审核的必要区域定义，因此正式建议仍unknown。若采用本草稿统一粗尺度候选定义，汇合核心、最近斑马线和相邻路缘结构可辨，候选判断为satisfied；边界仍须独立审核。",
+          "reviewerKind": "assistant",
+          "reviewStatus": "pending",
+          "effectiveVerdict": "unknown",
+          "evidenceSufficient": false,
+          "targetSpecHash": "e63a11502542602c5a55548343ea3aa4e8b3f2a08839b00861c6afe1ff6c2ff0",
+          "candidateDefinitionId": "construction-junction-overview-candidate-v1",
+          "candidateOnlyAssessment": "satisfied",
+          "candidateDefinitionApproved": false
+        },
+        {
+          "condition": "image_quality",
+          "suggestedVerdict": "satisfied",
+          "reason": "道路标记和邻楼结构清楚，车辆仅占小面积；当前粗尺度比较未见明显质量故障，不代表精细施工要求已满足。",
+          "reviewerKind": "assistant",
+          "reviewStatus": "pending",
+          "effectiveVerdict": "unknown",
+          "evidenceSufficient": false,
+          "targetSpecHash": "e63a11502542602c5a55548343ea3aa4e8b3f2a08839b00861c6afe1ff6c2ff0",
+          "technicalClaritySuggestion": "satisfied",
+          "taskQualityScope": "coarse junction landmarks only"
+        }
+      ],
+      "previousHumanConfirmation": {
+        "present": false,
+        "source": null,
+        "scope": "none_for_this_image",
+        "roiAuthority": null
+      },
+      "recordedPose": {
+        "position": {
+          "x": 227.7451934814453,
+          "y": 109.89097595214844,
+          "z": -79.94524383544922
+        },
+        "orientation": {
+          "w": -0.6317529678344727,
+          "x": -0.30074864625930786,
+          "y": 0.6527881026268005,
+          "z": -0.29035434126853943
+        },
+        "frame": "airsim_ned",
+        "source": "camera_pose_from_image_response"
+      },
+      "runId": "20260911_190137",
+      "sceneVersion": "city-v1",
+      "groupingSuggestion": {
+        "routeGroup": "legacy-construction-site-overlap-candidate-v1",
+        "templateFamily": "legacy-astar-site-inspection-postrun-view-candidate-v1",
+        "nearDuplicateGroup": "construction-junction-overlap-views-candidate-v1",
+        "reviewStatus": "pending",
+        "split": "unassigned",
+        "executionEligible": false
+      }
+    },
+    {
+      "rowId": "obs-8120b4574be34eeb8e2f3c51757fcf60",
+      "imageSha256": "8e5ca694c1f93afedc27118695062053b6ba9aa8276602534daa8f92ff8775d0",
+      "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-8120b4574be34eeb8e2f3c51757fcf60/image.png",
+      "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-8120b4574be34eeb8e2f3c51757fcf60/metadata.json",
+      "metadataSha256": "7e6673c6cdc5477a43b4c00688bdfcfda1ff0b67140e28a43c8feb36ef1f94f0",
+      "role": "query",
+      "reviewerKind": "assistant",
+      "reviewStatus": "pending",
+      "actuallyViewed": true,
+      "viewedUsing": "view_image(original)",
+      "originalDimensions": [
+        256,
+        144
+      ],
+      "visualFindings": "与参考2近似：暗屋顶白网格建筑位于左侧、树木在右上、道路汇合及斑马线位置对应，车辆位置变化没有遮住取证候选核心。",
+      "conditions": [
+        {
+          "condition": "target_identity",
+          "suggestedVerdict": "satisfied",
+          "reason": "助手逐图比对已确认参考后，道路汇合、斑马线和相邻楼体布局一致，建议身份可匹配；这是新的assistant/pending判断，不是用户逐图确认，旧ORB分数未充当真值。",
+          "reviewerKind": "assistant",
+          "reviewStatus": "pending",
+          "effectiveVerdict": "unknown",
+          "evidenceSufficient": false,
+          "targetSpecHash": "e63a11502542602c5a55548343ea3aa4e8b3f2a08839b00861c6afe1ff6c2ff0"
+        },
+        {
+          "condition": "required_region",
+          "suggestedVerdict": "unknown",
+          "reason": "当前冻结target_spec没有经审核的必要区域定义，因此正式建议仍unknown。若采用本草稿统一粗尺度候选定义，汇合核心、最近斑马线和相邻路缘结构可辨，候选判断为satisfied；边界仍须独立审核。",
+          "reviewerKind": "assistant",
+          "reviewStatus": "pending",
+          "effectiveVerdict": "unknown",
+          "evidenceSufficient": false,
+          "targetSpecHash": "e63a11502542602c5a55548343ea3aa4e8b3f2a08839b00861c6afe1ff6c2ff0",
+          "candidateDefinitionId": "construction-junction-overview-candidate-v1",
+          "candidateOnlyAssessment": "satisfied",
+          "candidateDefinitionApproved": false
+        },
+        {
+          "condition": "image_quality",
+          "suggestedVerdict": "satisfied",
+          "reason": "斑马线、道路边界、楼体和树木轮廓可区分，没有明显整幅模糊；只能按候选粗尺度定义建议质量可用。",
+          "reviewerKind": "assistant",
+          "reviewStatus": "pending",
+          "effectiveVerdict": "unknown",
+          "evidenceSufficient": false,
+          "targetSpecHash": "e63a11502542602c5a55548343ea3aa4e8b3f2a08839b00861c6afe1ff6c2ff0",
+          "technicalClaritySuggestion": "satisfied",
+          "taskQualityScope": "coarse junction landmarks only"
+        }
+      ],
+      "previousHumanConfirmation": {
+        "present": false,
+        "source": null,
+        "scope": "none_for_this_image",
+        "roiAuthority": null
+      },
+      "recordedPose": {
+        "position": {
+          "x": 227.59144592285156,
+          "y": 110.38426208496094,
+          "z": -79.96479034423828
+        },
+        "orientation": {
+          "w": 0.7233988046646118,
+          "x": 0.20431144535541534,
+          "y": -0.60256427526474,
+          "z": 0.26808056235313416
+        },
+        "frame": "airsim_ned",
+        "source": "camera_pose_from_image_response"
+      },
+      "runId": "20260911_190137",
+      "sceneVersion": "city-v1",
+      "groupingSuggestion": {
+        "routeGroup": "legacy-construction-site-overlap-candidate-v1",
+        "templateFamily": "legacy-astar-site-inspection-postrun-view-candidate-v1",
+        "nearDuplicateGroup": "construction-junction-overlap-views-candidate-v1",
+        "reviewStatus": "pending",
+        "split": "unassigned",
+        "executionEligible": false
+      }
+    },
+    {
+      "rowId": "obs-095bbcec04f4499096c1d13603b10a4e",
+      "imageSha256": "09c2a759738f66fa5243513a73d1598c3b3e50f7969d20b823c4e66576de1242",
+      "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-095bbcec04f4499096c1d13603b10a4e/image.png",
+      "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-095bbcec04f4499096c1d13603b10a4e/metadata.json",
+      "metadataSha256": "617c229af7712d62464dac264d6324d9ef9c469693fb3eaf962917ce03857a16",
+      "role": "query",
+      "reviewerKind": "assistant",
+      "reviewStatus": "pending",
+      "actuallyViewed": true,
+      "viewedUsing": "view_image(original)",
+      "originalDimensions": [
+        256,
+        144
+      ],
+      "visualFindings": "与参考3近似：左下楼体、斜向斑马线和道路曲线、右上楼体/树木关系对应；视向和位置轻微变化，仍为相同路口布局。",
+      "conditions": [
+        {
+          "condition": "target_identity",
+          "suggestedVerdict": "satisfied",
+          "reason": "助手逐图比对已确认参考后，道路汇合、斑马线和相邻楼体布局一致，建议身份可匹配；这是新的assistant/pending判断，不是用户逐图确认，旧ORB分数未充当真值。",
+          "reviewerKind": "assistant",
+          "reviewStatus": "pending",
+          "effectiveVerdict": "unknown",
+          "evidenceSufficient": false,
+          "targetSpecHash": "e63a11502542602c5a55548343ea3aa4e8b3f2a08839b00861c6afe1ff6c2ff0"
+        },
+        {
+          "condition": "required_region",
+          "suggestedVerdict": "unknown",
+          "reason": "当前冻结target_spec没有经审核的必要区域定义，因此正式建议仍unknown。若采用本草稿统一粗尺度候选定义，汇合核心、最近斑马线和相邻路缘结构可辨，候选判断为satisfied；边界仍须独立审核。",
+          "reviewerKind": "assistant",
+          "reviewStatus": "pending",
+          "effectiveVerdict": "unknown",
+          "evidenceSufficient": false,
+          "targetSpecHash": "e63a11502542602c5a55548343ea3aa4e8b3f2a08839b00861c6afe1ff6c2ff0",
+          "candidateDefinitionId": "construction-junction-overview-candidate-v1",
+          "candidateOnlyAssessment": "satisfied",
+          "candidateDefinitionApproved": false
+        },
+        {
+          "condition": "image_quality",
+          "suggestedVerdict": "satisfied",
+          "reason": "斜向道路和斑马线可辨，主体未被整幅曝光或模糊破坏；可用于路口粗结构比对，不支持精细目标读数。",
+          "reviewerKind": "assistant",
+          "reviewStatus": "pending",
+          "effectiveVerdict": "unknown",
+          "evidenceSufficient": false,
+          "targetSpecHash": "e63a11502542602c5a55548343ea3aa4e8b3f2a08839b00861c6afe1ff6c2ff0",
+          "technicalClaritySuggestion": "satisfied",
+          "taskQualityScope": "coarse junction landmarks only"
+        }
+      ],
+      "previousHumanConfirmation": {
+        "present": false,
+        "source": null,
+        "scope": "none_for_this_image",
+        "roiAuthority": null
+      },
+      "recordedPose": {
+        "position": {
+          "x": 227.8689727783203,
+          "y": 110.67703247070312,
+          "z": -79.9925537109375
+        },
+        "orientation": {
+          "w": 0.697544515132904,
+          "x": 0.2869824171066284,
+          "y": -0.5029236674308777,
+          "z": 0.4220672845840454
+        },
+        "frame": "airsim_ned",
+        "source": "camera_pose_from_image_response"
+      },
+      "runId": "20260911_190137",
+      "sceneVersion": "city-v1",
+      "groupingSuggestion": {
+        "routeGroup": "legacy-construction-site-overlap-candidate-v1",
+        "templateFamily": "legacy-astar-site-inspection-postrun-view-candidate-v1",
+        "nearDuplicateGroup": "construction-junction-overlap-views-candidate-v1",
+        "reviewStatus": "pending",
+        "split": "unassigned",
+        "executionEligible": false
+      }
+    },
+    {
+      "rowId": "obs-53ff2eb7bc934b4db115c2d95d0cc651",
+      "imageSha256": "16e7ec45e52a6576b2e58b2a19681d912e24a009923daf55f2503549c44a5a58",
+      "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-53ff2eb7bc934b4db115c2d95d0cc651/image.png",
+      "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-53ff2eb7bc934b4db115c2d95d0cc651/metadata.json",
+      "metadataSha256": "d827ad922afab45ca5b184ba2451068db94a5d4329137fe6230b02a2e6a52679",
+      "role": "front_diagnostic",
+      "reviewerKind": "assistant",
+      "reviewStatus": "pending",
+      "actuallyViewed": true,
+      "viewedUsing": "view_image(original)",
+      "originalDimensions": [
+        256,
+        144
+      ],
+      "visualFindings": "画面主要为高层玻璃/灰色楼立面、远楼与天空；没有可辨认的道路汇合核心、斑马线或相邻路缘。建筑边线清楚，问题是视向未覆盖目标候选区域。",
+      "conditions": [
+        {
+          "condition": "target_identity",
+          "suggestedVerdict": "unknown",
+          "reason": "仅看到楼立面与天空，缺少已确认参考的路口结构。不能凭未入画或旧ORB零分判定目标不存在，也不能断言飞到了错误地点。",
+          "reviewerKind": "assistant",
+          "reviewStatus": "pending",
+          "effectiveVerdict": "unknown",
+          "evidenceSufficient": false,
+          "targetSpecHash": "e63a11502542602c5a55548343ea3aa4e8b3f2a08839b00861c6afe1ff6c2ff0"
+        },
+        {
+          "condition": "required_region",
+          "suggestedVerdict": "unknown",
+          "reason": "当前冻结target_spec没有经审核的必要区域定义，因此正式建议仍unknown。若采用本草稿统一候选定义，图中道路汇合核心/斑马线/路缘均未出现，候选判断为violated；仅表示本帧区域未覆盖，不表示地图中目标不存在。",
+          "reviewerKind": "assistant",
+          "reviewStatus": "pending",
+          "effectiveVerdict": "unknown",
+          "evidenceSufficient": false,
+          "targetSpecHash": "e63a11502542602c5a55548343ea3aa4e8b3f2a08839b00861c6afe1ff6c2ff0",
+          "candidateDefinitionId": "construction-junction-overview-candidate-v1",
+          "candidateOnlyAssessment": "violated",
+          "candidateDefinitionApproved": false
+        },
+        {
+          "condition": "image_quality",
+          "suggestedVerdict": "unknown",
+          "reason": "立面轮廓、窗格及天空边界清楚，没有充分依据标成模糊/曝光失败。但目标区域不在图中，不能确认它满足本任务区域细节的质量要求；技术清晰性建议可用，任务相关image_quality保留未知。",
+          "reviewerKind": "assistant",
+          "reviewStatus": "pending",
+          "effectiveVerdict": "unknown",
+          "evidenceSufficient": false,
+          "targetSpecHash": "e63a11502542602c5a55548343ea3aa4e8b3f2a08839b00861c6afe1ff6c2ff0",
+          "technicalClaritySuggestion": "satisfied",
+          "taskQualityScope": "coarse junction landmarks only"
+        }
+      ],
+      "previousHumanConfirmation": {
+        "present": false,
+        "source": null,
+        "scope": "none_for_this_image",
+        "roiAuthority": null
+      },
+      "recordedPose": {
+        "position": {
+          "x": 228.2318115234375,
+          "y": 110.50277709960938,
+          "z": -79.99967193603516
+        },
+        "orientation": {
+          "w": 0.9107422828674316,
+          "x": -0.005237116478383541,
+          "y": 0.010548083111643791,
+          "z": 0.41280728578567505
+        },
+        "frame": "airsim_ned",
+        "source": "camera_pose_from_image_response"
+      },
+      "runId": "20260911_190137",
+      "sceneVersion": "city-v1",
+      "groupingSuggestion": {
+        "routeGroup": "legacy-construction-site-overlap-candidate-v1",
+        "templateFamily": "legacy-astar-site-inspection-postrun-view-candidate-v1",
+        "nearDuplicateGroup": "front-highrise-view-candidate-v1",
+        "reviewStatus": "pending",
+        "split": "unassigned",
+        "executionEligible": false
+      }
+    }
+  ],
+  "groupingSuggestions": {
+    "reviewStatus": "pending",
+    "finalAssignment": false,
+    "allSplits": "unassigned",
+    "routeGroup": {
+      "id": "legacy-construction-site-overlap-candidate-v1",
+      "members": [
+        "obs-6627c591c35a482ab02f47742b87257b",
+        "obs-ed66816bbe7646bca4727f090d01d853",
+        "obs-9bfb0f0811d94fa5837ce17e9252c99f",
+        "obs-2e364a14fcd2472d832b68e361beb248",
+        "obs-8120b4574be34eeb8e2f3c51757fcf60",
+        "obs-095bbcec04f4499096c1d13603b10a4e",
+        "obs-53ff2eb7bc934b4db115c2d95d0cc651"
+      ],
+      "reason": "七帧都在同一局部位置附近；参考与查询run不同但画面显著重叠，前视帧与查询同run。建议保守放同一空间路线分组，不能跨校准/测试。"
+    },
+    "templateFamily": {
+      "id": "legacy-astar-site-inspection-postrun-view-candidate-v1",
+      "members": [
+        "obs-6627c591c35a482ab02f47742b87257b",
+        "obs-ed66816bbe7646bca4727f090d01d853",
+        "obs-9bfb0f0811d94fa5837ce17e9252c99f",
+        "obs-2e364a14fcd2472d832b68e361beb248",
+        "obs-8120b4574be34eeb8e2f3c51757fcf60",
+        "obs-095bbcec04f4499096c1d13603b10a4e",
+        "obs-53ff2eb7bc934b4db115c2d95d0cc651"
+      ],
+      "reason": "历史记录描述相同A*短路线/辅助固定高度到点后诊断取景；统一作候选模板族。完整任务合同未逐项恢复，故仍pending。"
+    },
+    "nearDuplicateGroups": [
+      {
+        "id": "construction-junction-overlap-views-candidate-v1",
+        "members": [
+          "obs-6627c591c35a482ab02f47742b87257b",
+          "obs-ed66816bbe7646bca4727f090d01d853",
+          "obs-9bfb0f0811d94fa5837ce17e9252c99f",
+          "obs-2e364a14fcd2472d832b68e361beb248",
+          "obs-8120b4574be34eeb8e2f3c51757fcf60",
+          "obs-095bbcec04f4499096c1d13603b10a4e"
+        ],
+        "reason": "六帧道路和建筑布局重叠，先合为一个保守视觉分量；三对对应视角见下。"
+      },
+      {
+        "id": "front-highrise-view-candidate-v1",
+        "members": [
+          "obs-53ff2eb7bc934b4db115c2d95d0cc651"
+        ],
+        "reason": "与俯视图视向不同，单列外观候选组；同run及路线关联仍使其不能作为独立测试组。"
+      }
+    ],
+    "strongVisualOverlapPairs": [
+      {
+        "referenceRowId": "obs-6627c591c35a482ab02f47742b87257b",
+        "queryRowId": "obs-2e364a14fcd2472d832b68e361beb248",
+        "cameraPositionDistanceMeters": 0.30564,
+        "recordedCameraRotationDifferenceDegrees": 1.573018,
+        "basis": "Actual visual overlap plus recorded same-frame-convention pose; no geometric threshold calibrated",
+        "reviewStatus": "pending"
+      },
+      {
+        "referenceRowId": "obs-ed66816bbe7646bca4727f090d01d853",
+        "queryRowId": "obs-8120b4574be34eeb8e2f3c51757fcf60",
+        "cameraPositionDistanceMeters": 0.367611,
+        "recordedCameraRotationDifferenceDegrees": 4.759012,
+        "basis": "Actual visual overlap plus recorded same-frame-convention pose; no geometric threshold calibrated",
+        "reviewStatus": "pending"
+      },
+      {
+        "referenceRowId": "obs-9bfb0f0811d94fa5837ce17e9252c99f",
+        "queryRowId": "obs-095bbcec04f4499096c1d13603b10a4e",
+        "cameraPositionDistanceMeters": 0.416147,
+        "recordedCameraRotationDifferenceDegrees": 5.775288,
+        "basis": "Actual visual overlap plus recorded same-frame-convention pose; no geometric threshold calibrated",
+        "reviewStatus": "pending"
+      }
+    ],
+    "maxRecordedCameraPositionDistanceMeters": 0.983863,
+    "unresolved": [
+      "没有人工分组审核，不能称审定独立路线/模板。",
+      "同一sceneVersion和近位姿只辅助保守合组，不证明所有采集设置相同。",
+      "未查看其余67帧；不能给其余帧分配路由、模板或近重复组。",
+      "距离大或run不同均不能自动证明独立；参考污染须在全量连通分组中检查。"
+    ]
+  },
+  "approvalBoundary": {
+    "allNewConditionsPending": true,
+    "approvedHumanLabelCount": 0,
+    "effectiveConditionVerdicts": "all_unknown",
+    "thresholdSelected": false,
+    "relationSupport": "unknown",
+    "captureFreshness": "unknown",
+    "taskConstraints": "unknown",
+    "reason": "本工件为助手建议，不是独立人工审核、正式校准、生产语义证据或任务完成判据。"
+  },
+  "preservation": {
+    "datasetV1AndSelectedOriginalsUnchanged": true,
+    "sourceFileHashes": {
+      "research/semantic_verification_20261106/dataset_v1/historical_diagnostics.json": "fe8e89d2342c495ab1be46fe23bc525920cfb3a28b231809a549aae51d0663bd",
+      "research/semantic_verification_20261106/dataset_v1/labels_pending.json": "5cd3c39f7d94c9002fd55f85444b08ad3efe57580cbca1983e0ea9df0c44114a",
+      "research/semantic_verification_20261106/dataset_v1/label_audit.json": "0ae18c6f0887ce28c5843f16a63c194dfd82962ae36029470f970fc6ac551e54",
+      "research/semantic_verification_20261106/dataset_v1/manifest.json": "edbf6dc296f59ec65510697858e33c58a195468d3f29f6d9cbfd4030094d2bbe",
+      "research/semantic_verification_20261106/dataset_v1/package.json": "94772e1517aefe5471886181d5857d203100d0ec4b2547583c2aec02266fccc9",
+      "research/semantic_verification_20261106/dataset_v1/partition_audit.json": "8ade0187a5b85bb66045bc47d89e1ac82bbf1568185630c2f1971833e427a4d7",
+      "research/semantic_verification_20261106/dataset_v1/source_files.json": "88b19da33ffe3e788a8cf32963cdb6f510a2066c439298a5c9944ab83dca6753",
+      "research/semantic_verification_20261106/dataset_v1/source_index.json": "2313942ab83c4ad4b1b12fee810a3beff3e6048c8a0fef4e923e511aa2aefae8",
+      "research/semantic_verification_20261106/dataset_v1/target_spec.json": "5ccfdfd61cae815bacee38565d465a1bc3d527346a3a476714962abd88093061",
+      "research/vln_integration_20260910/m1_validation_confirmed/user-confirmation.json": "7647ff27d174a20e8cbd9a335d1fddc468e75df5a6b11ad3f52b666eef26e268",
+      "research/vln_integration_20260910/m1_visual/observations/obs-6627c591c35a482ab02f47742b87257b/image.png": "cc7a1ae387666c8a2085b0da0f15c79962599cb6e52cac7887527e5cca286dd0",
+      "research/vln_integration_20260910/m1_visual/observations/obs-6627c591c35a482ab02f47742b87257b/metadata.json": "e5361b3267b686aadf289b5d3b0d321e2713c05d8c59daa382e30daf1bdcb192",
+      "research/vln_integration_20260910/m1_visual/observations/obs-ed66816bbe7646bca4727f090d01d853/image.png": "5f015912d62cc41a07c2fd87ff541a9688c5e35432334e78b9a4ddc0a9a8a09f",
+      "research/vln_integration_20260910/m1_visual/observations/obs-ed66816bbe7646bca4727f090d01d853/metadata.json": "cf10d86af8f34c65dae4f27c06d4bf228b717c9ae0358445e978c423cbac1dcf",
+      "research/vln_integration_20260910/m1_visual/observations/obs-9bfb0f0811d94fa5837ce17e9252c99f/image.png": "91a9348afd1b55e6e872c2b4c115e2a813898f2fafee7fb1fe2b8e1c393ab478",
+      "research/vln_integration_20260910/m1_visual/observations/obs-9bfb0f0811d94fa5837ce17e9252c99f/metadata.json": "33de39ef733352f8723db6bba4022e13c464181183cfb19c1881f7eab1827283",
+      "research/vln_integration_20260910/m1_visual/observations/obs-2e364a14fcd2472d832b68e361beb248/image.png": "fd5b6bcf5eaac1b0c090bd55a885ab6d6301e3bff0400c92ea58a85935c7e2a4",
+      "research/vln_integration_20260910/m1_visual/observations/obs-2e364a14fcd2472d832b68e361beb248/metadata.json": "29abd8c191176aa2c7caf166faabbde62cbe5e5e506fdb97085a8836218ae3cc",
+      "research/vln_integration_20260910/m1_visual/observations/obs-8120b4574be34eeb8e2f3c51757fcf60/image.png": "8e5ca694c1f93afedc27118695062053b6ba9aa8276602534daa8f92ff8775d0",
+      "research/vln_integration_20260910/m1_visual/observations/obs-8120b4574be34eeb8e2f3c51757fcf60/metadata.json": "7e6673c6cdc5477a43b4c00688bdfcfda1ff0b67140e28a43c8feb36ef1f94f0",
+      "research/vln_integration_20260910/m1_visual/observations/obs-095bbcec04f4499096c1d13603b10a4e/image.png": "09c2a759738f66fa5243513a73d1598c3b3e50f7969d20b823c4e66576de1242",
+      "research/vln_integration_20260910/m1_visual/observations/obs-095bbcec04f4499096c1d13603b10a4e/metadata.json": "617c229af7712d62464dac264d6324d9ef9c469693fb3eaf962917ce03857a16",
+      "research/vln_integration_20260910/m1_visual/observations/obs-53ff2eb7bc934b4db115c2d95d0cc651/image.png": "16e7ec45e52a6576b2e58b2a19681d912e24a009923daf55f2503549c44a5a58",
+      "research/vln_integration_20260910/m1_visual/observations/obs-53ff2eb7bc934b4db115c2d95d0cc651/metadata.json": "d827ad922afab45ca5b184ba2451068db94a5d4329137fe6230b02a2e6a52679"
+    },
+    "serviceCalls": 0,
+    "flightCalls": 0,
+    "apiCalls": 0,
+    "sensorCalls": 0,
+    "modelInferenceCalls": 0,
+    "onlyNewOutput": "research/semantic_review_20261106/assistant_review_draft.json"
+  }
+}

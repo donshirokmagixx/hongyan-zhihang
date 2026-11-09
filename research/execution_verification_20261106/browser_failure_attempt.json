@@ -1,0 +1,34 @@
+{
+  "recordedAt": "2026-11-06T04:01:32Z",
+  "stage": "P2.0 browser initial",
+  "status": "interrupted_after_two_saves",
+  "checks": {
+    "version_0_4_17_and_capability": true,
+    "reading_does_not_create_snapshot": true,
+    "refresh_does_not_post": true,
+    "save_explains_read_only_scope": true,
+    "explicit_double_click_saves_once": true,
+    "saved_source_is_exact": true,
+    "flow_facts_are_supported_without_semantic_success": true,
+    "native_four_facts_rendered": true,
+    "historical_scope_shown": true,
+    "desktop_no_horizontal_overflow": true,
+    "drawer_shows_exact_source_and_dependency_types": true,
+    "drawer_focus_enters_modal": true,
+    "drawer_focus_remains_in_modal": true,
+    "drawer_escape_restores_focus": true,
+    "node_detail_contains_accepted_evidence": true,
+    "next_save_uses_previous_snapshot": true,
+    "unchanged_facts_produce_no_recovery_actions": true,
+    "comparison_counts_displayed": true,
+    "mobile_no_horizontal_overflow": true,
+    "mobile_condition_label_not_squeezed": true
+  },
+  "failedCheck": "mobile_drawer_within_viewport",
+  "cause": "The 180 ms entry animation was still active when the first-frame bounds were measured. After completion left=0 and right=375.4286 within 390px viewport. No production defect; resume without new POST.",
+  "newVerificationIds": [
+    "verification-4d4515bf76de5074b8faae8a1f3b37c1",
+    "verification-e0a0a6d3f956f547241a0ba296b383f2"
+  ],
+  "newPostCount": 2
+}

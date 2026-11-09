@@ -1,0 +1,175 @@
+{
+  "recordedAt": "2026-11-06T02:02:37.513379+08:00",
+  "evidenceLabel": "已核实（本次文件与只读SQLite审计）；飞行/退出为2026-10-31历史工件",
+  "scope": "No services, SDK, capture, flight, model calls or accounting mutations; only this report is written.",
+  "baseline": "research/forefly_beenav_fusion_20261024/validation_p1_12_20261031/baseline.json",
+  "baselineRecordedAt": "2026-10-31T11:32:26.178285+08:00",
+  "checkCount": 33,
+  "passed": true,
+  "checks": {
+    "missions_original_rows_preserved": true,
+    "missions_namespace_unchanged": true,
+    "events_original_rows_preserved": true,
+    "events_namespace_unchanged": true,
+    "execution_diagnostics_original_rows_preserved": true,
+    "execution_diagnostics_namespace_unchanged": true,
+    "geometry_surveys_original_rows_preserved": true,
+    "geometry_surveys_namespace_unchanged": true,
+    "camera_job_records_preserved": true,
+    "camera_job_namespace_unchanged": true,
+    "mission_artifacts_preserved": true,
+    "mission_artifact_namespace_unchanged": true,
+    "previous_archive_originals_preserved": true,
+    "global_airsim_settings_preserved": true,
+    "capture_run_and_binding_exact": true,
+    "capture_metadata_exact": true,
+    "capture_rgb_hash_exact": true,
+    "capture_depth_hash_exact": true,
+    "capture_three_named_artifacts_only": true,
+    "capture_exact_bytes_once": true,
+    "capture_within_frozen_budget": true,
+    "capture_one_worker_request_reply": true,
+    "capture_accounting_once": true,
+    "capture_one_request_journaled": true,
+    "capture_worker_registered_before_request": true,
+    "capture_request_and_worker_exact": true,
+    "capture_recorded_exit_and_usage_confirmed": true,
+    "capture_single_original_window": true,
+    "capture_inside_recorded_sensor_window": true,
+    "capture_rgbd_dimensions_640_360": true,
+    "capture_no_fake_mission": true,
+    "capture_semantic_result_unknown": true,
+    "motion_recorded_native_ground_release": true
+  },
+  "comparisons": {
+    "missions": {
+      "expected": 11,
+      "current": 11,
+      "unchanged": 11,
+      "missing": [],
+      "changed": [],
+      "added": [],
+      "originalPreserved": true,
+      "exact": true
+    },
+    "events": {
+      "expected": 383,
+      "current": 383,
+      "unchanged": 383,
+      "missing": [],
+      "changed": [],
+      "added": [],
+      "originalPreserved": true,
+      "exact": true
+    },
+    "execution_diagnostics": {
+      "expected": 5,
+      "current": 5,
+      "unchanged": 5,
+      "missing": [],
+      "changed": [],
+      "added": [],
+      "originalPreserved": true,
+      "exact": true
+    },
+    "geometry_surveys": {
+      "expected": 2,
+      "current": 2,
+      "unchanged": 2,
+      "missing": [],
+      "changed": [],
+      "added": [],
+      "originalPreserved": true,
+      "exact": true
+    },
+    "cameraJobs": {
+      "expected": 2,
+      "current": 2,
+      "unchanged": 2,
+      "missing": [],
+      "changed": [],
+      "added": [],
+      "originalPreserved": true,
+      "exact": true
+    },
+    "missionArtifacts": {
+      "expected": 96,
+      "current": 96,
+      "unchanged": 96,
+      "missing": [],
+      "changed": [],
+      "added": [],
+      "originalPreserved": true,
+      "exact": true
+    },
+    "previousArchives": {
+      "expected": 123,
+      "checked": 123,
+      "unchanged": 123,
+      "missing": [],
+      "changed": [],
+      "latestPointerChanges": []
+    }
+  },
+  "globalSettings": {
+    "path": "C:\\Users\\35128\\Documents\\AirSim\\settings.json",
+    "sha256": "d5559b472c6d5bd46762b5e1e0bde249aa07dffbc7a0239add25f67c421b9ad3"
+  },
+  "currentControlLeaseCount": 0,
+  "successfulRun": "vertical-ed66cab6882046958ca15cad6ab45c7a",
+  "captureSummary": {
+    "usage": {
+      "acceptedObservations": 1,
+      "artifactBytes": 1370307,
+      "discardedObservations": 0,
+      "partialArtifacts": 0,
+      "sensorFrameRequests": 1,
+      "sensorFramesPersisted": 1
+    },
+    "processStarts": 1,
+    "requests": 1,
+    "replies": 1,
+    "recordedWorkerExitConfirmed": true,
+    "workerPidAtCapture": 38600,
+    "liveWorkerProbePerformed": false,
+    "observationId": "obs-2ba0bfb46e044e85bad6a6c23c667c0f",
+    "artifactBytes": 1370307,
+    "calibration": "not_calibrated",
+    "missionSuccess": "unknown"
+  },
+  "artifactDetails": {
+    "research/mainline_20261020/runtime_data/motion_captures/vertical-ed66cab6882046958ca15cad6ab45c7a/observations/obs-2ba0bfb46e044e85bad6a6c23c667c0f/rgb.png": {
+      "bytes": 441954,
+      "sha256": "b6b328387f4b8b8a7fc02c2823b2eb13322632ddec8fc590e98cba9fc31bc923"
+    },
+    "research/mainline_20261020/runtime_data/motion_captures/vertical-ed66cab6882046958ca15cad6ab45c7a/observations/obs-2ba0bfb46e044e85bad6a6c23c667c0f/depth_planar.npy": {
+      "bytes": 921728,
+      "sha256": "a39aea52b662ff9eb34641bdcd22962c74b5993cbb8ffe3527d4a544e7de6f01"
+    },
+    "research/mainline_20261020/runtime_data/motion_captures/vertical-ed66cab6882046958ca15cad6ab45c7a/observations/obs-2ba0bfb46e044e85bad6a6c23c667c0f/metadata.json": {
+      "bytes": 6625,
+      "sha256": "ad26ee3a6aa857e8c0e7210810b483e100209fd1f70afceca9d278d44a3650ff"
+    },
+    "research/mainline_20261020/runtime_data/motion_captures/vertical-ed66cab6882046958ca15cad6ab45c7a/state.json": {
+      "bytes": 14665,
+      "sha256": "69c74fef5c741f2695b6f7d1342796e0a51fc64dbfa2c60ac4c063523b9343d9"
+    },
+    "research/mainline_20261020/runtime_data/motion_captures/vertical-ed66cab6882046958ca15cad6ab45c7a/events.jsonl": {
+      "bytes": 28979,
+      "sha256": "a03956ff495b79c4f385f2c3f21c5c0d75f7856da38cbad8cfc0bcdcc144f4b2"
+    },
+    "research/mainline_20261020/runtime_data/vertical_trials/vertical-ed66cab6882046958ca15cad6ab45c7a/state.json": {
+      "bytes": 36237,
+      "sha256": "0622ebce376865e4268f6406fb9d15c3b6372c5d3bcab02e404459ce536985c7"
+    },
+    "research/mainline_20261020/runtime_data/vertical_trials/vertical-ed66cab6882046958ca15cad6ab45c7a/events.jsonl": {
+      "bytes": 881216,
+      "sha256": "4f0647019215dfce4134d7589dfb5209b1ecbcace2857ac51db29427c6e54fbf"
+    }
+  },
+  "exclusions": [
+    "New observation task records may be reconciled concurrently by the coordinator and are outside immutable legacy comparisons.",
+    "Historical PID/exit facts do not attest current service or scene health.",
+    "No comparison of source code to pre-hotfix test manifests is used to claim current-source full regression."
+  ]
+}

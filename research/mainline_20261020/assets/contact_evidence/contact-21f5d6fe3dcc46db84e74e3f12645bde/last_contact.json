@@ -1,0 +1,27 @@
+{
+  "state": "historical_event",
+  "sensorTimestampNs": "1793009300916492800",
+  "objectName": "Landscape_1",
+  "hasCollidedFlag": false,
+  "ageIntervalSeconds": [
+    9641.674684672,
+    9641.779686912
+  ],
+  "frame": "vehicle_local_ned",
+  "currentContactVerified": false,
+  "normal": {
+    "x": 1.1142550420117914e-06,
+    "y": 1.0690980616345769e-06,
+    "z": -1.0
+  },
+  "impactPoint": {
+    "x": -0.25640180706977844,
+    "y": -0.21996921300888062,
+    "z": 1.8056336641311646
+  },
+  "bodyPositionAtEvent": {
+    "x": -4.5895575340182404e-08,
+    "y": -5.4836270635405526e-08,
+    "z": 1.6101231575012207
+  }
+}

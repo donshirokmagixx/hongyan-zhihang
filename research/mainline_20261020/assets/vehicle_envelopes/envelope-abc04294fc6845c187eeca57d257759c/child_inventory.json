@@ -1,0 +1,729 @@
+{
+  "state": "disabled_debug_glyphs_only",
+  "entries": [
+    {
+      "camera": "BackCenterCamera",
+      "className": "PrimitiveComponent",
+      "count": 1,
+      "query": {
+        "command": "obj list class=PrimitiveComponent INSIDE=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481888",
+        "rpcReply": true,
+        "logOffset": 253065,
+        "logEnd": 254630,
+        "logIdentity": [
+          1078121405,
+          281474978369590
+        ],
+        "log": "[2026.10.31-04.08.45:225][670]Obj List: class=PrimitiveComponent INSIDE=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481888\r\n[2026.10.31-04.08.45:225][670]Objects:\r\n[2026.10.31-04.08.45:225][670]\r\n[2026.10.31-04.08.45:234][670]                                                                                                                                      Object      NumKB      MaxKB   ResExcKB  ResExcDedSysKB  ResExcShrSysKB  ResExcDedVidKB  ResExcShrVidKB     ResExcUnkKB\r\n[2026.10.31-04.08.45:234][670]                   StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481888.LookAtGlyph       1.20       1.55       0.00            0.00            0.00            0.00            0.00            0.00\r\n[2026.10.31-04.08.45:234][670]\r\n[2026.10.31-04.08.45:234][670]                                                                                                Class    Count      NumKB      MaxKB   ResExcKB  ResExcDedSysKB  ResExcShrSysKB  ResExcDedVidKB  ResExcShrVidKB     ResExcUnkKB\r\n[2026.10.31-04.08.45:235][670]                                                                                  StaticMeshComponent        1       1.20       1.55       0.00            0.00            0.00            0.00            0.00            0.00\r\n[2026.10.31-04.08.45:235][670]\r\n[2026.10.31-04.08.45:235][670]1 Objects (Total: 0.001M / Max: 0.002M / Res: 0.000M | ResDedSys: 0.000M / ResShrSys: 0.000M / ResDedVid: 0.000M / ResShrVid: 0.000M / ResUnknown: 0.000M)\r\n",
+        "elapsedMilliseconds": 422
+      },
+      "glyphQueries": [
+        {
+          "command": "getall StaticMeshComponent StaticMesh OUTER=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481888",
+          "rpcReply": true,
+          "logOffset": 254630,
+          "logEnd": 254841,
+          "logIdentity": [
+            1078121405,
+            281474978369590
+          ],
+          "log": "[2026.10.31-04.08.45:675][679]0) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481888.LookAtGlyph.StaticMesh = StaticMesh'/Engine/BasicShapes/Cone.Cone'\r\n",
+          "elapsedMilliseconds": 391
+        },
+        {
+          "command": "getall StaticMeshComponent BodyInstance OUTER=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481888",
+          "rpcReply": true,
+          "logOffset": 254841,
+          "logEnd": 257350,
+          "logIdentity": [
+            1078121405,
+            281474978369590
+          ],
+          "log": "[2026.10.31-04.08.46:049][688]0) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481888.LookAtGlyph.BodyInstance = (ObjectType=ECC_WorldStatic,CollisionEnabled=NoCollision,SleepFamily=Normal,DOFMode=Default,bUseCCD=False,bIgnoreAnalyticCollisions=False,bNotifyRigidBodyCollision=False,bSimulatePhysics=False,bOverrideMass=False,bEnableGravity=True,bAutoWeld=True,bStartAwake=True,bGenerateWakeEvents=False,bUpdateMassWhenScaleChanges=False,bLockTranslation=True,bLockRotation=True,bLockXTranslation=False,bLockYTranslation=False,bLockZTranslation=False,bLockXRotation=False,bLockYRotation=False,bLockZRotation=False,bOverrideMaxAngularVelocity=False,bOverrideMaxDepenetrationVelocity=False,bOverrideWalkableSlopeOnInstance=False,bInterpolateWhenSubStepping=True,CollisionProfileName=\"NoCollision\",PositionSolverIterationCount=8,VelocitySolverIterationCount=1,CollisionResponses=(ResponseToChannels=(WorldStatic=ECR_Block,WorldDynamic=ECR_Block,Pawn=ECR_Block,Visibility=ECR_Ignore,Camera=ECR_Ignore,PhysicsBody=ECR_Block,Vehicle=ECR_Block,Destructible=ECR_Block,EngineTraceChannel1=ECR_Ignore,EngineTraceChannel2=ECR_Block,EngineTraceChannel3=ECR_Block,EngineTraceChannel4=ECR_Block,EngineTraceChannel5=ECR_Block,EngineTraceChannel6=ECR_Block,GameTraceChannel1=ECR_Ignore,GameTraceChannel2=ECR_Block,GameTraceChannel3=ECR_Ignore,GameTraceChannel4=ECR_Ignore,GameTraceChannel5=ECR_Ignore,GameTraceChannel6=ECR_Ignore,GameTraceChannel7=ECR_Block,GameTraceChannel8=ECR_Block,GameTraceChannel9=ECR_Block,GameTraceChannel10=ECR_Block,GameTraceChannel11=ECR_Block,GameTraceChannel12=ECR_Block,GameTraceChannel13=ECR_Block,GameTraceChannel14=ECR_Block,GameTraceChannel15=ECR_Block,GameTraceChannel16=ECR_Block,GameTraceChannel17=ECR_Block,GameTraceChannel18=ECR_Block),ResponseArray=((Channel=\"Visibility\",Response=ECR_Ignore),(Channel=\"Camera\",Response=ECR_Ignore),(Channel=\"CarSpawnTrace\",Response=ECR_Ignore))),MaxDepenetrationVelocity=0.000000,MassInKgOverride=100.000000,LinearDamping=0.010000,AngularDamping=0.000000,CustomDOFPlaneNormal=(X=0.000000,Y=0.000000,Z=0.000000),COMNudge=(X=0.000000,Y=0.000000,Z=0.000000),MassScale=1.000000,InertiaTensorScale=(X=1.000000,Y=1.000000,Z=1.000000),WalkableSlopeOverride=(WalkableSlopeBehavior=WalkableSlope_Default,WalkableSlopeAngle=0.000000),PhysMaterialOverride=None,MaxAngularVelocity=3600.000000,CustomSleepThresholdMultiplier=1.000000,StabilizationThresholdMultiplier=1.000000,PhysicsBlendWeight=0.000000)\r\n",
+          "elapsedMilliseconds": 375
+        },
+        {
+          "command": "getall StaticMeshComponent bHiddenInGame OUTER=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481888",
+          "rpcReply": true,
+          "logOffset": 257350,
+          "logEnd": 257527,
+          "logIdentity": [
+            1078121405,
+            281474978369590
+          ],
+          "log": "[2026.10.31-04.08.46:423][697]0) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481888.LookAtGlyph.bHiddenInGame = True\r\n",
+          "elapsedMilliseconds": 437
+        },
+        {
+          "command": "getall StaticMeshComponent bVisible OUTER=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481888",
+          "rpcReply": true,
+          "logOffset": 257527,
+          "logEnd": 257700,
+          "logIdentity": [
+            1078121405,
+            281474978369590
+          ],
+          "log": "[2026.10.31-04.08.46:853][707]0) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481888.LookAtGlyph.bVisible = False\r\n",
+          "elapsedMilliseconds": 422
+        }
+      ],
+      "glyphReview": {
+        "schemaVersion": 1,
+        "actorPath": "/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481888",
+        "componentPath": "/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481888.LookAtGlyph",
+        "properties": {
+          "StaticMesh": "StaticMesh'/Engine/BasicShapes/Cone.Cone'",
+          "BodyInstance": {
+            "objectType": "ECC_WorldStatic",
+            "collisionEnabled": "NoCollision",
+            "collisionProfileName": "NoCollision",
+            "simulatePhysics": false,
+            "autoWeld": true,
+            "notifyRigidBodyCollision": false,
+            "responseToChannels": {
+              "WorldStatic": "ECR_Block",
+              "WorldDynamic": "ECR_Block",
+              "Pawn": "ECR_Block",
+              "Visibility": "ECR_Ignore",
+              "Camera": "ECR_Ignore",
+              "PhysicsBody": "ECR_Block",
+              "Vehicle": "ECR_Block",
+              "Destructible": "ECR_Block",
+              "EngineTraceChannel1": "ECR_Ignore",
+              "EngineTraceChannel2": "ECR_Block",
+              "EngineTraceChannel3": "ECR_Block",
+              "EngineTraceChannel4": "ECR_Block",
+              "EngineTraceChannel5": "ECR_Block",
+              "EngineTraceChannel6": "ECR_Block",
+              "GameTraceChannel1": "ECR_Ignore",
+              "GameTraceChannel2": "ECR_Block",
+              "GameTraceChannel3": "ECR_Ignore",
+              "GameTraceChannel4": "ECR_Ignore",
+              "GameTraceChannel5": "ECR_Ignore",
+              "GameTraceChannel6": "ECR_Ignore",
+              "GameTraceChannel7": "ECR_Block",
+              "GameTraceChannel8": "ECR_Block",
+              "GameTraceChannel9": "ECR_Block",
+              "GameTraceChannel10": "ECR_Block",
+              "GameTraceChannel11": "ECR_Block",
+              "GameTraceChannel12": "ECR_Block",
+              "GameTraceChannel13": "ECR_Block",
+              "GameTraceChannel14": "ECR_Block",
+              "GameTraceChannel15": "ECR_Block",
+              "GameTraceChannel16": "ECR_Block",
+              "GameTraceChannel17": "ECR_Block",
+              "GameTraceChannel18": "ECR_Block"
+            },
+            "raw": "(ObjectType=ECC_WorldStatic,CollisionEnabled=NoCollision,SleepFamily=Normal,DOFMode=Default,bUseCCD=False,bIgnoreAnalyticCollisions=False,bNotifyRigidBodyCollision=False,bSimulatePhysics=False,bOverrideMass=False,bEnableGravity=True,bAutoWeld=True,bStartAwake=True,bGenerateWakeEvents=False,bUpdateMassWhenScaleChanges=False,bLockTranslation=True,bLockRotation=True,bLockXTranslation=False,bLockYTranslation=False,bLockZTranslation=False,bLockXRotation=False,bLockYRotation=False,bLockZRotation=False,bOverrideMaxAngularVelocity=False,bOverrideMaxDepenetrationVelocity=False,bOverrideWalkableSlopeOnInstance=False,bInterpolateWhenSubStepping=True,CollisionProfileName=\"NoCollision\",PositionSolverIterationCount=8,VelocitySolverIterationCount=1,CollisionResponses=(ResponseToChannels=(WorldStatic=ECR_Block,WorldDynamic=ECR_Block,Pawn=ECR_Block,Visibility=ECR_Ignore,Camera=ECR_Ignore,PhysicsBody=ECR_Block,Vehicle=ECR_Block,Destructible=ECR_Block,EngineTraceChannel1=ECR_Ignore,EngineTraceChannel2=ECR_Block,EngineTraceChannel3=ECR_Block,EngineTraceChannel4=ECR_Block,EngineTraceChannel5=ECR_Block,EngineTraceChannel6=ECR_Block,GameTraceChannel1=ECR_Ignore,GameTraceChannel2=ECR_Block,GameTraceChannel3=ECR_Ignore,GameTraceChannel4=ECR_Ignore,GameTraceChannel5=ECR_Ignore,GameTraceChannel6=ECR_Ignore,GameTraceChannel7=ECR_Block,GameTraceChannel8=ECR_Block,GameTraceChannel9=ECR_Block,GameTraceChannel10=ECR_Block,GameTraceChannel11=ECR_Block,GameTraceChannel12=ECR_Block,GameTraceChannel13=ECR_Block,GameTraceChannel14=ECR_Block,GameTraceChannel15=ECR_Block,GameTraceChannel16=ECR_Block,GameTraceChannel17=ECR_Block,GameTraceChannel18=ECR_Block),ResponseArray=((Channel=\"Visibility\",Response=ECR_Ignore),(Channel=\"Camera\",Response=ECR_Ignore),(Channel=\"CarSpawnTrace\",Response=ECR_Ignore))),MaxDepenetrationVelocity=0.000000,MassInKgOverride=100.000000,LinearDamping=0.010000,AngularDamping=0.000000,CustomDOFPlaneNormal=(X=0.000000,Y=0.000000,Z=0.000000),COMNudge=(X=0.000000,Y=0.000000,Z=0.000000),MassScale=1.000000,InertiaTensorScale=(X=1.000000,Y=1.000000,Z=1.000000),WalkableSlopeOverride=(WalkableSlopeBehavior=WalkableSlope_Default,WalkableSlopeAngle=0.000000),PhysMaterialOverride=None,MaxAngularVelocity=3600.000000,CustomSleepThresholdMultiplier=1.000000,StabilizationThresholdMultiplier=1.000000,PhysicsBlendWeight=0.000000)",
+            "underlyingPhysicsShapesVerified": false
+          },
+          "bHiddenInGame": true,
+          "bVisible": false
+        },
+        "excludedFromActiveSimulationEnvelope": true,
+        "reason": "runtime_disabled_debug_glyph",
+        "scope": "runtime_reflected_disabled_debug_glyph_only; inventory_coverage_verified_separately",
+        "underlyingPhysicsShapesVerified": false,
+        "executionEligible": false,
+        "acceptedAsCompletionEvidence": false
+      }
+    },
+    {
+      "camera": "BackCenterCamera",
+      "className": "ChildActorComponent",
+      "count": 0,
+      "query": {
+        "command": "obj list class=ChildActorComponent INSIDE=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481888",
+        "rpcReply": true,
+        "logOffset": 257700,
+        "logEnd": 258122,
+        "logIdentity": [
+          1078121405,
+          281474978369590
+        ],
+        "log": "[2026.10.31-04.08.47:285][716]Obj List: class=ChildActorComponent INSIDE=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481888\r\n[2026.10.31-04.08.47:285][716]Objects:\r\n[2026.10.31-04.08.47:285][716]\r\n[2026.10.31-04.08.47:291][716]0 Objects (Total: 0.000M / Max: 0.000M / Res: 0.000M | ResDedSys: 0.000M / ResShrSys: 0.000M / ResDedVid: 0.000M / ResShrVid: 0.000M / ResUnknown: 0.000M)\r\n",
+        "elapsedMilliseconds": 437
+      }
+    },
+    {
+      "camera": "BottomCenterCamera",
+      "className": "PrimitiveComponent",
+      "count": 1,
+      "query": {
+        "command": "obj list class=PrimitiveComponent INSIDE=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481879",
+        "rpcReply": true,
+        "logOffset": 258122,
+        "logEnd": 259687,
+        "logIdentity": [
+          1078121405,
+          281474978369590
+        ],
+        "log": "[2026.10.31-04.08.47:733][724]Obj List: class=PrimitiveComponent INSIDE=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481879\r\n[2026.10.31-04.08.47:733][724]Objects:\r\n[2026.10.31-04.08.47:733][724]\r\n[2026.10.31-04.08.47:739][724]                                                                                                                                      Object      NumKB      MaxKB   ResExcKB  ResExcDedSysKB  ResExcShrSysKB  ResExcDedVidKB  ResExcShrVidKB     ResExcUnkKB\r\n[2026.10.31-04.08.47:739][724]                   StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481879.LookAtGlyph       1.20       1.55       0.00            0.00            0.00            0.00            0.00            0.00\r\n[2026.10.31-04.08.47:739][724]\r\n[2026.10.31-04.08.47:739][724]                                                                                                Class    Count      NumKB      MaxKB   ResExcKB  ResExcDedSysKB  ResExcShrSysKB  ResExcDedVidKB  ResExcShrVidKB     ResExcUnkKB\r\n[2026.10.31-04.08.47:739][724]                                                                                  StaticMeshComponent        1       1.20       1.55       0.00            0.00            0.00            0.00            0.00            0.00\r\n[2026.10.31-04.08.47:739][724]\r\n[2026.10.31-04.08.47:739][724]1 Objects (Total: 0.001M / Max: 0.002M / Res: 0.000M | ResDedSys: 0.000M / ResShrSys: 0.000M / ResDedVid: 0.000M / ResShrVid: 0.000M / ResUnknown: 0.000M)\r\n",
+        "elapsedMilliseconds": 391
+      },
+      "glyphQueries": [
+        {
+          "command": "getall StaticMeshComponent StaticMesh OUTER=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481879",
+          "rpcReply": true,
+          "logOffset": 259687,
+          "logEnd": 259898,
+          "logIdentity": [
+            1078121405,
+            281474978369590
+          ],
+          "log": "[2026.10.31-04.08.48:126][731]0) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481879.LookAtGlyph.StaticMesh = StaticMesh'/Engine/BasicShapes/Cone.Cone'\r\n",
+          "elapsedMilliseconds": 453
+        },
+        {
+          "command": "getall StaticMeshComponent BodyInstance OUTER=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481879",
+          "rpcReply": true,
+          "logOffset": 259898,
+          "logEnd": 262407,
+          "logIdentity": [
+            1078121405,
+            281474978369590
+          ],
+          "log": "[2026.10.31-04.08.48:559][739]0) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481879.LookAtGlyph.BodyInstance = (ObjectType=ECC_WorldStatic,CollisionEnabled=NoCollision,SleepFamily=Normal,DOFMode=Default,bUseCCD=False,bIgnoreAnalyticCollisions=False,bNotifyRigidBodyCollision=False,bSimulatePhysics=False,bOverrideMass=False,bEnableGravity=True,bAutoWeld=True,bStartAwake=True,bGenerateWakeEvents=False,bUpdateMassWhenScaleChanges=False,bLockTranslation=True,bLockRotation=True,bLockXTranslation=False,bLockYTranslation=False,bLockZTranslation=False,bLockXRotation=False,bLockYRotation=False,bLockZRotation=False,bOverrideMaxAngularVelocity=False,bOverrideMaxDepenetrationVelocity=False,bOverrideWalkableSlopeOnInstance=False,bInterpolateWhenSubStepping=True,CollisionProfileName=\"NoCollision\",PositionSolverIterationCount=8,VelocitySolverIterationCount=1,CollisionResponses=(ResponseToChannels=(WorldStatic=ECR_Block,WorldDynamic=ECR_Block,Pawn=ECR_Block,Visibility=ECR_Ignore,Camera=ECR_Ignore,PhysicsBody=ECR_Block,Vehicle=ECR_Block,Destructible=ECR_Block,EngineTraceChannel1=ECR_Ignore,EngineTraceChannel2=ECR_Block,EngineTraceChannel3=ECR_Block,EngineTraceChannel4=ECR_Block,EngineTraceChannel5=ECR_Block,EngineTraceChannel6=ECR_Block,GameTraceChannel1=ECR_Ignore,GameTraceChannel2=ECR_Block,GameTraceChannel3=ECR_Ignore,GameTraceChannel4=ECR_Ignore,GameTraceChannel5=ECR_Ignore,GameTraceChannel6=ECR_Ignore,GameTraceChannel7=ECR_Block,GameTraceChannel8=ECR_Block,GameTraceChannel9=ECR_Block,GameTraceChannel10=ECR_Block,GameTraceChannel11=ECR_Block,GameTraceChannel12=ECR_Block,GameTraceChannel13=ECR_Block,GameTraceChannel14=ECR_Block,GameTraceChannel15=ECR_Block,GameTraceChannel16=ECR_Block,GameTraceChannel17=ECR_Block,GameTraceChannel18=ECR_Block),ResponseArray=((Channel=\"Visibility\",Response=ECR_Ignore),(Channel=\"Camera\",Response=ECR_Ignore),(Channel=\"CarSpawnTrace\",Response=ECR_Ignore))),MaxDepenetrationVelocity=0.000000,MassInKgOverride=100.000000,LinearDamping=0.010000,AngularDamping=0.000000,CustomDOFPlaneNormal=(X=0.000000,Y=0.000000,Z=0.000000),COMNudge=(X=0.000000,Y=0.000000,Z=0.000000),MassScale=1.000000,InertiaTensorScale=(X=1.000000,Y=1.000000,Z=1.000000),WalkableSlopeOverride=(WalkableSlopeBehavior=WalkableSlope_Default,WalkableSlopeAngle=0.000000),PhysMaterialOverride=None,MaxAngularVelocity=3600.000000,CustomSleepThresholdMultiplier=1.000000,StabilizationThresholdMultiplier=1.000000,PhysicsBlendWeight=0.000000)\r\n",
+          "elapsedMilliseconds": 422
+        },
+        {
+          "command": "getall StaticMeshComponent bHiddenInGame OUTER=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481879",
+          "rpcReply": true,
+          "logOffset": 262407,
+          "logEnd": 262584,
+          "logIdentity": [
+            1078121405,
+            281474978369590
+          ],
+          "log": "[2026.10.31-04.08.48:988][747]0) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481879.LookAtGlyph.bHiddenInGame = True\r\n",
+          "elapsedMilliseconds": 375
+        },
+        {
+          "command": "getall StaticMeshComponent bVisible OUTER=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481879",
+          "rpcReply": true,
+          "logOffset": 262584,
+          "logEnd": 262757,
+          "logIdentity": [
+            1078121405,
+            281474978369590
+          ],
+          "log": "[2026.10.31-04.08.49:354][755]0) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481879.LookAtGlyph.bVisible = False\r\n",
+          "elapsedMilliseconds": 422
+        }
+      ],
+      "glyphReview": {
+        "schemaVersion": 1,
+        "actorPath": "/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481879",
+        "componentPath": "/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481879.LookAtGlyph",
+        "properties": {
+          "StaticMesh": "StaticMesh'/Engine/BasicShapes/Cone.Cone'",
+          "BodyInstance": {
+            "objectType": "ECC_WorldStatic",
+            "collisionEnabled": "NoCollision",
+            "collisionProfileName": "NoCollision",
+            "simulatePhysics": false,
+            "autoWeld": true,
+            "notifyRigidBodyCollision": false,
+            "responseToChannels": {
+              "WorldStatic": "ECR_Block",
+              "WorldDynamic": "ECR_Block",
+              "Pawn": "ECR_Block",
+              "Visibility": "ECR_Ignore",
+              "Camera": "ECR_Ignore",
+              "PhysicsBody": "ECR_Block",
+              "Vehicle": "ECR_Block",
+              "Destructible": "ECR_Block",
+              "EngineTraceChannel1": "ECR_Ignore",
+              "EngineTraceChannel2": "ECR_Block",
+              "EngineTraceChannel3": "ECR_Block",
+              "EngineTraceChannel4": "ECR_Block",
+              "EngineTraceChannel5": "ECR_Block",
+              "EngineTraceChannel6": "ECR_Block",
+              "GameTraceChannel1": "ECR_Ignore",
+              "GameTraceChannel2": "ECR_Block",
+              "GameTraceChannel3": "ECR_Ignore",
+              "GameTraceChannel4": "ECR_Ignore",
+              "GameTraceChannel5": "ECR_Ignore",
+              "GameTraceChannel6": "ECR_Ignore",
+              "GameTraceChannel7": "ECR_Block",
+              "GameTraceChannel8": "ECR_Block",
+              "GameTraceChannel9": "ECR_Block",
+              "GameTraceChannel10": "ECR_Block",
+              "GameTraceChannel11": "ECR_Block",
+              "GameTraceChannel12": "ECR_Block",
+              "GameTraceChannel13": "ECR_Block",
+              "GameTraceChannel14": "ECR_Block",
+              "GameTraceChannel15": "ECR_Block",
+              "GameTraceChannel16": "ECR_Block",
+              "GameTraceChannel17": "ECR_Block",
+              "GameTraceChannel18": "ECR_Block"
+            },
+            "raw": "(ObjectType=ECC_WorldStatic,CollisionEnabled=NoCollision,SleepFamily=Normal,DOFMode=Default,bUseCCD=False,bIgnoreAnalyticCollisions=False,bNotifyRigidBodyCollision=False,bSimulatePhysics=False,bOverrideMass=False,bEnableGravity=True,bAutoWeld=True,bStartAwake=True,bGenerateWakeEvents=False,bUpdateMassWhenScaleChanges=False,bLockTranslation=True,bLockRotation=True,bLockXTranslation=False,bLockYTranslation=False,bLockZTranslation=False,bLockXRotation=False,bLockYRotation=False,bLockZRotation=False,bOverrideMaxAngularVelocity=False,bOverrideMaxDepenetrationVelocity=False,bOverrideWalkableSlopeOnInstance=False,bInterpolateWhenSubStepping=True,CollisionProfileName=\"NoCollision\",PositionSolverIterationCount=8,VelocitySolverIterationCount=1,CollisionResponses=(ResponseToChannels=(WorldStatic=ECR_Block,WorldDynamic=ECR_Block,Pawn=ECR_Block,Visibility=ECR_Ignore,Camera=ECR_Ignore,PhysicsBody=ECR_Block,Vehicle=ECR_Block,Destructible=ECR_Block,EngineTraceChannel1=ECR_Ignore,EngineTraceChannel2=ECR_Block,EngineTraceChannel3=ECR_Block,EngineTraceChannel4=ECR_Block,EngineTraceChannel5=ECR_Block,EngineTraceChannel6=ECR_Block,GameTraceChannel1=ECR_Ignore,GameTraceChannel2=ECR_Block,GameTraceChannel3=ECR_Ignore,GameTraceChannel4=ECR_Ignore,GameTraceChannel5=ECR_Ignore,GameTraceChannel6=ECR_Ignore,GameTraceChannel7=ECR_Block,GameTraceChannel8=ECR_Block,GameTraceChannel9=ECR_Block,GameTraceChannel10=ECR_Block,GameTraceChannel11=ECR_Block,GameTraceChannel12=ECR_Block,GameTraceChannel13=ECR_Block,GameTraceChannel14=ECR_Block,GameTraceChannel15=ECR_Block,GameTraceChannel16=ECR_Block,GameTraceChannel17=ECR_Block,GameTraceChannel18=ECR_Block),ResponseArray=((Channel=\"Visibility\",Response=ECR_Ignore),(Channel=\"Camera\",Response=ECR_Ignore),(Channel=\"CarSpawnTrace\",Response=ECR_Ignore))),MaxDepenetrationVelocity=0.000000,MassInKgOverride=100.000000,LinearDamping=0.010000,AngularDamping=0.000000,CustomDOFPlaneNormal=(X=0.000000,Y=0.000000,Z=0.000000),COMNudge=(X=0.000000,Y=0.000000,Z=0.000000),MassScale=1.000000,InertiaTensorScale=(X=1.000000,Y=1.000000,Z=1.000000),WalkableSlopeOverride=(WalkableSlopeBehavior=WalkableSlope_Default,WalkableSlopeAngle=0.000000),PhysMaterialOverride=None,MaxAngularVelocity=3600.000000,CustomSleepThresholdMultiplier=1.000000,StabilizationThresholdMultiplier=1.000000,PhysicsBlendWeight=0.000000)",
+            "underlyingPhysicsShapesVerified": false
+          },
+          "bHiddenInGame": true,
+          "bVisible": false
+        },
+        "excludedFromActiveSimulationEnvelope": true,
+        "reason": "runtime_disabled_debug_glyph",
+        "scope": "runtime_reflected_disabled_debug_glyph_only; inventory_coverage_verified_separately",
+        "underlyingPhysicsShapesVerified": false,
+        "executionEligible": false,
+        "acceptedAsCompletionEvidence": false
+      }
+    },
+    {
+      "camera": "BottomCenterCamera",
+      "className": "ChildActorComponent",
+      "count": 0,
+      "query": {
+        "command": "obj list class=ChildActorComponent INSIDE=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481879",
+        "rpcReply": true,
+        "logOffset": 262757,
+        "logEnd": 263179,
+        "logIdentity": [
+          1078121405,
+          281474978369590
+        ],
+        "log": "[2026.10.31-04.08.49:785][764]Obj List: class=ChildActorComponent INSIDE=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481879\r\n[2026.10.31-04.08.49:785][764]Objects:\r\n[2026.10.31-04.08.49:785][764]\r\n[2026.10.31-04.08.49:789][764]0 Objects (Total: 0.000M / Max: 0.000M / Res: 0.000M | ResDedSys: 0.000M / ResShrSys: 0.000M / ResDedVid: 0.000M / ResShrVid: 0.000M / ResUnknown: 0.000M)\r\n",
+        "elapsedMilliseconds": 437
+      }
+    },
+    {
+      "camera": "FrontCenterCamera",
+      "className": "PrimitiveComponent",
+      "count": 1,
+      "query": {
+        "command": "obj list class=PrimitiveComponent INSIDE=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481897",
+        "rpcReply": true,
+        "logOffset": 263179,
+        "logEnd": 264744,
+        "logIdentity": [
+          1078121405,
+          281474978369590
+        ],
+        "log": "[2026.10.31-04.08.50:215][773]Obj List: class=PrimitiveComponent INSIDE=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481897\r\n[2026.10.31-04.08.50:215][773]Objects:\r\n[2026.10.31-04.08.50:215][773]\r\n[2026.10.31-04.08.50:221][773]                                                                                                                                      Object      NumKB      MaxKB   ResExcKB  ResExcDedSysKB  ResExcShrSysKB  ResExcDedVidKB  ResExcShrVidKB     ResExcUnkKB\r\n[2026.10.31-04.08.50:221][773]                   StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481897.LookAtGlyph       1.20       1.55       0.00            0.00            0.00            0.00            0.00            0.00\r\n[2026.10.31-04.08.50:221][773]\r\n[2026.10.31-04.08.50:221][773]                                                                                                Class    Count      NumKB      MaxKB   ResExcKB  ResExcDedSysKB  ResExcShrSysKB  ResExcDedVidKB  ResExcShrVidKB     ResExcUnkKB\r\n[2026.10.31-04.08.50:221][773]                                                                                  StaticMeshComponent        1       1.20       1.55       0.00            0.00            0.00            0.00            0.00            0.00\r\n[2026.10.31-04.08.50:221][773]\r\n[2026.10.31-04.08.50:221][773]1 Objects (Total: 0.001M / Max: 0.002M / Res: 0.000M | ResDedSys: 0.000M / ResShrSys: 0.000M / ResDedVid: 0.000M / ResShrVid: 0.000M / ResUnknown: 0.000M)\r\n",
+        "elapsedMilliseconds": 391
+      },
+      "glyphQueries": [
+        {
+          "command": "getall StaticMeshComponent StaticMesh OUTER=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481897",
+          "rpcReply": true,
+          "logOffset": 264744,
+          "logEnd": 264955,
+          "logIdentity": [
+            1078121405,
+            281474978369590
+          ],
+          "log": "[2026.10.31-04.08.50:622][782]0) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481897.LookAtGlyph.StaticMesh = StaticMesh'/Engine/BasicShapes/Cone.Cone'\r\n",
+          "elapsedMilliseconds": 438
+        },
+        {
+          "command": "getall StaticMeshComponent BodyInstance OUTER=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481897",
+          "rpcReply": true,
+          "logOffset": 264955,
+          "logEnd": 267464,
+          "logIdentity": [
+            1078121405,
+            281474978369590
+          ],
+          "log": "[2026.10.31-04.08.51:053][793]0) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481897.LookAtGlyph.BodyInstance = (ObjectType=ECC_WorldStatic,CollisionEnabled=NoCollision,SleepFamily=Normal,DOFMode=Default,bUseCCD=False,bIgnoreAnalyticCollisions=False,bNotifyRigidBodyCollision=False,bSimulatePhysics=False,bOverrideMass=False,bEnableGravity=True,bAutoWeld=True,bStartAwake=True,bGenerateWakeEvents=False,bUpdateMassWhenScaleChanges=False,bLockTranslation=True,bLockRotation=True,bLockXTranslation=False,bLockYTranslation=False,bLockZTranslation=False,bLockXRotation=False,bLockYRotation=False,bLockZRotation=False,bOverrideMaxAngularVelocity=False,bOverrideMaxDepenetrationVelocity=False,bOverrideWalkableSlopeOnInstance=False,bInterpolateWhenSubStepping=True,CollisionProfileName=\"NoCollision\",PositionSolverIterationCount=8,VelocitySolverIterationCount=1,CollisionResponses=(ResponseToChannels=(WorldStatic=ECR_Block,WorldDynamic=ECR_Block,Pawn=ECR_Block,Visibility=ECR_Ignore,Camera=ECR_Ignore,PhysicsBody=ECR_Block,Vehicle=ECR_Block,Destructible=ECR_Block,EngineTraceChannel1=ECR_Ignore,EngineTraceChannel2=ECR_Block,EngineTraceChannel3=ECR_Block,EngineTraceChannel4=ECR_Block,EngineTraceChannel5=ECR_Block,EngineTraceChannel6=ECR_Block,GameTraceChannel1=ECR_Ignore,GameTraceChannel2=ECR_Block,GameTraceChannel3=ECR_Ignore,GameTraceChannel4=ECR_Ignore,GameTraceChannel5=ECR_Ignore,GameTraceChannel6=ECR_Ignore,GameTraceChannel7=ECR_Block,GameTraceChannel8=ECR_Block,GameTraceChannel9=ECR_Block,GameTraceChannel10=ECR_Block,GameTraceChannel11=ECR_Block,GameTraceChannel12=ECR_Block,GameTraceChannel13=ECR_Block,GameTraceChannel14=ECR_Block,GameTraceChannel15=ECR_Block,GameTraceChannel16=ECR_Block,GameTraceChannel17=ECR_Block,GameTraceChannel18=ECR_Block),ResponseArray=((Channel=\"Visibility\",Response=ECR_Ignore),(Channel=\"Camera\",Response=ECR_Ignore),(Channel=\"CarSpawnTrace\",Response=ECR_Ignore))),MaxDepenetrationVelocity=0.000000,MassInKgOverride=100.000000,LinearDamping=0.010000,AngularDamping=0.000000,CustomDOFPlaneNormal=(X=0.000000,Y=0.000000,Z=0.000000),COMNudge=(X=0.000000,Y=0.000000,Z=0.000000),MassScale=1.000000,InertiaTensorScale=(X=1.000000,Y=1.000000,Z=1.000000),WalkableSlopeOverride=(WalkableSlopeBehavior=WalkableSlope_Default,WalkableSlopeAngle=0.000000),PhysMaterialOverride=None,MaxAngularVelocity=3600.000000,CustomSleepThresholdMultiplier=1.000000,StabilizationThresholdMultiplier=1.000000,PhysicsBlendWeight=0.000000)\r\n",
+          "elapsedMilliseconds": 437
+        },
+        {
+          "command": "getall StaticMeshComponent bHiddenInGame OUTER=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481897",
+          "rpcReply": true,
+          "logOffset": 267464,
+          "logEnd": 267641,
+          "logIdentity": [
+            1078121405,
+            281474978369590
+          ],
+          "log": "[2026.10.31-04.08.51:483][801]0) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481897.LookAtGlyph.bHiddenInGame = True\r\n",
+          "elapsedMilliseconds": 422
+        },
+        {
+          "command": "getall StaticMeshComponent bVisible OUTER=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481897",
+          "rpcReply": true,
+          "logOffset": 267641,
+          "logEnd": 267814,
+          "logIdentity": [
+            1078121405,
+            281474978369590
+          ],
+          "log": "[2026.10.31-04.08.51:911][811]0) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481897.LookAtGlyph.bVisible = False\r\n",
+          "elapsedMilliseconds": 375
+        }
+      ],
+      "glyphReview": {
+        "schemaVersion": 1,
+        "actorPath": "/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481897",
+        "componentPath": "/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481897.LookAtGlyph",
+        "properties": {
+          "StaticMesh": "StaticMesh'/Engine/BasicShapes/Cone.Cone'",
+          "BodyInstance": {
+            "objectType": "ECC_WorldStatic",
+            "collisionEnabled": "NoCollision",
+            "collisionProfileName": "NoCollision",
+            "simulatePhysics": false,
+            "autoWeld": true,
+            "notifyRigidBodyCollision": false,
+            "responseToChannels": {
+              "WorldStatic": "ECR_Block",
+              "WorldDynamic": "ECR_Block",
+              "Pawn": "ECR_Block",
+              "Visibility": "ECR_Ignore",
+              "Camera": "ECR_Ignore",
+              "PhysicsBody": "ECR_Block",
+              "Vehicle": "ECR_Block",
+              "Destructible": "ECR_Block",
+              "EngineTraceChannel1": "ECR_Ignore",
+              "EngineTraceChannel2": "ECR_Block",
+              "EngineTraceChannel3": "ECR_Block",
+              "EngineTraceChannel4": "ECR_Block",
+              "EngineTraceChannel5": "ECR_Block",
+              "EngineTraceChannel6": "ECR_Block",
+              "GameTraceChannel1": "ECR_Ignore",
+              "GameTraceChannel2": "ECR_Block",
+              "GameTraceChannel3": "ECR_Ignore",
+              "GameTraceChannel4": "ECR_Ignore",
+              "GameTraceChannel5": "ECR_Ignore",
+              "GameTraceChannel6": "ECR_Ignore",
+              "GameTraceChannel7": "ECR_Block",
+              "GameTraceChannel8": "ECR_Block",
+              "GameTraceChannel9": "ECR_Block",
+              "GameTraceChannel10": "ECR_Block",
+              "GameTraceChannel11": "ECR_Block",
+              "GameTraceChannel12": "ECR_Block",
+              "GameTraceChannel13": "ECR_Block",
+              "GameTraceChannel14": "ECR_Block",
+              "GameTraceChannel15": "ECR_Block",
+              "GameTraceChannel16": "ECR_Block",
+              "GameTraceChannel17": "ECR_Block",
+              "GameTraceChannel18": "ECR_Block"
+            },
+            "raw": "(ObjectType=ECC_WorldStatic,CollisionEnabled=NoCollision,SleepFamily=Normal,DOFMode=Default,bUseCCD=False,bIgnoreAnalyticCollisions=False,bNotifyRigidBodyCollision=False,bSimulatePhysics=False,bOverrideMass=False,bEnableGravity=True,bAutoWeld=True,bStartAwake=True,bGenerateWakeEvents=False,bUpdateMassWhenScaleChanges=False,bLockTranslation=True,bLockRotation=True,bLockXTranslation=False,bLockYTranslation=False,bLockZTranslation=False,bLockXRotation=False,bLockYRotation=False,bLockZRotation=False,bOverrideMaxAngularVelocity=False,bOverrideMaxDepenetrationVelocity=False,bOverrideWalkableSlopeOnInstance=False,bInterpolateWhenSubStepping=True,CollisionProfileName=\"NoCollision\",PositionSolverIterationCount=8,VelocitySolverIterationCount=1,CollisionResponses=(ResponseToChannels=(WorldStatic=ECR_Block,WorldDynamic=ECR_Block,Pawn=ECR_Block,Visibility=ECR_Ignore,Camera=ECR_Ignore,PhysicsBody=ECR_Block,Vehicle=ECR_Block,Destructible=ECR_Block,EngineTraceChannel1=ECR_Ignore,EngineTraceChannel2=ECR_Block,EngineTraceChannel3=ECR_Block,EngineTraceChannel4=ECR_Block,EngineTraceChannel5=ECR_Block,EngineTraceChannel6=ECR_Block,GameTraceChannel1=ECR_Ignore,GameTraceChannel2=ECR_Block,GameTraceChannel3=ECR_Ignore,GameTraceChannel4=ECR_Ignore,GameTraceChannel5=ECR_Ignore,GameTraceChannel6=ECR_Ignore,GameTraceChannel7=ECR_Block,GameTraceChannel8=ECR_Block,GameTraceChannel9=ECR_Block,GameTraceChannel10=ECR_Block,GameTraceChannel11=ECR_Block,GameTraceChannel12=ECR_Block,GameTraceChannel13=ECR_Block,GameTraceChannel14=ECR_Block,GameTraceChannel15=ECR_Block,GameTraceChannel16=ECR_Block,GameTraceChannel17=ECR_Block,GameTraceChannel18=ECR_Block),ResponseArray=((Channel=\"Visibility\",Response=ECR_Ignore),(Channel=\"Camera\",Response=ECR_Ignore),(Channel=\"CarSpawnTrace\",Response=ECR_Ignore))),MaxDepenetrationVelocity=0.000000,MassInKgOverride=100.000000,LinearDamping=0.010000,AngularDamping=0.000000,CustomDOFPlaneNormal=(X=0.000000,Y=0.000000,Z=0.000000),COMNudge=(X=0.000000,Y=0.000000,Z=0.000000),MassScale=1.000000,InertiaTensorScale=(X=1.000000,Y=1.000000,Z=1.000000),WalkableSlopeOverride=(WalkableSlopeBehavior=WalkableSlope_Default,WalkableSlopeAngle=0.000000),PhysMaterialOverride=None,MaxAngularVelocity=3600.000000,CustomSleepThresholdMultiplier=1.000000,StabilizationThresholdMultiplier=1.000000,PhysicsBlendWeight=0.000000)",
+            "underlyingPhysicsShapesVerified": false
+          },
+          "bHiddenInGame": true,
+          "bVisible": false
+        },
+        "excludedFromActiveSimulationEnvelope": true,
+        "reason": "runtime_disabled_debug_glyph",
+        "scope": "runtime_reflected_disabled_debug_glyph_only; inventory_coverage_verified_separately",
+        "underlyingPhysicsShapesVerified": false,
+        "executionEligible": false,
+        "acceptedAsCompletionEvidence": false
+      }
+    },
+    {
+      "camera": "FrontCenterCamera",
+      "className": "ChildActorComponent",
+      "count": 0,
+      "query": {
+        "command": "obj list class=ChildActorComponent INSIDE=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481897",
+        "rpcReply": true,
+        "logOffset": 267814,
+        "logEnd": 268236,
+        "logIdentity": [
+          1078121405,
+          281474978369590
+        ],
+        "log": "[2026.10.31-04.08.52:280][820]Obj List: class=ChildActorComponent INSIDE=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481897\r\n[2026.10.31-04.08.52:280][820]Objects:\r\n[2026.10.31-04.08.52:280][820]\r\n[2026.10.31-04.08.52:285][820]0 Objects (Total: 0.000M / Max: 0.000M / Res: 0.000M | ResDedSys: 0.000M / ResShrSys: 0.000M / ResDedVid: 0.000M / ResShrVid: 0.000M / ResUnknown: 0.000M)\r\n",
+        "elapsedMilliseconds": 437
+      }
+    },
+    {
+      "camera": "FrontLeftCamera",
+      "className": "PrimitiveComponent",
+      "count": 1,
+      "query": {
+        "command": "obj list class=PrimitiveComponent INSIDE=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481906",
+        "rpcReply": true,
+        "logOffset": 268236,
+        "logEnd": 269801,
+        "logIdentity": [
+          1078121405,
+          281474978369590
+        ],
+        "log": "[2026.10.31-04.08.52:710][829]Obj List: class=PrimitiveComponent INSIDE=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481906\r\n[2026.10.31-04.08.52:710][829]Objects:\r\n[2026.10.31-04.08.52:710][829]\r\n[2026.10.31-04.08.52:715][829]                                                                                                                                      Object      NumKB      MaxKB   ResExcKB  ResExcDedSysKB  ResExcShrSysKB  ResExcDedVidKB  ResExcShrVidKB     ResExcUnkKB\r\n[2026.10.31-04.08.52:715][829]                   StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481906.LookAtGlyph       1.20       1.55       0.00            0.00            0.00            0.00            0.00            0.00\r\n[2026.10.31-04.08.52:715][829]\r\n[2026.10.31-04.08.52:715][829]                                                                                                Class    Count      NumKB      MaxKB   ResExcKB  ResExcDedSysKB  ResExcShrSysKB  ResExcDedVidKB  ResExcShrVidKB     ResExcUnkKB\r\n[2026.10.31-04.08.52:715][829]                                                                                  StaticMeshComponent        1       1.20       1.55       0.00            0.00            0.00            0.00            0.00            0.00\r\n[2026.10.31-04.08.52:715][829]\r\n[2026.10.31-04.08.52:715][829]1 Objects (Total: 0.001M / Max: 0.002M / Res: 0.000M | ResDedSys: 0.000M / ResShrSys: 0.000M / ResDedVid: 0.000M / ResShrVid: 0.000M / ResUnknown: 0.000M)\r\n",
+        "elapsedMilliseconds": 438
+      },
+      "glyphQueries": [
+        {
+          "command": "getall StaticMeshComponent StaticMesh OUTER=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481906",
+          "rpcReply": true,
+          "logOffset": 269801,
+          "logEnd": 270012,
+          "logIdentity": [
+            1078121405,
+            281474978369590
+          ],
+          "log": "[2026.10.31-04.08.53:151][840]0) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481906.LookAtGlyph.StaticMesh = StaticMesh'/Engine/BasicShapes/Cone.Cone'\r\n",
+          "elapsedMilliseconds": 422
+        },
+        {
+          "command": "getall StaticMeshComponent BodyInstance OUTER=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481906",
+          "rpcReply": true,
+          "logOffset": 270012,
+          "logEnd": 272521,
+          "logIdentity": [
+            1078121405,
+            281474978369590
+          ],
+          "log": "[2026.10.31-04.08.53:579][851]0) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481906.LookAtGlyph.BodyInstance = (ObjectType=ECC_WorldStatic,CollisionEnabled=NoCollision,SleepFamily=Normal,DOFMode=Default,bUseCCD=False,bIgnoreAnalyticCollisions=False,bNotifyRigidBodyCollision=False,bSimulatePhysics=False,bOverrideMass=False,bEnableGravity=True,bAutoWeld=True,bStartAwake=True,bGenerateWakeEvents=False,bUpdateMassWhenScaleChanges=False,bLockTranslation=True,bLockRotation=True,bLockXTranslation=False,bLockYTranslation=False,bLockZTranslation=False,bLockXRotation=False,bLockYRotation=False,bLockZRotation=False,bOverrideMaxAngularVelocity=False,bOverrideMaxDepenetrationVelocity=False,bOverrideWalkableSlopeOnInstance=False,bInterpolateWhenSubStepping=True,CollisionProfileName=\"NoCollision\",PositionSolverIterationCount=8,VelocitySolverIterationCount=1,CollisionResponses=(ResponseToChannels=(WorldStatic=ECR_Block,WorldDynamic=ECR_Block,Pawn=ECR_Block,Visibility=ECR_Ignore,Camera=ECR_Ignore,PhysicsBody=ECR_Block,Vehicle=ECR_Block,Destructible=ECR_Block,EngineTraceChannel1=ECR_Ignore,EngineTraceChannel2=ECR_Block,EngineTraceChannel3=ECR_Block,EngineTraceChannel4=ECR_Block,EngineTraceChannel5=ECR_Block,EngineTraceChannel6=ECR_Block,GameTraceChannel1=ECR_Ignore,GameTraceChannel2=ECR_Block,GameTraceChannel3=ECR_Ignore,GameTraceChannel4=ECR_Ignore,GameTraceChannel5=ECR_Ignore,GameTraceChannel6=ECR_Ignore,GameTraceChannel7=ECR_Block,GameTraceChannel8=ECR_Block,GameTraceChannel9=ECR_Block,GameTraceChannel10=ECR_Block,GameTraceChannel11=ECR_Block,GameTraceChannel12=ECR_Block,GameTraceChannel13=ECR_Block,GameTraceChannel14=ECR_Block,GameTraceChannel15=ECR_Block,GameTraceChannel16=ECR_Block,GameTraceChannel17=ECR_Block,GameTraceChannel18=ECR_Block),ResponseArray=((Channel=\"Visibility\",Response=ECR_Ignore),(Channel=\"Camera\",Response=ECR_Ignore),(Channel=\"CarSpawnTrace\",Response=ECR_Ignore))),MaxDepenetrationVelocity=0.000000,MassInKgOverride=100.000000,LinearDamping=0.010000,AngularDamping=0.000000,CustomDOFPlaneNormal=(X=0.000000,Y=0.000000,Z=0.000000),COMNudge=(X=0.000000,Y=0.000000,Z=0.000000),MassScale=1.000000,InertiaTensorScale=(X=1.000000,Y=1.000000,Z=1.000000),WalkableSlopeOverride=(WalkableSlopeBehavior=WalkableSlope_Default,WalkableSlopeAngle=0.000000),PhysMaterialOverride=None,MaxAngularVelocity=3600.000000,CustomSleepThresholdMultiplier=1.000000,StabilizationThresholdMultiplier=1.000000,PhysicsBlendWeight=0.000000)\r\n",
+          "elapsedMilliseconds": 375
+        },
+        {
+          "command": "getall StaticMeshComponent bHiddenInGame OUTER=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481906",
+          "rpcReply": true,
+          "logOffset": 272521,
+          "logEnd": 272698,
+          "logIdentity": [
+            1078121405,
+            281474978369590
+          ],
+          "log": "[2026.10.31-04.08.53:948][860]0) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481906.LookAtGlyph.bHiddenInGame = True\r\n",
+          "elapsedMilliseconds": 484
+        },
+        {
+          "command": "getall StaticMeshComponent bVisible OUTER=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481906",
+          "rpcReply": true,
+          "logOffset": 272698,
+          "logEnd": 272871,
+          "logIdentity": [
+            1078121405,
+            281474978369590
+          ],
+          "log": "[2026.10.31-04.08.54:449][872]0) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481906.LookAtGlyph.bVisible = False\r\n",
+          "elapsedMilliseconds": 375
+        }
+      ],
+      "glyphReview": {
+        "schemaVersion": 1,
+        "actorPath": "/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481906",
+        "componentPath": "/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481906.LookAtGlyph",
+        "properties": {
+          "StaticMesh": "StaticMesh'/Engine/BasicShapes/Cone.Cone'",
+          "BodyInstance": {
+            "objectType": "ECC_WorldStatic",
+            "collisionEnabled": "NoCollision",
+            "collisionProfileName": "NoCollision",
+            "simulatePhysics": false,
+            "autoWeld": true,
+            "notifyRigidBodyCollision": false,
+            "responseToChannels": {
+              "WorldStatic": "ECR_Block",
+              "WorldDynamic": "ECR_Block",
+              "Pawn": "ECR_Block",
+              "Visibility": "ECR_Ignore",
+              "Camera": "ECR_Ignore",
+              "PhysicsBody": "ECR_Block",
+              "Vehicle": "ECR_Block",
+              "Destructible": "ECR_Block",
+              "EngineTraceChannel1": "ECR_Ignore",
+              "EngineTraceChannel2": "ECR_Block",
+              "EngineTraceChannel3": "ECR_Block",
+              "EngineTraceChannel4": "ECR_Block",
+              "EngineTraceChannel5": "ECR_Block",
+              "EngineTraceChannel6": "ECR_Block",
+              "GameTraceChannel1": "ECR_Ignore",
+              "GameTraceChannel2": "ECR_Block",
+              "GameTraceChannel3": "ECR_Ignore",
+              "GameTraceChannel4": "ECR_Ignore",
+              "GameTraceChannel5": "ECR_Ignore",
+              "GameTraceChannel6": "ECR_Ignore",
+              "GameTraceChannel7": "ECR_Block",
+              "GameTraceChannel8": "ECR_Block",
+              "GameTraceChannel9": "ECR_Block",
+              "GameTraceChannel10": "ECR_Block",
+              "GameTraceChannel11": "ECR_Block",
+              "GameTraceChannel12": "ECR_Block",
+              "GameTraceChannel13": "ECR_Block",
+              "GameTraceChannel14": "ECR_Block",
+              "GameTraceChannel15": "ECR_Block",
+              "GameTraceChannel16": "ECR_Block",
+              "GameTraceChannel17": "ECR_Block",
+              "GameTraceChannel18": "ECR_Block"
+            },
+            "raw": "(ObjectType=ECC_WorldStatic,CollisionEnabled=NoCollision,SleepFamily=Normal,DOFMode=Default,bUseCCD=False,bIgnoreAnalyticCollisions=False,bNotifyRigidBodyCollision=False,bSimulatePhysics=False,bOverrideMass=False,bEnableGravity=True,bAutoWeld=True,bStartAwake=True,bGenerateWakeEvents=False,bUpdateMassWhenScaleChanges=False,bLockTranslation=True,bLockRotation=True,bLockXTranslation=False,bLockYTranslation=False,bLockZTranslation=False,bLockXRotation=False,bLockYRotation=False,bLockZRotation=False,bOverrideMaxAngularVelocity=False,bOverrideMaxDepenetrationVelocity=False,bOverrideWalkableSlopeOnInstance=False,bInterpolateWhenSubStepping=True,CollisionProfileName=\"NoCollision\",PositionSolverIterationCount=8,VelocitySolverIterationCount=1,CollisionResponses=(ResponseToChannels=(WorldStatic=ECR_Block,WorldDynamic=ECR_Block,Pawn=ECR_Block,Visibility=ECR_Ignore,Camera=ECR_Ignore,PhysicsBody=ECR_Block,Vehicle=ECR_Block,Destructible=ECR_Block,EngineTraceChannel1=ECR_Ignore,EngineTraceChannel2=ECR_Block,EngineTraceChannel3=ECR_Block,EngineTraceChannel4=ECR_Block,EngineTraceChannel5=ECR_Block,EngineTraceChannel6=ECR_Block,GameTraceChannel1=ECR_Ignore,GameTraceChannel2=ECR_Block,GameTraceChannel3=ECR_Ignore,GameTraceChannel4=ECR_Ignore,GameTraceChannel5=ECR_Ignore,GameTraceChannel6=ECR_Ignore,GameTraceChannel7=ECR_Block,GameTraceChannel8=ECR_Block,GameTraceChannel9=ECR_Block,GameTraceChannel10=ECR_Block,GameTraceChannel11=ECR_Block,GameTraceChannel12=ECR_Block,GameTraceChannel13=ECR_Block,GameTraceChannel14=ECR_Block,GameTraceChannel15=ECR_Block,GameTraceChannel16=ECR_Block,GameTraceChannel17=ECR_Block,GameTraceChannel18=ECR_Block),ResponseArray=((Channel=\"Visibility\",Response=ECR_Ignore),(Channel=\"Camera\",Response=ECR_Ignore),(Channel=\"CarSpawnTrace\",Response=ECR_Ignore))),MaxDepenetrationVelocity=0.000000,MassInKgOverride=100.000000,LinearDamping=0.010000,AngularDamping=0.000000,CustomDOFPlaneNormal=(X=0.000000,Y=0.000000,Z=0.000000),COMNudge=(X=0.000000,Y=0.000000,Z=0.000000),MassScale=1.000000,InertiaTensorScale=(X=1.000000,Y=1.000000,Z=1.000000),WalkableSlopeOverride=(WalkableSlopeBehavior=WalkableSlope_Default,WalkableSlopeAngle=0.000000),PhysMaterialOverride=None,MaxAngularVelocity=3600.000000,CustomSleepThresholdMultiplier=1.000000,StabilizationThresholdMultiplier=1.000000,PhysicsBlendWeight=0.000000)",
+            "underlyingPhysicsShapesVerified": false
+          },
+          "bHiddenInGame": true,
+          "bVisible": false
+        },
+        "excludedFromActiveSimulationEnvelope": true,
+        "reason": "runtime_disabled_debug_glyph",
+        "scope": "runtime_reflected_disabled_debug_glyph_only; inventory_coverage_verified_separately",
+        "underlyingPhysicsShapesVerified": false,
+        "executionEligible": false,
+        "acceptedAsCompletionEvidence": false
+      }
+    },
+    {
+      "camera": "FrontLeftCamera",
+      "className": "ChildActorComponent",
+      "count": 0,
+      "query": {
+        "command": "obj list class=ChildActorComponent INSIDE=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481906",
+        "rpcReply": true,
+        "logOffset": 272871,
+        "logEnd": 273293,
+        "logIdentity": [
+          1078121405,
+          281474978369590
+        ],
+        "log": "[2026.10.31-04.08.54:831][881]Obj List: class=ChildActorComponent INSIDE=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481906\r\n[2026.10.31-04.08.54:831][881]Objects:\r\n[2026.10.31-04.08.54:831][881]\r\n[2026.10.31-04.08.54:836][881]0 Objects (Total: 0.000M / Max: 0.000M / Res: 0.000M | ResDedSys: 0.000M / ResShrSys: 0.000M / ResDedVid: 0.000M / ResShrVid: 0.000M / ResUnknown: 0.000M)\r\n",
+        "elapsedMilliseconds": 375
+      }
+    },
+    {
+      "camera": "FrontRightCamera",
+      "className": "PrimitiveComponent",
+      "count": 1,
+      "query": {
+        "command": "obj list class=PrimitiveComponent INSIDE=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481915",
+        "rpcReply": true,
+        "logOffset": 273293,
+        "logEnd": 274858,
+        "logIdentity": [
+          1078121405,
+          281474978369590
+        ],
+        "log": "[2026.10.31-04.08.55:197][890]Obj List: class=PrimitiveComponent INSIDE=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481915\r\n[2026.10.31-04.08.55:197][890]Objects:\r\n[2026.10.31-04.08.55:197][890]\r\n[2026.10.31-04.08.55:202][890]                                                                                                                                      Object      NumKB      MaxKB   ResExcKB  ResExcDedSysKB  ResExcShrSysKB  ResExcDedVidKB  ResExcShrVidKB     ResExcUnkKB\r\n[2026.10.31-04.08.55:202][890]                   StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481915.LookAtGlyph       1.20       1.55       0.00            0.00            0.00            0.00            0.00            0.00\r\n[2026.10.31-04.08.55:202][890]\r\n[2026.10.31-04.08.55:202][890]                                                                                                Class    Count      NumKB      MaxKB   ResExcKB  ResExcDedSysKB  ResExcShrSysKB  ResExcDedVidKB  ResExcShrVidKB     ResExcUnkKB\r\n[2026.10.31-04.08.55:202][890]                                                                                  StaticMeshComponent        1       1.20       1.55       0.00            0.00            0.00            0.00            0.00            0.00\r\n[2026.10.31-04.08.55:202][890]\r\n[2026.10.31-04.08.55:202][890]1 Objects (Total: 0.001M / Max: 0.002M / Res: 0.000M | ResDedSys: 0.000M / ResShrSys: 0.000M / ResDedVid: 0.000M / ResShrVid: 0.000M / ResUnknown: 0.000M)\r\n",
+        "elapsedMilliseconds": 422
+      },
+      "glyphQueries": [
+        {
+          "command": "getall StaticMeshComponent StaticMesh OUTER=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481915",
+          "rpcReply": true,
+          "logOffset": 274858,
+          "logEnd": 275069,
+          "logIdentity": [
+            1078121405,
+            281474978369590
+          ],
+          "log": "[2026.10.31-04.08.55:635][900]0) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481915.LookAtGlyph.StaticMesh = StaticMesh'/Engine/BasicShapes/Cone.Cone'\r\n",
+          "elapsedMilliseconds": 422
+        },
+        {
+          "command": "getall StaticMeshComponent BodyInstance OUTER=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481915",
+          "rpcReply": true,
+          "logOffset": 275069,
+          "logEnd": 277578,
+          "logIdentity": [
+            1078121405,
+            281474978369590
+          ],
+          "log": "[2026.10.31-04.08.56:073][911]0) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481915.LookAtGlyph.BodyInstance = (ObjectType=ECC_WorldStatic,CollisionEnabled=NoCollision,SleepFamily=Normal,DOFMode=Default,bUseCCD=False,bIgnoreAnalyticCollisions=False,bNotifyRigidBodyCollision=False,bSimulatePhysics=False,bOverrideMass=False,bEnableGravity=True,bAutoWeld=True,bStartAwake=True,bGenerateWakeEvents=False,bUpdateMassWhenScaleChanges=False,bLockTranslation=True,bLockRotation=True,bLockXTranslation=False,bLockYTranslation=False,bLockZTranslation=False,bLockXRotation=False,bLockYRotation=False,bLockZRotation=False,bOverrideMaxAngularVelocity=False,bOverrideMaxDepenetrationVelocity=False,bOverrideWalkableSlopeOnInstance=False,bInterpolateWhenSubStepping=True,CollisionProfileName=\"NoCollision\",PositionSolverIterationCount=8,VelocitySolverIterationCount=1,CollisionResponses=(ResponseToChannels=(WorldStatic=ECR_Block,WorldDynamic=ECR_Block,Pawn=ECR_Block,Visibility=ECR_Ignore,Camera=ECR_Ignore,PhysicsBody=ECR_Block,Vehicle=ECR_Block,Destructible=ECR_Block,EngineTraceChannel1=ECR_Ignore,EngineTraceChannel2=ECR_Block,EngineTraceChannel3=ECR_Block,EngineTraceChannel4=ECR_Block,EngineTraceChannel5=ECR_Block,EngineTraceChannel6=ECR_Block,GameTraceChannel1=ECR_Ignore,GameTraceChannel2=ECR_Block,GameTraceChannel3=ECR_Ignore,GameTraceChannel4=ECR_Ignore,GameTraceChannel5=ECR_Ignore,GameTraceChannel6=ECR_Ignore,GameTraceChannel7=ECR_Block,GameTraceChannel8=ECR_Block,GameTraceChannel9=ECR_Block,GameTraceChannel10=ECR_Block,GameTraceChannel11=ECR_Block,GameTraceChannel12=ECR_Block,GameTraceChannel13=ECR_Block,GameTraceChannel14=ECR_Block,GameTraceChannel15=ECR_Block,GameTraceChannel16=ECR_Block,GameTraceChannel17=ECR_Block,GameTraceChannel18=ECR_Block),ResponseArray=((Channel=\"Visibility\",Response=ECR_Ignore),(Channel=\"Camera\",Response=ECR_Ignore),(Channel=\"CarSpawnTrace\",Response=ECR_Ignore))),MaxDepenetrationVelocity=0.000000,MassInKgOverride=100.000000,LinearDamping=0.010000,AngularDamping=0.000000,CustomDOFPlaneNormal=(X=0.000000,Y=0.000000,Z=0.000000),COMNudge=(X=0.000000,Y=0.000000,Z=0.000000),MassScale=1.000000,InertiaTensorScale=(X=1.000000,Y=1.000000,Z=1.000000),WalkableSlopeOverride=(WalkableSlopeBehavior=WalkableSlope_Default,WalkableSlopeAngle=0.000000),PhysMaterialOverride=None,MaxAngularVelocity=3600.000000,CustomSleepThresholdMultiplier=1.000000,StabilizationThresholdMultiplier=1.000000,PhysicsBlendWeight=0.000000)\r\n",
+          "elapsedMilliseconds": 391
+        },
+        {
+          "command": "getall StaticMeshComponent bHiddenInGame OUTER=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481915",
+          "rpcReply": true,
+          "logOffset": 277578,
+          "logEnd": 277755,
+          "logIdentity": [
+            1078121405,
+            281474978369590
+          ],
+          "log": "[2026.10.31-04.08.56:456][922]0) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481915.LookAtGlyph.bHiddenInGame = True\r\n",
+          "elapsedMilliseconds": 437
+        },
+        {
+          "command": "getall StaticMeshComponent bVisible OUTER=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481915",
+          "rpcReply": true,
+          "logOffset": 277755,
+          "logEnd": 277928,
+          "logIdentity": [
+            1078121405,
+            281474978369590
+          ],
+          "log": "[2026.10.31-04.08.56:890][934]0) StaticMeshComponent /Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481915.LookAtGlyph.bVisible = False\r\n",
+          "elapsedMilliseconds": 485
+        }
+      ],
+      "glyphReview": {
+        "schemaVersion": 1,
+        "actorPath": "/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481915",
+        "componentPath": "/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481915.LookAtGlyph",
+        "properties": {
+          "StaticMesh": "StaticMesh'/Engine/BasicShapes/Cone.Cone'",
+          "BodyInstance": {
+            "objectType": "ECC_WorldStatic",
+            "collisionEnabled": "NoCollision",
+            "collisionProfileName": "NoCollision",
+            "simulatePhysics": false,
+            "autoWeld": true,
+            "notifyRigidBodyCollision": false,
+            "responseToChannels": {
+              "WorldStatic": "ECR_Block",
+              "WorldDynamic": "ECR_Block",
+              "Pawn": "ECR_Block",
+              "Visibility": "ECR_Ignore",
+              "Camera": "ECR_Ignore",
+              "PhysicsBody": "ECR_Block",
+              "Vehicle": "ECR_Block",
+              "Destructible": "ECR_Block",
+              "EngineTraceChannel1": "ECR_Ignore",
+              "EngineTraceChannel2": "ECR_Block",
+              "EngineTraceChannel3": "ECR_Block",
+              "EngineTraceChannel4": "ECR_Block",
+              "EngineTraceChannel5": "ECR_Block",
+              "EngineTraceChannel6": "ECR_Block",
+              "GameTraceChannel1": "ECR_Ignore",
+              "GameTraceChannel2": "ECR_Block",
+              "GameTraceChannel3": "ECR_Ignore",
+              "GameTraceChannel4": "ECR_Ignore",
+              "GameTraceChannel5": "ECR_Ignore",
+              "GameTraceChannel6": "ECR_Ignore",
+              "GameTraceChannel7": "ECR_Block",
+              "GameTraceChannel8": "ECR_Block",
+              "GameTraceChannel9": "ECR_Block",
+              "GameTraceChannel10": "ECR_Block",
+              "GameTraceChannel11": "ECR_Block",
+              "GameTraceChannel12": "ECR_Block",
+              "GameTraceChannel13": "ECR_Block",
+              "GameTraceChannel14": "ECR_Block",
+              "GameTraceChannel15": "ECR_Block",
+              "GameTraceChannel16": "ECR_Block",
+              "GameTraceChannel17": "ECR_Block",
+              "GameTraceChannel18": "ECR_Block"
+            },
+            "raw": "(ObjectType=ECC_WorldStatic,CollisionEnabled=NoCollision,SleepFamily=Normal,DOFMode=Default,bUseCCD=False,bIgnoreAnalyticCollisions=False,bNotifyRigidBodyCollision=False,bSimulatePhysics=False,bOverrideMass=False,bEnableGravity=True,bAutoWeld=True,bStartAwake=True,bGenerateWakeEvents=False,bUpdateMassWhenScaleChanges=False,bLockTranslation=True,bLockRotation=True,bLockXTranslation=False,bLockYTranslation=False,bLockZTranslation=False,bLockXRotation=False,bLockYRotation=False,bLockZRotation=False,bOverrideMaxAngularVelocity=False,bOverrideMaxDepenetrationVelocity=False,bOverrideWalkableSlopeOnInstance=False,bInterpolateWhenSubStepping=True,CollisionProfileName=\"NoCollision\",PositionSolverIterationCount=8,VelocitySolverIterationCount=1,CollisionResponses=(ResponseToChannels=(WorldStatic=ECR_Block,WorldDynamic=ECR_Block,Pawn=ECR_Block,Visibility=ECR_Ignore,Camera=ECR_Ignore,PhysicsBody=ECR_Block,Vehicle=ECR_Block,Destructible=ECR_Block,EngineTraceChannel1=ECR_Ignore,EngineTraceChannel2=ECR_Block,EngineTraceChannel3=ECR_Block,EngineTraceChannel4=ECR_Block,EngineTraceChannel5=ECR_Block,EngineTraceChannel6=ECR_Block,GameTraceChannel1=ECR_Ignore,GameTraceChannel2=ECR_Block,GameTraceChannel3=ECR_Ignore,GameTraceChannel4=ECR_Ignore,GameTraceChannel5=ECR_Ignore,GameTraceChannel6=ECR_Ignore,GameTraceChannel7=ECR_Block,GameTraceChannel8=ECR_Block,GameTraceChannel9=ECR_Block,GameTraceChannel10=ECR_Block,GameTraceChannel11=ECR_Block,GameTraceChannel12=ECR_Block,GameTraceChannel13=ECR_Block,GameTraceChannel14=ECR_Block,GameTraceChannel15=ECR_Block,GameTraceChannel16=ECR_Block,GameTraceChannel17=ECR_Block,GameTraceChannel18=ECR_Block),ResponseArray=((Channel=\"Visibility\",Response=ECR_Ignore),(Channel=\"Camera\",Response=ECR_Ignore),(Channel=\"CarSpawnTrace\",Response=ECR_Ignore))),MaxDepenetrationVelocity=0.000000,MassInKgOverride=100.000000,LinearDamping=0.010000,AngularDamping=0.000000,CustomDOFPlaneNormal=(X=0.000000,Y=0.000000,Z=0.000000),COMNudge=(X=0.000000,Y=0.000000,Z=0.000000),MassScale=1.000000,InertiaTensorScale=(X=1.000000,Y=1.000000,Z=1.000000),WalkableSlopeOverride=(WalkableSlopeBehavior=WalkableSlope_Default,WalkableSlopeAngle=0.000000),PhysMaterialOverride=None,MaxAngularVelocity=3600.000000,CustomSleepThresholdMultiplier=1.000000,StabilizationThresholdMultiplier=1.000000,PhysicsBlendWeight=0.000000)",
+            "underlyingPhysicsShapesVerified": false
+          },
+          "bHiddenInGame": true,
+          "bVisible": false
+        },
+        "excludedFromActiveSimulationEnvelope": true,
+        "reason": "runtime_disabled_debug_glyph",
+        "scope": "runtime_reflected_disabled_debug_glyph_only; inventory_coverage_verified_separately",
+        "underlyingPhysicsShapesVerified": false,
+        "executionEligible": false,
+        "acceptedAsCompletionEvidence": false
+      }
+    },
+    {
+      "camera": "FrontRightCamera",
+      "className": "ChildActorComponent",
+      "count": 0,
+      "query": {
+        "command": "obj list class=ChildActorComponent INSIDE=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481915",
+        "rpcReply": true,
+        "logOffset": 277928,
+        "logEnd": 278350,
+        "logIdentity": [
+          1078121405,
+          281474978369590
+        ],
+        "log": "[2026.10.31-04.08.57:385][946]Obj List: class=ChildActorComponent INSIDE=/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481915\r\n[2026.10.31-04.08.57:385][946]Objects:\r\n[2026.10.31-04.08.57:385][946]\r\n[2026.10.31-04.08.57:389][946]0 Objects (Total: 0.000M / Max: 0.000M / Res: 0.000M | ResDedSys: 0.000M / ResShrSys: 0.000M / ResDedVid: 0.000M / ResShrVid: 0.000M / ResUnknown: 0.000M)\r\n",
+        "elapsedMilliseconds": 390
+      }
+    }
+  ],
+  "scope": "reflected_child_actor_outer_chains_only",
+  "consoleRequests": 30,
+  "arbitraryAttachedActorsVerified": false,
+  "executionEligible": false
+}

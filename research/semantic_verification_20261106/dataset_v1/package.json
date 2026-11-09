@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0",
+  "createdAt": "2026-11-06T12:05:00.605287+00:00",
+  "targetSpecHash": "e63a11502542602c5a55548343ea3aa4e8b3f2a08839b00861c6afe1ff6c2ff0",
+  "partitionHash": "fe3ed25951aa8bccd78925c08ba8863fe4b0f470165b5a0028877fdda91e4057",
+  "referenceHash": "5366d6d55d14b1a0e0dff4fc2f3d1839f3d236e45a00c0008d323c8789515472",
+  "rows": 74,
+  "pendingConditions": 222,
+  "offlineOnly": true,
+  "acceptedAsCompletionEvidence": false,
+  "thresholdSelection": "not_started_no_approved_calibration_partition",
+  "sourceInventorySha256": "9e18aa38d905c89f98fdf42173696530607991ae0bb9b12940203280881c3920",
+  "files": {
+    "target_spec.json": "5ccfdfd61cae815bacee38565d465a1bc3d527346a3a476714962abd88093061",
+    "manifest.json": "edbf6dc296f59ec65510697858e33c58a195468d3f29f6d9cbfd4030094d2bbe",
+    "labels_pending.json": "5cd3c39f7d94c9002fd55f85444b08ad3efe57580cbca1983e0ea9df0c44114a",
+    "source_index.json": "2313942ab83c4ad4b1b12fee810a3beff3e6048c8a0fef4e923e511aa2aefae8",
+    "source_files.json": "88b19da33ffe3e788a8cf32963cdb6f510a2066c439298a5c9944ab83dca6753",
+    "partition_audit.json": "8ade0187a5b85bb66045bc47d89e1ac82bbf1568185630c2f1971833e427a4d7",
+    "label_audit.json": "0ae18c6f0887ce28c5843f16a63c194dfd82962ae36029470f970fc6ac551e54",
+    "historical_diagnostics.json": "fe8e89d2342c495ab1be46fe23bc525920cfb3a28b231809a549aae51d0663bd"
+  }
+}

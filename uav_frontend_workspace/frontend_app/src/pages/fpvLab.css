@@ -1,0 +1,162 @@
+.fpv-lab { --fpv-bg:#11161b; --fpv-surface:#182028; --fpv-border:#303c47; --fpv-control:#536575; --fpv-text:#e7edf3; --fpv-muted:#9cabb9; --fpv-blue:#91bde9; min-height:100dvh; background:var(--fpv-bg); color:var(--fpv-text); font-family:'Segoe UI','Microsoft YaHei UI','PingFang SC',sans-serif; font-size:13px; line-height:1.6; isolation:isolate; }
+body:has(.fpv-lab) { background:#11161b; }
+body:has(.fpv-lab)::before,body:has(.fpv-lab)::after { display:none; }
+.fpv-lab * { box-sizing:border-box; }
+.fpv-lab :where(h1,h2,h3,p) { margin:0; }
+.fpv-lab :where(h1,h2,h3) { font-family:inherit; color:var(--fpv-text); letter-spacing:0; background:none; -webkit-text-fill-color:currentColor; }
+.fpv-lab :where(button,input,select) { font:inherit; }
+.fpv-lab :where(button,select,a,input) { -webkit-tap-highlight-color:transparent; }
+.fpv-lab :where(button,a,select,input):focus-visible { outline:2px solid #c0ddfa; outline-offset:3px; }
+.fpv-lab button { cursor:pointer; border:1px solid var(--fpv-control); border-radius:6px; background:transparent; color:var(--fpv-text); min-height:40px; transition:background-color 120ms ease,border-color 120ms ease; }
+.fpv-lab button:hover { background:#24313d; }
+.fpv-lab button:disabled { cursor:not-allowed; opacity:.5; }
+.fpv-lab a { color:var(--fpv-blue); text-decoration:none; }
+.fpv-topbar { height:72px; padding:0 36px; display:flex; align-items:center; justify-content:space-between; gap:16px; border-bottom:1px solid var(--fpv-border); }
+.fpv-brand,.fpv-header-actions,.fpv-header-actions a { display:flex; align-items:center; gap:12px; }
+.fpv-brand strong { font-size:16px; letter-spacing:.12em; font-weight:650; }
+.fpv-brand > span:last-child { color:var(--fpv-muted); }
+.fpv-brand-mark { color:var(--fpv-blue); display:flex; }
+.fpv-brand-divider { height:19px; width:1px; margin:0 4px; background:var(--fpv-border); }
+.fpv-header-actions { gap:24px; font-size:12px; }
+.fpv-header-actions a { min-height:44px; gap:6px; }
+.fpv-connection { display:flex; align-items:center; gap:7px; color:var(--fpv-muted); }
+.fpv-connection i { width:6px; height:6px; border-radius:50%; background:#9b8a71; }
+.fpv-connection.is-connected i { background:#9cc7b1; }
+.fpv-workspace { max-width:1760px; margin:auto; padding:32px 36px 0; }
+.fpv-page-heading { display:flex; align-items:center; justify-content:space-between; gap:20px; margin-bottom:28px; }
+.fpv-eyebrow { font-size:10px; letter-spacing:.14em; color:var(--fpv-blue); margin-bottom:7px!important; }
+.fpv-page-heading h1 { font-size:25px; font-weight:600; line-height:1.45; margin-bottom:8px; }
+.fpv-page-heading p:last-child { color:var(--fpv-muted); }
+.fpv-layout { display:grid; grid-template-columns:260px minmax(400px,1fr) 234px; gap:28px; align-items:start; }
+.fpv-section-title { display:flex; justify-content:space-between; align-items:center; gap:12px; }
+.fpv-section-title h2 { font-size:14px; font-weight:600; }
+.fpv-section-title > span { font-size:11px; font-variant-numeric:tabular-nums; color:#708496; }
+.fpv-sidebar { padding-right:24px; border-right:1px solid var(--fpv-border); }
+.fpv-sidebar form { display:grid; gap:17px; }
+.fpv-sidebar .fpv-section-title { margin-bottom:3px; }
+.fpv-field { display:flex; flex-direction:column; gap:7px; min-width:0; color:#b6c2ce; }
+.fpv-field > span { font-size:12px; }
+.fpv-field input:not([type=range]),.fpv-field select,.fpv-comparison-select select { border:1px solid var(--fpv-control); background:#151c23; color:var(--fpv-text); min-height:40px; border-radius:5px; padding:7px 9px; width:100%; }
+.fpv-field select { padding-right:4px; }
+.fpv-field-help { color:var(--fpv-muted); font-size:12px; line-height:1.7; }
+.fpv-form-pair { display:grid; grid-template-columns:1fr 1fr; gap:13px 12px; }
+.fpv-form-divider { border-top:1px solid var(--fpv-border); margin:1px 0 -3px; }
+.fpv-sidebar h3 { font-size:12px; font-weight:600; }
+.fpv-slider > span { display:flex; justify-content:space-between; }
+.fpv-slider strong { color:var(--fpv-text); font-weight:500; font-variant-numeric:tabular-nums; }
+.fpv-lab input[type=range] { width:100%; accent-color:var(--fpv-blue); min-height:20px; margin:0; cursor:pointer; }
+.fpv-slider small { display:flex; justify-content:space-between; color:#7f909f; font-size:10px; margin-top:-4px; }
+.fpv-check { display:flex; gap:9px; align-items:center; min-height:32px; color:#b9c6d1; font-size:12px; }
+.fpv-check input { accent-color:var(--fpv-blue); width:15px; height:15px; }
+.fpv-primary { display:flex; align-items:center; justify-content:center; gap:10px; background:var(--fpv-blue)!important; color:#111a23!important; border-color:var(--fpv-blue)!important; font-weight:600!important; min-height:44px!important; }
+.fpv-primary > svg:last-child { margin-left:auto; }
+.fpv-primary > svg:first-child { margin-right:auto; }
+.fpv-primary:hover { background:#b1d1f0!important; }
+.fpv-reset { min-height:30px!important; border:0!important; font-size:12px!important; color:var(--fpv-muted)!important; display:flex; align-items:center; justify-content:center; gap:7px; margin-top:-10px; }
+.fpv-scope { border-top:1px solid var(--fpv-border); padding-top:18px; margin-top:22px; }
+.fpv-scope h3 { font-size:12px; margin-bottom:7px; color:#b9c7d3; }
+.fpv-scope p { color:var(--fpv-muted); font-size:12px; }
+.fpv-import { border-top:1px solid var(--fpv-border); margin-top:22px; padding-top:5px; }
+.fpv-import > summary { cursor:pointer; min-height:44px; align-content:center; color:var(--fpv-blue); font-size:12px; }
+.fpv-import > form { margin-top:12px; }
+.fpv-import input[type=file] { font-size:10px!important; max-width:100%; padding:8px 5px!important; }
+.fpv-import input[type=file]::file-selector-button { font:inherit; color:#d1deea; background:#2a3947; border:0; padding:5px; border-radius:3px; margin-right:5px; }
+.fpv-dataset-content { display:grid; gap:12px; padding-top:10px; }
+.fpv-dataset-content svg { width:100%; background:#151e26; border:1px solid var(--fpv-border); border-radius:5px; }
+.fpv-dataset-content dl { display:grid; gap:5px; margin:0; font-size:11px; }
+.fpv-dataset-content dl > div { display:grid; grid-template-columns:65px minmax(0,1fr); gap:10px; }
+.fpv-dataset-content dt { color:#8da1b1; }.fpv-dataset-content dd { margin:0; color:#bccbd7; overflow-wrap:anywhere; }
+.fpv-dataset-content a { display:flex; align-items:center; gap:6px; font-size:11px; min-height:36px; }
+.fpv-dataset-content .fpv-field-help { font-size:11px; }
+.fpv-dataset-error { display:grid; gap:9px; color:#e1afa5; font-size:11px; }
+.fpv-dataset-error button { font-size:11px; }
+.fpv-main { min-width:0; }
+.fpv-plot-heading { display:flex; justify-content:space-between; align-items:start; gap:16px; }
+.fpv-plot-heading > div { flex:1; }
+.fpv-plot-heading .fpv-section-title { justify-content:start; }
+.fpv-plot-heading p { color:var(--fpv-muted); font-size:12px; margin-top:6px; }
+.fpv-state { white-space:nowrap; font-size:11px; color:#a0afbd; }
+.fpv-state--completed { color:#a1cdb6; }.fpv-state--failed { color:#e4a398; }.fpv-state--running,.fpv-state--queued { color:#adcbeb; }
+.fpv-plot-legend { display:flex; align-items:center; gap:17px; font-size:11px; color:var(--fpv-muted); margin:23px 0 12px; }
+.fpv-plot-legend span { display:flex; align-items:center; gap:6px; }
+.fpv-plot-legend i { width:14px; height:2px; background:var(--fpv-blue); display:block; }
+.fpv-plot-legend .is-reference { background:none; border-top:2px dashed #9aabb9; }
+.fpv-plot-legend .is-comparison { background:#d9b783; }
+.fpv-legend-right { margin-left:auto; color:#8295a4; }
+.fpv-trajectory { display:block; width:100%; aspect-ratio:730 / 360; border:1px solid var(--fpv-border); border-radius:7px; background:#131b22; }
+.fpv-empty-plot { border:1px dashed #3a4b5a; border-radius:7px; min-height:330px; display:flex; align-items:center; justify-content:center; flex-direction:column; gap:12px; color:#a2b9ca; text-align:center; padding:32px; }
+.fpv-empty-plot strong { margin-top:2px; color:#d0dce5; font-weight:500; font-size:15px; }
+.fpv-empty-plot p { color:var(--fpv-muted); font-size:12px; max-width:34ch; }
+.fpv-playback { display:flex; align-items:center; gap:12px; padding:14px 0; border-bottom:1px solid var(--fpv-border); }
+.fpv-playback > label { flex:1; }
+.fpv-icon-button { display:inline-flex; align-items:center; justify-content:center; width:40px; min-width:40px; padding:0; }
+.fpv-playback .fpv-icon-button { border:0; }
+.fpv-playback time { min-width:100px; text-align:right; font-size:12px; font-variant-numeric:tabular-nums; }
+.fpv-playback time span { color:var(--fpv-muted); }
+.fpv-current-values { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; padding:16px 0 7px; }
+.fpv-current-values > span { display:grid; gap:3px; color:var(--fpv-muted); font-size:11px; }
+.fpv-current-values strong { font-size:13px; color:#d8e3ec; font-weight:500; font-variant-numeric:tabular-nums; }
+.fpv-association { display:grid; grid-template-columns:1fr 1fr; gap:12px 24px; padding:14px 0; }
+.fpv-association > span { display:grid; gap:3px; font-size:11px; color:var(--fpv-muted); }
+.fpv-association strong { color:#c5d3df; font-size:12px; font-weight:500; font-variant-numeric:tabular-nums; }
+.fpv-error-chart { display:block; width:100%; margin-bottom:8px; cursor:crosshair; }
+.fpv-compare-heading { display:flex; gap:12px; justify-content:space-between; align-items:center; border-top:1px solid var(--fpv-border); padding-top:22px; margin-top:22px; }
+.fpv-compare-heading .fpv-section-title { gap:12px; }
+.fpv-compare-actions { display:flex; align-items:center; gap:14px; }
+.fpv-compare-actions button { font-size:11px; min-height:34px; padding:4px 9px; }
+.fpv-compare-actions a { display:flex; align-items:center; gap:5px; font-size:11px; min-height:40px; }
+.fpv-comparison-select { display:flex; align-items:center; gap:14px; margin:16px 0 9px; font-size:12px; color:var(--fpv-muted); }
+.fpv-comparison-select select { flex:1; max-width:340px; min-height:36px; font-size:12px; }
+.fpv-comparison-note { color:var(--fpv-muted); font-size:11px; margin:10px 0 14px!important; display:flex; gap:6px; align-items:center; }
+.fpv-comparison-note.is-matched { color:#a3c6b4; }.fpv-comparison-note.is-unmatched { color:#d8b786; }
+.fpv-metric-table-wrap { overflow-x:auto; }
+.fpv-metric-table { width:100%; border-collapse:collapse; margin-bottom:12px; font-variant-numeric:tabular-nums; }
+.fpv-metric-table th,.fpv-metric-table td { border-bottom:1px solid #283640; padding:9px 8px; text-align:right; font-size:12px; font-weight:400; }
+.fpv-metric-table tr > :first-child { text-align:left; padding-left:0; color:#acbcc8; }
+.fpv-metric-table thead th { font-size:11px; color:#92a8ba; }
+.fpv-metric-table td span { color:#8295a6; font-size:10px; }
+.fpv-inspector { border-left:1px solid var(--fpv-border); padding-left:23px; min-width:0; }
+.fpv-inspector .fpv-section-title { margin-bottom:8px; }
+.fpv-section-empty { color:#8fa1b0; font-size:12px; padding:20px 0; line-height:1.8; }
+.fpv-failures { display:grid; gap:0; margin-top:13px; max-height:290px; overflow-y:auto; }
+.fpv-failures button { border:0; border-bottom:1px solid #283640; border-radius:0; display:flex; align-items:center; gap:10px; padding:12px 0; text-align:left; min-height:66px; }
+.fpv-failure-index { font-size:10px; color:#cfad95; font-variant-numeric:tabular-nums; }
+.fpv-failures button > span:nth-child(2) { flex:1; display:grid; gap:2px; }
+.fpv-failures strong { font-size:12px; font-weight:500; font-variant-numeric:tabular-nums; }
+.fpv-failures small { font-size:11px; color:var(--fpv-muted); }
+.fpv-failures button > svg { color:#8094a6; }
+.fpv-no-failure { display:flex; gap:8px; font-size:12px; color:#a7c2b4; padding:24px 0; align-items:start; }
+.fpv-no-failure svg { flex-shrink:0; margin-top:2px; }
+.fpv-run-history { margin-top:32px; border-top:1px solid var(--fpv-border); padding-top:22px; }
+.fpv-run-list { display:grid; gap:0; margin-top:12px; max-height:560px; overflow:auto; }
+.fpv-run-list button { border:0; border-bottom:1px solid #2c3843; border-radius:0; padding:13px 8px; text-align:left; display:grid; gap:3px; }
+.fpv-run-list button[aria-pressed=true] { background:#1e2b37; box-shadow:inset 2px 0 0 var(--fpv-blue); }
+.fpv-run-list-top { display:flex; align-items:center; justify-content:space-between; gap:8px; }
+.fpv-run-list-top strong { font-size:12px; font-weight:500; }
+.fpv-run-list button > span:not(.fpv-run-list-top) { font-size:11px; color:#b4c3d0; }
+.fpv-run-list small { font-size:10px; color:#8fa1b0; font-variant-numeric:tabular-nums; }
+.fpv-repeat { width:100%; display:flex; align-items:center; justify-content:center; gap:7px; margin-top:15px; font-size:11px!important; }
+.fpv-progress { display:flex; align-items:center; gap:12px; font-size:11px; color:#adbed0; margin:20px 0; }
+.fpv-progress progress { flex:1; height:5px; accent-color:var(--fpv-blue); }
+.fpv-progress button { display:flex; align-items:center; gap:5px; font-size:11px; min-height:32px; padding:3px 8px; }
+.fpv-error { display:flex; align-items:center; justify-content:space-between; gap:20px; padding:14px 17px; border:1px solid #815d57; background:#2c2322; border-radius:6px; margin-bottom:22px; color:#e7b5ac; }
+.fpv-error strong { font-size:13px; font-weight:500; }
+.fpv-error p { font-size:12px; margin-top:4px; overflow-wrap:anywhere; }
+.fpv-error button { flex-shrink:0; padding:6px 12px; font-size:12px; }
+.fpv-inline-error { color:#e8aaa2; font-size:12px; padding:14px 0; }
+.fpv-details { border-top:1px solid var(--fpv-border); margin-top:20px; padding-top:4px; color:var(--fpv-muted); }
+.fpv-details summary { cursor:pointer; min-height:44px; align-content:center; font-size:12px; }
+.fpv-details dl { display:grid; gap:10px; font-size:11px; margin:12px 0; }
+.fpv-details dl > div { display:grid; grid-template-columns:85px minmax(0,1fr); gap:10px; }
+.fpv-details dt { color:#8299ab; }.fpv-details dd { margin:0; overflow-wrap:anywhere; color:#b7c8d6; }
+.fpv-details code { font-size:10px; }.fpv-details p { margin-bottom:8px; font-size:11px; line-height:1.8; }
+.fpv-details pre { white-space:pre-wrap; overflow-wrap:anywhere; font-size:10px; background:#151f27; padding:12px; border-radius:5px; }
+.fpv-footer { display:flex; justify-content:space-between; border-top:1px solid var(--fpv-border); margin-top:40px; padding:18px 0 24px; font-size:10px; color:#7f94a5; letter-spacing:.02em; }
+.fpv-sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+.fpv-skip { position:fixed; top:8px; left:12px; z-index:50; padding:10px 16px; background:#d4e6f6; color:#14202c!important; transform:translateY(-200%); }
+.fpv-skip:focus { transform:none; }
+@media (min-width:1600px) { .fpv-layout { grid-template-columns:280px minmax(500px,1fr) 260px; gap:34px; }.fpv-workspace { padding-top:38px; } }
+@media (max-width:1150px) { .fpv-topbar { padding:0 24px; }.fpv-workspace { padding:26px 24px 0; }.fpv-layout { grid-template-columns:230px minmax(0,1fr); gap:24px; }.fpv-inspector { grid-column:2; display:grid; grid-template-columns:1fr 1fr; gap:24px; border-left:0; border-top:1px solid var(--fpv-border); padding:22px 0 0; }.fpv-run-history { margin-top:0; border-top:0; padding-top:0; }.fpv-sidebar { grid-row:1 / span 2; padding-right:22px; }.fpv-current-values { gap:8px; }.fpv-compare-heading { align-items:start; flex-wrap:wrap; } }
+@media (max-width:760px) { .fpv-topbar { min-height:68px; height:auto; padding:12px 18px; flex-wrap:wrap; }.fpv-brand { gap:8px; }.fpv-brand strong { font-size:14px; }.fpv-brand > span:last-child { font-size:11px; }.fpv-header-actions { gap:16px; margin-left:auto; }.fpv-connection { font-size:10px; }.fpv-workspace { padding:24px 18px 0; }.fpv-page-heading h1 { font-size:22px; }.fpv-page-heading p:last-child { font-size:12px; }.fpv-layout { grid-template-columns:1fr; }.fpv-sidebar { grid-row:auto; border-right:0; padding-right:0; border-bottom:1px solid var(--fpv-border); padding-bottom:24px; }.fpv-sidebar form { grid-template-columns:1fr 1fr; column-gap:18px; }.fpv-sidebar form > :is(.fpv-section-title,.fpv-field-help,.fpv-form-divider,h3,.fpv-check,.fpv-primary,.fpv-reset) { grid-column:1 / -1; }.fpv-scope { display:none; }.fpv-inspector { grid-column:1; }.fpv-legend-right { display:none!important; }.fpv-field input:not([type=range]),.fpv-field select { font-size:16px; }.fpv-empty-plot { min-height:260px; }.fpv-page-heading { margin-bottom:24px; }.fpv-current-values { grid-template-columns:1fr 1fr; row-gap:13px; }.fpv-comparison-select { flex-direction:column; align-items:stretch; gap:6px; }.fpv-comparison-select select { max-width:none; }.fpv-error { align-items:start; flex-wrap:wrap; }.fpv-footer { gap:12px; } }
+@media (max-width:420px) { .fpv-inspector { grid-template-columns:1fr; }.fpv-run-history { border-top:1px solid var(--fpv-border); padding-top:22px; }.fpv-header-actions { width:100%; justify-content:space-between; }.fpv-compare-actions { flex-wrap:wrap; gap:7px; }.fpv-sidebar form { column-gap:12px; }.fpv-field > span { font-size:11px; } }
+@media (prefers-reduced-motion:reduce) { .fpv-lab * { transition:none!important; scroll-behavior:auto!important; } }

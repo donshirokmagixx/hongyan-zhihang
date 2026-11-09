@@ -1,0 +1,452 @@
+{
+  "completeRunGroups": {
+    "run:20260911_182943": [
+      "obs-0614ebf450a54ff3b812ebc0394e2854",
+      "obs-24d258576f7d47bdb64629eb4719dcb0",
+      "obs-32c195f668e44acaa5bfd014439b069c",
+      "obs-37c76e4eebf74ff5b46f64fbb332bcee",
+      "obs-388e69f8cb6f429ab275a1d4bcf66afe",
+      "obs-3c6f3fa00cfb4463826e1777828683ea",
+      "obs-3ed9ce3b92bc4314b405ae19e2e79b1a",
+      "obs-67c65f875e38474490cf38ce1748678f",
+      "obs-695dfb26a90e4403ab1078fed7eaa250",
+      "obs-6e39de4eb56b4b038f70a934432387cf",
+      "obs-7598a62ddaee4721ab1682a76dab6de6",
+      "obs-77fc09304ac7402a95a4a03a517bf1ca",
+      "obs-7821031be54d49e9854584db4b2b7d0d",
+      "obs-7b21130a05bc4639b0aeef929d428297",
+      "obs-834ecfbba9174c0aa94ca44cfba5d705",
+      "obs-863595b3bf204747bdc2b716b22977af",
+      "obs-86e723640ed346bbaeabf4311b1f82c2",
+      "obs-8c805f7ede3e4243bcfe424ddf3135a7",
+      "obs-90a462c68d5c42d2bd85df68519d5fd5",
+      "obs-969c090713624b48855ed7560a249093",
+      "obs-98036256373a4faa957531efad906245",
+      "obs-9805a1ab19994c5882291c420016ae56",
+      "obs-ab89dee64d7f4300ad542de4fb113e6e",
+      "obs-c85fb680b61d44cab02427e15ca0049f",
+      "obs-cbcb8b4bc69d47cca80621c1f766047e",
+      "obs-cef7b914484648f9ac89c16694c7c6f7",
+      "obs-d4ce89691f0143149b0d7734512c6fa3",
+      "obs-d6c744693b2e41ccb44f954737491ea0",
+      "obs-da899fae8f9b4d7998d104d8dfb5e204",
+      "obs-e5725a9d29274667b21c838cb8c22cfb",
+      "obs-e67a0c22833f4720805d6cf7c6124ba2",
+      "obs-ebf430a52be041ed93279a854aaf55f9",
+      "obs-fa3de6efc0ad469587f6f727e3756ff3",
+      "obs-fb1a2cd17b834d7c8c06ee1b1ed15315"
+    ],
+    "run:20260911_190137": [
+      "obs-095bbcec04f4499096c1d13603b10a4e",
+      "obs-2e364a14fcd2472d832b68e361beb248",
+      "obs-53ff2eb7bc934b4db115c2d95d0cc651",
+      "obs-8120b4574be34eeb8e2f3c51757fcf60"
+    ],
+    "run:20260911_183203": [
+      "obs-6627c591c35a482ab02f47742b87257b",
+      "obs-8e379df26c664718bf2eef8d352d78b0",
+      "obs-9bfb0f0811d94fa5837ce17e9252c99f",
+      "obs-ed66816bbe7646bca4727f090d01d853"
+    ],
+    "run:run-2ca311549a39456a83a97a8b0ad121df": [
+      "obs-2991ab13a30544bda5db70b15a122fd0",
+      "obs-b33477aa0c724e4ebc609a49965384c3",
+      "obs-f274e65ea07641d39ae957082afe3c84"
+    ],
+    "run:run-95af7810af084f87b2329ddc6b8e98f7": [
+      "obs-05a2dc73c3ea451b8e0a7d0f5e8e8902",
+      "obs-63aad3440da941b2a815c856e3379416",
+      "obs-9763f30dcebf4f1a84e121bb8b5d62db"
+    ],
+    "run:run-6bcb20c9cae748419225184eb98e5387": [
+      "obs-1d9e7ba5d5084590b73ff3a84818e16d",
+      "obs-5cb12a9f48be4ce29d7c0628faf78b4c",
+      "obs-810cb2aeb16541369502b68085934888",
+      "obs-be8d9a0f0e8a414690cf61562fbc52dc",
+      "obs-e94dbcd8903d4a818ea2845094055cf7",
+      "obs-f1b76df25f444e33b1f1ebefee20f3a8"
+    ],
+    "run:run-4a3fb5757392468dac404aec47a5715f": [
+      "obs-817a3082639747409eb7d63a3652ec6d",
+      "obs-d168720a905c49db9ed1aba5d0b6618f",
+      "obs-ff050786cd4c492d849964072136d216"
+    ],
+    "run:run-5258d6a3edd0411386440b7e65594b16": [
+      "obs-13ee2e11e3d14d3d9f9a931fe794f8ac",
+      "obs-84321bd886d64b58ac3c62fca8d6e5a7",
+      "obs-92979bccc1f4480993bf13da183ed300"
+    ],
+    "run:run-2a016cf165d64cbda6995f78297b872c": [
+      "obs-3fa2d56cd3f34d278d1b596d5192f1d4",
+      "obs-9b2b2bb68588440b9303436dbacc85a2",
+      "obs-b05f2d7c4c184d409af95873eb114816"
+    ],
+    "run:run-046b2e829cd54da2b6299704231ac2a8": [
+      "obs-164a1d3f62f140c4ba53f864cff72c60",
+      "obs-c86c2be906a94393bb121c4fa9331653",
+      "obs-dae22467647e496a8d64d0f0a5a0b343"
+    ],
+    "run:run-771b0ff1599c4b3d9eb885cb20d3e47a": [
+      "obs-0607846a7aa94a1ba19b78211b32ec1a",
+      "obs-3761dc04a4b54f3d9c69350e60982c07",
+      "obs-8cff62a764e8498db5b1851d0993ad1a"
+    ],
+    "run:run-1df5dcbb35a9436184a403607592ef9d": [
+      "obs-46ee584c33544559ab28c358d4e417ac",
+      "obs-e649e6bd4b3a4fb5861b7ee2d237f358",
+      "obs-e6b60ed94e2449bc99e36240e0dc6280"
+    ],
+    "run:vertical-9f992824323c475089219fc9751f81d7": [
+      "obs-aab23438d1554dc49bb5813ebc5cee53"
+    ],
+    "run:vertical-ed66cab6882046958ca15cad6ab45c7a": [
+      "obs-2ba0bfb46e044e85bad6a6c23c667c0f"
+    ]
+  },
+  "recordedPoseBounds": {
+    "run:20260911_182943": {
+      "sceneVersions": [
+        "city-v1"
+      ],
+      "poseFrames": [
+        "airsim_ned"
+      ],
+      "positionBounds": {
+        "x": [
+          0.2956802248954773,
+          288.2956848144531
+        ],
+        "y": [
+          0.352382093667984,
+          136.35238647460938
+        ],
+        "z": [
+          -80.01827239990234,
+          1.8224529027938843
+        ]
+      },
+      "authority": "recorded_pose_range_only; not an independent route-cluster assignment"
+    },
+    "run:20260911_190137": {
+      "sceneVersions": [
+        "city-v1"
+      ],
+      "poseFrames": [
+        "airsim_ned"
+      ],
+      "positionBounds": {
+        "x": [
+          227.59144592285156,
+          228.2318115234375
+        ],
+        "y": [
+          109.89097595214844,
+          110.67703247070312
+        ],
+        "z": [
+          -79.99967193603516,
+          -79.94524383544922
+        ]
+      },
+      "authority": "recorded_pose_range_only; not an independent route-cluster assignment"
+    },
+    "run:20260911_183203": {
+      "sceneVersions": [
+        "city-v1"
+      ],
+      "poseFrames": [
+        "airsim_ned"
+      ],
+      "positionBounds": {
+        "x": [
+          227.48809814453125,
+          247.70692443847656
+        ],
+        "y": [
+          109.70095825195312,
+          118.92440795898438
+        ],
+        "z": [
+          -79.96923065185547,
+          -79.94522094726562
+        ]
+      },
+      "authority": "recorded_pose_range_only; not an independent route-cluster assignment"
+    },
+    "run:run-2ca311549a39456a83a97a8b0ad121df": {
+      "sceneVersions": [
+        "city_environ_v1"
+      ],
+      "poseFrames": [
+        "airsim_ned"
+      ],
+      "positionBounds": {
+        "x": [
+          0.2956802248954773,
+          0.2956802248954773
+        ],
+        "y": [
+          0.352382093667984,
+          0.352382093667984
+        ],
+        "z": [
+          1.6101233959197998,
+          1.6101233959197998
+        ]
+      },
+      "authority": "recorded_pose_range_only; not an independent route-cluster assignment"
+    },
+    "run:run-95af7810af084f87b2329ddc6b8e98f7": {
+      "sceneVersions": [
+        "city_environ_v1"
+      ],
+      "poseFrames": [
+        "airsim_ned"
+      ],
+      "positionBounds": {
+        "x": [
+          0.2956802248954773,
+          0.2956802248954773
+        ],
+        "y": [
+          0.352382093667984,
+          0.352382093667984
+        ],
+        "z": [
+          1.6101231575012207,
+          1.6101231575012207
+        ]
+      },
+      "authority": "recorded_pose_range_only; not an independent route-cluster assignment"
+    },
+    "run:run-6bcb20c9cae748419225184eb98e5387": {
+      "sceneVersions": [
+        "city_environ_v1"
+      ],
+      "poseFrames": [
+        "airsim_ned"
+      ],
+      "positionBounds": {
+        "x": [
+          0.2956802248954773,
+          0.2956802248954773
+        ],
+        "y": [
+          0.352382093667984,
+          0.352382093667984
+        ],
+        "z": [
+          1.6048084497451782,
+          1.6048084497451782
+        ]
+      },
+      "authority": "recorded_pose_range_only; not an independent route-cluster assignment"
+    },
+    "run:run-4a3fb5757392468dac404aec47a5715f": {
+      "sceneVersions": [
+        "city_environ_v1"
+      ],
+      "poseFrames": [
+        "airsim_ned"
+      ],
+      "positionBounds": {
+        "x": [
+          0.2956802248954773,
+          0.2956802248954773
+        ],
+        "y": [
+          0.352382093667984,
+          0.352382093667984
+        ],
+        "z": [
+          1.6036216020584106,
+          1.6036216020584106
+        ]
+      },
+      "authority": "recorded_pose_range_only; not an independent route-cluster assignment"
+    },
+    "run:run-5258d6a3edd0411386440b7e65594b16": {
+      "sceneVersions": [
+        "city_environ_v1"
+      ],
+      "poseFrames": [
+        "airsim_ned"
+      ],
+      "positionBounds": {
+        "x": [
+          0.2956802248954773,
+          0.2956802248954773
+        ],
+        "y": [
+          0.352382093667984,
+          0.352382093667984
+        ],
+        "z": [
+          1.6048084497451782,
+          1.6048084497451782
+        ]
+      },
+      "authority": "recorded_pose_range_only; not an independent route-cluster assignment"
+    },
+    "run:run-2a016cf165d64cbda6995f78297b872c": {
+      "sceneVersions": [
+        "city_environ_v1"
+      ],
+      "poseFrames": [
+        "airsim_ned"
+      ],
+      "positionBounds": {
+        "x": [
+          0.29568010568618774,
+          0.29568010568618774
+        ],
+        "y": [
+          0.3523821234703064,
+          0.3523821234703064
+        ],
+        "z": [
+          1.604778528213501,
+          1.604778528213501
+        ]
+      },
+      "authority": "recorded_pose_range_only; not an independent route-cluster assignment"
+    },
+    "run:run-046b2e829cd54da2b6299704231ac2a8": {
+      "sceneVersions": [
+        "city_environ_v1"
+      ],
+      "poseFrames": [
+        "airsim_ned"
+      ],
+      "positionBounds": {
+        "x": [
+          0.2956802248954773,
+          0.2956802248954773
+        ],
+        "y": [
+          0.352382093667984,
+          0.352382093667984
+        ],
+        "z": [
+          1.6036216020584106,
+          1.6036216020584106
+        ]
+      },
+      "authority": "recorded_pose_range_only; not an independent route-cluster assignment"
+    },
+    "run:run-771b0ff1599c4b3d9eb885cb20d3e47a": {
+      "sceneVersions": [
+        "city_environ_v1"
+      ],
+      "poseFrames": [
+        "airsim_ned"
+      ],
+      "positionBounds": {
+        "x": [
+          0.2956802248954773,
+          0.2956802248954773
+        ],
+        "y": [
+          0.352382093667984,
+          0.352382093667984
+        ],
+        "z": [
+          1.6036216020584106,
+          1.6036216020584106
+        ]
+      },
+      "authority": "recorded_pose_range_only; not an independent route-cluster assignment"
+    },
+    "run:run-1df5dcbb35a9436184a403607592ef9d": {
+      "sceneVersions": [
+        "city_environ_v1"
+      ],
+      "poseFrames": [
+        "airsim_ned"
+      ],
+      "positionBounds": {
+        "x": [
+          0.2956802248954773,
+          0.2956802248954773
+        ],
+        "y": [
+          0.352382093667984,
+          0.352382093667984
+        ],
+        "z": [
+          1.6048084497451782,
+          1.6048084497451782
+        ]
+      },
+      "authority": "recorded_pose_range_only; not an independent route-cluster assignment"
+    },
+    "run:vertical-9f992824323c475089219fc9751f81d7": {
+      "sceneVersions": [
+        "scene-6da65922ce7de7d4c0369110"
+      ],
+      "poseFrames": [
+        "vehicle_local_ned"
+      ],
+      "positionBounds": {
+        "x": [
+          0.7185444235801697,
+          0.7185444235801697
+        ],
+        "y": [
+          0.3521774113178253,
+          0.3521774113178253
+        ],
+        "z": [
+          -1.1989119052886963,
+          -1.1989119052886963
+        ]
+      },
+      "authority": "recorded_pose_range_only; not an independent route-cluster assignment"
+    },
+    "run:vertical-ed66cab6882046958ca15cad6ab45c7a": {
+      "sceneVersions": [
+        "scene-5bd976c0f34bef3f10fdd9f0"
+      ],
+      "poseFrames": [
+        "vehicle_local_ned"
+      ],
+      "positionBounds": {
+        "x": [
+          0.710801362991333,
+          0.710801362991333
+        ],
+        "y": [
+          0.3515489101409912,
+          0.3515489101409912
+        ],
+        "z": [
+          -1.1813298463821411,
+          -1.1813298463821411
+        ]
+      },
+      "authority": "recorded_pose_range_only; not an independent route-cluster assignment"
+    }
+  },
+  "exactDuplicateImages": {},
+  "finalSplitAssigned": false,
+  "sceneVersionCounts": {
+    "city-v1": 42,
+    "city_environ_v1": 30,
+    "scene-6da65922ce7de7d4c0369110": 1,
+    "scene-5bd976c0f34bef3f10fdd9f0": 1
+  },
+  "rules": [
+    "Keep complete acquisition/run and all near-neighbor frames together.",
+    "Merge exact image-hash duplicates even when run IDs differ.",
+    "The legacy reference/query views overlap one construction site; separate run IDs alone do not establish generalization.",
+    "Scene strings city-v1/city_environ_v1/scene-hash have no frozen cross-version visual-equivalence proof here.",
+    "Do not train/calibrate/test by a random frame split or reuse Codex/ORB predictions as human truth."
+  ],
+  "historicalConstructionRoles": {
+    "referenceRun": "20260911_183203",
+    "queryRun": "20260911_190137",
+    "referenceIdentityHumanConfirmed": true,
+    "querySemanticLabelsHumanConfirmed": false,
+    "interpretation": "Two historical capture groups at one overlapping site; insufficient independent labeled calibration/test groups."
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "phase": "P1.1",
+  "date": "2026-10-25",
+  "timezone": "Asia/Shanghai",
+  "runtimeVersion": "0.4.1",
+  "passed": true,
+  "checks": {
+    "python": {
+      "exitCode": 0,
+      "tests": 69,
+      "scope": "temporary synthetic fixtures, no live flight or model inference"
+    },
+    "frontend": {
+      "exitCode": 0,
+      "projectionGroups": 12,
+      "legacyAdapter": true,
+      "cameraSpawnFailure": true,
+      "temporaryHttpBff": true
+    },
+    "build": {
+      "exitCode": 0,
+      "typescript": true,
+      "production": true
+    },
+    "python38Syntax": {
+      "exitCode": 0,
+      "files": [
+        "configuration.py",
+        "capture_worker.py",
+        "policy.py"
+      ]
+    },
+    "targetEslint": {
+      "exitCode": 0,
+      "scope": "changed frontend types, projection, evidence and report components"
+    }
+  },
+  "firstPass": {
+    "pythonExitCode": 1,
+    "failures": [
+      "dataset optional-field loop accidentally shadowed deduplication key; corrected to field",
+      "replay fixture lacked newly required provenance; fixture updated, audit remains strict"
+    ],
+    "resolved": true
+  },
+  "limits": [
+    "no live RGBD capture at 0.4.1",
+    "no continuous capture or throughput measurement yet",
+    "no newly enabled flight, calibration, homing or trained foresight"
+  ],
+  "previewServiceStart": {
+    "status": "automatic_approval_rejected",
+    "reason": "blocked by policy",
+    "commandExecuted": false,
+    "servicesStarted": false,
+    "workaroundAttempted": false
+  },
+  "originalRecords": {
+    "passed": true,
+    "originalFilesChecked": 75,
+    "changedOriginalFiles": [],
+    "counts": {
+      "missions": 5,
+      "events": 84,
+      "execution_diagnostics": 5,
+      "control_lease": 0
+    },
+    "activeDiagnostics": 0,
+    "checkedAtUtc": "2026-10-25T04:15:40.575996+00:00",
+    "scope": "P1.1 offline validation; original recorded artifacts and counts remain unchanged"
+  }
+}

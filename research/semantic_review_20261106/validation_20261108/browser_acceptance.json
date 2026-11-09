@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "dateAsiaShanghai": "2026-11-08",
+  "checks": {
+    "real_package_74_rows_7_priority_3_references": true,
+    "criterion_user_confirmed_without_preapproved_labels": true,
+    "references_decode_original_images": true,
+    "desktop_no_horizontal_overflow": true,
+    "no_automatic_annotations": true,
+    "switching_rows_does_not_inherit_annotations": true,
+    "returning_restores_row_draft": true,
+    "partial_roi_is_invalid_not_implicit_zero": true,
+    "partial_roi_saves_as_unapproved_local_draft": true,
+    "partial_roi_nulls_survive_reload": true,
+    "partial_roi_cannot_export_as_legal_coordinates": true,
+    "whole_image_is_explicit_original_pixel_roi": true,
+    "real_page_exports_draft_only": true,
+    "actual_human_export_remains_disabled": true,
+    "dialog_focus_enters_and_keyboard_traps": true,
+    "dialog_focus_stays_inside": true,
+    "dialog_escape_restores_trigger": true,
+    "mobile_no_horizontal_overflow": true,
+    "mobile_dialog_within_viewport": true,
+    "storage_failure_keeps_input_and_offers_export": true,
+    "synthetic_binary_human_requires_evidence": true,
+    "editing_resets_human_acknowledgment": true,
+    "synthetic_positive_region_requires_roi": true,
+    "synthetic_human_payload_has_exact_schema": true,
+    "synthetic_payload_never_matches_real_package": true,
+    "no_page_errors": true,
+    "no_runtime_or_external_requests": true
+  },
+  "errors": [],
+  "requests": [
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:59226/"
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:59226/"
+    }
+  ],
+  "draftExport": "E:/AUTMS/research/semantic_review_20261106/validation_20261108/draft_export.json",
+  "scope": "One actual assistant draft export; human validation only in non-importable synthetic page, no real human approval or network APIs.",
+  "browserTransport": "Whitelisted read-only loopback HTTP; no runtime APIs",
+  "directFileBrowserValidation": "file: blocked by browser tool"
+}

@@ -1,0 +1,80 @@
+{
+  "passed": true,
+  "case": "heartbeat_loss",
+  "diagnostic": {
+    "id": "diagnostic-6e52627d82ae4815938bedda02926365",
+    "ownerInstance": "4e6a0b4daf604ca2a5320d6053a435ee",
+    "state": "failed_landed",
+    "createdAt": "2026-10-23T13:28:58.179213+00:00",
+    "landingAllowed": true,
+    "missionSuccess": "unknown",
+    "scope": "in-place dynamics diagnostic; not an inspection mission",
+    "executorInstance": "e9659f6b06e240a9bf06dbc28c4b7a01",
+    "reason": "runtime_heartbeat_lost",
+    "updatedAt": "2026-10-23T13:29:20.480733+00:00",
+    "origin": {
+      "x": -4.5895575340182404e-08,
+      "y": -5.4836270635405526e-08,
+      "z": 1.612732172012329
+    },
+    "initialCollisionTimestampNs": "1792761997916447232",
+    "initialSensorTimestampNs": "1792762137614427392",
+    "startedMonotonicSeconds": 40070.406,
+    "maxHeight": 2.617516040802002,
+    "maxHorizontalDrift": 0,
+    "groundSupport": {
+      "nativeLandedBeforeDisarm": false,
+      "returnedToOriginGround": true,
+      "stableSeconds": 1.0,
+      "deltaHeight": -5.960464477539062e-07,
+      "horizontalDrift": 0.0,
+      "telemetry": {
+        "sensorTimestampNs": "1792762159088885504",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.6127327680587769
+        },
+        "speed": 0.0,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792762158032862976",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    "finishedAt": "2026-10-23T13:29:20.466042+00:00",
+    "finalTelemetry": {
+      "sensorTimestampNs": "1792762159355891200",
+      "landed": true,
+      "position": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": 1.6127327680587769
+      },
+      "speed": 0.0,
+      "tiltDeg": 0.0,
+      "collisionTimestampNs": "1792762158032862976",
+      "hasCollided": false,
+      "apiControl": false
+    }
+  },
+  "controlCommands": [
+    "enable",
+    "takeoff",
+    "climb",
+    "hover",
+    "stop",
+    "hover",
+    "land",
+    "disarm",
+    "release"
+  ],
+  "samples": 195,
+  "runtimeTerminatedForTest": true,
+  "poseClampUsed": false,
+  "runtimeLossToStopSeconds": 2.875,
+  "inspectionSuccess": "unknown",
+  "eventFile": "E:\\AUTMS\\research\\mainline_20261020\\runtime_data\\diagnostics\\diagnostic-6e52627d82ae4815938bedda02926365\\events.jsonl",
+  "scope": "one local simulation diagnostic, not route navigation or inspection performance"
+}

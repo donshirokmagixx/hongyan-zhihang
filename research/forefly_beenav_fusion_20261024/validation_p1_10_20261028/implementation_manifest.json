@@ -1,0 +1,7 @@
+{
+  "autms_runtime/liftoff_policy.py": "f95e397d5c516edfae087fd9638a1bd7399e2f61aa2de334bf5520a99e3dc273",
+  "autms_runtime/liftoff_probe.py": "c5980b4d62d9a1097fdd07a4993f50784ce67b8c4b1fb37174727d482122379e",
+  "tests/test_liftoff_policy.py": "a7f8385c771b2c3a9de89c4a59e7259cd24d93c6a15e833da4cab9ceef149889",
+  "tests/test_liftoff_probe.py": "6e1d7ae66d9f5ffd1458ea753a5ec499ad4605f0c3c0f84975f7423f08b6e386",
+  "scripts/verify_windows_symlink.py": "cd200dee0bdd7ea901703a7508f6b71b850ff5978b052d705120021aea9d1d46"
+}

@@ -1,0 +1,11 @@
+{
+  "stage": "complete",
+  "version": "0.4.3",
+  "upgradeApplied": true,
+  "ready": true,
+  "activeMission": null,
+  "pendingRecovery": [],
+  "grounded": true,
+  "apiControl": false,
+  "next": "P1.4 reviewed low-altitude region and complete-path validation before constrained movement"
+}

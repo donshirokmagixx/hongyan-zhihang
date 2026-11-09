@@ -1,0 +1,133 @@
+{
+  "reviewDate": "2026-10-24",
+  "timezone": "Asia/Shanghai",
+  "runtimeVersion": "0.4.0",
+  "scope": "implementation plan only; no code changes or live flights, training, online LLM or test reruns",
+  "contextThreadId": "01a08b58-8f5b-7f90-bdd0-114d346454da",
+  "contextReadScope": "accepted project plan and latest user continuation messages, read-only; no full transcript export",
+  "upstreams": {
+    "ForeFly": {
+      "head": "62962bbdb4b8170eb2476c366047b28928505453",
+      "status": "README/assets only; implementation/weights pending"
+    },
+    "Bee-Nav": {
+      "head": "408f03155a639afd8e28ae77529d7b938062d62e",
+      "priorReviewedHead": "e1ef00b1e3636466c19e326b326811e43384a039",
+      "changeSummary": "2026-10-21 per-dataset mask loading fix in 3 files"
+    }
+  },
+  "savedEvidence": {
+    "normal": {
+      "passed": true,
+      "samples": 208,
+      "heightM": 2.6352221965789795,
+      "poseClampUsed": false
+    },
+    "runtimeLoss": {
+      "passed": true,
+      "samples": 195,
+      "lossToStopSeconds": 2.875,
+      "poseClampUsed": false
+    }
+  },
+  "baselineFiles": [
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\__init__.py",
+      "sha256": "04fa63aeaa53ca3b04ddc3879c471df51332bdb57556033c39e4aecf9ec1eb01",
+      "bytes": 108
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\engine.py",
+      "sha256": "eab014f6ae364db272b621bddd8e2ad576b9e658a441f25960bb5d4eaafc2fe8",
+      "bytes": 15964
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\executor.py",
+      "sha256": "156cdb62a2e37b5bd6e90dc51bb5f85f43eae593ecb7268fe88bb0a945c62bb8",
+      "bytes": 16081
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\executor_server.py",
+      "sha256": "9cc02ab821880dff022fc779f8a88348637109f956326d6e5c55942f4cee6b19",
+      "bytes": 4477
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\flight_adapter.py",
+      "sha256": "4d17f1dacd7d47187321b659abd86cfc7b2709e9aef77e9c2126ac236cf3cc71",
+      "bytes": 2549
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\capture_worker.py",
+      "sha256": "72f3f1f9bd65ad871821a0bc2888b2cc1cbf471501f259386f7a8a1cc89aa717",
+      "bytes": 4354
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\foresight.py",
+      "sha256": "b05c016122c32ee9ecb8f8863a409f6a9f2218deea54705a5601c47840631ac4",
+      "bytes": 4017
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\dataset.py",
+      "sha256": "ba7e2ca926dc2cbd58b0259b037ecd32532507c7077ae0432ed33d67439347ce",
+      "bytes": 4059
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\policy.py",
+      "sha256": "fe9246f93c15aa757b85791d69049fb30c7c412d927fe4029796e307375339f8",
+      "bytes": 2938
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\perception.py",
+      "sha256": "a35ece63e7d1563416225e6d3769244e13c0fffdcdb63698d66179742aebff10",
+      "bytes": 8785
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\semantics.py",
+      "sha256": "2ad714c96210c7cd9de06b139de4705f78755a7eda8a455e4835be7dde99f218",
+      "bytes": 10869
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\store.py",
+      "sha256": "8ebbfe4f9adb37790bbde7bf1087ec7d4193378856516c3c955d8faed1f77437",
+      "bytes": 9639
+    },
+    {
+      "path": "E:\\AUTMS\\autms_runtime\\README.md",
+      "sha256": "2d23a01b75bbd89489fc7c319f1c497742e7091a5a47a30c32a821b7ba405ddf",
+      "bytes": 12911
+    },
+    {
+      "path": "E:\\AUTMS\\research\\mainline_20261020\\实施进度.md",
+      "sha256": "3793dc135aafc09d33cc51c094e92bc01efe76b6b4acf117e8435fd9c0b69480",
+      "bytes": 26759
+    },
+    {
+      "path": "E:\\AUTMS\\research\\mainline_20261020\\合并验收说明_v0.4.md",
+      "sha256": "0c06db9d7c1e7701c0a2f42b920f0a871f806be1320d5af2dfd0db6a1fb92f31",
+      "bytes": 3077
+    },
+    {
+      "path": "E:\\AUTMS\\research\\mainline_20261020\\validation_20261023\\perception-summary.json",
+      "sha256": "76cccb506f66c89f9cc21d726033d5ced24794fa08d9648388f9cd7bcac9c4aa",
+      "bytes": 1986
+    },
+    {
+      "path": "E:\\AUTMS\\research\\mainline_20261020\\validation_20261023\\executor_normal_212526\\result.json",
+      "sha256": "764a669bcc32d7decd05f6d9a8d9205fb6d39ef2b46bc9ab1b19218779bcd95e",
+      "bytes": 2496
+    },
+    {
+      "path": "E:\\AUTMS\\research\\mainline_20261020\\validation_20261023\\executor_heartbeat_loss_212853\\result.json",
+      "sha256": "92a8662de286cfe857fb9b3f1cf6c478e5719be555b57d016d63380bfcec46f1",
+      "bytes": 2578
+    }
+  ],
+  "report": {
+    "path": "E:\\AUTMS\\research\\forefly_beenav_fusion_20261024\\联合实施方案_v1.0.md",
+    "sha256": "9460d01338a051f6dd0d321c583f2523c4b5b17ace72c57b9b158238aa94d5ae",
+    "characters": 12994,
+    "lines": 222,
+    "localLinksChecked": 19,
+    "missingLocalLinks": []
+  }
+}

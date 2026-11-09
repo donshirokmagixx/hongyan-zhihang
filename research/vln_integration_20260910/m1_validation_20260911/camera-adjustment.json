@@ -1,0 +1,12 @@
+{
+  "action": "simSetCameraPose",
+  "purpose": "downward observation diagnostic",
+  "relativePosition": [
+    0.5,
+    0,
+    0
+  ],
+  "pitchDegrees": -90,
+  "previousWorldPose": "<Pose> {   'orientation': <Quaternionr> {   'w_val': 0.9049307107925415,\n    'x_val': -0.0,\n    'y_val': 0.0,\n    'z_val': 0.4255588948726654},\n    'position': <Vector3r> {   'x_val': 223.29440307617188,\n    'y_val': 109.67361450195312,\n    'z_val': 1.8224529027938843}}",
+  "vehicleMotionCommand": false
+}

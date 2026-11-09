@@ -1,0 +1,176 @@
+{
+  "passed": true,
+  "normal": {
+    "passed": true,
+    "results": [
+      {
+        "name": "1440_mission-control_layout",
+        "passed": true
+      },
+      {
+        "name": "1440_mission-report_layout",
+        "passed": true
+      },
+      {
+        "name": "1440_research_layout",
+        "passed": true
+      },
+      {
+        "name": "390_mission-control_layout",
+        "passed": true
+      },
+      {
+        "name": "390_mission-report_layout",
+        "passed": true
+      },
+      {
+        "name": "390_research_layout",
+        "passed": true
+      },
+      {
+        "name": "drawer_keyboard_focus_escape_restore",
+        "passed": true
+      },
+      {
+        "name": "drawer_pointer_backdrop_focus_boundary",
+        "passed": true
+      },
+      {
+        "name": "lightbox_exact_source_and_lazy_read",
+        "passed": true
+      },
+      {
+        "name": "reduced_motion_keeps_modal_function",
+        "passed": true
+      },
+      {
+        "name": "event_detail_drawer_bound_to_selected_event",
+        "passed": true
+      },
+      {
+        "name": "pending_feedback_preserves_width_and_input_on_error",
+        "passed": true
+      },
+      {
+        "name": "empty_state_has_recovery_actions",
+        "passed": true
+      },
+      {
+        "name": "invalid_run_shows_error_and_recovery",
+        "passed": true
+      },
+      {
+        "name": "no_unhandled_page_errors",
+        "passed": true,
+        "errors": []
+      }
+    ],
+    "measurements": [
+      {
+        "route": "mission-control",
+        "width": 1440,
+        "overflow": false,
+        "shortTargets": [],
+        "background": "rgb(17, 20, 22)",
+        "titleSize": "28px",
+        "contentPadding": "32px",
+        "ambientDisabled": true,
+        "color": "#e6ebf0",
+        "secondary": "#a7b2bd",
+        "surface": "#191e23"
+      },
+      {
+        "route": "mission-report",
+        "width": 1440,
+        "overflow": false,
+        "shortTargets": [],
+        "background": "rgb(17, 20, 22)",
+        "titleSize": "28px",
+        "contentPadding": "32px",
+        "ambientDisabled": true,
+        "color": "#e6ebf0",
+        "secondary": "#a7b2bd",
+        "surface": "#191e23"
+      },
+      {
+        "route": "research",
+        "width": 1440,
+        "overflow": false,
+        "shortTargets": [],
+        "background": "rgb(17, 20, 22)",
+        "titleSize": "28px",
+        "contentPadding": "32px",
+        "ambientDisabled": true,
+        "color": "#e6ebf0",
+        "secondary": "#a7b2bd",
+        "surface": "#191e23"
+      },
+      {
+        "route": "mission-control",
+        "width": 390,
+        "overflow": false,
+        "shortTargets": [],
+        "background": "rgb(17, 20, 22)",
+        "titleSize": "24px",
+        "contentPadding": "24px 16px",
+        "ambientDisabled": true,
+        "color": "#e6ebf0",
+        "secondary": "#a7b2bd",
+        "surface": "#191e23"
+      },
+      {
+        "route": "mission-report",
+        "width": 390,
+        "overflow": false,
+        "shortTargets": [],
+        "background": "rgb(17, 20, 22)",
+        "titleSize": "24px",
+        "contentPadding": "24px 16px",
+        "ambientDisabled": true,
+        "color": "#e6ebf0",
+        "secondary": "#a7b2bd",
+        "surface": "#191e23"
+      },
+      {
+        "route": "research",
+        "width": 390,
+        "overflow": false,
+        "shortTargets": [],
+        "background": "rgb(17, 20, 22)",
+        "titleSize": "24px",
+        "contentPadding": "24px 16px",
+        "ambientDisabled": true,
+        "color": "#e6ebf0",
+        "secondary": "#a7b2bd",
+        "surface": "#191e23"
+      }
+    ],
+    "posted": [
+      "http://127.0.0.1:5174/api/runtime/missions"
+    ],
+    "scope": "Chromium desktop/mobile viewport and keyboard/pointer simulation; no physical-device test; all writes intercepted"
+  },
+  "extra": [
+    {
+      "name": "720_control_adaptation",
+      "passed": true
+    },
+    {
+      "name": "1024_control_adaptation",
+      "passed": true
+    },
+    {
+      "name": "1920_control_adaptation",
+      "passed": true
+    },
+    {
+      "name": "long_unbroken_instruction_mobile",
+      "passed": true
+    },
+    {
+      "name": "mobile_drawer_fits_viewport",
+      "passed": true
+    }
+  ],
+  "round": 2
+}

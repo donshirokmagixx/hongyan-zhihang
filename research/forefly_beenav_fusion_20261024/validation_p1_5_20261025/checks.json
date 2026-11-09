@@ -1,0 +1,235 @@
+{
+  "python": {
+    "passed": true,
+    "tests": 159,
+    "seconds": 38.792,
+    "newGeometryTests": 25,
+    "newLifecycleTests": 23
+  },
+  "frontend": {
+    "passed": true,
+    "existingProjectionGroups": 12,
+    "pathGroups": 5,
+    "surveyGroups": 4,
+    "httpAndBff": true,
+    "legacyAndCameraFaults": true,
+    "typescript": true,
+    "productionBuild": true,
+    "targetLint": true
+  },
+  "python38": {
+    "compile": true,
+    "geometryImportWithoutSitePackages": true,
+    "serviceImportAfterExistingExecutorSqliteBootstrap": true,
+    "numpyOrAirSimLoaded": false,
+    "note": "Bare surveys import in old conda fails its pre-existing missing sqlite3.dll; existing executor bootstrap resolves base DLL. No environment or dependency changes."
+  },
+  "realSourceWorker": {
+    "sourceObservations": 3,
+    "uniqueViews": 1,
+    "cameraBaselineMeters": 0,
+    "candidates": 6,
+    "unknown": 6,
+    "sourceWrites": 0,
+    "captureRequests": 0,
+    "flightRequests": 0,
+    "modelCalls": 0
+  },
+  "browserLive": {
+    "passed": true,
+    "missionId": "mission-585b0b7631f74e43b5921453f72bd806",
+    "runId": "run-4a3fb5757392468dac404aec47a5715f",
+    "surveyId": "survey-26a896a8852246a88b454aa85b860f7b",
+    "artifactSha256": "379a2ae67f0e7be0cee526ef48071c339824d9a0982e4671aff92a8dc49fd60d",
+    "summary": {
+      "observationCount": 3,
+      "uniqueViewCount": 1,
+      "cameraBaselineMeters": 0,
+      "candidateCount": 6,
+      "supportedCount": 0,
+      "unknownCount": 6,
+      "blockedCount": 0,
+      "candidates": [
+        {
+          "id": "view-origin",
+          "status": "unknown",
+          "reasons": [
+            "candidate_not_fully_in_front_of_camera"
+          ]
+        },
+        {
+          "id": "view-north",
+          "status": "unknown",
+          "reasons": [
+            "candidate_not_fully_in_front_of_camera"
+          ]
+        },
+        {
+          "id": "view-east",
+          "status": "unknown",
+          "reasons": [
+            "candidate_not_fully_in_front_of_camera"
+          ]
+        },
+        {
+          "id": "takeoff-transition",
+          "status": "unknown",
+          "reasons": [
+            "candidate_not_fully_in_front_of_camera"
+          ]
+        },
+        {
+          "id": "connection-1",
+          "status": "unknown",
+          "reasons": [
+            "candidate_not_fully_in_front_of_camera"
+          ]
+        },
+        {
+          "id": "connection-2",
+          "status": "unknown",
+          "reasons": [
+            "candidate_not_fully_in_front_of_camera"
+          ]
+        }
+      ],
+      "gates": [
+        {
+          "id": "source_integrity",
+          "label": "源工件完整性",
+          "state": "satisfied",
+          "reason": "RGB、深度、元数据与任务事件已核对"
+        },
+        {
+          "id": "view_diversity",
+          "label": "视角覆盖",
+          "state": "pending",
+          "reason": "记录了 1 个不同视角；视角数量本身不证明覆盖完整走廊"
+        },
+        {
+          "id": "scene_identity",
+          "label": "场景与构建身份",
+          "state": "pending",
+          "reason": "配置声明尚无部署构建与几何资产的可复核对应"
+        },
+        {
+          "id": "camera_calibration",
+          "label": "相机标定与时间关系",
+          "state": "pending",
+          "reason": "当前为针孔假设，相机/机体读取未完成实测对齐"
+        },
+        {
+          "id": "collision_envelope",
+          "label": "机体碰撞包络",
+          "state": "pending",
+          "reason": "机体、旋翼及附加载荷的部署尺寸尚无已审核依据"
+        },
+        {
+          "id": "localization_bounds",
+          "label": "定位误差界限",
+          "state": "pending",
+          "reason": "静止估计不能测得绝对定位误差；裕量仍为假设"
+        },
+        {
+          "id": "home_registration",
+          "label": "基地坐标注册",
+          "state": "pending",
+          "reason": "接地机体估计仅为候选，未注册基地与地面参考"
+        },
+        {
+          "id": "takeoff_corridor",
+          "label": "起降过渡走廊",
+          "state": "pending",
+          "reason": "候选区域与地面之间缺少完整通行依据"
+        },
+        {
+          "id": "free_space_review",
+          "label": "自由体积与连接路径",
+          "state": "pending",
+          "reason": "表面点和单帧可见性不能直接升级为已审核自由空间"
+        }
+      ],
+      "recommendations": [
+        {
+          "candidateId": "view-origin",
+          "yawDegrees": -130,
+          "pitchDegrees": 81.57,
+          "reason": "仅为指向候选中心的世界角度建议，未转换成云台命令；完整体积仍需多视角核查"
+        },
+        {
+          "candidateId": "view-north",
+          "yawDegrees": -11.68,
+          "pitchDegrees": 60.72,
+          "reason": "仅为指向候选中心的世界角度建议，未转换成云台命令；完整体积仍需多视角核查"
+        },
+        {
+          "candidateId": "view-east",
+          "yawDegrees": 100.17,
+          "pitchDegrees": 61.66,
+          "reason": "仅为指向候选中心的世界角度建议，未转换成云台命令；完整体积仍需多视角核查"
+        },
+        {
+          "candidateId": "takeoff-transition",
+          "yawDegrees": -130,
+          "pitchDegrees": 73.49,
+          "reason": "仅为指向候选中心的世界角度建议，未转换成云台命令；完整体积仍需多视角核查"
+        },
+        {
+          "candidateId": "connection-1",
+          "yawDegrees": -26.58,
+          "pitchDegrees": 75.76,
+          "reason": "仅为指向候选中心的世界角度建议，未转换成云台命令；完整体积仍需多视角核查"
+        },
+        {
+          "candidateId": "connection-2",
+          "yawDegrees": 42.6,
+          "pitchDegrees": 72.87,
+          "reason": "仅为指向候选中心的世界角度建议，未转换成云台命令；完整体积仍需多视角核查"
+        }
+      ]
+    },
+    "usage": {
+      "buildRequests": 1,
+      "sourceObservationsRequested": 3,
+      "artifactBytes": 684946,
+      "computeMilliseconds": 1093
+    },
+    "points": 750,
+    "reviewCount": 1,
+    "threePageIdentity": true,
+    "eventPrefixIsolation": true,
+    "viewport": {
+      "width": 390,
+      "scrollWidth": 375
+    },
+    "posts": [
+      {
+        "path": "/api/runtime/missions/mission-585b0b7631f74e43b5921453f72bd806/surveys",
+        "body": {
+          "clientRequestId": "737303e1-4daa-4d63-93d0-a6eba9b63e27"
+        }
+      },
+      {
+        "path": "/api/runtime/missions/mission-585b0b7631f74e43b5921453f72bd806/surveys/survey-26a896a8852246a88b454aa85b860f7b/reviews",
+        "body": {
+          "reviewer": "AUTMS 自动核验",
+          "verdict": "needs_more_evidence",
+          "comment": "自动核验补证记录：三帧同视角，六个候选体积未覆盖；需补拍其他角度并核查机体包络和起降走廊。",
+          "evidenceSha256": "379a2ae67f0e7be0cee526ef48071c339824d9a0982e4671aff92a8dc49fd60d"
+        }
+      }
+    ],
+    "errors": []
+  },
+  "expandedMobile": {
+    "passed": true,
+    "expandedDossier": true,
+    "viewport": {
+      "width": 390,
+      "scrollWidth": 375
+    },
+    "surfacePoints": 750,
+    "scope": "read-only expansion; no action or inference requested"
+  },
+  "preservationPassed": true
+}

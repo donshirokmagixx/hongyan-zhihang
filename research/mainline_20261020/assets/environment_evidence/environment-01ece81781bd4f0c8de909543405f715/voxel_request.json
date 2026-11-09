@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "1.0",
+  "frame": "airsim_global_ned",
+  "centerGlobalNed": {
+    "x": 0.125,
+    "y": 0.125,
+    "z": 0.021496176719665527
+  },
+  "sizeMeters": {
+    "x": 12,
+    "y": 12,
+    "z": 8
+  },
+  "resolutionMeters": 0.25,
+  "frameRegistration": {
+    "state": "verified",
+    "method": "paired_vehicle_actor_pose",
+    "reasons": [],
+    "actorName": "SimpleFlight",
+    "vehicleName": "SimpleFlight",
+    "sameActorConfirmed": true,
+    "stationaryVerified": true,
+    "globalBodyPose": {
+      "pose": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": 1.7566193342208862
+      },
+      "orientation": {
+        "w": 0.9063065390255154,
+        "x": -1.5114100047111193e-07,
+        "y": 3.2412044747566676e-07,
+        "z": 0.42262093809874596
+      }
+    },
+    "vehicleBodyPose": {
+      "pose": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": 1.6101231575012207
+      },
+      "orientation": {
+        "w": 0.9063065390255154,
+        "x": -1.5114100047111193e-07,
+        "y": 3.2412044747566676e-07,
+        "z": 0.42262093809874596
+      }
+    },
+    "evidenceRefs": [
+      "registration.json"
+    ],
+    "localQueriesEligible": true,
+    "executionEligible": false,
+    "scope": "stationary paired-frame transform only; not home, calibration or collision clearance"
+  },
+  "requestedBoundsGlobalNed": {
+    "min": [
+      -6.0,
+      -6.0,
+      -3.8535038232803345
+    ],
+    "max": [
+      6.0,
+      6.0,
+      4.1464961767196655
+    ]
+  },
+  "boundsVehicleLocalNed": {
+    "min": [
+      -6.0,
+      -6.0,
+      -4.0
+    ],
+    "max": [
+      6.0,
+      6.0,
+      4.0
+    ]
+  },
+  "centerSelection": "paired_vehicle_actor_offset",
+  "parametersFrozenBeforeRpc": true,
+  "registrationFinalizedAfterCapture": true
+}

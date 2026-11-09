@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "changedOriginalFiles": [],
+  "originalFilesChecked": 75,
+  "counts": {
+    "missions": 5,
+    "events": 84,
+    "execution_diagnostics": 5
+  },
+  "activeMissionLeases": 0,
+  "scope": "Final post-compatibility check; browser fixtures do not alter real runs"
+}

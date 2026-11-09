@@ -1,0 +1,146 @@
+{
+  "version": "0.4.4",
+  "scope": "P1.4 path shadow release; no flight clearance",
+  "files": [
+    {
+      "path": "autms_runtime/__init__.py",
+      "sha256": "54f8c4b4ea700e2e3b22100475faf5b963a8a7a84bc6dcfd88a6ac31eb8b18f6",
+      "bytes": 108
+    },
+    {
+      "path": "autms_runtime/regions.py",
+      "sha256": "45c8146c0351c15fc0e3dab540453ab53d7c6a9aa157c0166336923056660476",
+      "bytes": 8172
+    },
+    {
+      "path": "autms_runtime/configuration.py",
+      "sha256": "12ade6a1dcc0793cef2094f0386c5e0ae0cb2c249b8a89affcf1bfb2ee7b4cda",
+      "bytes": 5814
+    },
+    {
+      "path": "autms_runtime/budgets.py",
+      "sha256": "ba1c677136eab39923ec8be7dffe3709f8d1eb1d96a70d06b9187bc551a43517",
+      "bytes": 3136
+    },
+    {
+      "path": "autms_runtime/engine.py",
+      "sha256": "443fba3ac7d0b21d1afb0207c369dce91858b0265b619ccad2e2f7911d8a75a8",
+      "bytes": 28351
+    },
+    {
+      "path": "autms_runtime/server.py",
+      "sha256": "cdda5ed51b7a0105fe20af1e964abf8ba323735160096a1d7c43f2445b84b6bb",
+      "bytes": 9431
+    },
+    {
+      "path": "autms_runtime/idle_upgrade.py",
+      "sha256": "12320c93bd40bd78cba0d487d52b8d8c8a06d87069d1d54f6082b3031e2080eb",
+      "bytes": 7095
+    },
+    {
+      "path": "autms_runtime/README.md",
+      "sha256": "312091e3403060b0defe38ce509484b309a296d8792f9db474475fd7e8c9e10f",
+      "bytes": 20650
+    },
+    {
+      "path": "research/mainline_20261020/assets/run_configurations.json",
+      "sha256": "16d1ddd1731637c9856cbeb73b45eb3f9b3c085af0e471818c8b7ac1b2083c4b",
+      "bytes": 1508
+    },
+    {
+      "path": "research/mainline_20261020/assets/regions/index.json",
+      "sha256": "ff91033855f8ee740984028705f80a5be17c348f80c71a6bd2af37ecdb186162",
+      "bytes": 131
+    },
+    {
+      "path": "research/mainline_20261020/assets/regions/city_spawn_low_candidate_v1.json",
+      "sha256": "e5c15705c9c03fd4dc6b4275087c48d6978f05c684ec91c12bda4fbd37b6a7b1",
+      "bytes": 1577
+    },
+    {
+      "path": "tests/test_path_geometry.py",
+      "sha256": "2c3674fb3eea646358fbc24351447f75dc8bf3bbdf50215b8a3daec006f17d96",
+      "bytes": 11219
+    },
+    {
+      "path": "tests/test_research_runtime.py",
+      "sha256": "f86dbd65dc826e4d2d038a2e9b8ce5e7ee9affad477166f1e8a69c04c55e9162",
+      "bytes": 18768
+    },
+    {
+      "path": "scripts/validate_path_geometry_live.py",
+      "sha256": "0b162a85367adb6baecdb9ca78b228212f2484802c54ea4898b0d6bc7db7fc35",
+      "bytes": 6327
+    },
+    {
+      "path": "research/mainline_20261020/实施进度.md",
+      "sha256": "91589fc8b1adf67a8ecdf0bf781bbc9b00e654e199442e55ed6575acb56a04af",
+      "bytes": 39151
+    },
+    {
+      "path": "research/forefly_beenav_fusion_20261024/P1.4_低空区域与整段路径核验验收_20261025.md",
+      "sha256": "c0637bf11469c98f07ef00cc672eb364fbdee7b433f8be5d206ad17e627486c7",
+      "bytes": 8967
+    },
+    {
+      "path": "uav_frontend_workspace/frontend_app/src/types/runView.ts",
+      "sha256": "e799c1f9bc0ec220207def81aa0792664d54200d9a2860c34867d36097f0be91",
+      "bytes": 7468
+    },
+    {
+      "path": "uav_frontend_workspace/frontend_app/src/services/pathChecks.ts",
+      "sha256": "7b3c90a85741517dfab4fcbd89fd1299892e5dfe47383f73799cf1a25b8ad6ed",
+      "bytes": 2668
+    },
+    {
+      "path": "uav_frontend_workspace/frontend_app/src/components/runtime/PathCheckSummary.tsx",
+      "sha256": "0173222d71f35c084ef0c715f32199e13010adf7a71ed723f95347f39723d35a",
+      "bytes": 2221
+    },
+    {
+      "path": "uav_frontend_workspace/frontend_app/src/components/runtime/PathCheckTool.tsx",
+      "sha256": "a6c97ee4e590c2b6f277340c8f5ff84f4f039a440ff980c2c03b1f2acda92a56",
+      "bytes": 3051
+    },
+    {
+      "path": "uav_frontend_workspace/frontend_app/src/components/runtime/RuntimeMissionReport.tsx",
+      "sha256": "fefdf31bb435ed0df22e9e8e5a1b661da428578d28842d38ad4a25789fff37d5",
+      "bytes": 11968
+    },
+    {
+      "path": "uav_frontend_workspace/frontend_app/src/components/runtime/runtimePresentation.ts",
+      "sha256": "6a78bfdba3605ddb030a54edfacc70f49f19dddf21e1c98aaf04ab36ab7905f1",
+      "bytes": 2634
+    },
+    {
+      "path": "uav_frontend_workspace/frontend_app/src/components/runtime/runtimeViews.css",
+      "sha256": "32a3d909b3c489dcbff137fe5d78f9ada4dec6d6102bd0a950a8ed240b5e63fc",
+      "bytes": 9984
+    },
+    {
+      "path": "uav_frontend_workspace/frontend_app/src/pages/ResearchRuntimePage.tsx",
+      "sha256": "312444a9f01cc68a987d07af2af30ee0b394970b106be9fd5101565774926510",
+      "bytes": 22133
+    },
+    {
+      "path": "uav_frontend_workspace/frontend_app/src/pages/researchRuntime.css",
+      "sha256": "6ac20b64d67287322f52678a9357bcff4b9d00af44e6744bce4034a8f3886cbc",
+      "bytes": 4808
+    },
+    {
+      "path": "uav_frontend_workspace/frontend_app/package.json",
+      "sha256": "7c8d616fe86ad6c7ea1aaa5571195fdf7c3bed503e35bed8f3ce09a20bf336ab",
+      "bytes": 1283
+    },
+    {
+      "path": "uav_frontend_workspace/frontend_app/scripts/test-research-api.mjs",
+      "sha256": "a86ee27d290bc5a754865b670c75b3388de46b3fcff250992f23e40e01b631ec",
+      "bytes": 6549
+    },
+    {
+      "path": "uav_frontend_workspace/frontend_app/scripts/test-path-checks.mjs",
+      "sha256": "28100eedcb5560672106733c42e2a73dd3817c589af5fb8247a89670b7e41b6d",
+      "bytes": 3298
+    }
+  ]
+}

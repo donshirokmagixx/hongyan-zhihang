@@ -1,0 +1,19 @@
+{
+  "checkedAt": "2026-09-11T10:09:57.801276+00:00",
+  "missionId": "m0-ea1ed747-b123-4cf8-9330-4c1796c8ac1e",
+  "runId": "20260910_224719",
+  "sourceHashMatches": true,
+  "matchingImportEvents": 1,
+  "rows": {
+    "planned_path.csv": 13,
+    "trajectory.csv": 89
+  },
+  "navigationSuccess": true,
+  "simulationMode": "clamp",
+  "normalDynamicsValidated": false,
+  "visualInspectionValidated": false,
+  "notes": [
+    "New flight artifact and automatic import verified after interruption.",
+    "Final report UI after flight not observed before services stopped."
+  ]
+}

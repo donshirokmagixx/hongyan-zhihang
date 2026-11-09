@@ -1,0 +1,6 @@
+{
+  "beforeHandover": 1.75,
+  "backgroundHandover": 1.25,
+  "scope": "matched paused-state geometry comparison; no flight altitude claim",
+  "completeTakeoffPathVerified": false
+}

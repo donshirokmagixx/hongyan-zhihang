@@ -1,0 +1,8 @@
+{
+  "rpcTimeoutSec": 120,
+  "actionTimeoutSec": 90,
+  "elapsedSec": 40.0,
+  "rpcResult": false,
+  "finalZ": -0.3493192791938782,
+  "groundHeightCheckPassed": true
+}

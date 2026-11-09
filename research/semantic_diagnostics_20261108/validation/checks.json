@@ -1,0 +1,36 @@
+{
+  "recordedAt": "2026-11-07T17:40:44.859099+00:00",
+  "passed": true,
+  "checks": [
+    {
+      "name": "python311",
+      "interpreter": "C:\\Users\\35128\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+      "exitCode": 0,
+      "passed": true,
+      "testsRun": 94
+    },
+    {
+      "name": "native38",
+      "interpreter": "E:/anaconda/envs/airsim_drl/python.exe",
+      "exitCode": 0,
+      "passed": true,
+      "testsRun": 94
+    }
+  ],
+  "sourceUnchanged": true,
+  "sourceSha256": {
+    "autms_runtime/semantic_dataset.py": "0cef64b2c638d37c608cc2e041780cd1d078a8705ab19780736be85ecd963d37",
+    "autms_runtime/semantic_diagnostics.py": "553c87a1427604c7e7461bc331e17f1dcee6644c217df353b1a8be42835b95a4",
+    "autms_runtime/semantic_grouping.py": "0db91c8d5a4478f26d8740cd57bfbd9ceff7e1558eec693f701be07f8af10adf",
+    "autms_runtime/semantic_review.py": "14f0a7c0e121b08b2006df3044aee651d3d9762662c14a0ef819801f55b9e7e0",
+    "autms_runtime/semantics.py": "776026a33e794b51a0a7d18822fd15804412fe1bf35659afc23da5384490c31e",
+    "research/semantic_diagnostics_20261108/orb_baseline.py": "75d1aed46dc09f067063765df0a034393bf7169dc607bd9a597fb09c9d84f13e",
+    "research/semantic_diagnostics_20261108/pipeline.py": "8ca4ea384e8f8fd9d50fbdd06465d7b9834fb8b4f8e4dd98c7b371e73a1d632d",
+    "tests/test_semantic_dataset.py": "5738b5f55755878133b8a2ad807527e86c7a4888af5c7ac051067bf99d7bb459",
+    "tests/test_semantic_diagnostics.py": "3aad19db2b6baef2b109fb1d72483a386bcf004e6edb68a920787e410dab8a33",
+    "tests/test_semantic_grouping.py": "73833e8ac5c85de9fdee0831a1f4b6400ee1c598c29d9b068069d1b2c87db225",
+    "tests/test_semantic_review.py": "863ae3f5b8b7331507b58c9047ada5148e29f1a047a6ae59c0ea3ccd99cee3e2",
+    "tests/test_semantic_review_workspace.py": "6e47af5578b41bb7a526b5417297ccd1dd172f9c8dee4b09cb6411488063a6e1"
+  },
+  "scope": "Pure grouping and diagnostic validation plus all existing semantic-data/review storage tests; synthetic inputs and temporary stores only"
+}

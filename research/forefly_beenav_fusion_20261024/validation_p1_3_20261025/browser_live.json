@@ -1,0 +1,76 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "name": "three_frames",
+      "missionId": "mission-ca2e364f620e4ffaafd3f3bf3782dd53",
+      "runId": "run-046b2e829cd54da2b6299704231ac2a8",
+      "state": "unconfirmed",
+      "usage": {
+        "sensorFrameRequests": 3,
+        "sensorFramesPersisted": 3,
+        "acceptedObservations": 3,
+        "discardedObservations": 0,
+        "captureFailures": 0,
+        "featureEncodeRequests": 0,
+        "dinoRequests": 0,
+        "llmRequests": 0,
+        "geometryRequests": 0,
+        "perceptionRequests": 0,
+        "perceptionFailures": 0,
+        "artifactBytes": 4076107,
+        "elapsedSeconds": 3.157000000000153
+      },
+      "recovery": "reconciled",
+      "worker": {
+        "processStarts": 1,
+        "requests": 3,
+        "replies": 3,
+        "queueCapacity": 1,
+        "queueOverflows": 0,
+        "exitConfirmed": true,
+        "workerPid": 14660
+      }
+    },
+    {
+      "name": "storage_guard",
+      "missionId": "mission-f73645d076c243a0b64baf37e300a294",
+      "runId": "run-2016c0df36c645579bd488ace0d46d1f",
+      "state": "unconfirmed",
+      "usage": {
+        "sensorFrameRequests": 1,
+        "sensorFramesPersisted": 0,
+        "acceptedObservations": 0,
+        "discardedObservations": 0,
+        "captureFailures": 1,
+        "featureEncodeRequests": 0,
+        "dinoRequests": 0,
+        "llmRequests": 0,
+        "geometryRequests": 0,
+        "perceptionRequests": 0,
+        "perceptionFailures": 0,
+        "artifactBytes": 0,
+        "elapsedSeconds": 1
+      },
+      "recovery": "reconciled",
+      "worker": {
+        "processStarts": 1,
+        "requests": 1,
+        "replies": 1,
+        "queueCapacity": 1,
+        "queueOverflows": 0,
+        "exitConfirmed": true,
+        "workerPid": 38648
+      }
+    }
+  ],
+  "writes": [
+    "http://127.0.0.1:5174/api/runtime/missions",
+    "http://127.0.0.1:5174/api/runtime/missions/mission-ca2e364f620e4ffaafd3f3bf3782dd53/start",
+    "http://127.0.0.1:5174/api/runtime/missions",
+    "http://127.0.0.1:5174/api/runtime/missions/mission-f73645d076c243a0b64baf37e300a294/start"
+  ],
+  "errors": [],
+  "threePagesAssociated": true,
+  "reportRecoveryVisible": true
+}

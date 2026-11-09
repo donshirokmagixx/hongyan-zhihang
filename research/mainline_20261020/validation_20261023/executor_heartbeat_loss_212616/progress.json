@@ -1,0 +1,14 @@
+{
+  "case": "heartbeat_loss",
+  "scope": "local simulation in-place flight; not an inspection task",
+  "stage": "failed",
+  "updatedAt": "2026-10-23T21:26:40+0800",
+  "runtimePid": 11960,
+  "runtimeInstance": "ea7345aafce7488e899e36431f0e1631",
+  "diagnosticId": "diagnostic-47ede27cefa14acfa799804214f9a890",
+  "phase": "passed",
+  "reason": null,
+  "pid": 11960,
+  "error": "AssertionError",
+  "detail": "{'id': 'diagnostic-47ede27cefa14acfa799804214f9a890', 'ownerInstance': 'ea7345aafce7488e899e36431f0e1631', 'state': 'passed', 'createdAt': '2026-10-23T13:26:16.304870+00:00', 'landingAllowed': True, 'missionSuccess': 'unknown', 'scope': 'in-place dynamics diagnostic; not an inspection mission', 'executorInstance': '98a9e4ed951549bea02d5115aa196334', 'reason': None, 'updatedAt': '2026-10-23T13:26:40.150127+00:00', 'origin': {'x': -4.5895575340182404e-08, 'y': -5.4836270635405526e-08, 'z': 1.6127309799194336}, 'initialCollisionTimestampNs': '1792761947473371136', 'initialSensorTimestampNs': '1792761975895977472', 'startedMonotonicSeconds': 39908.484, 'maxHeight': 2.630893349647522, 'maxHorizontalDrift': 0, 'groundSupport': {'nativeLandedBeforeDisarm': False, 'returnedToOriginGround': True, 'stableSeconds': 1.0, 'deltaHeight': -1.1920928955078125e-06, 'horizontalDrift': 0.0, 'telemetry': {'sensorTimestampNs': '1792761998954469376', 'landed': False, 'position': {'x': -4.5895575340182404e-08, 'y': -5.4836270635405526e-08, 'z': 1.612732172012329}, 'speed': 0.0, 'tiltDeg': 0.0, 'collisionTimestampNs': '1792761997916447232', 'hasCollided': False, 'apiControl': True}}, 'finishedAt': '2026-10-23T13:26:40.137164+00:00', 'finalTelemetry': {'sensorTimestampNs': '1792761999218475008', 'landed': True, 'position': {'x': -4.5895575340182404e-08, 'y': -5.4836270635405526e-08, 'z': 1.612732172012329}, 'speed': 0.0, 'tiltDeg': 0.0, 'collisionTimestampNs': '1792761997916447232', 'hasCollided': False, 'apiControl': False}}"
+}

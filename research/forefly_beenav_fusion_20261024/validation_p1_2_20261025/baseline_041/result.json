@@ -1,0 +1,370 @@
+{
+  "passed": true,
+  "checks": {
+    "threeObservations": true,
+    "unconfirmed": true,
+    "bodyAndCameraSeparate": true,
+    "rgbd640": true,
+    "configuration": true,
+    "hashes": true,
+    "groundedAndReleased": true
+  },
+  "missionId": "mission-d75b89f66939475d9f3c064d5da7c524",
+  "runId": "run-771b0ff1599c4b3d9eb885cb20d3e47a",
+  "runtimeVersion": "0.4.1",
+  "elapsedSeconds": 5.671999999999571,
+  "observationCount": 3,
+  "requestDurationMs": [
+    141.0,
+    156.0,
+    141.0
+  ],
+  "stateToImageDeltaMs": [
+    60.00128,
+    87.001856,
+    60.00128
+  ],
+  "report": {
+    "mission": {
+      "id": "mission-d75b89f66939475d9f3c064d5da7c524",
+      "state": "unconfirmed",
+      "mode": "shadow",
+      "contract": {
+        "schemaVersion": "2.0",
+        "missionId": "mission-d75b89f66939475d9f3c064d5da7c524",
+        "taskVersion": 1,
+        "originalText": "检查施工路口，不要降落",
+        "sourceMode": "local_fallback",
+        "semanticReviewRequired": true,
+        "targets": [
+          {
+            "queryId": "query-3414b9797c444137ac5d489d1ff25654",
+            "description": "施工路口",
+            "candidatePoiIds": [
+              "poi_construction_intersection_01"
+            ],
+            "attributes": [],
+            "relations": []
+          }
+        ],
+        "constraints": [
+          {
+            "kind": "no_landing",
+            "value": true,
+            "state": "unknown"
+          }
+        ],
+        "issues": [],
+        "verificationCriteria": [
+          "target_identity",
+          "required_region_visible",
+          "fresh_evidence",
+          "constraints_satisfied"
+        ],
+        "budget": {
+          "maxObservations": 3,
+          "maxSeconds": 90,
+          "maxModelCalls": 2
+        },
+        "retrieval": [
+          {
+            "id": "poi_construction_intersection_01",
+            "text": "施工路口 施工区域路口 施工地带路口 施工口交叉点",
+            "source": "formal_poi_catalog",
+            "sceneVersion": "city_environ_v1",
+            "kind": "target",
+            "retrievalScore": 0.3333333333333333
+          },
+          {
+            "id": "poi_west_city_intersection_01",
+            "text": "西城十字路口 西城路口 西城区十字路口 西城交通路口",
+            "source": "formal_poi_catalog",
+            "sceneVersion": "city_environ_v1",
+            "kind": "target",
+            "retrievalScore": 0.1111111111111111
+          }
+        ],
+        "createdAt": "2026-10-25T04:20:27.044530+00:00",
+        "planVersion": 1,
+        "sceneVersion": "city_environ_v1",
+        "mapVersion": "city_unreviewed_v1",
+        "sensorVersion": "front_rgbd640_v1",
+        "homeVersion": "home_unregistered_v1",
+        "runConfigId": "city_readonly_rgbd640_v1",
+        "runConfigDigest": "fc108d0da192fcbe6f7c9b8ed0634c714f1bc6ee943a47dee8de9960c978f89d",
+        "runConfiguration": {
+          "id": "city_readonly_rgbd640_v1",
+          "label": "CityEnviron 前视 RGBD 640，只读采集",
+          "sceneVersion": "city_environ_v1",
+          "mapVersion": "city_unreviewed_v1",
+          "planVersion": 1,
+          "sensorVersion": "front_rgbd640_v1",
+          "homeVersion": "home_unregistered_v1",
+          "executionScope": "read_only_shadow",
+          "mapReview": "not_reviewed_for_motion",
+          "homeRegistration": "not_registered",
+          "sensor": {
+            "cameraName": "0",
+            "vehicleName": "",
+            "width": 640,
+            "height": 360,
+            "horizontalFovDegrees": 90
+          },
+          "coordinateFrame": "airsim_ned",
+          "sceneIdentitySource": "declared_run_configuration_not_simulator_verified"
+        },
+        "observationSchemaVersion": "3.0"
+      },
+      "runId": "run-771b0ff1599c4b3d9eb885cb20d3e47a",
+      "runtimeVersion": "0.4.1",
+      "commandVersion": 0,
+      "createdAt": "2026-10-25T04:20:27.045116+00:00",
+      "updatedAt": "2026-10-25T04:20:32.621412+00:00",
+      "observationCount": 3,
+      "taskIndex": 0,
+      "capabilities": {
+        "flight": false,
+        "visualCompletion": false
+      },
+      "result": {
+        "navigation_success": "unknown",
+        "visual_goal_verified": "unknown",
+        "inspection_complete": "unknown",
+        "landing_success": "unknown",
+        "mission_success": "unknown"
+      },
+      "latestObservation": {
+        "schemaVersion": "3.0",
+        "observationId": "obs-3761dc04a4b54f3d9c69350e60982c07",
+        "sourceMode": "airsim_live",
+        "clockSessionId": "2f4a6f02bb334663a6d0cea502e9dd3b",
+        "clockDomain": "airsim_sensor_ns+host_monotonic_ns",
+        "sensorTimestampNs": "1792902031410129408",
+        "depthTimestampNs": "1792902031413129472",
+        "sensorSkewNs": 3000064,
+        "receivedMonotonicNs": 4396656000000,
+        "requestStartedMonotonicNs": 4396515000000,
+        "requestDurationNs": 141000000,
+        "pose": {
+          "x": 0.2956802248954773,
+          "y": 0.352382093667984,
+          "z": 1.6036216020584106
+        },
+        "orientation": {
+          "w": 0.9063065648078918,
+          "x": -1.5114098061985715e-07,
+          "y": 3.2412046380159154e-07,
+          "z": 0.42262086272239685
+        },
+        "frame": "airsim_ned",
+        "depthPose": {
+          "x": 0.2956802248954773,
+          "y": 0.352382093667984,
+          "z": 1.6036216020584106
+        },
+        "depthOrientation": {
+          "w": 0.9063065648078918,
+          "x": -1.5114098061985715e-07,
+          "y": 3.2412046380159154e-07,
+          "z": 0.42262086272239685
+        },
+        "poseSource": "rgb_image_response",
+        "bodyEstimateBefore": {
+          "available": true,
+          "source": "getMultirotorState.kinematics_estimated",
+          "frame": "airsim_ned",
+          "sensorTimestampNs": "1792902031317127424",
+          "requestStartedMonotonicNs": 4396515000000,
+          "receivedMonotonicNs": 4396515000000,
+          "pose": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.453824769574567e-08,
+            "z": 1.6036219596862793
+          },
+          "orientation": {
+            "w": 0.9063064455986023,
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.4226209223270416
+          },
+          "linearVelocity": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "landedState": 0,
+          "synchronizedWithImage": false,
+          "timestampDeltaToRgbNs": -93001984
+        },
+        "bodyEstimateAfter": {
+          "available": true,
+          "source": "getMultirotorState.kinematics_estimated",
+          "frame": "airsim_ned",
+          "sensorTimestampNs": "1792902031470130688",
+          "requestStartedMonotonicNs": 4396671000000,
+          "receivedMonotonicNs": 4396671000000,
+          "pose": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.453824769574567e-08,
+            "z": 1.6036219596862793
+          },
+          "orientation": {
+            "w": 0.9063064455986023,
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.4226209223270416
+          },
+          "linearVelocity": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "landedState": 0,
+          "synchronizedWithImage": false,
+          "timestampDeltaToRgbNs": 60001280
+        },
+        "cameraExtrinsics": {
+          "state": "unknown",
+          "reason": "no_empirical_body_camera_time_alignment_or_calibration"
+        },
+        "captureTiming": {
+          "startedMonotonicNs": 4396515000000,
+          "imagesReceivedMonotonicNs": 4396656000000,
+          "stateReadsSynchronizedWithImage": false,
+          "packetPreparedMonotonicNs": 4396687000000
+        },
+        "sensorProfileCheck": {
+          "matched": true,
+          "cameraName": "0",
+          "vehicleName": "",
+          "scope": "measured_dimensions_and_post_capture_fov_only; not calibration or scene identity"
+        },
+        "intrinsics": {
+          "width": 640,
+          "height": 360,
+          "fx": 320.00000000000006,
+          "fy": 320.00000000000006,
+          "cx": 319.5,
+          "cy": 179.5,
+          "fovDegrees": 90.0,
+          "pixelConvention": "integer_pixel_centres",
+          "source": "configured_pinhole"
+        },
+        "intrinsicsAssumption": "horizontal FOV read after capture, square pixels, no distortion correction",
+        "depth": {
+          "available": true,
+          "type": "DepthPlanar",
+          "width": 640,
+          "height": 360,
+          "registeredShape": true,
+          "validFraction": 1.0
+        },
+        "imageRef": "E:\\AUTMS\\research\\mainline_20261020\\runtime_data\\missions\\mission-d75b89f66939475d9f3c064d5da7c524\\observations\\obs-3761dc04a4b54f3d9c69350e60982c07\\rgb.png",
+        "depthRef": "E:\\AUTMS\\research\\mainline_20261020\\runtime_data\\missions\\mission-d75b89f66939475d9f3c064d5da7c524\\observations\\obs-3761dc04a4b54f3d9c69350e60982c07\\depth_planar.npy",
+        "sha256": "53528df5d526ddc29f4ae30c1462e89929227d3d471148e93c27d91e21b53acf",
+        "landedState": 0,
+        "evidenceState": "unknown",
+        "calibration": "not_calibrated",
+        "missionId": "mission-d75b89f66939475d9f3c064d5da7c524",
+        "runId": "run-771b0ff1599c4b3d9eb885cb20d3e47a",
+        "commandVersion": 0,
+        "taskIndex": 0,
+        "taskVersion": 1,
+        "planVersion": 1,
+        "sceneVersion": "city_environ_v1",
+        "mapVersion": "city_unreviewed_v1",
+        "sensorVersion": "front_rgbd640_v1",
+        "homeVersion": "home_unregistered_v1",
+        "runConfigId": "city_readonly_rgbd640_v1",
+        "runConfigDigest": "fc108d0da192fcbe6f7c9b8ed0634c714f1bc6ee943a47dee8de9960c978f89d",
+        "depthSha256": "0630a150237a7056a18b44e4762990b33cb5b6b593251cfd0101aa9a336833ef",
+        "geometryInputCheck": {
+          "eligible": true,
+          "reasons": [],
+          "maxSkewNs": 20000000,
+          "scope": "pinhole input consistency; not empirical calibration or flight clearance"
+        }
+      },
+      "latestDecision": {
+        "action": "stop_unconfirmed",
+        "reason": "observation_budget_exhausted",
+        "proposalId": "proposal-70d7f7f5cc024b7b96b4165253fdbd24",
+        "missionId": "mission-d75b89f66939475d9f3c064d5da7c524",
+        "runId": "run-771b0ff1599c4b3d9eb885cb20d3e47a",
+        "taskVersion": 1,
+        "sceneVersion": "city_environ_v1",
+        "mapVersion": "city_unreviewed_v1",
+        "observationId": "obs-3761dc04a4b54f3d9c69350e60982c07",
+        "clockSessionId": "2f4a6f02bb334663a6d0cea502e9dd3b",
+        "validUntilMonotonicNs": 4401656000000,
+        "frame": "airsim_ned",
+        "sourcePolicy": "uncalibrated_observation_rule",
+        "controlApplied": false,
+        "planVersion": 1,
+        "sensorVersion": "front_rgbd640_v1",
+        "homeVersion": "home_unregistered_v1",
+        "runConfigId": "city_readonly_rgbd640_v1",
+        "runConfigDigest": "fc108d0da192fcbe6f7c9b8ed0634c714f1bc6ee943a47dee8de9960c978f89d",
+        "commandVersion": 0,
+        "taskIndex": 0,
+        "filter": {
+          "accepted": true,
+          "reasons": [],
+          "executionMode": "shadow"
+        }
+      }
+    },
+    "result": {
+      "navigation_success": "unknown",
+      "visual_goal_verified": "unknown",
+      "inspection_complete": "unknown",
+      "landing_success": "unknown",
+      "mission_success": "unknown"
+    },
+    "costs": {
+      "observations": 3,
+      "localPerceptionRequests": 0,
+      "modelUsage": null,
+      "money": "unknown"
+    },
+    "source": "sqlite_runtime_events",
+    "eventCount": 15,
+    "limitations": [
+      "read_only_shadow",
+      "visual_verifier_not_calibrated",
+      "no_flight_execution"
+    ]
+  },
+  "afterExecutor": {
+    "service": "autms-executor",
+    "version": "0.4.1",
+    "workspace": "E:\\AUTMS",
+    "pid": 17300,
+    "pythonVersion": "3.8.20",
+    "storageSqliteVersion": "3.51.0",
+    "instanceId": "19be78704d124b339c4ce36530ba01fe",
+    "connected": true,
+    "quarantined": false,
+    "diagnosticId": null,
+    "phase": "idle",
+    "telemetry": {
+      "sensorTimestampNs": "1792902031953140992",
+      "landed": true,
+      "position": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.453824769574567e-08,
+        "z": 1.6036219596862793
+      },
+      "speed": 0.0,
+      "tiltDeg": 0.0,
+      "collisionTimestampNs": "1792901963089671936",
+      "hasCollided": false,
+      "apiControl": false
+    },
+    "heartbeatTtlSeconds": 3.0,
+    "controlScope": "in_place_diagnostic_only",
+    "generalFlightEnabled": false,
+    "available": true
+  },
+  "scope": "same-session ground read-only RGBD; not target recognition or flight performance"
+}

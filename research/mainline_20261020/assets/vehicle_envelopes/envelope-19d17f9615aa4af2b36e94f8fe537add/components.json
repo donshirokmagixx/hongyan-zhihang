@@ -1,0 +1,655 @@
+{
+  "schemaVersion": 1,
+  "actorPath": "/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight",
+  "actor": {
+    "RootComponent": "BodyMesh",
+    "bActorEnableCollision": true
+  },
+  "components": {
+    "BodyMesh": {
+      "className": "StaticMeshComponent",
+      "objectPath": "/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.BodyMesh",
+      "fields": {
+        "AttachParent": null,
+        "AttachSocketName": null,
+        "RelativeLocation": [
+          0.582027,
+          0.374995,
+          -174.957581
+        ],
+        "RelativeRotation": [
+          4.1e-05,
+          50.000332,
+          0.0
+        ],
+        "RelativeScale3D": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bAbsoluteLocation": false,
+        "bAbsoluteRotation": false,
+        "bAbsoluteScale": false,
+        "BodyInstance": {
+          "objectType": "ECC_WorldStatic",
+          "collisionEnabled": "QueryAndPhysics",
+          "collisionProfileName": "Custom",
+          "simulatePhysics": false,
+          "autoWeld": false,
+          "notifyRigidBodyCollision": true,
+          "responseToChannels": {
+            "WorldStatic": "ECR_Block",
+            "WorldDynamic": "ECR_Block",
+            "Pawn": "ECR_Block",
+            "Visibility": "ECR_Block",
+            "Camera": "ECR_Block",
+            "PhysicsBody": "ECR_Block",
+            "Vehicle": "ECR_Block",
+            "Destructible": "ECR_Block",
+            "EngineTraceChannel1": "ECR_Ignore",
+            "EngineTraceChannel2": "ECR_Block",
+            "EngineTraceChannel3": "ECR_Block",
+            "EngineTraceChannel4": "ECR_Block",
+            "EngineTraceChannel5": "ECR_Block",
+            "EngineTraceChannel6": "ECR_Block",
+            "GameTraceChannel1": "ECR_Ignore",
+            "GameTraceChannel2": "ECR_Block",
+            "GameTraceChannel3": "ECR_Block",
+            "GameTraceChannel4": "ECR_Ignore",
+            "GameTraceChannel5": "ECR_Ignore",
+            "GameTraceChannel6": "ECR_Ignore",
+            "GameTraceChannel7": "ECR_Block",
+            "GameTraceChannel8": "ECR_Block",
+            "GameTraceChannel9": "ECR_Block",
+            "GameTraceChannel10": "ECR_Block",
+            "GameTraceChannel11": "ECR_Block",
+            "GameTraceChannel12": "ECR_Block",
+            "GameTraceChannel13": "ECR_Block",
+            "GameTraceChannel14": "ECR_Block",
+            "GameTraceChannel15": "ECR_Block",
+            "GameTraceChannel16": "ECR_Block",
+            "GameTraceChannel17": "ECR_Block",
+            "GameTraceChannel18": "ECR_Block"
+          },
+          "raw": "(ObjectType=ECC_WorldStatic,CollisionEnabled=QueryAndPhysics,SleepFamily=Normal,DOFMode=Default,bUseCCD=False,bIgnoreAnalyticCollisions=False,bNotifyRigidBodyCollision=True,bSimulatePhysics=False,bOverrideMass=False,bEnableGravity=True,bAutoWeld=False,bStartAwake=True,bGenerateWakeEvents=False,bUpdateMassWhenScaleChanges=False,bLockTranslation=True,bLockRotation=True,bLockXTranslation=False,bLockYTranslation=False,bLockZTranslation=False,bLockXRotation=False,bLockYRotation=False,bLockZRotation=False,bOverrideMaxAngularVelocity=False,bOverrideMaxDepenetrationVelocity=False,bOverrideWalkableSlopeOnInstance=False,bInterpolateWhenSubStepping=True,CollisionProfileName=\"Custom\",PositionSolverIterationCount=8,VelocitySolverIterationCount=1,CollisionResponses=(ResponseToChannels=(WorldStatic=ECR_Block,WorldDynamic=ECR_Block,Pawn=ECR_Block,Visibility=ECR_Block,Camera=ECR_Block,PhysicsBody=ECR_Block,Vehicle=ECR_Block,Destructible=ECR_Block,EngineTraceChannel1=ECR_Ignore,EngineTraceChannel2=ECR_Block,EngineTraceChannel3=ECR_Block,EngineTraceChannel4=ECR_Block,EngineTraceChannel5=ECR_Block,EngineTraceChannel6=ECR_Block,GameTraceChannel1=ECR_Ignore,GameTraceChannel2=ECR_Block,GameTraceChannel3=ECR_Block,GameTraceChannel4=ECR_Ignore,GameTraceChannel5=ECR_Ignore,GameTraceChannel6=ECR_Ignore,GameTraceChannel7=ECR_Block,GameTraceChannel8=ECR_Block,GameTraceChannel9=ECR_Block,GameTraceChannel10=ECR_Block,GameTraceChannel11=ECR_Block,GameTraceChannel12=ECR_Block,GameTraceChannel13=ECR_Block,GameTraceChannel14=ECR_Block,GameTraceChannel15=ECR_Block,GameTraceChannel16=ECR_Block,GameTraceChannel17=ECR_Block,GameTraceChannel18=ECR_Block),ResponseArray=),MaxDepenetrationVelocity=0.000000,MassInKgOverride=100.000000,LinearDamping=0.010000,AngularDamping=0.000000,CustomDOFPlaneNormal=(X=0.000000,Y=0.000000,Z=0.000000),COMNudge=(X=0.000000,Y=0.000000,Z=0.000000),MassScale=1.000000,InertiaTensorScale=(X=1.000000,Y=1.000000,Z=1.000000),WalkableSlopeOverride=(WalkableSlopeBehavior=WalkableSlope_Default,WalkableSlopeAngle=0.000000),PhysMaterialOverride=PhysicalMaterial'\"/AirSim/Models/QuadBodyPhysicsMaterial.QuadBodyPhysicsMaterial\"',MaxAngularVelocity=3599.999756,CustomSleepThresholdMultiplier=1.000000,StabilizationThresholdMultiplier=1.000000,PhysicsBlendWeight=0.000000)",
+          "underlyingPhysicsShapesVerified": false
+        },
+        "StaticMesh": "StaticMesh'/AirSim/Models/QuadRotor1/Quadrotor1.Quadrotor1'",
+        "bUseDefaultCollision": true
+      }
+    },
+    "FrontRightCamera": {
+      "className": "ChildActorComponent",
+      "objectPath": "/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.FrontRightCamera",
+      "fields": {
+        "AttachParent": "BodyMesh",
+        "AttachSocketName": null,
+        "RelativeLocation": [
+          46.0,
+          12.5,
+          0.0
+        ],
+        "RelativeRotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "RelativeScale3D": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bAbsoluteLocation": false,
+        "bAbsoluteRotation": false,
+        "bAbsoluteScale": false,
+        "ChildActor": {
+          "raw": "BP_PIPCamera_C'/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481915'",
+          "objectPath": "/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481915",
+          "className": "BP_PIPCamera_C"
+        }
+      }
+    },
+    "FrontLeftCamera": {
+      "className": "ChildActorComponent",
+      "objectPath": "/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.FrontLeftCamera",
+      "fields": {
+        "AttachParent": "BodyMesh",
+        "AttachSocketName": null,
+        "RelativeLocation": [
+          46.0,
+          -12.5,
+          0.0
+        ],
+        "RelativeRotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "RelativeScale3D": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bAbsoluteLocation": false,
+        "bAbsoluteRotation": false,
+        "bAbsoluteScale": false,
+        "ChildActor": {
+          "raw": "BP_PIPCamera_C'/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481906'",
+          "objectPath": "/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481906",
+          "className": "BP_PIPCamera_C"
+        }
+      }
+    },
+    "Prop3": {
+      "className": "StaticMeshComponent",
+      "objectPath": "/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop3",
+      "fields": {
+        "AttachParent": "BodyMesh",
+        "AttachSocketName": null,
+        "RelativeLocation": [
+          -25.0,
+          25.0,
+          0.099993
+        ],
+        "RelativeRotation": [
+          0.0,
+          143.344269,
+          0.0
+        ],
+        "RelativeScale3D": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bAbsoluteLocation": false,
+        "bAbsoluteRotation": false,
+        "bAbsoluteScale": false,
+        "BodyInstance": {
+          "objectType": "ECC_WorldDynamic",
+          "collisionEnabled": "QueryAndPhysics",
+          "collisionProfileName": "BlockAllDynamic",
+          "simulatePhysics": false,
+          "autoWeld": true,
+          "notifyRigidBodyCollision": false,
+          "responseToChannels": {
+            "WorldStatic": "ECR_Block",
+            "WorldDynamic": "ECR_Block",
+            "Pawn": "ECR_Block",
+            "Visibility": "ECR_Block",
+            "Camera": "ECR_Block",
+            "PhysicsBody": "ECR_Block",
+            "Vehicle": "ECR_Block",
+            "Destructible": "ECR_Block",
+            "EngineTraceChannel1": "ECR_Ignore",
+            "EngineTraceChannel2": "ECR_Block",
+            "EngineTraceChannel3": "ECR_Block",
+            "EngineTraceChannel4": "ECR_Block",
+            "EngineTraceChannel5": "ECR_Block",
+            "EngineTraceChannel6": "ECR_Block",
+            "GameTraceChannel1": "ECR_Ignore",
+            "GameTraceChannel2": "ECR_Block",
+            "GameTraceChannel3": "ECR_Block",
+            "GameTraceChannel4": "ECR_Ignore",
+            "GameTraceChannel5": "ECR_Ignore",
+            "GameTraceChannel6": "ECR_Ignore",
+            "GameTraceChannel7": "ECR_Block",
+            "GameTraceChannel8": "ECR_Block",
+            "GameTraceChannel9": "ECR_Block",
+            "GameTraceChannel10": "ECR_Block",
+            "GameTraceChannel11": "ECR_Block",
+            "GameTraceChannel12": "ECR_Block",
+            "GameTraceChannel13": "ECR_Block",
+            "GameTraceChannel14": "ECR_Block",
+            "GameTraceChannel15": "ECR_Block",
+            "GameTraceChannel16": "ECR_Block",
+            "GameTraceChannel17": "ECR_Block",
+            "GameTraceChannel18": "ECR_Block"
+          },
+          "raw": "(ObjectType=ECC_WorldDynamic,CollisionEnabled=QueryAndPhysics,SleepFamily=Normal,DOFMode=Default,bUseCCD=False,bIgnoreAnalyticCollisions=False,bNotifyRigidBodyCollision=False,bSimulatePhysics=False,bOverrideMass=False,bEnableGravity=True,bAutoWeld=True,bStartAwake=True,bGenerateWakeEvents=False,bUpdateMassWhenScaleChanges=False,bLockTranslation=True,bLockRotation=True,bLockXTranslation=False,bLockYTranslation=False,bLockZTranslation=False,bLockXRotation=False,bLockYRotation=False,bLockZRotation=False,bOverrideMaxAngularVelocity=False,bOverrideMaxDepenetrationVelocity=False,bOverrideWalkableSlopeOnInstance=False,bInterpolateWhenSubStepping=True,CollisionProfileName=\"BlockAllDynamic\",PositionSolverIterationCount=8,VelocitySolverIterationCount=1,CollisionResponses=(ResponseToChannels=(WorldStatic=ECR_Block,WorldDynamic=ECR_Block,Pawn=ECR_Block,Visibility=ECR_Block,Camera=ECR_Block,PhysicsBody=ECR_Block,Vehicle=ECR_Block,Destructible=ECR_Block,EngineTraceChannel1=ECR_Ignore,EngineTraceChannel2=ECR_Block,EngineTraceChannel3=ECR_Block,EngineTraceChannel4=ECR_Block,EngineTraceChannel5=ECR_Block,EngineTraceChannel6=ECR_Block,GameTraceChannel1=ECR_Ignore,GameTraceChannel2=ECR_Block,GameTraceChannel3=ECR_Block,GameTraceChannel4=ECR_Ignore,GameTraceChannel5=ECR_Ignore,GameTraceChannel6=ECR_Ignore,GameTraceChannel7=ECR_Block,GameTraceChannel8=ECR_Block,GameTraceChannel9=ECR_Block,GameTraceChannel10=ECR_Block,GameTraceChannel11=ECR_Block,GameTraceChannel12=ECR_Block,GameTraceChannel13=ECR_Block,GameTraceChannel14=ECR_Block,GameTraceChannel15=ECR_Block,GameTraceChannel16=ECR_Block,GameTraceChannel17=ECR_Block,GameTraceChannel18=ECR_Block),ResponseArray=),MaxDepenetrationVelocity=0.000000,MassInKgOverride=100.000000,LinearDamping=0.010000,AngularDamping=0.000000,CustomDOFPlaneNormal=(X=0.000000,Y=0.000000,Z=0.000000),COMNudge=(X=0.000000,Y=0.000000,Z=0.000000),MassScale=1.000000,InertiaTensorScale=(X=1.000000,Y=1.000000,Z=1.000000),WalkableSlopeOverride=(WalkableSlopeBehavior=WalkableSlope_Default,WalkableSlopeAngle=0.000000),PhysMaterialOverride=None,MaxAngularVelocity=3599.999756,CustomSleepThresholdMultiplier=1.000000,StabilizationThresholdMultiplier=1.000000,PhysicsBlendWeight=0.000000)",
+          "underlyingPhysicsShapesVerified": false
+        },
+        "StaticMesh": "StaticMesh'/AirSim/Models/QuadRotor1/Propeller.Propeller'",
+        "bUseDefaultCollision": false
+      }
+    },
+    "Prop2": {
+      "className": "StaticMeshComponent",
+      "objectPath": "/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop2",
+      "fields": {
+        "AttachParent": "BodyMesh",
+        "AttachSocketName": null,
+        "RelativeLocation": [
+          25.0,
+          -25.0,
+          0.100003
+        ],
+        "RelativeRotation": [
+          0.0,
+          143.344269,
+          0.0
+        ],
+        "RelativeScale3D": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bAbsoluteLocation": false,
+        "bAbsoluteRotation": false,
+        "bAbsoluteScale": false,
+        "BodyInstance": {
+          "objectType": "ECC_WorldDynamic",
+          "collisionEnabled": "QueryAndPhysics",
+          "collisionProfileName": "BlockAllDynamic",
+          "simulatePhysics": false,
+          "autoWeld": true,
+          "notifyRigidBodyCollision": false,
+          "responseToChannels": {
+            "WorldStatic": "ECR_Block",
+            "WorldDynamic": "ECR_Block",
+            "Pawn": "ECR_Block",
+            "Visibility": "ECR_Block",
+            "Camera": "ECR_Block",
+            "PhysicsBody": "ECR_Block",
+            "Vehicle": "ECR_Block",
+            "Destructible": "ECR_Block",
+            "EngineTraceChannel1": "ECR_Ignore",
+            "EngineTraceChannel2": "ECR_Block",
+            "EngineTraceChannel3": "ECR_Block",
+            "EngineTraceChannel4": "ECR_Block",
+            "EngineTraceChannel5": "ECR_Block",
+            "EngineTraceChannel6": "ECR_Block",
+            "GameTraceChannel1": "ECR_Ignore",
+            "GameTraceChannel2": "ECR_Block",
+            "GameTraceChannel3": "ECR_Block",
+            "GameTraceChannel4": "ECR_Ignore",
+            "GameTraceChannel5": "ECR_Ignore",
+            "GameTraceChannel6": "ECR_Ignore",
+            "GameTraceChannel7": "ECR_Block",
+            "GameTraceChannel8": "ECR_Block",
+            "GameTraceChannel9": "ECR_Block",
+            "GameTraceChannel10": "ECR_Block",
+            "GameTraceChannel11": "ECR_Block",
+            "GameTraceChannel12": "ECR_Block",
+            "GameTraceChannel13": "ECR_Block",
+            "GameTraceChannel14": "ECR_Block",
+            "GameTraceChannel15": "ECR_Block",
+            "GameTraceChannel16": "ECR_Block",
+            "GameTraceChannel17": "ECR_Block",
+            "GameTraceChannel18": "ECR_Block"
+          },
+          "raw": "(ObjectType=ECC_WorldDynamic,CollisionEnabled=QueryAndPhysics,SleepFamily=Normal,DOFMode=Default,bUseCCD=False,bIgnoreAnalyticCollisions=False,bNotifyRigidBodyCollision=False,bSimulatePhysics=False,bOverrideMass=False,bEnableGravity=True,bAutoWeld=True,bStartAwake=True,bGenerateWakeEvents=False,bUpdateMassWhenScaleChanges=False,bLockTranslation=True,bLockRotation=True,bLockXTranslation=False,bLockYTranslation=False,bLockZTranslation=False,bLockXRotation=False,bLockYRotation=False,bLockZRotation=False,bOverrideMaxAngularVelocity=False,bOverrideMaxDepenetrationVelocity=False,bOverrideWalkableSlopeOnInstance=False,bInterpolateWhenSubStepping=True,CollisionProfileName=\"BlockAllDynamic\",PositionSolverIterationCount=8,VelocitySolverIterationCount=1,CollisionResponses=(ResponseToChannels=(WorldStatic=ECR_Block,WorldDynamic=ECR_Block,Pawn=ECR_Block,Visibility=ECR_Block,Camera=ECR_Block,PhysicsBody=ECR_Block,Vehicle=ECR_Block,Destructible=ECR_Block,EngineTraceChannel1=ECR_Ignore,EngineTraceChannel2=ECR_Block,EngineTraceChannel3=ECR_Block,EngineTraceChannel4=ECR_Block,EngineTraceChannel5=ECR_Block,EngineTraceChannel6=ECR_Block,GameTraceChannel1=ECR_Ignore,GameTraceChannel2=ECR_Block,GameTraceChannel3=ECR_Block,GameTraceChannel4=ECR_Ignore,GameTraceChannel5=ECR_Ignore,GameTraceChannel6=ECR_Ignore,GameTraceChannel7=ECR_Block,GameTraceChannel8=ECR_Block,GameTraceChannel9=ECR_Block,GameTraceChannel10=ECR_Block,GameTraceChannel11=ECR_Block,GameTraceChannel12=ECR_Block,GameTraceChannel13=ECR_Block,GameTraceChannel14=ECR_Block,GameTraceChannel15=ECR_Block,GameTraceChannel16=ECR_Block,GameTraceChannel17=ECR_Block,GameTraceChannel18=ECR_Block),ResponseArray=),MaxDepenetrationVelocity=0.000000,MassInKgOverride=100.000000,LinearDamping=0.010000,AngularDamping=0.000000,CustomDOFPlaneNormal=(X=0.000000,Y=0.000000,Z=0.000000),COMNudge=(X=0.000000,Y=0.000000,Z=0.000000),MassScale=1.000000,InertiaTensorScale=(X=1.000000,Y=1.000000,Z=1.000000),WalkableSlopeOverride=(WalkableSlopeBehavior=WalkableSlope_Default,WalkableSlopeAngle=0.000000),PhysMaterialOverride=None,MaxAngularVelocity=3599.999756,CustomSleepThresholdMultiplier=1.000000,StabilizationThresholdMultiplier=1.000000,PhysicsBlendWeight=0.000000)",
+          "underlyingPhysicsShapesVerified": false
+        },
+        "StaticMesh": "StaticMesh'/AirSim/Models/QuadRotor1/Propeller.Propeller'",
+        "bUseDefaultCollision": false
+      }
+    },
+    "Prop0": {
+      "className": "StaticMeshComponent",
+      "objectPath": "/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop0",
+      "fields": {
+        "AttachParent": "BodyMesh",
+        "AttachSocketName": null,
+        "RelativeLocation": [
+          25.0,
+          25.0,
+          0.100003
+        ],
+        "RelativeRotation": [
+          0.0,
+          -143.343231,
+          -0.0
+        ],
+        "RelativeScale3D": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bAbsoluteLocation": false,
+        "bAbsoluteRotation": false,
+        "bAbsoluteScale": false,
+        "BodyInstance": {
+          "objectType": "ECC_WorldDynamic",
+          "collisionEnabled": "QueryAndPhysics",
+          "collisionProfileName": "BlockAllDynamic",
+          "simulatePhysics": false,
+          "autoWeld": true,
+          "notifyRigidBodyCollision": false,
+          "responseToChannels": {
+            "WorldStatic": "ECR_Block",
+            "WorldDynamic": "ECR_Block",
+            "Pawn": "ECR_Block",
+            "Visibility": "ECR_Block",
+            "Camera": "ECR_Block",
+            "PhysicsBody": "ECR_Block",
+            "Vehicle": "ECR_Block",
+            "Destructible": "ECR_Block",
+            "EngineTraceChannel1": "ECR_Ignore",
+            "EngineTraceChannel2": "ECR_Block",
+            "EngineTraceChannel3": "ECR_Block",
+            "EngineTraceChannel4": "ECR_Block",
+            "EngineTraceChannel5": "ECR_Block",
+            "EngineTraceChannel6": "ECR_Block",
+            "GameTraceChannel1": "ECR_Ignore",
+            "GameTraceChannel2": "ECR_Block",
+            "GameTraceChannel3": "ECR_Block",
+            "GameTraceChannel4": "ECR_Ignore",
+            "GameTraceChannel5": "ECR_Ignore",
+            "GameTraceChannel6": "ECR_Ignore",
+            "GameTraceChannel7": "ECR_Block",
+            "GameTraceChannel8": "ECR_Block",
+            "GameTraceChannel9": "ECR_Block",
+            "GameTraceChannel10": "ECR_Block",
+            "GameTraceChannel11": "ECR_Block",
+            "GameTraceChannel12": "ECR_Block",
+            "GameTraceChannel13": "ECR_Block",
+            "GameTraceChannel14": "ECR_Block",
+            "GameTraceChannel15": "ECR_Block",
+            "GameTraceChannel16": "ECR_Block",
+            "GameTraceChannel17": "ECR_Block",
+            "GameTraceChannel18": "ECR_Block"
+          },
+          "raw": "(ObjectType=ECC_WorldDynamic,CollisionEnabled=QueryAndPhysics,SleepFamily=Normal,DOFMode=Default,bUseCCD=False,bIgnoreAnalyticCollisions=False,bNotifyRigidBodyCollision=False,bSimulatePhysics=False,bOverrideMass=False,bEnableGravity=True,bAutoWeld=True,bStartAwake=True,bGenerateWakeEvents=False,bUpdateMassWhenScaleChanges=False,bLockTranslation=True,bLockRotation=True,bLockXTranslation=False,bLockYTranslation=False,bLockZTranslation=False,bLockXRotation=False,bLockYRotation=False,bLockZRotation=False,bOverrideMaxAngularVelocity=False,bOverrideMaxDepenetrationVelocity=False,bOverrideWalkableSlopeOnInstance=False,bInterpolateWhenSubStepping=True,CollisionProfileName=\"BlockAllDynamic\",PositionSolverIterationCount=8,VelocitySolverIterationCount=1,CollisionResponses=(ResponseToChannels=(WorldStatic=ECR_Block,WorldDynamic=ECR_Block,Pawn=ECR_Block,Visibility=ECR_Block,Camera=ECR_Block,PhysicsBody=ECR_Block,Vehicle=ECR_Block,Destructible=ECR_Block,EngineTraceChannel1=ECR_Ignore,EngineTraceChannel2=ECR_Block,EngineTraceChannel3=ECR_Block,EngineTraceChannel4=ECR_Block,EngineTraceChannel5=ECR_Block,EngineTraceChannel6=ECR_Block,GameTraceChannel1=ECR_Ignore,GameTraceChannel2=ECR_Block,GameTraceChannel3=ECR_Block,GameTraceChannel4=ECR_Ignore,GameTraceChannel5=ECR_Ignore,GameTraceChannel6=ECR_Ignore,GameTraceChannel7=ECR_Block,GameTraceChannel8=ECR_Block,GameTraceChannel9=ECR_Block,GameTraceChannel10=ECR_Block,GameTraceChannel11=ECR_Block,GameTraceChannel12=ECR_Block,GameTraceChannel13=ECR_Block,GameTraceChannel14=ECR_Block,GameTraceChannel15=ECR_Block,GameTraceChannel16=ECR_Block,GameTraceChannel17=ECR_Block,GameTraceChannel18=ECR_Block),ResponseArray=),MaxDepenetrationVelocity=0.000000,MassInKgOverride=100.000000,LinearDamping=0.010000,AngularDamping=0.000000,CustomDOFPlaneNormal=(X=0.000000,Y=0.000000,Z=0.000000),COMNudge=(X=0.000000,Y=0.000000,Z=0.000000),MassScale=1.000000,InertiaTensorScale=(X=1.000000,Y=1.000000,Z=1.000000),WalkableSlopeOverride=(WalkableSlopeBehavior=WalkableSlope_Default,WalkableSlopeAngle=0.000000),PhysMaterialOverride=None,MaxAngularVelocity=3599.999756,CustomSleepThresholdMultiplier=1.000000,StabilizationThresholdMultiplier=1.000000,PhysicsBlendWeight=0.000000)",
+          "underlyingPhysicsShapesVerified": false
+        },
+        "StaticMesh": "StaticMesh'/AirSim/Models/QuadRotor1/Propeller.Propeller'",
+        "bUseDefaultCollision": false
+      }
+    },
+    "Prop1": {
+      "className": "StaticMeshComponent",
+      "objectPath": "/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Prop1",
+      "fields": {
+        "AttachParent": "BodyMesh",
+        "AttachSocketName": null,
+        "RelativeLocation": [
+          -25.0,
+          -25.0,
+          0.099993
+        ],
+        "RelativeRotation": [
+          0.0,
+          -143.343231,
+          -0.0
+        ],
+        "RelativeScale3D": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bAbsoluteLocation": false,
+        "bAbsoluteRotation": false,
+        "bAbsoluteScale": false,
+        "BodyInstance": {
+          "objectType": "ECC_WorldDynamic",
+          "collisionEnabled": "QueryAndPhysics",
+          "collisionProfileName": "BlockAllDynamic",
+          "simulatePhysics": false,
+          "autoWeld": true,
+          "notifyRigidBodyCollision": false,
+          "responseToChannels": {
+            "WorldStatic": "ECR_Block",
+            "WorldDynamic": "ECR_Block",
+            "Pawn": "ECR_Block",
+            "Visibility": "ECR_Block",
+            "Camera": "ECR_Block",
+            "PhysicsBody": "ECR_Block",
+            "Vehicle": "ECR_Block",
+            "Destructible": "ECR_Block",
+            "EngineTraceChannel1": "ECR_Ignore",
+            "EngineTraceChannel2": "ECR_Block",
+            "EngineTraceChannel3": "ECR_Block",
+            "EngineTraceChannel4": "ECR_Block",
+            "EngineTraceChannel5": "ECR_Block",
+            "EngineTraceChannel6": "ECR_Block",
+            "GameTraceChannel1": "ECR_Ignore",
+            "GameTraceChannel2": "ECR_Block",
+            "GameTraceChannel3": "ECR_Block",
+            "GameTraceChannel4": "ECR_Ignore",
+            "GameTraceChannel5": "ECR_Ignore",
+            "GameTraceChannel6": "ECR_Ignore",
+            "GameTraceChannel7": "ECR_Block",
+            "GameTraceChannel8": "ECR_Block",
+            "GameTraceChannel9": "ECR_Block",
+            "GameTraceChannel10": "ECR_Block",
+            "GameTraceChannel11": "ECR_Block",
+            "GameTraceChannel12": "ECR_Block",
+            "GameTraceChannel13": "ECR_Block",
+            "GameTraceChannel14": "ECR_Block",
+            "GameTraceChannel15": "ECR_Block",
+            "GameTraceChannel16": "ECR_Block",
+            "GameTraceChannel17": "ECR_Block",
+            "GameTraceChannel18": "ECR_Block"
+          },
+          "raw": "(ObjectType=ECC_WorldDynamic,CollisionEnabled=QueryAndPhysics,SleepFamily=Normal,DOFMode=Default,bUseCCD=False,bIgnoreAnalyticCollisions=False,bNotifyRigidBodyCollision=False,bSimulatePhysics=False,bOverrideMass=False,bEnableGravity=True,bAutoWeld=True,bStartAwake=True,bGenerateWakeEvents=False,bUpdateMassWhenScaleChanges=False,bLockTranslation=True,bLockRotation=True,bLockXTranslation=False,bLockYTranslation=False,bLockZTranslation=False,bLockXRotation=False,bLockYRotation=False,bLockZRotation=False,bOverrideMaxAngularVelocity=False,bOverrideMaxDepenetrationVelocity=False,bOverrideWalkableSlopeOnInstance=False,bInterpolateWhenSubStepping=True,CollisionProfileName=\"BlockAllDynamic\",PositionSolverIterationCount=8,VelocitySolverIterationCount=1,CollisionResponses=(ResponseToChannels=(WorldStatic=ECR_Block,WorldDynamic=ECR_Block,Pawn=ECR_Block,Visibility=ECR_Block,Camera=ECR_Block,PhysicsBody=ECR_Block,Vehicle=ECR_Block,Destructible=ECR_Block,EngineTraceChannel1=ECR_Ignore,EngineTraceChannel2=ECR_Block,EngineTraceChannel3=ECR_Block,EngineTraceChannel4=ECR_Block,EngineTraceChannel5=ECR_Block,EngineTraceChannel6=ECR_Block,GameTraceChannel1=ECR_Ignore,GameTraceChannel2=ECR_Block,GameTraceChannel3=ECR_Block,GameTraceChannel4=ECR_Ignore,GameTraceChannel5=ECR_Ignore,GameTraceChannel6=ECR_Ignore,GameTraceChannel7=ECR_Block,GameTraceChannel8=ECR_Block,GameTraceChannel9=ECR_Block,GameTraceChannel10=ECR_Block,GameTraceChannel11=ECR_Block,GameTraceChannel12=ECR_Block,GameTraceChannel13=ECR_Block,GameTraceChannel14=ECR_Block,GameTraceChannel15=ECR_Block,GameTraceChannel16=ECR_Block,GameTraceChannel17=ECR_Block,GameTraceChannel18=ECR_Block),ResponseArray=),MaxDepenetrationVelocity=0.000000,MassInKgOverride=100.000000,LinearDamping=0.010000,AngularDamping=0.000000,CustomDOFPlaneNormal=(X=0.000000,Y=0.000000,Z=0.000000),COMNudge=(X=0.000000,Y=0.000000,Z=0.000000),MassScale=1.000000,InertiaTensorScale=(X=1.000000,Y=1.000000,Z=1.000000),WalkableSlopeOverride=(WalkableSlopeBehavior=WalkableSlope_Default,WalkableSlopeAngle=0.000000),PhysMaterialOverride=None,MaxAngularVelocity=3599.999756,CustomSleepThresholdMultiplier=1.000000,StabilizationThresholdMultiplier=1.000000,PhysicsBlendWeight=0.000000)",
+          "underlyingPhysicsShapesVerified": false
+        },
+        "StaticMesh": "StaticMesh'/AirSim/Models/QuadRotor1/Propeller.Propeller'",
+        "bUseDefaultCollision": false
+      }
+    },
+    "FrontCenterCamera": {
+      "className": "ChildActorComponent",
+      "objectPath": "/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.FrontCenterCamera",
+      "fields": {
+        "AttachParent": "BodyMesh",
+        "AttachSocketName": null,
+        "RelativeLocation": [
+          46.0,
+          0.0,
+          0.0
+        ],
+        "RelativeRotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "RelativeScale3D": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bAbsoluteLocation": false,
+        "bAbsoluteRotation": false,
+        "bAbsoluteScale": false,
+        "ChildActor": {
+          "raw": "BP_PIPCamera_C'/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481897'",
+          "objectPath": "/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481897",
+          "className": "BP_PIPCamera_C"
+        }
+      }
+    },
+    "BackCenterCamera": {
+      "className": "ChildActorComponent",
+      "objectPath": "/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.BackCenterCamera",
+      "fields": {
+        "AttachParent": "BodyMesh",
+        "AttachSocketName": null,
+        "RelativeLocation": [
+          -46.0,
+          0.0,
+          0.0
+        ],
+        "RelativeRotation": [
+          0.0,
+          180.0,
+          0.0
+        ],
+        "RelativeScale3D": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bAbsoluteLocation": false,
+        "bAbsoluteRotation": false,
+        "bAbsoluteScale": false,
+        "ChildActor": {
+          "raw": "BP_PIPCamera_C'/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481888'",
+          "objectPath": "/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481888",
+          "className": "BP_PIPCamera_C"
+        }
+      }
+    },
+    "BottomCenterCamera": {
+      "className": "ChildActorComponent",
+      "objectPath": "/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.BottomCenterCamera",
+      "fields": {
+        "AttachParent": "BodyMesh",
+        "AttachSocketName": null,
+        "RelativeLocation": [
+          0.0,
+          0.0,
+          -12.0
+        ],
+        "RelativeRotation": [
+          -90.0,
+          0.0,
+          0.0
+        ],
+        "RelativeScale3D": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "bAbsoluteLocation": false,
+        "bAbsoluteRotation": false,
+        "bAbsoluteScale": false,
+        "ChildActor": {
+          "raw": "BP_PIPCamera_C'/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481879'",
+          "objectPath": "/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481879",
+          "className": "BP_PIPCamera_C"
+        }
+      }
+    },
+    "Rotation1": {
+      "className": "RotatingMovementComponent",
+      "objectPath": "/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Rotation1",
+      "fields": {
+        "UpdatedComponent": "Prop1",
+        "RotationRate": [
+          0.0,
+          -9909.674805,
+          0.0
+        ],
+        "PivotTranslation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "bRotationInLocalSpace": true
+      }
+    },
+    "Rotation3": {
+      "className": "RotatingMovementComponent",
+      "objectPath": "/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Rotation3",
+      "fields": {
+        "UpdatedComponent": "Prop3",
+        "RotationRate": [
+          0.0,
+          9909.674805,
+          0.0
+        ],
+        "PivotTranslation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "bRotationInLocalSpace": true
+      }
+    },
+    "Rotation0": {
+      "className": "RotatingMovementComponent",
+      "objectPath": "/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Rotation0",
+      "fields": {
+        "UpdatedComponent": "Prop0",
+        "RotationRate": [
+          0.0,
+          -9909.674805,
+          0.0
+        ],
+        "PivotTranslation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "bRotationInLocalSpace": true
+      }
+    },
+    "Rotation2": {
+      "className": "RotatingMovementComponent",
+      "objectPath": "/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight.Rotation2",
+      "fields": {
+        "UpdatedComponent": "Prop2",
+        "RotationRate": [
+          0.0,
+          9909.674805,
+          0.0
+        ],
+        "PivotTranslation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "bRotationInLocalSpace": true
+      }
+    }
+  },
+  "assignmentCount": 118,
+  "missingFields": [],
+  "coverage": {
+    "expectedSceneComponents": 10,
+    "expectedRotatingComponents": 4,
+    "observedComponentCount": 14,
+    "auditedMeshNames": [
+      "BodyMesh",
+      "Prop0",
+      "Prop1",
+      "Prop2",
+      "Prop3"
+    ],
+    "childActorContentsInspected": false,
+    "allUnderlyingPhysicsShapesVerified": false
+  },
+  "units": {
+    "relativeLocation": "Unreal centimetres",
+    "rotation": "Pitch,Yaw,Roll degrees"
+  },
+  "executionEligible": false,
+  "acceptedAsCompletionEvidence": false,
+  "limitations": [
+    "Sequential reflected properties are not an atomic physics snapshot.",
+    "Root RelativeLocation/Rotation describe world pose; not a body mesh offset.",
+    "Child actor internals and native per-shape/weld collision state are unobserved.",
+    "Visual rotation rate is not motor armed state or proof of actuator thrust."
+  ],
+  "childActorReferences": {
+    "FrontRightCamera": {
+      "raw": "BP_PIPCamera_C'/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481915'",
+      "objectPath": "/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481915",
+      "className": "BP_PIPCamera_C"
+    },
+    "FrontLeftCamera": {
+      "raw": "BP_PIPCamera_C'/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481906'",
+      "objectPath": "/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481906",
+      "className": "BP_PIPCamera_C"
+    },
+    "FrontCenterCamera": {
+      "raw": "BP_PIPCamera_C'/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481897'",
+      "objectPath": "/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481897",
+      "className": "BP_PIPCamera_C"
+    },
+    "BackCenterCamera": {
+      "raw": "BP_PIPCamera_C'/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481888'",
+      "objectPath": "/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481888",
+      "className": "BP_PIPCamera_C"
+    },
+    "BottomCenterCamera": {
+      "raw": "BP_PIPCamera_C'/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481879'",
+      "objectPath": "/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.BP_PIPCamera_C_2147481879",
+      "className": "BP_PIPCamera_C"
+    }
+  },
+  "unsupportedReasons": [],
+  "bindingEligible": true,
+  "state": "bound_diagnostic"
+}

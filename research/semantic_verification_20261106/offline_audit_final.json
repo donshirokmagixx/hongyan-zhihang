@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "1.0",
+  "recordedAt": "2026-11-06T12:11:01.108679+00:00",
+  "status": "prepared_calibration_blocked",
+  "offlineOnly": true,
+  "acceptedAsCompletionEvidence": false,
+  "packageSha256": "94772e1517aefe5471886181d5857d203100d0ec4b2547583c2aec02266fccc9",
+  "targetSpecHash": "e63a11502542602c5a55548343ea3aa4e8b3f2a08839b00861c6afe1ff6c2ff0",
+  "partitionHash": "fe3ed25951aa8bccd78925c08ba8863fe4b0f470165b5a0028877fdda91e4057",
+  "rows": 74,
+  "conditions": 222,
+  "labelStates": {
+    "unknown": 222
+  },
+  "splits": {
+    "unassigned": 71,
+    "reference": 3
+  },
+  "runComponents": 14,
+  "approvedComponents": 0,
+  "checkedSourceFiles": 209,
+  "checkedSourceBytes": 29414394,
+  "calibration": {
+    "status": "blocked",
+    "thresholds": null,
+    "reasons": [
+      "no_approved_spatial_and_template_groups",
+      "no_independently_reviewed_condition_labels",
+      "no_calibration_partition",
+      "no_independent_test_partition",
+      "legacy_orb_is_identity_diagnostic_not_full_evidence_verifier"
+    ]
+  },
+  "formalEvaluation": {
+    "status": "not_run",
+    "independentTestRows": 0,
+    "falseAcceptRate": null,
+    "falseRejectRate": null,
+    "reason": "Do not present an empty test set or unreviewed labels as zero error"
+  },
+  "sensorRequests": 0,
+  "modelRequests": 0,
+  "trainingRuns": 0,
+  "executionRequests": 0,
+  "legacyDiagnostics": "Preserved for inspection only; no diagnostic score is converted to a reviewed label"
+}

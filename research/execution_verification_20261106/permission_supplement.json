@@ -1,0 +1,11 @@
+{
+  "recordedAt": "2026-11-06T03:54:21.083986+00:00",
+  "currentRunSkipped": 1,
+  "test": "DeploymentFingerprintTests.test_symlink_escape_never_hashes_outside_file",
+  "historicalPassed": true,
+  "historicalRecordedAt": "2026-10-28T06:37:38.507748+00:00",
+  "historicalEvidence": "research\\forefly_beenav_fusion_20261024\\validation_p1_9_20261028\\windows_symlink_permission\\result.json",
+  "rerunThisStage": false,
+  "originalCaseSourceStillMatches": true,
+  "scope": "Historical original real-symlink test; current ordinary full suite still reports the existing Windows permission skip"
+}

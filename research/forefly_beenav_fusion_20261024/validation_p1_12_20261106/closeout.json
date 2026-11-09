@@ -1,0 +1,43 @@
+{
+  "dateAsiaShanghai": "2026-11-06",
+  "stage": "P1.12",
+  "state": "complete",
+  "passed": true,
+  "sourceVersion": "0.4.16",
+  "newFlightToday": false,
+  "newCaptureToday": false,
+  "onlineModelCallsToday": false,
+  "productionSourceChangedToday": false,
+  "taskId": "observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf",
+  "runId": "vertical-ed66cab6882046958ca15cad6ab45c7a",
+  "taskState": "reconciled",
+  "results": {
+    "motion": "passed",
+    "capture": "captured_unverified",
+    "controlSession": "released",
+    "semanticMission": "unknown",
+    "acceptedAsCompletionEvidence": false
+  },
+  "engineeringChecks": {
+    "reconciliation": 25,
+    "preservation": 33,
+    "browser": 42
+  },
+  "targetedChecks": {
+    "python311": 127,
+    "native38": 127,
+    "nativeInitialFailureRetained": true
+  },
+  "deployment": {
+    "mode": "record_viewing_only",
+    "listeningPorts": {
+      "5174": true,
+      "5180": true,
+      "5181": false,
+      "5182": false,
+      "41451": false
+    }
+  },
+  "report": "research/forefly_beenav_fusion_20261024/P1.12_统一有限观察任务与三页验收_20261106.md",
+  "nextSteps": "docs/memory/NEXT_STEPS.md"
+}

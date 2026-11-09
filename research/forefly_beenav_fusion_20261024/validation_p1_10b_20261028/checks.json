@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "python_regression",
+      "exitCode": 0,
+      "passed": true
+    },
+    {
+      "name": "native_new_modules",
+      "exitCode": 0,
+      "passed": true
+    },
+    {
+      "name": "native_context",
+      "exitCode": 0,
+      "passed": true
+    },
+    {
+      "name": "native_compile",
+      "exitCode": 0,
+      "passed": true
+    },
+    {
+      "name": "original_symlink_privileged_complement",
+      "passed": true
+    }
+  ]
+}

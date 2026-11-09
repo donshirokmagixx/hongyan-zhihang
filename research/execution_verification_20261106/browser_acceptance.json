@@ -1,0 +1,87 @@
+{
+  "resumedFrom": "browser_failure_attempt.json",
+  "passed": true,
+  "recordedAt": "2026-11-06T04:04:09.409Z",
+  "runtimeVersion": "0.4.17",
+  "scope": "Existing historical artifacts only. Two explicit read-only verification snapshot POSTs; no image capture, inference, control, flight or mission mutation.",
+  "checks": {
+    "version_0_4_17_and_capability": true,
+    "reading_does_not_create_snapshot": true,
+    "refresh_does_not_post": true,
+    "save_explains_read_only_scope": true,
+    "explicit_double_click_saves_once": true,
+    "saved_source_is_exact": true,
+    "flow_facts_are_supported_without_semantic_success": true,
+    "native_four_facts_rendered": true,
+    "historical_scope_shown": true,
+    "desktop_no_horizontal_overflow": true,
+    "drawer_shows_exact_source_and_dependency_types": true,
+    "drawer_focus_enters_modal": true,
+    "drawer_focus_remains_in_modal": true,
+    "drawer_escape_restores_focus": true,
+    "node_detail_contains_accepted_evidence": true,
+    "next_save_uses_previous_snapshot": true,
+    "unchanged_facts_produce_no_recovery_actions": true,
+    "comparison_counts_displayed": true,
+    "mobile_no_horizontal_overflow": true,
+    "mobile_condition_label_not_squeezed": true,
+    "mobile_drawer_within_viewport": true,
+    "read_failure_preserves_confirmed_snapshot": true,
+    "foreign_graph_rejected_and_previous_snapshot_preserved": true,
+    "empty_state_has_no_invented_conditions": true,
+    "empty_state_get_does_not_create_snapshot": true,
+    "old_service_hides_panel_without_optional_requests": true,
+    "disconnect_preserves_snapshot_and_disables_save": true,
+    "disconnect_does_not_retry_post": true,
+    "reconnect_keeps_same_source": true,
+    "mission_report_has_separate_read_only_verification": true,
+    "mission_panel_does_not_inherit_other_source_snapshot": true,
+    "all_posts_are_explicit_snapshot_saves": true,
+    "no_page_errors": true,
+    "no_unexpected_console_errors": true
+  },
+  "source": {
+    "kind": "observation_task",
+    "id": "observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf",
+    "runId": "vertical-ed66cab6882046958ca15cad6ab45c7a"
+  },
+  "verificationIds": [
+    "verification-4d4515bf76de5074b8faae8a1f3b37c1",
+    "verification-e0a0a6d3f956f547241a0ba296b383f2"
+  ],
+  "postBodies": [
+    {
+      "url": "http://127.0.0.1:5174/api/runtime/task-verifications",
+      "body": {
+        "requestId": "verification-0894d11c-1a3a-4f0f-9e16-f60373a752fc",
+        "source": {
+          "kind": "observation_task",
+          "id": "observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf",
+          "runId": "vertical-ed66cab6882046958ca15cad6ab45c7a"
+        },
+        "previousVerificationId": "verification-c93f7d4c34dab925962e7633694ed134"
+      }
+    },
+    {
+      "url": "http://127.0.0.1:5174/api/runtime/task-verifications",
+      "body": {
+        "requestId": "verification-78718cb6-4b3d-4be5-8021-2b154fb80c70",
+        "source": {
+          "kind": "observation_task",
+          "id": "observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf",
+          "runId": "vertical-ed66cab6882046958ca15cad6ab45c7a"
+        },
+        "previousVerificationId": "verification-4d4515bf76de5074b8faae8a1f3b37c1"
+      }
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "screenshots": "E:/AUTMS/output/playwright/p2_0_20261106",
+  "checkCount": 34,
+  "evidenceLabel": "已核实（当前0.4.17浏览器＋历史真实运行工件）；390px为浏览器模拟；故障、空态及旧能力为浏览器路由注入",
+  "initialAttempt": {
+    "file": "browser_failure_attempt.json",
+    "reason": "Checked animated first-frame bounds before entry finished; resumed without re-saving."
+  }
+}

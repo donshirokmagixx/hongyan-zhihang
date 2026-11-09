@@ -1,0 +1,36 @@
+{
+  "bridge": {
+    "researchMode": true
+  },
+  "priorViteExitReason": "unhandled legacy camera spawn conda ENOENT; preserved stderr log",
+  "date": "2026-10-24",
+  "runtime": {
+    "service": "autms-research-runtime",
+    "version": "0.4.0",
+    "schemaVersion": "2.0",
+    "instanceId": "b22beacc435b4ad5b95fd722f49a8b77",
+    "pid": 36644,
+    "workspace": "E:\\AUTMS",
+    "activeMissionId": null,
+    "capabilities": {
+      "capture": true,
+      "flight": false,
+      "inPlaceFlightDiagnostic": true,
+      "visualCompletion": false,
+      "foresightCheckpoint": false
+    }
+  },
+  "currentVitePid": 35856,
+  "startedScope": "Runtime and research Vite only; AirSim/perception/executor not started this turn",
+  "priorVitePid": 36784,
+  "listeners": [
+    {
+      "LocalPort": 5180,
+      "OwningProcess": 36644
+    },
+    {
+      "LocalPort": 5174,
+      "OwningProcess": 35856
+    }
+  ]
+}

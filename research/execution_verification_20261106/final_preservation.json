@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "recordedAt": "2026-11-06T04:04:52.757172+00:00",
+  "stableKeys": [
+    "workspace",
+    "missions",
+    "events",
+    "execution_diagnostics",
+    "geometry_surveys",
+    "leaseCount",
+    "cameraJobs",
+    "artifactHashes",
+    "globalSettingsSha256",
+    "scene",
+    "previousArchiveHashes"
+  ],
+  "changedBaselineKeys": [],
+  "fileDelta": {
+    "changed": [],
+    "removed": [],
+    "added": [
+      "task_verifications/verification-1f3d96264c4f62b2a37d6c6e0e341a73.json",
+      "task_verifications/verification-4d4515bf76de5074b8faae8a1f3b37c1.json",
+      "task_verifications/verification-a67f96af4f3b41e5cd49c0af3717f4d3.json",
+      "task_verifications/verification-c93f7d4c34dab925962e7633694ed134.json",
+      "task_verifications/verification-d3ea98662707435b2f40b28a2bff771b.json",
+      "task_verifications/verification-e0a0a6d3f956f547241a0ba296b383f2.json"
+    ]
+  },
+  "originalMissionCount": 11,
+  "originalEventCount": 383,
+  "originalObservationArtifacts": 96,
+  "originalArchiveFiles": 169,
+  "sourceRecordsUnchanged": true,
+  "existingSnapshotsUnchanged": true,
+  "excludedVolatilePhysicalFiles": [
+    "runtime.sqlite3-shm",
+    "runtime.sqlite3-wal"
+  ],
+  "ownershipLocks": "Existing size checked; active Windows byte-range locks not read"
+}

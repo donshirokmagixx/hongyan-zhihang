@@ -1,0 +1,40 @@
+{
+  "scope": "record_viewing_only",
+  "newFlight": false,
+  "newCapture": false,
+  "modelCalls": false,
+  "beforePorts": {
+    "5174": false,
+    "5180": false,
+    "5181": false,
+    "5182": false,
+    "41451": false
+  },
+  "started": {
+    "runtime": {
+      "processIdentity": {
+        "pid": 49740,
+        "creationTicks": "134383753270998676",
+        "executable": "C:\\Users\\35128\\AppData\\Local\\Programs\\Python\\Python311\\python.exe"
+      },
+      "commandKind": "runtime"
+    },
+    "web": {
+      "processIdentity": {
+        "pid": 29068,
+        "creationTicks": "134383753285328112",
+        "executable": "C:\\Program Files\\nodejs\\node.exe"
+      },
+      "commandKind": "web"
+    }
+  },
+  "sourceSha256": {
+    "task": "05594a7eec20bc8f23d0024a718aafd22b7cb6788f3133810472f98c947843ed",
+    "marker": "e7a6aca0d5ae8334e6e128f54d3f6d4a0672250e379809f1c6d7bca557dc0dc1",
+    "native": "0622ebce376865e4268f6406fb9d15c3b6372c5d3bcab02e404459ce536985c7",
+    "capture": "69c74fef5c741f2695b6f7d1342796e0a51fc64dbfa2c60ac4c063523b9343d9"
+  },
+  "runtimeInstance": "a4fd4bb5a5d541b797b4e6f8dcb28feb",
+  "ready": true,
+  "url": "http://127.0.0.1:5174/mission-report?source=observation_task&view=replay&taskId=observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf&runId=vertical-ed66cab6882046958ca15cad6ab45c7a"
+}

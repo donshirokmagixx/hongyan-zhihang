@@ -1,0 +1,48 @@
+{
+  "date": "2026-11-09",
+  "resources": [
+    {
+      "relative_location": "A_No_CNN 150K/CityEnviron/WindowsNoEditor/CityEnviron.exe",
+      "original_local_path": "E:\\AUTMS\\A_No_CNN 150K\\CityEnviron\\WindowsNoEditor\\CityEnviron.exe",
+      "available_at_export": true,
+      "bytes": 189440,
+      "distribution": "external resource; verify source/version/license before sharing"
+    },
+    {
+      "relative_location": "A_No_CNN 150K/astar_stack/maps/generated/city_depthscan_full_z80_res4.npz",
+      "original_local_path": "E:\\AUTMS\\A_No_CNN 150K\\astar_stack\\maps\\generated\\city_depthscan_full_z80_res4.npz",
+      "available_at_export": true,
+      "bytes": 1660,
+      "distribution": "external resource; verify source/version/license before sharing"
+    },
+    {
+      "relative_location": "UAV_Navigation_DRL_AirSim/saved_models/city_ckpt_best_530000_steps_20260314_2156.zip",
+      "original_local_path": "E:\\AUTMS\\UAV_Navigation_DRL_AirSim\\saved_models\\city_ckpt_best_530000_steps_20260314_2156.zip",
+      "available_at_export": true,
+      "bytes": 308257,
+      "distribution": "external resource; verify source/version/license before sharing"
+    },
+    {
+      "relative_location": "models/perception/grounding_dino/model.safetensors",
+      "original_local_path": "E:\\AUTMS\\models\\perception\\grounding_dino\\model.safetensors",
+      "available_at_export": true,
+      "bytes": 689359096,
+      "distribution": "external resource; verify source/version/license before sharing"
+    },
+    {
+      "relative_location": "models/perception/openclip/open_clip_model.safetensors",
+      "original_local_path": "E:\\AUTMS\\models\\perception\\openclip\\open_clip_model.safetensors",
+      "available_at_export": true,
+      "bytes": 605143316,
+      "distribution": "external resource; verify source/version/license before sharing"
+    }
+  ],
+  "additional_external_data": [
+    "research/**/runtime_data",
+    "research/**/m1_visual/observations",
+    "fpv_lab/data",
+    "fpv_lab/runs",
+    "Python environments",
+    "Node node_modules"
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "passed": true,
+  "checks": {
+    "historical_missions": true,
+    "historical_events": true,
+    "historical_execution_diagnostics": true,
+    "historical_geometry_surveys": true,
+    "historical_artifactHashes": true,
+    "global_settings_preserved": true,
+    "scene_identity_preserved_after_start": true,
+    "perception_process_preserved": true,
+    "versions_046": true,
+    "all_control_slots_clear": true,
+    "idle_ground_api_released": true,
+    "no_loaded_models": true,
+    "original_camera_restored": true,
+    "body_unchanged": true,
+    "three_requests_and_acceptances": true,
+    "single_worker_confirmed_exit": true,
+    "no_model_requests": true,
+    "task_unknown": true,
+    "four_camera_writes_no_flight": true,
+    "registered_mount_frame": true,
+    "three_distinct_receipts": true,
+    "view_0_body_and_rgbd": true,
+    "view_1_body_and_rgbd": true,
+    "view_2_body_and_rgbd": true,
+    "all_world_targets_verified": true,
+    "receipt_and_cleanup_order": true,
+    "artifact_bytes_exact": true,
+    "cost_reconciled_once": true,
+    "failure_record_preserved_and_restored": true,
+    "new_survey_three_views_no_clearance": true,
+    "browser_acceptance": true
+  },
+  "cameraRestoration": {
+    "matches": true,
+    "positionErrorMeters": 1.228781230931777e-07,
+    "orientationErrorDegrees": 8.196225720082985e-05,
+    "positionToleranceMeters": 0.001,
+    "orientationToleranceDegrees": 0.01
+  },
+  "bodyPreservation": {
+    "matches": true,
+    "positionErrorMeters": 0.0,
+    "orientationErrorDegrees": 0.0,
+    "positionToleranceMeters": 0.001,
+    "orientationToleranceDegrees": 0.01
+  },
+  "targetPoseChecks": [
+    {
+      "matches": true,
+      "positionErrorMeters": 7.850462293418876e-17,
+      "orientationErrorDegrees": 6.857563330930665e-05,
+      "positionToleranceMeters": 0.03,
+      "orientationToleranceDegrees": 1.0
+    },
+    {
+      "matches": true,
+      "positionErrorMeters": 7.850462293418876e-17,
+      "orientationErrorDegrees": 3.865439114968486e-05,
+      "positionToleranceMeters": 0.03,
+      "orientationToleranceDegrees": 1.0
+    },
+    {
+      "matches": true,
+      "positionErrorMeters": 7.850462293418876e-17,
+      "orientationErrorDegrees": 4.344602701302219e-05,
+      "positionToleranceMeters": 0.03,
+      "orientationToleranceDegrees": 1.0
+    }
+  ],
+  "missionId": "mission-91d2d68719514b4aa61dc97c617c36db",
+  "runId": "run-2a016cf165d64cbda6995f78297b872c",
+  "surveyId": "survey-3d74feb1519f4f618ba6889d0381e726",
+  "usage": {
+    "sensorFrameRequests": 3,
+    "sensorFramesPersisted": 3,
+    "acceptedObservations": 3,
+    "discardedObservations": 0,
+    "captureFailures": 0,
+    "featureEncodeRequests": 0,
+    "dinoRequests": 0,
+    "llmRequests": 0,
+    "geometryRequests": 0,
+    "pathCheckRequests": 0,
+    "perceptionRequests": 0,
+    "perceptionFailures": 0,
+    "artifactBytes": 3602445,
+    "elapsedSeconds": 5.093999999999141
+  },
+  "surveyUsage": {
+    "buildRequests": 1,
+    "sourceObservationsRequested": 3,
+    "artifactBytes": 685322,
+    "computeMilliseconds": 954.0
+  },
+  "counts": {
+    "missions": 11,
+    "events": 383,
+    "diagnostics": 5,
+    "surveys": 2,
+    "artifacts": 96,
+    "leases": 0
+  }
+}

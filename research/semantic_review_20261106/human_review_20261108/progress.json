@@ -1,0 +1,29 @@
+{
+  "dateAsiaShanghai": "2026-11-08",
+  "recordedAt": "2026-11-07T17:17:28.004978+00:00",
+  "state": "initial_human_review_complete",
+  "source": "Actual user reviewed the seven displayed images and authorized transcription",
+  "reviewedImages": 7,
+  "meetsRequirements": 6,
+  "insufficientImage": 3,
+  "approvedConditions": 19,
+  "effectiveConditions": {
+    "unknown": 203,
+    "satisfied": 18,
+    "violated": 1
+  },
+  "datasetVersion": "review_versions\\dataset-fe7a327b6cef3cacc823c108c6845992",
+  "reviewNoLongerRequiresUserForm": true,
+  "desktopSummaryOpened": true,
+  "sourceCalibrationCompleted": false,
+  "runtimeEvidenceProduced": false,
+  "newFlight": false,
+  "newCapture": false,
+  "newOnlineModel": false,
+  "next": [
+    "Do not ask for repeated review of these seven images or the confirmed region definition",
+    "Use the actual human version for conservative group/overlap and reference-contamination checks",
+    "Keep this overlapping initial batch as development review data; prepare independent coverage before calibration/test",
+    "Then continue offline verifier comparison and the constrained recovery prerequisites"
+  ]
+}

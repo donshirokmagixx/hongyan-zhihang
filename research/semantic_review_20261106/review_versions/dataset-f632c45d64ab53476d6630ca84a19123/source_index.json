@@ -1,0 +1,2478 @@
+[
+  {
+    "rowId": "obs-0614ebf450a54ff3b812ebc0394e2854",
+    "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-0614ebf450a54ff3b812ebc0394e2854/image.png",
+    "imageSha256": "aba72e7b719658f46e9e349ada525afe30dbe65566944747a253da2559afb2f2",
+    "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-0614ebf450a54ff3b812ebc0394e2854/metadata.json",
+    "metadataSha256": "7f931e4541a7ef19084a02a0a3ca6ee631b4d7f34a7fe88af3f46cdc4270732b",
+    "sceneVersion": "city-v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_not_recorded",
+      "numeric_intrinsics_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "legacy_m1",
+      "missionId": "",
+      "runId": "20260911_182943"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-095bbcec04f4499096c1d13603b10a4e",
+    "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-095bbcec04f4499096c1d13603b10a4e/image.png",
+    "imageSha256": "09c2a759738f66fa5243513a73d1598c3b3e50f7969d20b823c4e66576de1242",
+    "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-095bbcec04f4499096c1d13603b10a4e/metadata.json",
+    "metadataSha256": "617c229af7712d62464dac264d6324d9ef9c469693fb3eaf962917ce03857a16",
+    "sceneVersion": "city-v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_not_recorded",
+      "numeric_intrinsics_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "legacy_m1",
+      "missionId": "",
+      "runId": "20260911_190137"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-24d258576f7d47bdb64629eb4719dcb0",
+    "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-24d258576f7d47bdb64629eb4719dcb0/image.png",
+    "imageSha256": "f700feb3490782ebb55d6ac871d4369c2e8b08a915ca99a1732aadcea813c25c",
+    "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-24d258576f7d47bdb64629eb4719dcb0/metadata.json",
+    "metadataSha256": "940b7e696857ce8fe11d76272259cba6826202b922b9c314e420b63791b94ed9",
+    "sceneVersion": "city-v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_not_recorded",
+      "numeric_intrinsics_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "legacy_m1",
+      "missionId": "",
+      "runId": "20260911_182943"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-2e364a14fcd2472d832b68e361beb248",
+    "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-2e364a14fcd2472d832b68e361beb248/image.png",
+    "imageSha256": "fd5b6bcf5eaac1b0c090bd55a885ab6d6301e3bff0400c92ea58a85935c7e2a4",
+    "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-2e364a14fcd2472d832b68e361beb248/metadata.json",
+    "metadataSha256": "29abd8c191176aa2c7caf166faabbde62cbe5e5e506fdb97085a8836218ae3cc",
+    "sceneVersion": "city-v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_not_recorded",
+      "numeric_intrinsics_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "legacy_m1",
+      "missionId": "",
+      "runId": "20260911_190137"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-32c195f668e44acaa5bfd014439b069c",
+    "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-32c195f668e44acaa5bfd014439b069c/image.png",
+    "imageSha256": "47d066f173b8fcdc16da681d93b7408425a9f91c920be147ea4ae41d87250510",
+    "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-32c195f668e44acaa5bfd014439b069c/metadata.json",
+    "metadataSha256": "af6167854e6aa31cc58239b66855b3898a4e1ba6f919817ab9c0ce2701aa4a2e",
+    "sceneVersion": "city-v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_not_recorded",
+      "numeric_intrinsics_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "legacy_m1",
+      "missionId": "",
+      "runId": "20260911_182943"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-37c76e4eebf74ff5b46f64fbb332bcee",
+    "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-37c76e4eebf74ff5b46f64fbb332bcee/image.png",
+    "imageSha256": "0269c49480c31ad0458b9f1fd973bb09e8457fe9ec4d955a1bf956ed27c97959",
+    "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-37c76e4eebf74ff5b46f64fbb332bcee/metadata.json",
+    "metadataSha256": "16da28bae2883145ca1bc168ca0670989808a6b5ff807618c536fb775d9b2371",
+    "sceneVersion": "city-v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_not_recorded",
+      "numeric_intrinsics_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "legacy_m1",
+      "missionId": "",
+      "runId": "20260911_182943"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-388e69f8cb6f429ab275a1d4bcf66afe",
+    "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-388e69f8cb6f429ab275a1d4bcf66afe/image.png",
+    "imageSha256": "ab6f61df4f7ac8c3e5d189a5a0d5a082e27f115ca03c3d5469edd1f03e8bb3cc",
+    "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-388e69f8cb6f429ab275a1d4bcf66afe/metadata.json",
+    "metadataSha256": "f31f3603e8572cae0b713c43184c37b97354e6e991921e02c7384333adf9b183",
+    "sceneVersion": "city-v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_not_recorded",
+      "numeric_intrinsics_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "legacy_m1",
+      "missionId": "",
+      "runId": "20260911_182943"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-3c6f3fa00cfb4463826e1777828683ea",
+    "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-3c6f3fa00cfb4463826e1777828683ea/image.png",
+    "imageSha256": "8350211e77b7809b5242d43845cd67b03924e99de0542da95a4dd6ff2660ab92",
+    "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-3c6f3fa00cfb4463826e1777828683ea/metadata.json",
+    "metadataSha256": "a11036b43314ff46f7ff6792b5402c6e345e8c247a9195c52210c9bd7eb1e967",
+    "sceneVersion": "city-v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_not_recorded",
+      "numeric_intrinsics_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "legacy_m1",
+      "missionId": "",
+      "runId": "20260911_182943"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-3ed9ce3b92bc4314b405ae19e2e79b1a",
+    "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-3ed9ce3b92bc4314b405ae19e2e79b1a/image.png",
+    "imageSha256": "a7b43ef8534c336b783f9cdfca4d1392e6664d0970565a66cd5d100536f28cbd",
+    "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-3ed9ce3b92bc4314b405ae19e2e79b1a/metadata.json",
+    "metadataSha256": "860be3e4ba8dbbffc550f224bcacde0f6d2d07b7cf9722fa4576d2c5110aa490",
+    "sceneVersion": "city-v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_not_recorded",
+      "numeric_intrinsics_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "legacy_m1",
+      "missionId": "",
+      "runId": "20260911_182943"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-53ff2eb7bc934b4db115c2d95d0cc651",
+    "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-53ff2eb7bc934b4db115c2d95d0cc651/image.png",
+    "imageSha256": "16e7ec45e52a6576b2e58b2a19681d912e24a009923daf55f2503549c44a5a58",
+    "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-53ff2eb7bc934b4db115c2d95d0cc651/metadata.json",
+    "metadataSha256": "d827ad922afab45ca5b184ba2451068db94a5d4329137fe6230b02a2e6a52679",
+    "sceneVersion": "city-v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_not_recorded",
+      "numeric_intrinsics_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "legacy_m1",
+      "missionId": "",
+      "runId": "20260911_190137"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-6627c591c35a482ab02f47742b87257b",
+    "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-6627c591c35a482ab02f47742b87257b/image.png",
+    "imageSha256": "cc7a1ae387666c8a2085b0da0f15c79962599cb6e52cac7887527e5cca286dd0",
+    "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-6627c591c35a482ab02f47742b87257b/metadata.json",
+    "metadataSha256": "e5361b3267b686aadf289b5d3b0d321e2713c05d8c59daa382e30daf1bdcb192",
+    "sceneVersion": "city-v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_not_recorded",
+      "numeric_intrinsics_not_recorded",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": true,
+      "scope": "reference_target_identity_only",
+      "source": "research/vln_integration_20260910/m1_validation_confirmed/user-confirmation.json",
+      "roiAuthority": "Codex annotation, not an additional human bounding-box review",
+      "roi": [
+        55,
+        25,
+        155,
+        105
+      ]
+    },
+    "sourceObservation": {
+      "kind": "legacy_m1",
+      "missionId": "",
+      "runId": "20260911_183203"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-67c65f875e38474490cf38ce1748678f",
+    "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-67c65f875e38474490cf38ce1748678f/image.png",
+    "imageSha256": "8cc4e53197b58bc1ef865d3cec2094975281c41dd9a98323dd84262db86f87f7",
+    "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-67c65f875e38474490cf38ce1748678f/metadata.json",
+    "metadataSha256": "76069dd082ba2677eb142b37e4c973176506f091d2a130908b6e9d465ed926af",
+    "sceneVersion": "city-v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_not_recorded",
+      "numeric_intrinsics_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "legacy_m1",
+      "missionId": "",
+      "runId": "20260911_182943"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-695dfb26a90e4403ab1078fed7eaa250",
+    "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-695dfb26a90e4403ab1078fed7eaa250/image.png",
+    "imageSha256": "8f52209e17fac0029c0c086a696cc2db328c196c4e5b44eda5c9715bba43dd8c",
+    "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-695dfb26a90e4403ab1078fed7eaa250/metadata.json",
+    "metadataSha256": "758de77743d7b05bc7534b4626f74b0267f59fb6bb39d371bf830f4f68565876",
+    "sceneVersion": "city-v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_not_recorded",
+      "numeric_intrinsics_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "legacy_m1",
+      "missionId": "",
+      "runId": "20260911_182943"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-6e39de4eb56b4b038f70a934432387cf",
+    "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-6e39de4eb56b4b038f70a934432387cf/image.png",
+    "imageSha256": "3b31340b9773c07f137993c07ed30a427828a926b0e5fa2817f78c4dba60adcb",
+    "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-6e39de4eb56b4b038f70a934432387cf/metadata.json",
+    "metadataSha256": "f238feb2a447322925d15798b5dbffae69c99dccdc119a60f43047432f7a6113",
+    "sceneVersion": "city-v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_not_recorded",
+      "numeric_intrinsics_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "legacy_m1",
+      "missionId": "",
+      "runId": "20260911_182943"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-7598a62ddaee4721ab1682a76dab6de6",
+    "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-7598a62ddaee4721ab1682a76dab6de6/image.png",
+    "imageSha256": "906423b080034aab0dc48136e056e1a4ae9b1d05ba68873c5630914361826b7a",
+    "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-7598a62ddaee4721ab1682a76dab6de6/metadata.json",
+    "metadataSha256": "709a92730e434fac343ea72d345b98f98f8949ffbd602a828857ccfdebf15cf0",
+    "sceneVersion": "city-v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_not_recorded",
+      "numeric_intrinsics_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "legacy_m1",
+      "missionId": "",
+      "runId": "20260911_182943"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-77fc09304ac7402a95a4a03a517bf1ca",
+    "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-77fc09304ac7402a95a4a03a517bf1ca/image.png",
+    "imageSha256": "1fa7a81405a078598e0297a81f912a82d15380f8e50c01dca98c2cfb26349c7b",
+    "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-77fc09304ac7402a95a4a03a517bf1ca/metadata.json",
+    "metadataSha256": "3b7997ad147bc4a094beeb05729510f951479981c0f83e1ccc3030ed69c2d662",
+    "sceneVersion": "city-v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_not_recorded",
+      "numeric_intrinsics_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "legacy_m1",
+      "missionId": "",
+      "runId": "20260911_182943"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-7821031be54d49e9854584db4b2b7d0d",
+    "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-7821031be54d49e9854584db4b2b7d0d/image.png",
+    "imageSha256": "2e2fce673ab2de117ad38443356aadbf3c7cdd33602d70c06549b86613cfe5f6",
+    "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-7821031be54d49e9854584db4b2b7d0d/metadata.json",
+    "metadataSha256": "fcab8291d46bb7d4818d72f8693a420243501d88559e7b784b23de17150777a5",
+    "sceneVersion": "city-v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_not_recorded",
+      "numeric_intrinsics_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "legacy_m1",
+      "missionId": "",
+      "runId": "20260911_182943"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-7b21130a05bc4639b0aeef929d428297",
+    "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-7b21130a05bc4639b0aeef929d428297/image.png",
+    "imageSha256": "54992d95332ff7628f8fdd282ce311f1fdbd8d8842c95304775c1bfaf9f0760b",
+    "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-7b21130a05bc4639b0aeef929d428297/metadata.json",
+    "metadataSha256": "cc64b50c0839935b6619d5bbfe6e84a0eb61f27145ad7a6ed297ed9224c51ce0",
+    "sceneVersion": "city-v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_not_recorded",
+      "numeric_intrinsics_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "legacy_m1",
+      "missionId": "",
+      "runId": "20260911_182943"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-8120b4574be34eeb8e2f3c51757fcf60",
+    "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-8120b4574be34eeb8e2f3c51757fcf60/image.png",
+    "imageSha256": "8e5ca694c1f93afedc27118695062053b6ba9aa8276602534daa8f92ff8775d0",
+    "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-8120b4574be34eeb8e2f3c51757fcf60/metadata.json",
+    "metadataSha256": "7e6673c6cdc5477a43b4c00688bdfcfda1ff0b67140e28a43c8feb36ef1f94f0",
+    "sceneVersion": "city-v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_not_recorded",
+      "numeric_intrinsics_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "legacy_m1",
+      "missionId": "",
+      "runId": "20260911_190137"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-834ecfbba9174c0aa94ca44cfba5d705",
+    "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-834ecfbba9174c0aa94ca44cfba5d705/image.png",
+    "imageSha256": "6d610e1ca373ae267680e4a1c297dbc486cf31b7fd9c3255706ac3264d999847",
+    "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-834ecfbba9174c0aa94ca44cfba5d705/metadata.json",
+    "metadataSha256": "171e805a462106283dc1f7bece724109e6639f758d62c5b5b55e9fab86269f2e",
+    "sceneVersion": "city-v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_not_recorded",
+      "numeric_intrinsics_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "legacy_m1",
+      "missionId": "",
+      "runId": "20260911_182943"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-863595b3bf204747bdc2b716b22977af",
+    "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-863595b3bf204747bdc2b716b22977af/image.png",
+    "imageSha256": "53de8721dc431cc7035e8c1943fd38069ff156f9500f0891f7c131af052d253a",
+    "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-863595b3bf204747bdc2b716b22977af/metadata.json",
+    "metadataSha256": "80d628b85d2d6aa3ac4ba277b35c608ccd857768dbf2e14d9fd094f9a14d1ba1",
+    "sceneVersion": "city-v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_not_recorded",
+      "numeric_intrinsics_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "legacy_m1",
+      "missionId": "",
+      "runId": "20260911_182943"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-86e723640ed346bbaeabf4311b1f82c2",
+    "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-86e723640ed346bbaeabf4311b1f82c2/image.png",
+    "imageSha256": "fd9da13d59c1745e8f4736a0ed429735b7a937ed51e42ef42e56445c389bf9b4",
+    "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-86e723640ed346bbaeabf4311b1f82c2/metadata.json",
+    "metadataSha256": "6ad6068c27a70fd69a09b1931d84f3edf31ea69b7a4a23708d4bddf80b2bc156",
+    "sceneVersion": "city-v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_not_recorded",
+      "numeric_intrinsics_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "legacy_m1",
+      "missionId": "",
+      "runId": "20260911_182943"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-8c805f7ede3e4243bcfe424ddf3135a7",
+    "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-8c805f7ede3e4243bcfe424ddf3135a7/image.png",
+    "imageSha256": "681725c75cd0bab780543dc5dd187c16dd47b37c88e227d7383d4ee242046d20",
+    "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-8c805f7ede3e4243bcfe424ddf3135a7/metadata.json",
+    "metadataSha256": "a995b530c7ba75aa9c91f3d8ff063f96ab9a742e8c2a883feaf27b98e3342898",
+    "sceneVersion": "city-v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_not_recorded",
+      "numeric_intrinsics_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "legacy_m1",
+      "missionId": "",
+      "runId": "20260911_182943"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-8e379df26c664718bf2eef8d352d78b0",
+    "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-8e379df26c664718bf2eef8d352d78b0/image.png",
+    "imageSha256": "9e6073851f07c35d3e758400d16a15da94c491f88c4d18442dbb9e0f754ebba8",
+    "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-8e379df26c664718bf2eef8d352d78b0/metadata.json",
+    "metadataSha256": "cf420d4ae756228746cb4468d9343bd06a7d9f6733dfa8a76941cee8385e836d",
+    "sceneVersion": "city-v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_not_recorded",
+      "numeric_intrinsics_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "legacy_m1",
+      "missionId": "",
+      "runId": "20260911_183203"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-90a462c68d5c42d2bd85df68519d5fd5",
+    "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-90a462c68d5c42d2bd85df68519d5fd5/image.png",
+    "imageSha256": "2ec459843b944e21956c59d89d79661b75f67b034e7aad889f80826f761b25c4",
+    "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-90a462c68d5c42d2bd85df68519d5fd5/metadata.json",
+    "metadataSha256": "c8c836249d69182de137c1dea89fb6809cb938feadcc4001d48df4c32b4663e1",
+    "sceneVersion": "city-v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_not_recorded",
+      "numeric_intrinsics_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "legacy_m1",
+      "missionId": "",
+      "runId": "20260911_182943"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-969c090713624b48855ed7560a249093",
+    "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-969c090713624b48855ed7560a249093/image.png",
+    "imageSha256": "7c95c136de230b8902389a1b1229728e77eec41a0057846281e3bfe8a29db783",
+    "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-969c090713624b48855ed7560a249093/metadata.json",
+    "metadataSha256": "2971f59354e05eefbe71cb7ca1feb88cdc255e3d4ced2ed6de56187b4708909c",
+    "sceneVersion": "city-v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_not_recorded",
+      "numeric_intrinsics_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "legacy_m1",
+      "missionId": "",
+      "runId": "20260911_182943"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-98036256373a4faa957531efad906245",
+    "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-98036256373a4faa957531efad906245/image.png",
+    "imageSha256": "d54567443603c258d70ff8789693a2b75239bf802e3d81a641c353a1b1f2ec86",
+    "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-98036256373a4faa957531efad906245/metadata.json",
+    "metadataSha256": "6dd44d6bba9e77ca0d86b07fea87ddeea45c599d707e84ec19a83a30602a4d9c",
+    "sceneVersion": "city-v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_not_recorded",
+      "numeric_intrinsics_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "legacy_m1",
+      "missionId": "",
+      "runId": "20260911_182943"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-9805a1ab19994c5882291c420016ae56",
+    "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-9805a1ab19994c5882291c420016ae56/image.png",
+    "imageSha256": "afb5ec903d79bb246f00fedb727a27588ec70da81eb68979a19343f67de8e488",
+    "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-9805a1ab19994c5882291c420016ae56/metadata.json",
+    "metadataSha256": "5e7a5dabf7fde734830dc03f9b2763105db645eb1da27b709be0a490d0103bba",
+    "sceneVersion": "city-v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_not_recorded",
+      "numeric_intrinsics_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "legacy_m1",
+      "missionId": "",
+      "runId": "20260911_182943"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-9bfb0f0811d94fa5837ce17e9252c99f",
+    "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-9bfb0f0811d94fa5837ce17e9252c99f/image.png",
+    "imageSha256": "91a9348afd1b55e6e872c2b4c115e2a813898f2fafee7fb1fe2b8e1c393ab478",
+    "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-9bfb0f0811d94fa5837ce17e9252c99f/metadata.json",
+    "metadataSha256": "33de39ef733352f8723db6bba4022e13c464181183cfb19c1881f7eab1827283",
+    "sceneVersion": "city-v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_not_recorded",
+      "numeric_intrinsics_not_recorded",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": true,
+      "scope": "reference_target_identity_only",
+      "source": "research/vln_integration_20260910/m1_validation_confirmed/user-confirmation.json",
+      "roiAuthority": "Codex annotation, not an additional human bounding-box review",
+      "roi": [
+        45,
+        25,
+        170,
+        105
+      ]
+    },
+    "sourceObservation": {
+      "kind": "legacy_m1",
+      "missionId": "",
+      "runId": "20260911_183203"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-ab89dee64d7f4300ad542de4fb113e6e",
+    "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-ab89dee64d7f4300ad542de4fb113e6e/image.png",
+    "imageSha256": "355cf63e373fd1aea67fd910e4c19e13489ffc432d9abf2002baf53d7118742a",
+    "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-ab89dee64d7f4300ad542de4fb113e6e/metadata.json",
+    "metadataSha256": "b2bb82b425f7088db904f680adf996b2cee78b8c9517a7adb715b08f064c502e",
+    "sceneVersion": "city-v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_not_recorded",
+      "numeric_intrinsics_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "legacy_m1",
+      "missionId": "",
+      "runId": "20260911_182943"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-c85fb680b61d44cab02427e15ca0049f",
+    "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-c85fb680b61d44cab02427e15ca0049f/image.png",
+    "imageSha256": "068c7308cead0db94323b5e573d490cd5b6ea6d71ea5cc38e850d39c1f8489c7",
+    "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-c85fb680b61d44cab02427e15ca0049f/metadata.json",
+    "metadataSha256": "6033ac0eae4e1874f2e3b3dec564623af5fd72e27ab3def18fe3c7681d3330b3",
+    "sceneVersion": "city-v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_not_recorded",
+      "numeric_intrinsics_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "legacy_m1",
+      "missionId": "",
+      "runId": "20260911_182943"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-cbcb8b4bc69d47cca80621c1f766047e",
+    "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-cbcb8b4bc69d47cca80621c1f766047e/image.png",
+    "imageSha256": "95a71a32aa99178005cde1d0b824b95ea0111b83176a32459aa532cb1ec9bfb0",
+    "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-cbcb8b4bc69d47cca80621c1f766047e/metadata.json",
+    "metadataSha256": "1354ed6ea7c00dabdd7d29767688b255e00dd5a793179a77bdf6d91dcafd1ae1",
+    "sceneVersion": "city-v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_not_recorded",
+      "numeric_intrinsics_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "legacy_m1",
+      "missionId": "",
+      "runId": "20260911_182943"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-cef7b914484648f9ac89c16694c7c6f7",
+    "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-cef7b914484648f9ac89c16694c7c6f7/image.png",
+    "imageSha256": "5266498b344a4b866ea4a8dc2cc13732a79c260356391e01b46a348605683dac",
+    "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-cef7b914484648f9ac89c16694c7c6f7/metadata.json",
+    "metadataSha256": "24d4960b4de1e3135f5a501c998a50cebe525c2d880c78dcb51654584fa0f270",
+    "sceneVersion": "city-v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_not_recorded",
+      "numeric_intrinsics_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "legacy_m1",
+      "missionId": "",
+      "runId": "20260911_182943"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-d4ce89691f0143149b0d7734512c6fa3",
+    "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-d4ce89691f0143149b0d7734512c6fa3/image.png",
+    "imageSha256": "50b46c74bbd404ed5d803afd000877b4f1c8ca299fca98df051f77de0af56196",
+    "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-d4ce89691f0143149b0d7734512c6fa3/metadata.json",
+    "metadataSha256": "236fd65d698a105b3d2c842ef06c8da7860b56359342831c28c653e836c47ebc",
+    "sceneVersion": "city-v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_not_recorded",
+      "numeric_intrinsics_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "legacy_m1",
+      "missionId": "",
+      "runId": "20260911_182943"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-d6c744693b2e41ccb44f954737491ea0",
+    "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-d6c744693b2e41ccb44f954737491ea0/image.png",
+    "imageSha256": "81d9c27b23bb4e06adaecda78d54993e6a45f3e2177165e8d9eb627ef1d3bbe9",
+    "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-d6c744693b2e41ccb44f954737491ea0/metadata.json",
+    "metadataSha256": "611a57ff74d2314b1fda2f3e4ba981b6021dd2887222b72e2a7d4c766ae22242",
+    "sceneVersion": "city-v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_not_recorded",
+      "numeric_intrinsics_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "legacy_m1",
+      "missionId": "",
+      "runId": "20260911_182943"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-da899fae8f9b4d7998d104d8dfb5e204",
+    "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-da899fae8f9b4d7998d104d8dfb5e204/image.png",
+    "imageSha256": "16df4407f6415be7ce77661e333c78d100fa1667d6adac62bb1fcf7f94f55b9b",
+    "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-da899fae8f9b4d7998d104d8dfb5e204/metadata.json",
+    "metadataSha256": "22e090dd459ccb55870cd41972942bffdeda039555c368b16896caa3f6ebcc4a",
+    "sceneVersion": "city-v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_not_recorded",
+      "numeric_intrinsics_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "legacy_m1",
+      "missionId": "",
+      "runId": "20260911_182943"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-e5725a9d29274667b21c838cb8c22cfb",
+    "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-e5725a9d29274667b21c838cb8c22cfb/image.png",
+    "imageSha256": "01a1d26c43431e4fa2ca52f67af61ea3a9c6361e143bfe20ef19dc4deab7d14b",
+    "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-e5725a9d29274667b21c838cb8c22cfb/metadata.json",
+    "metadataSha256": "8d37f6749548ac9809f009ee2cfd2360331de6a6ef1256498b081329c53f6d9f",
+    "sceneVersion": "city-v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_not_recorded",
+      "numeric_intrinsics_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "legacy_m1",
+      "missionId": "",
+      "runId": "20260911_182943"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-e67a0c22833f4720805d6cf7c6124ba2",
+    "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-e67a0c22833f4720805d6cf7c6124ba2/image.png",
+    "imageSha256": "cf154974a67ff9ad4136ee4e8c90da9f5ee0c09dddab52644a079b1a5835be84",
+    "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-e67a0c22833f4720805d6cf7c6124ba2/metadata.json",
+    "metadataSha256": "de892022d7fd092ba608ab851f8fc1a88715e0bff2eed817cb8fca34d9aa682d",
+    "sceneVersion": "city-v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_not_recorded",
+      "numeric_intrinsics_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "legacy_m1",
+      "missionId": "",
+      "runId": "20260911_182943"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-ebf430a52be041ed93279a854aaf55f9",
+    "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-ebf430a52be041ed93279a854aaf55f9/image.png",
+    "imageSha256": "d904e5c32b7b7cefb42460a995f61cedc02420102ed917a393ae91ee46512597",
+    "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-ebf430a52be041ed93279a854aaf55f9/metadata.json",
+    "metadataSha256": "60d05f7672121ddf3595b59317b4d9d6bbb1118e768870897ced4afca009431d",
+    "sceneVersion": "city-v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_not_recorded",
+      "numeric_intrinsics_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "legacy_m1",
+      "missionId": "",
+      "runId": "20260911_182943"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-ed66816bbe7646bca4727f090d01d853",
+    "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-ed66816bbe7646bca4727f090d01d853/image.png",
+    "imageSha256": "5f015912d62cc41a07c2fd87ff541a9688c5e35432334e78b9a4ddc0a9a8a09f",
+    "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-ed66816bbe7646bca4727f090d01d853/metadata.json",
+    "metadataSha256": "cf10d86af8f34c65dae4f27c06d4bf228b717c9ae0358445e978c423cbac1dcf",
+    "sceneVersion": "city-v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_not_recorded",
+      "numeric_intrinsics_not_recorded",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": true,
+      "scope": "reference_target_identity_only",
+      "source": "research/vln_integration_20260910/m1_validation_confirmed/user-confirmation.json",
+      "roiAuthority": "Codex annotation, not an additional human bounding-box review",
+      "roi": [
+        60,
+        28,
+        150,
+        105
+      ]
+    },
+    "sourceObservation": {
+      "kind": "legacy_m1",
+      "missionId": "",
+      "runId": "20260911_183203"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-fa3de6efc0ad469587f6f727e3756ff3",
+    "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-fa3de6efc0ad469587f6f727e3756ff3/image.png",
+    "imageSha256": "6d6335b9f9271d4d6385abff38b03e07046bd91087fdff3dfa3e84273ef55a43",
+    "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-fa3de6efc0ad469587f6f727e3756ff3/metadata.json",
+    "metadataSha256": "214399635e86fdde6592b8f71d1440b1c603297d6a74e0197369bc7517aac8b4",
+    "sceneVersion": "city-v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_not_recorded",
+      "numeric_intrinsics_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "legacy_m1",
+      "missionId": "",
+      "runId": "20260911_182943"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-fb1a2cd17b834d7c8c06ee1b1ed15315",
+    "imagePath": "research/vln_integration_20260910/m1_visual/observations/obs-fb1a2cd17b834d7c8c06ee1b1ed15315/image.png",
+    "imageSha256": "56a6c981db8a57f16229c9c7f2b0b07128199abae5a598e952bde737c90ae0b8",
+    "metadataPath": "research/vln_integration_20260910/m1_visual/observations/obs-fb1a2cd17b834d7c8c06ee1b1ed15315/metadata.json",
+    "metadataSha256": "3e2093cd5389d2dbddb90fe3b4138270e68948fcfebde33955df587aa5514ba7",
+    "sceneVersion": "city-v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_not_recorded",
+      "numeric_intrinsics_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "legacy_m1",
+      "missionId": "",
+      "runId": "20260911_182943"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-2991ab13a30544bda5db70b15a122fd0",
+    "imagePath": "research/mainline_20261020/runtime_data/missions/mission-22cc2425e7d74b31b5c08c93eeaca8ba/observations/obs-2991ab13a30544bda5db70b15a122fd0/rgb.png",
+    "imageSha256": "7d8f77bf5b21387a846ede4b312e4739f2484da8c5a4cf88dd50c5a82d654f75",
+    "metadataPath": "research/mainline_20261020/runtime_data/missions/mission-22cc2425e7d74b31b5c08c93eeaca8ba/observations/obs-2991ab13a30544bda5db70b15a122fd0/metadata.json",
+    "metadataSha256": "fe1369c11a2ddb1fe417c4cfe81d54461d33d53ca634a5fb750d7556c8482d5d",
+    "sceneVersion": "city_environ_v1",
+    "sensorVersion": null,
+    "missing": [
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "runtime_mission",
+      "missionId": "mission-22cc2425e7d74b31b5c08c93eeaca8ba",
+      "runId": "run-2ca311549a39456a83a97a8b0ad121df"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-b33477aa0c724e4ebc609a49965384c3",
+    "imagePath": "research/mainline_20261020/runtime_data/missions/mission-22cc2425e7d74b31b5c08c93eeaca8ba/observations/obs-b33477aa0c724e4ebc609a49965384c3/rgb.png",
+    "imageSha256": "b27bd79a3d9f5ce6152c40aa7cf211b2b68007ee190350d3309a69fcdc965460",
+    "metadataPath": "research/mainline_20261020/runtime_data/missions/mission-22cc2425e7d74b31b5c08c93eeaca8ba/observations/obs-b33477aa0c724e4ebc609a49965384c3/metadata.json",
+    "metadataSha256": "2031c8eafdecac00618d9bb35dbf8d9640ed40616727e559c690fe9c4b79750a",
+    "sceneVersion": "city_environ_v1",
+    "sensorVersion": null,
+    "missing": [
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "runtime_mission",
+      "missionId": "mission-22cc2425e7d74b31b5c08c93eeaca8ba",
+      "runId": "run-2ca311549a39456a83a97a8b0ad121df"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-f274e65ea07641d39ae957082afe3c84",
+    "imagePath": "research/mainline_20261020/runtime_data/missions/mission-22cc2425e7d74b31b5c08c93eeaca8ba/observations/obs-f274e65ea07641d39ae957082afe3c84/rgb.png",
+    "imageSha256": "d0739c33d39b74510f4ac79ae6bd8bb9d096be20b63d2d5094efc9b92b4cb774",
+    "metadataPath": "research/mainline_20261020/runtime_data/missions/mission-22cc2425e7d74b31b5c08c93eeaca8ba/observations/obs-f274e65ea07641d39ae957082afe3c84/metadata.json",
+    "metadataSha256": "59098919e95edb35c59a2764121812de703c0fbfb2780bc43755c2e408897b81",
+    "sceneVersion": "city_environ_v1",
+    "sensorVersion": null,
+    "missing": [
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "runtime_mission",
+      "missionId": "mission-22cc2425e7d74b31b5c08c93eeaca8ba",
+      "runId": "run-2ca311549a39456a83a97a8b0ad121df"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-05a2dc73c3ea451b8e0a7d0f5e8e8902",
+    "imagePath": "research/mainline_20261020/runtime_data/missions/mission-3f508710543d475aabb8cb1d1412ed27/observations/obs-05a2dc73c3ea451b8e0a7d0f5e8e8902/rgb.png",
+    "imageSha256": "c56b9b2159f8dbf56b66d7634c6089286a613c6047f7d017a9428af40be1c74f",
+    "metadataPath": "research/mainline_20261020/runtime_data/missions/mission-3f508710543d475aabb8cb1d1412ed27/observations/obs-05a2dc73c3ea451b8e0a7d0f5e8e8902/metadata.json",
+    "metadataSha256": "4b773cab623c882b7a9a6e57712cc025dd72706acf48e3a3915e8983fdb14eed",
+    "sceneVersion": "city_environ_v1",
+    "sensorVersion": null,
+    "missing": [
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "runtime_mission",
+      "missionId": "mission-3f508710543d475aabb8cb1d1412ed27",
+      "runId": "run-95af7810af084f87b2329ddc6b8e98f7"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-63aad3440da941b2a815c856e3379416",
+    "imagePath": "research/mainline_20261020/runtime_data/missions/mission-3f508710543d475aabb8cb1d1412ed27/observations/obs-63aad3440da941b2a815c856e3379416/rgb.png",
+    "imageSha256": "0cd604cb68567527a02a4586c7aab06f791bd5b5599efbb0306e16bee2296ce6",
+    "metadataPath": "research/mainline_20261020/runtime_data/missions/mission-3f508710543d475aabb8cb1d1412ed27/observations/obs-63aad3440da941b2a815c856e3379416/metadata.json",
+    "metadataSha256": "b84f12bb13e7d3d6cb61e5a88903a2c1e946c55ca3fe8c73cf8f9d3b80cb5a88",
+    "sceneVersion": "city_environ_v1",
+    "sensorVersion": null,
+    "missing": [
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "runtime_mission",
+      "missionId": "mission-3f508710543d475aabb8cb1d1412ed27",
+      "runId": "run-95af7810af084f87b2329ddc6b8e98f7"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-9763f30dcebf4f1a84e121bb8b5d62db",
+    "imagePath": "research/mainline_20261020/runtime_data/missions/mission-3f508710543d475aabb8cb1d1412ed27/observations/obs-9763f30dcebf4f1a84e121bb8b5d62db/rgb.png",
+    "imageSha256": "820dca8eed5f00905a08245b91b5c5603b198aa69a7f26291bac2eb734b2afea",
+    "metadataPath": "research/mainline_20261020/runtime_data/missions/mission-3f508710543d475aabb8cb1d1412ed27/observations/obs-9763f30dcebf4f1a84e121bb8b5d62db/metadata.json",
+    "metadataSha256": "58e2c0a298a3d0a640b3ea80defa7bcb0fbb17403f94221c89cf62589f1bb9b9",
+    "sceneVersion": "city_environ_v1",
+    "sensorVersion": null,
+    "missing": [
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "runtime_mission",
+      "missionId": "mission-3f508710543d475aabb8cb1d1412ed27",
+      "runId": "run-95af7810af084f87b2329ddc6b8e98f7"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-1d9e7ba5d5084590b73ff3a84818e16d",
+    "imagePath": "research/mainline_20261020/runtime_data/missions/mission-562ad53d189643ba86471b2e852832ff/observations/obs-1d9e7ba5d5084590b73ff3a84818e16d/rgb.png",
+    "imageSha256": "d2362f527ec30753f69157b1eac67c779b94d16476f6f92056588645f115364b",
+    "metadataPath": "research/mainline_20261020/runtime_data/missions/mission-562ad53d189643ba86471b2e852832ff/observations/obs-1d9e7ba5d5084590b73ff3a84818e16d/metadata.json",
+    "metadataSha256": "c6f497f00320f5a33d6bd7314c9931ec3d01b3e4a3fbb861d7ac4eec65bfd032",
+    "sceneVersion": "city_environ_v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_integrity_hash_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "runtime_mission",
+      "missionId": "mission-562ad53d189643ba86471b2e852832ff",
+      "runId": "run-6bcb20c9cae748419225184eb98e5387"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-5cb12a9f48be4ce29d7c0628faf78b4c",
+    "imagePath": "research/mainline_20261020/runtime_data/missions/mission-562ad53d189643ba86471b2e852832ff/observations/obs-5cb12a9f48be4ce29d7c0628faf78b4c/rgb.png",
+    "imageSha256": "bf8950666f64136dc298b12aaa291826326749ef229b781d003b65f7c1fe4c6e",
+    "metadataPath": "research/mainline_20261020/runtime_data/missions/mission-562ad53d189643ba86471b2e852832ff/observations/obs-5cb12a9f48be4ce29d7c0628faf78b4c/metadata.json",
+    "metadataSha256": "bb564a19d95b638e21a0d79f63617493c68201e6d2510e814fe6f64efb0d0fed",
+    "sceneVersion": "city_environ_v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_integrity_hash_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "runtime_mission",
+      "missionId": "mission-562ad53d189643ba86471b2e852832ff",
+      "runId": "run-6bcb20c9cae748419225184eb98e5387"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-810cb2aeb16541369502b68085934888",
+    "imagePath": "research/mainline_20261020/runtime_data/missions/mission-562ad53d189643ba86471b2e852832ff/observations/obs-810cb2aeb16541369502b68085934888/rgb.png",
+    "imageSha256": "3143e73aec67d8aac8a78efc939c7d43c703b3df6a27e21083bb6f19a93d3d5d",
+    "metadataPath": "research/mainline_20261020/runtime_data/missions/mission-562ad53d189643ba86471b2e852832ff/observations/obs-810cb2aeb16541369502b68085934888/metadata.json",
+    "metadataSha256": "c5dfa96737e52d84e5cf033477a561437133259dcf20be812584072eea5197d5",
+    "sceneVersion": "city_environ_v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_integrity_hash_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "runtime_mission",
+      "missionId": "mission-562ad53d189643ba86471b2e852832ff",
+      "runId": "run-6bcb20c9cae748419225184eb98e5387"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-be8d9a0f0e8a414690cf61562fbc52dc",
+    "imagePath": "research/mainline_20261020/runtime_data/missions/mission-562ad53d189643ba86471b2e852832ff/observations/obs-be8d9a0f0e8a414690cf61562fbc52dc/rgb.png",
+    "imageSha256": "b967dd6c5e8db474a4c2d35cfa49d313a5d0ae4a3cce4462e9f6f9bf1adbb7f5",
+    "metadataPath": "research/mainline_20261020/runtime_data/missions/mission-562ad53d189643ba86471b2e852832ff/observations/obs-be8d9a0f0e8a414690cf61562fbc52dc/metadata.json",
+    "metadataSha256": "e61f7f36a4d2698e92b115a99e07657c18640b56fd13c17c815f6187d5be56c3",
+    "sceneVersion": "city_environ_v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_integrity_hash_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "runtime_mission",
+      "missionId": "mission-562ad53d189643ba86471b2e852832ff",
+      "runId": "run-6bcb20c9cae748419225184eb98e5387"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-e94dbcd8903d4a818ea2845094055cf7",
+    "imagePath": "research/mainline_20261020/runtime_data/missions/mission-562ad53d189643ba86471b2e852832ff/observations/obs-e94dbcd8903d4a818ea2845094055cf7/rgb.png",
+    "imageSha256": "462d19c29d5bc640dbfa327edd0b7609837e6e0be56f4fbaab17b38adeabebc9",
+    "metadataPath": "research/mainline_20261020/runtime_data/missions/mission-562ad53d189643ba86471b2e852832ff/observations/obs-e94dbcd8903d4a818ea2845094055cf7/metadata.json",
+    "metadataSha256": "b06fa162b64c832d24d987491531544f98fc445cce83d472e54dcb96e210fe97",
+    "sceneVersion": "city_environ_v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_integrity_hash_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "runtime_mission",
+      "missionId": "mission-562ad53d189643ba86471b2e852832ff",
+      "runId": "run-6bcb20c9cae748419225184eb98e5387"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-f1b76df25f444e33b1f1ebefee20f3a8",
+    "imagePath": "research/mainline_20261020/runtime_data/missions/mission-562ad53d189643ba86471b2e852832ff/observations/obs-f1b76df25f444e33b1f1ebefee20f3a8/rgb.png",
+    "imageSha256": "7aa2da0532f071b898e2d06110530f1f077cd57fe20115dc297c913559863f39",
+    "metadataPath": "research/mainline_20261020/runtime_data/missions/mission-562ad53d189643ba86471b2e852832ff/observations/obs-f1b76df25f444e33b1f1ebefee20f3a8/metadata.json",
+    "metadataSha256": "9d7dd7a8a6366855d8f0421a71acc3e165d5612d9311feee765474064767a58b",
+    "sceneVersion": "city_environ_v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_integrity_hash_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "runtime_mission",
+      "missionId": "mission-562ad53d189643ba86471b2e852832ff",
+      "runId": "run-6bcb20c9cae748419225184eb98e5387"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-817a3082639747409eb7d63a3652ec6d",
+    "imagePath": "research/mainline_20261020/runtime_data/missions/mission-585b0b7631f74e43b5921453f72bd806/observations/obs-817a3082639747409eb7d63a3652ec6d/rgb.png",
+    "imageSha256": "568b4ad79ca8f17466ca8e75eb1db3b23acaef5d0f1b836ce8633546d78a3e71",
+    "metadataPath": "research/mainline_20261020/runtime_data/missions/mission-585b0b7631f74e43b5921453f72bd806/observations/obs-817a3082639747409eb7d63a3652ec6d/metadata.json",
+    "metadataSha256": "50a0188f92349358bb739bb69c1ed29d9f7ef616f3a9f999d57ed699b670abb8",
+    "sceneVersion": "city_environ_v1",
+    "sensorVersion": "front_rgbd640_v1",
+    "missing": [
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "runtime_mission",
+      "missionId": "mission-585b0b7631f74e43b5921453f72bd806",
+      "runId": "run-4a3fb5757392468dac404aec47a5715f"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-d168720a905c49db9ed1aba5d0b6618f",
+    "imagePath": "research/mainline_20261020/runtime_data/missions/mission-585b0b7631f74e43b5921453f72bd806/observations/obs-d168720a905c49db9ed1aba5d0b6618f/rgb.png",
+    "imageSha256": "6644f87c4e18836e0270202e7cf3463bc3729de6e5f6d5b87840b90bd9c501c7",
+    "metadataPath": "research/mainline_20261020/runtime_data/missions/mission-585b0b7631f74e43b5921453f72bd806/observations/obs-d168720a905c49db9ed1aba5d0b6618f/metadata.json",
+    "metadataSha256": "e7a0a8f9add17a1eea9adc61e5ca0193aeb01e3cb24362f5029faf8d932fc31a",
+    "sceneVersion": "city_environ_v1",
+    "sensorVersion": "front_rgbd640_v1",
+    "missing": [
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "runtime_mission",
+      "missionId": "mission-585b0b7631f74e43b5921453f72bd806",
+      "runId": "run-4a3fb5757392468dac404aec47a5715f"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-ff050786cd4c492d849964072136d216",
+    "imagePath": "research/mainline_20261020/runtime_data/missions/mission-585b0b7631f74e43b5921453f72bd806/observations/obs-ff050786cd4c492d849964072136d216/rgb.png",
+    "imageSha256": "71c50b17070d6b7d0afca9ffce530c7f257676ba477a74cfdb534547a8061b0f",
+    "metadataPath": "research/mainline_20261020/runtime_data/missions/mission-585b0b7631f74e43b5921453f72bd806/observations/obs-ff050786cd4c492d849964072136d216/metadata.json",
+    "metadataSha256": "c1e9f5d4cc9f09ad9f1c2576d132a1945f36181ed8cd92406a4230f063b31011",
+    "sceneVersion": "city_environ_v1",
+    "sensorVersion": "front_rgbd640_v1",
+    "missing": [
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "runtime_mission",
+      "missionId": "mission-585b0b7631f74e43b5921453f72bd806",
+      "runId": "run-4a3fb5757392468dac404aec47a5715f"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-13ee2e11e3d14d3d9f9a931fe794f8ac",
+    "imagePath": "research/mainline_20261020/runtime_data/missions/mission-8638adc06c3c4ea0baec430de32eca5f/observations/obs-13ee2e11e3d14d3d9f9a931fe794f8ac/rgb.png",
+    "imageSha256": "02819095bb72967591a21509d8b425a1d7f831f44425ebfd108fc0021aff978f",
+    "metadataPath": "research/mainline_20261020/runtime_data/missions/mission-8638adc06c3c4ea0baec430de32eca5f/observations/obs-13ee2e11e3d14d3d9f9a931fe794f8ac/metadata.json",
+    "metadataSha256": "77efb5a580451fa4c8ec083badacabbd22ba4e5b422090810d957e01cf9e52da",
+    "sceneVersion": "city_environ_v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_integrity_hash_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "runtime_mission",
+      "missionId": "mission-8638adc06c3c4ea0baec430de32eca5f",
+      "runId": "run-5258d6a3edd0411386440b7e65594b16"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-84321bd886d64b58ac3c62fca8d6e5a7",
+    "imagePath": "research/mainline_20261020/runtime_data/missions/mission-8638adc06c3c4ea0baec430de32eca5f/observations/obs-84321bd886d64b58ac3c62fca8d6e5a7/rgb.png",
+    "imageSha256": "45edc0812b16ac5f026c8dfc1365bc7c0c04199cf39b19f599dc91af2d59954b",
+    "metadataPath": "research/mainline_20261020/runtime_data/missions/mission-8638adc06c3c4ea0baec430de32eca5f/observations/obs-84321bd886d64b58ac3c62fca8d6e5a7/metadata.json",
+    "metadataSha256": "e856f20f70d9f5d126c921a3f5f88a1b35962caaa4aae47c5f3e1bb7f0879f64",
+    "sceneVersion": "city_environ_v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_integrity_hash_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "runtime_mission",
+      "missionId": "mission-8638adc06c3c4ea0baec430de32eca5f",
+      "runId": "run-5258d6a3edd0411386440b7e65594b16"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-92979bccc1f4480993bf13da183ed300",
+    "imagePath": "research/mainline_20261020/runtime_data/missions/mission-8638adc06c3c4ea0baec430de32eca5f/observations/obs-92979bccc1f4480993bf13da183ed300/rgb.png",
+    "imageSha256": "be42187d6d0a57bcb6ce9159bf0580e777b066e6a276550780420a1c01706c1f",
+    "metadataPath": "research/mainline_20261020/runtime_data/missions/mission-8638adc06c3c4ea0baec430de32eca5f/observations/obs-92979bccc1f4480993bf13da183ed300/metadata.json",
+    "metadataSha256": "2eef558800838b35ca7a346b0f2d203e7ddc371a127af550a66d7d47883bcbc4",
+    "sceneVersion": "city_environ_v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_integrity_hash_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "runtime_mission",
+      "missionId": "mission-8638adc06c3c4ea0baec430de32eca5f",
+      "runId": "run-5258d6a3edd0411386440b7e65594b16"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-3fa2d56cd3f34d278d1b596d5192f1d4",
+    "imagePath": "research/mainline_20261020/runtime_data/missions/mission-91d2d68719514b4aa61dc97c617c36db/observations/obs-3fa2d56cd3f34d278d1b596d5192f1d4/rgb.png",
+    "imageSha256": "682e5f63d55046fcaa5ab05e894d0e5132e62a742e0c989ec9ea8533f0d7ed20",
+    "metadataPath": "research/mainline_20261020/runtime_data/missions/mission-91d2d68719514b4aa61dc97c617c36db/observations/obs-3fa2d56cd3f34d278d1b596d5192f1d4/metadata.json",
+    "metadataSha256": "cb4cf2ccd3cd63609ef26deddeca2960ceceb3325672d6941bb1f8de52bbd4fb",
+    "sceneVersion": "city_environ_v1",
+    "sensorVersion": "front_rgbd640_v1",
+    "missing": [
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "runtime_mission",
+      "missionId": "mission-91d2d68719514b4aa61dc97c617c36db",
+      "runId": "run-2a016cf165d64cbda6995f78297b872c"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-9b2b2bb68588440b9303436dbacc85a2",
+    "imagePath": "research/mainline_20261020/runtime_data/missions/mission-91d2d68719514b4aa61dc97c617c36db/observations/obs-9b2b2bb68588440b9303436dbacc85a2/rgb.png",
+    "imageSha256": "fa365db6674b894788faa972e2cd808f0aec09f3f64314ab65bd6f03189184be",
+    "metadataPath": "research/mainline_20261020/runtime_data/missions/mission-91d2d68719514b4aa61dc97c617c36db/observations/obs-9b2b2bb68588440b9303436dbacc85a2/metadata.json",
+    "metadataSha256": "40f44a54f104e35b23498ad6b57fc35012474e6d607298b7c04b8bba42a86c99",
+    "sceneVersion": "city_environ_v1",
+    "sensorVersion": "front_rgbd640_v1",
+    "missing": [
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "runtime_mission",
+      "missionId": "mission-91d2d68719514b4aa61dc97c617c36db",
+      "runId": "run-2a016cf165d64cbda6995f78297b872c"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-b05f2d7c4c184d409af95873eb114816",
+    "imagePath": "research/mainline_20261020/runtime_data/missions/mission-91d2d68719514b4aa61dc97c617c36db/observations/obs-b05f2d7c4c184d409af95873eb114816/rgb.png",
+    "imageSha256": "4ff2be1286d21f14025e317440bab960bda68dcdf61f6677f30d9a0f3f3bdac8",
+    "metadataPath": "research/mainline_20261020/runtime_data/missions/mission-91d2d68719514b4aa61dc97c617c36db/observations/obs-b05f2d7c4c184d409af95873eb114816/metadata.json",
+    "metadataSha256": "2c4695b14930397e2ad5470248f37f6fd057a440f9c1499aa19d7146249f0f36",
+    "sceneVersion": "city_environ_v1",
+    "sensorVersion": "front_rgbd640_v1",
+    "missing": [
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "runtime_mission",
+      "missionId": "mission-91d2d68719514b4aa61dc97c617c36db",
+      "runId": "run-2a016cf165d64cbda6995f78297b872c"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-164a1d3f62f140c4ba53f864cff72c60",
+    "imagePath": "research/mainline_20261020/runtime_data/missions/mission-ca2e364f620e4ffaafd3f3bf3782dd53/observations/obs-164a1d3f62f140c4ba53f864cff72c60/rgb.png",
+    "imageSha256": "698e5db2ae62ecc64338304763ff253d01a2cf2feae50a6e5f7c6a0c41cf187d",
+    "metadataPath": "research/mainline_20261020/runtime_data/missions/mission-ca2e364f620e4ffaafd3f3bf3782dd53/observations/obs-164a1d3f62f140c4ba53f864cff72c60/metadata.json",
+    "metadataSha256": "6a8646429c460d6cc9f4253957c1ddd83fcb082b73e275886a4b11192867a261",
+    "sceneVersion": "city_environ_v1",
+    "sensorVersion": "front_rgbd640_v1",
+    "missing": [
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "runtime_mission",
+      "missionId": "mission-ca2e364f620e4ffaafd3f3bf3782dd53",
+      "runId": "run-046b2e829cd54da2b6299704231ac2a8"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-c86c2be906a94393bb121c4fa9331653",
+    "imagePath": "research/mainline_20261020/runtime_data/missions/mission-ca2e364f620e4ffaafd3f3bf3782dd53/observations/obs-c86c2be906a94393bb121c4fa9331653/rgb.png",
+    "imageSha256": "47b8a35501cf9c2d85bdb6620a3c9a3917c4bc08e734072d5ba5f7084d298cf8",
+    "metadataPath": "research/mainline_20261020/runtime_data/missions/mission-ca2e364f620e4ffaafd3f3bf3782dd53/observations/obs-c86c2be906a94393bb121c4fa9331653/metadata.json",
+    "metadataSha256": "a3c9fe8b4ee3fc62f3581c541814695c4045b2fcb4682176a8e567a2ed152b47",
+    "sceneVersion": "city_environ_v1",
+    "sensorVersion": "front_rgbd640_v1",
+    "missing": [
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "runtime_mission",
+      "missionId": "mission-ca2e364f620e4ffaafd3f3bf3782dd53",
+      "runId": "run-046b2e829cd54da2b6299704231ac2a8"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-dae22467647e496a8d64d0f0a5a0b343",
+    "imagePath": "research/mainline_20261020/runtime_data/missions/mission-ca2e364f620e4ffaafd3f3bf3782dd53/observations/obs-dae22467647e496a8d64d0f0a5a0b343/rgb.png",
+    "imageSha256": "ffd22593275a12fb48dff66ac261096fd2f5045d85037265fc4730ea664dd909",
+    "metadataPath": "research/mainline_20261020/runtime_data/missions/mission-ca2e364f620e4ffaafd3f3bf3782dd53/observations/obs-dae22467647e496a8d64d0f0a5a0b343/metadata.json",
+    "metadataSha256": "8e19062fbfe9e84a23e7098d39e5774db8d24799f8920f7f1b4a90750a052788",
+    "sceneVersion": "city_environ_v1",
+    "sensorVersion": "front_rgbd640_v1",
+    "missing": [
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "runtime_mission",
+      "missionId": "mission-ca2e364f620e4ffaafd3f3bf3782dd53",
+      "runId": "run-046b2e829cd54da2b6299704231ac2a8"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-0607846a7aa94a1ba19b78211b32ec1a",
+    "imagePath": "research/mainline_20261020/runtime_data/missions/mission-d75b89f66939475d9f3c064d5da7c524/observations/obs-0607846a7aa94a1ba19b78211b32ec1a/rgb.png",
+    "imageSha256": "1febea870891b17824c686976843db59b7906eb2d077c0392a18a3388327d44b",
+    "metadataPath": "research/mainline_20261020/runtime_data/missions/mission-d75b89f66939475d9f3c064d5da7c524/observations/obs-0607846a7aa94a1ba19b78211b32ec1a/metadata.json",
+    "metadataSha256": "83a9ad0c6b483e2cdb9a67d828c4d5ff0f4290da1e618eff93c15b1928c21649",
+    "sceneVersion": "city_environ_v1",
+    "sensorVersion": "front_rgbd640_v1",
+    "missing": [
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "runtime_mission",
+      "missionId": "mission-d75b89f66939475d9f3c064d5da7c524",
+      "runId": "run-771b0ff1599c4b3d9eb885cb20d3e47a"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-3761dc04a4b54f3d9c69350e60982c07",
+    "imagePath": "research/mainline_20261020/runtime_data/missions/mission-d75b89f66939475d9f3c064d5da7c524/observations/obs-3761dc04a4b54f3d9c69350e60982c07/rgb.png",
+    "imageSha256": "53528df5d526ddc29f4ae30c1462e89929227d3d471148e93c27d91e21b53acf",
+    "metadataPath": "research/mainline_20261020/runtime_data/missions/mission-d75b89f66939475d9f3c064d5da7c524/observations/obs-3761dc04a4b54f3d9c69350e60982c07/metadata.json",
+    "metadataSha256": "6f4ceb72d260f9894cc67e1693a82c9a7498c0615cf75dd50ed79173d1659a5c",
+    "sceneVersion": "city_environ_v1",
+    "sensorVersion": "front_rgbd640_v1",
+    "missing": [
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "runtime_mission",
+      "missionId": "mission-d75b89f66939475d9f3c064d5da7c524",
+      "runId": "run-771b0ff1599c4b3d9eb885cb20d3e47a"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-8cff62a764e8498db5b1851d0993ad1a",
+    "imagePath": "research/mainline_20261020/runtime_data/missions/mission-d75b89f66939475d9f3c064d5da7c524/observations/obs-8cff62a764e8498db5b1851d0993ad1a/rgb.png",
+    "imageSha256": "1c4a702954bf7bc340e3e26cb73ddbeb4d7f7d3e6d5fe98a3f6e73b1e734414b",
+    "metadataPath": "research/mainline_20261020/runtime_data/missions/mission-d75b89f66939475d9f3c064d5da7c524/observations/obs-8cff62a764e8498db5b1851d0993ad1a/metadata.json",
+    "metadataSha256": "d84a823bdb716a772ceef1ae23e889797294f1fc06f75367bc4b9478f347a119",
+    "sceneVersion": "city_environ_v1",
+    "sensorVersion": "front_rgbd640_v1",
+    "missing": [
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "runtime_mission",
+      "missionId": "mission-d75b89f66939475d9f3c064d5da7c524",
+      "runId": "run-771b0ff1599c4b3d9eb885cb20d3e47a"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-46ee584c33544559ab28c358d4e417ac",
+    "imagePath": "research/mainline_20261020/runtime_data/missions/mission-fd97ac8e9dcd46e0b835eb695ea18f14/observations/obs-46ee584c33544559ab28c358d4e417ac/rgb.png",
+    "imageSha256": "e4883e9318342aa94b889b60e4846f0d7bcf14c1b0a02648dd14c99b606f0520",
+    "metadataPath": "research/mainline_20261020/runtime_data/missions/mission-fd97ac8e9dcd46e0b835eb695ea18f14/observations/obs-46ee584c33544559ab28c358d4e417ac/metadata.json",
+    "metadataSha256": "f2c0ebfbb3689a5ac4f494c5a1e92bd0b9e2f0546a08a7480995af30492cb7be",
+    "sceneVersion": "city_environ_v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_integrity_hash_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "runtime_mission",
+      "missionId": "mission-fd97ac8e9dcd46e0b835eb695ea18f14",
+      "runId": "run-1df5dcbb35a9436184a403607592ef9d"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-e649e6bd4b3a4fb5861b7ee2d237f358",
+    "imagePath": "research/mainline_20261020/runtime_data/missions/mission-fd97ac8e9dcd46e0b835eb695ea18f14/observations/obs-e649e6bd4b3a4fb5861b7ee2d237f358/rgb.png",
+    "imageSha256": "8be1fabd1c2b825e7d5adb7c96152f2e08764ddd29a2c7bc3c6194a245a2d258",
+    "metadataPath": "research/mainline_20261020/runtime_data/missions/mission-fd97ac8e9dcd46e0b835eb695ea18f14/observations/obs-e649e6bd4b3a4fb5861b7ee2d237f358/metadata.json",
+    "metadataSha256": "34932118f8c382f58df6ee8adef3b8d446d86f878717ea4ffc582b409b57fe90",
+    "sceneVersion": "city_environ_v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_integrity_hash_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "runtime_mission",
+      "missionId": "mission-fd97ac8e9dcd46e0b835eb695ea18f14",
+      "runId": "run-1df5dcbb35a9436184a403607592ef9d"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-e6b60ed94e2449bc99e36240e0dc6280",
+    "imagePath": "research/mainline_20261020/runtime_data/missions/mission-fd97ac8e9dcd46e0b835eb695ea18f14/observations/obs-e6b60ed94e2449bc99e36240e0dc6280/rgb.png",
+    "imageSha256": "e17af5b554b46700ef2438fe885e7c7e0c5073864591150aef7aff7fd6cf471e",
+    "metadataPath": "research/mainline_20261020/runtime_data/missions/mission-fd97ac8e9dcd46e0b835eb695ea18f14/observations/obs-e6b60ed94e2449bc99e36240e0dc6280/metadata.json",
+    "metadataSha256": "703a021beadfb263857a7bff72feeea2184e860df84e394bbf8512778d7fc734",
+    "sceneVersion": "city_environ_v1",
+    "sensorVersion": null,
+    "missing": [
+      "depth_integrity_hash_not_recorded",
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "runtime_mission",
+      "missionId": "mission-fd97ac8e9dcd46e0b835eb695ea18f14",
+      "runId": "run-1df5dcbb35a9436184a403607592ef9d"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-aab23438d1554dc49bb5813ebc5cee53",
+    "imagePath": "research/mainline_20261020/runtime_data/motion_captures/vertical-9f992824323c475089219fc9751f81d7/observations/obs-aab23438d1554dc49bb5813ebc5cee53/rgb.png",
+    "imageSha256": "6519edf97fd2b12b66d2190a40afa01658b6643824561561ce7b190d2bb048fb",
+    "metadataPath": "research/mainline_20261020/runtime_data/motion_captures/vertical-9f992824323c475089219fc9751f81d7/observations/obs-aab23438d1554dc49bb5813ebc5cee53/metadata.json",
+    "metadataSha256": "5d42a0fb819cf017199e86853861507ace30ed209695ae901c9d56cbc9c2dafe",
+    "sceneVersion": "scene-6da65922ce7de7d4c0369110",
+    "sensorVersion": "rgbd640-0376e14c46ad1b0c22d9c3ca",
+    "missing": [
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "motion_capture",
+      "missionId": null,
+      "runId": "vertical-9f992824323c475089219fc9751f81d7"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  },
+  {
+    "rowId": "obs-2ba0bfb46e044e85bad6a6c23c667c0f",
+    "imagePath": "research/mainline_20261020/runtime_data/motion_captures/vertical-ed66cab6882046958ca15cad6ab45c7a/observations/obs-2ba0bfb46e044e85bad6a6c23c667c0f/rgb.png",
+    "imageSha256": "b6b328387f4b8b8a7fc02c2823b2eb13322632ddec8fc590e98cba9fc31bc923",
+    "metadataPath": "research/mainline_20261020/runtime_data/motion_captures/vertical-ed66cab6882046958ca15cad6ab45c7a/observations/obs-2ba0bfb46e044e85bad6a6c23c667c0f/metadata.json",
+    "metadataSha256": "ad26ee3a6aa857e8c0e7210810b483e100209fd1f70afceca9d278d44a3650ff",
+    "sceneVersion": "scene-5bd976c0f34bef3f10fdd9f0",
+    "sensorVersion": "rgbd640-0376e14c46ad1b0c22d9c3ca",
+    "missing": [
+      "target_identity_not_individually_human_confirmed",
+      "semantic_sufficiency_labels_not_recorded",
+      "independent_calibration_label_not_recorded"
+    ],
+    "legacyIdentityHint": {
+      "confirmed": false,
+      "scope": "none",
+      "source": null,
+      "roiAuthority": null,
+      "roi": null
+    },
+    "sourceObservation": {
+      "kind": "motion_capture",
+      "missionId": null,
+      "runId": "vertical-ed66cab6882046958ca15cad6ab45c7a"
+    },
+    "sourceMetadataAuthority": "Sensor metadata preserved; separately recorded event supplements remain in source inventory",
+    "taskLevelConditions": {
+      "relation_support": "unknown",
+      "capture_freshness": "unknown",
+      "task_constraints": "unknown"
+    }
+  }
+]

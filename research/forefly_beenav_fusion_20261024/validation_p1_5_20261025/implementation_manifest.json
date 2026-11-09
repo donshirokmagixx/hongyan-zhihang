@@ -1,0 +1,111 @@
+{
+  "version": "0.4.5",
+  "scope": "historical RGBD geometry dossier + review notes, no flight clearance",
+  "files": [
+    {
+      "path": "autms_runtime/__init__.py",
+      "sha256": "9152981be4e0fb6529a7a29b1bc6017bb024d6bcab9ec2f00ce9637874a87bf6",
+      "bytes": 108
+    },
+    {
+      "path": "autms_runtime/survey_geometry.py",
+      "sha256": "29174e5dd89f558db169374afab84c11475b4136aedab4e0c7c63aeedd11f9d4",
+      "bytes": 13890
+    },
+    {
+      "path": "autms_runtime/survey_worker.py",
+      "sha256": "a6add7a265b0c38d9fda9c12f380c6e1dfe1c376f6fa9cea24899225142fcd67",
+      "bytes": 1293
+    },
+    {
+      "path": "autms_runtime/surveys.py",
+      "sha256": "1a916711dcbe9f23d5839d48e0a372989ed20a31588e8517b2a40368af7c4778",
+      "bytes": 19179
+    },
+    {
+      "path": "autms_runtime/engine.py",
+      "sha256": "827423375f596a3119b5696c67030e5d7eaa52b7f855c4aa19f15fc1e9989afb",
+      "bytes": 28611
+    },
+    {
+      "path": "autms_runtime/server.py",
+      "sha256": "447a2a26d638f1bd53b8f0a38393baef6e8668a35c48e1e3d1798687778ecabc",
+      "bytes": 10339
+    },
+    {
+      "path": "autms_runtime/idle_upgrade.py",
+      "sha256": "b6ed1158b656f4adcabf3f2b1ada5938b5dfd96c35927cb3ed27f3523cf39316",
+      "bytes": 7134
+    },
+    {
+      "path": "autms_runtime/README.md",
+      "sha256": "ed949f5d1e54aa24cca78f66325366c0bc8c6cd03dd18f03d9fc375c37192676",
+      "bytes": 22172
+    },
+    {
+      "path": "tests/test_survey_geometry.py",
+      "sha256": "960412e253d951c049785bd2013f4a83f6782f1a813391abc558bcfe5b16f6a3",
+      "bytes": 13565
+    },
+    {
+      "path": "tests/test_geometry_surveys.py",
+      "sha256": "7de31c19809860489f186d9257586d2cc590eb9db3f2998e0668acefcd8a888e",
+      "bytes": 31051
+    },
+    {
+      "path": "scripts/validate_geometry_survey_live.py",
+      "sha256": "22e195b94028fba3c72190a34a415a6c6f8ae929190b287f3280d8ca6801df02",
+      "bytes": 3399
+    },
+    {
+      "path": "research/mainline_20261020/实施进度.md",
+      "sha256": "be77eb907ad830c2c708ad4329225000a45e21a32c50f3eca193d915bd1519cf",
+      "bytes": 41099
+    },
+    {
+      "path": "research/forefly_beenav_fusion_20261024/P1.5_低空几何证据与复核验收_20261025.md",
+      "sha256": "64e25d23a5e76ad175141ff875e90b5ab641e0c878eaa8eaa6e79f5c609b1c7e",
+      "bytes": 9224
+    },
+    {
+      "path": "uav_frontend_workspace/frontend_app/src/components/runtime/GeometrySurveyPanel.tsx",
+      "sha256": "50a0c01b27379e1be0fc2dcfc71a74684f49100385710b6217470fe1910cd7a5",
+      "bytes": 23775
+    },
+    {
+      "path": "uav_frontend_workspace/frontend_app/src/components/runtime/GeometrySurveyPanel.css",
+      "sha256": "c3e5ab956868164a398e20932323d52036ff9d6aba2e722501cacaa45ef01e81",
+      "bytes": 2436
+    },
+    {
+      "path": "uav_frontend_workspace/frontend_app/src/services/surveyProjection.ts",
+      "sha256": "122898bfb154ee1e129345aa54e66f53fe0b5ce3a78f7247835c12875b3e2e51",
+      "bytes": 2342
+    },
+    {
+      "path": "uav_frontend_workspace/frontend_app/src/components/runtime/RuntimeMissionReport.tsx",
+      "sha256": "a76a686f14709a04a0195fb87b77d10e1bdb6627385ff724f03ae9979e9193c4",
+      "bytes": 12300
+    },
+    {
+      "path": "uav_frontend_workspace/frontend_app/src/components/runtime/runtimePresentation.ts",
+      "sha256": "7264c4b5af99b17e9fdc78bcdd43444bb463548474ef3ca3a1fc0c5975108cbe",
+      "bytes": 2979
+    },
+    {
+      "path": "uav_frontend_workspace/frontend_app/src/pages/ResearchRuntimePage.tsx",
+      "sha256": "8459c7dda34b293ee030ebb62cf1d2f3f7721e3d865466c151f43797060e7c8c",
+      "bytes": 22566
+    },
+    {
+      "path": "uav_frontend_workspace/frontend_app/scripts/test-survey-projection.mjs",
+      "sha256": "fba9ad8ca2a38ade2adcfa600f8ec17f8905aa80947531a292dd6cf6bbe2bce5",
+      "bytes": 2896
+    },
+    {
+      "path": "uav_frontend_workspace/frontend_app/package.json",
+      "sha256": "58c5aab9902410705b7f7c3de7da6acf2376678df50a4abd7624fba2377fc59d",
+      "bytes": 1326
+    }
+  ]
+}

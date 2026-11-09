@@ -1,0 +1,44 @@
+{
+  "date": "2026-10-26 Asia/Shanghai",
+  "python": {
+    "passed": true,
+    "count": 243,
+    "seconds": 42.856,
+    "command": ".venv-perception/Scripts/python.exe -m unittest discover -s tests -p test_*.py -q",
+    "scope": "synthetic/disposable tests; real AirSim acceptance recorded separately"
+  },
+  "native38": {
+    "geometryTests": 16,
+    "passed": true,
+    "executorActuallyRunning": true
+  },
+  "frontend": {
+    "build": true,
+    "typeScript": true,
+    "targetedLint": true,
+    "runProjectionGroups": 12,
+    "pathGroups": 5,
+    "surveyGroups": 4,
+    "cameraGroups": 6,
+    "legacyReadAdapter": true,
+    "cameraFaultRegression": true,
+    "httpBffRegression": true
+  },
+  "browser": {
+    "passed": true,
+    "checks": 15,
+    "widths": [
+      1440,
+      390
+    ]
+  },
+  "live": {
+    "passed": true,
+    "checks": 31,
+    "noFlight": true,
+    "noModelRequests": true,
+    "sceneResetDuringRepair": false
+  },
+  "sourceVersion": "0.4.6",
+  "publishedVersion": "0.4.6"
+}

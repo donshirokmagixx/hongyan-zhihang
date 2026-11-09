@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "recordedAt": "2026-11-07T16:39:37.450817+00:00",
+  "checks": [
+    {
+      "environment": "python311",
+      "interpreter": "C:\\Users\\35128\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+      "passed": true,
+      "testsRun": 57,
+      "exitCode": 0
+    },
+    {
+      "environment": "native38",
+      "interpreter": "E:/anaconda/envs/airsim_drl/python.exe",
+      "passed": true,
+      "testsRun": 57,
+      "exitCode": 0
+    }
+  ],
+  "javascriptSyntaxPassed": true,
+  "sourceSha256": {
+    "autms_runtime/semantic_dataset.py": "0cef64b2c638d37c608cc2e041780cd1d078a8705ab19780736be85ecd963d37",
+    "autms_runtime/semantic_review.py": "14f0a7c0e121b08b2006df3044aee651d3d9762662c14a0ef819801f55b9e7e0",
+    "tests/test_semantic_dataset.py": "5738b5f55755878133b8a2ad807527e86c7a4888af5c7ac051067bf99d7bb459",
+    "tests/test_semantic_review.py": "863ae3f5b8b7331507b58c9047ada5148e29f1a047a6ae59c0ea3ccd99cee3e2",
+    "tests/test_semantic_review_workspace.py": "6e47af5578b41bb7a526b5417297ccd1dd172f9c8dee4b09cb6411488063a6e1",
+    "research/semantic_review_20261106/workspace.py": "5c0687f140056c112ecd66210146db47817ce770a31e178e722e95aa6f229de1"
+  },
+  "sourceUnchanged": true,
+  "scope": "Pure semantic data/review and disposable version storage; no flight, capture, model or original label mutation"
+}

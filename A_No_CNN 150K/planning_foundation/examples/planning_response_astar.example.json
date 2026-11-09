@@ -1,0 +1,47 @@
+{
+  "schema_name": "planning_response",
+  "schema_version": "1.0.0",
+  "plan_id": "astar_plan_demo_001",
+  "mission_id": "delivery_demo_001",
+  "planner_id": "astar_fixed_altitude_v1",
+  "status": "ready_for_execution",
+  "selected_altitude_m": 80.0,
+  "selected_layer_id": "city_depthscan_full_z80_res4",
+  "route_world_xy_m": [
+    [
+      288.0,
+      136.0
+    ],
+    [
+      282.79054114725324,
+      133.02316636985898
+    ],
+    [
+      277.5810822945065,
+      130.046332739718
+    ],
+    [
+      272.3716234417597,
+      127.069499109577
+    ],
+    [
+      267.162164589013,
+      124.092665479436
+    ],
+    [
+      261.95270573626624,
+      121.11583184929498
+    ],
+    [
+      260.0,
+      120.0
+    ]
+  ],
+  "validation": {
+    "route_length_m": 32.2490309931942,
+    "min_obstacle_distance_m": 11.220639226532725,
+    "takeoff_supported": true,
+    "landing_supported": true,
+    "data_source": "logs/astar_runs/20260312_234022"
+  }
+}

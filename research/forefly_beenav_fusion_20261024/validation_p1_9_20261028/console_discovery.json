@@ -1,0 +1,12 @@
+{
+  "command": "obj list class=BP_FlyingPawn_C",
+  "rpcReply": true,
+  "logOffset": 220046,
+  "logBytes": 1465,
+  "scene": {
+    "pid": 28788,
+    "creationTicks": "134376252555314495",
+    "executable": "E:\\AUTMS\\A_No_CNN 150K\\CityEnviron\\WindowsNoEditor\\CityEnviron\\Binaries\\Win64\\CityEnviron.exe"
+  },
+  "controlApplied": false
+}

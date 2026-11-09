@@ -1,0 +1,20 @@
+{
+  "rgb.png": {
+    "status": 200,
+    "contentType": "image/png",
+    "bytes": 437295,
+    "sha256": "6519edf97fd2b12b66d2190a40afa01658b6643824561561ce7b190d2bb048fb"
+  },
+  "depth_planar.npy": {
+    "status": 200,
+    "contentType": "application/octet-stream",
+    "bytes": 921728,
+    "sha256": "e1c01ac9322492d58c70cfb9375cd483d62ad90762de1c8540c7bf8d3bc5e988"
+  },
+  "metadata.json": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "bytes": 6622,
+    "sha256": "5d42a0fb819cf017199e86853861507ace30ed209695ae901c9d56cbc9c2dafe"
+  }
+}

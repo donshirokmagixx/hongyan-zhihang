@@ -1,0 +1,42 @@
+{
+  "profile_id": "city_environ_default",
+  "map_id": "city_environ",
+  "simulator_name": "CityEnviron.exe",
+  "coordinate_contract_id": "airsim_planar_fixed_altitude_v1",
+  "coordinate_contract_path": "planning_foundation/contracts/coordinate_contract.v1.json",
+  "expected_altitudes_m": [
+    40.0,
+    60.0,
+    80.0,
+    100.0
+  ],
+  "bounds_world_xy_m": {
+    "x_min": -240.0,
+    "x_max": 340.0,
+    "y_min": -240.0,
+    "y_max": 240.0
+  },
+  "depth_scan_defaults": {
+    "script_path": "astar_stack/scripts/build_occupancy_grid_depthscan.py",
+    "resolution_m": 4.0,
+    "inflate_m": 3.0,
+    "scan_step_m": 20.0,
+    "yaw_step_deg": 45.0,
+    "camera_id": "0",
+    "horizon_band_px": 2,
+    "column_stride_px": 3,
+    "min_depth_m": 2.5,
+    "max_depth_m": 160.0,
+    "settle_time_sec": 0.03,
+    "unknown_as_obstacle": false
+  },
+  "output_pattern": {
+    "npz": "astar_stack/maps/generated/city_depthscan_full_z{z}_res4.npz",
+    "png": "astar_stack/maps/generated/city_depthscan_full_z{z}_res4.png"
+  },
+  "notes": [
+    "Current validated layer is z=80m.",
+    "Use the same bounds for all altitude slices so frontend and planner layers align.",
+    "Bird-view rasters can be added later as separate raster layers under the same bounds."
+  ]
+}

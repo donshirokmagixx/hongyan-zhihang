@@ -1,0 +1,30 @@
+{
+  "schema_name": "coordinate_contract",
+  "schema_version": "1.0.0",
+  "contract_id": "airsim_planar_fixed_altitude_v1",
+  "world_xy_frame": {
+    "name": "planning_world_xy_m",
+    "units": "meters",
+    "source": "AirSim vehicle pose x_val/y_val",
+    "notes": "Planner XY is the same planar frame already used by AirSim pose x/y in this repo."
+  },
+  "altitude_frame": {
+    "name": "planning_altitude_m",
+    "units": "meters",
+    "convention": "positive_up_scalar",
+    "airsim_write_rule": "airsim_z_ned = -planning_altitude_m",
+    "notes": "All planning and frontend modules should keep altitude positive-up and only negate at the AirSim boundary."
+  },
+  "grid_indexing": {
+    "occupancy_layout": "occupancy[row_y, col_x]",
+    "row_axis_maps_to": "world_y",
+    "col_axis_maps_to": "world_x",
+    "world_to_grid_rule": "j = round((x - origin_x) / resolution), i = round((y - origin_y) / resolution)",
+    "grid_to_world_rule": "x = origin_x + j * resolution, y = origin_y + i * resolution"
+  },
+  "frontend_overlay": {
+    "raster_origin": "lower_left",
+    "matplotlib_reference": "imshow(origin='lower', extent=[origin_x, x_max, origin_y, y_max])",
+    "notes": "Do not flip the Y axis in the frontend if world coordinates are shown directly."
+  }
+}

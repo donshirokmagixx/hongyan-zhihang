@@ -1,0 +1,692 @@
+{
+  "schemaVersion": "1.0",
+  "scope": "vertical_liftoff_phase_shadow_diagnostic",
+  "executionMode": "shadow",
+  "frame": "vehicle_local_ned",
+  "gridDigest": "5077c7321b219085bcae5ec8e8dcc1734a7e0b8f26e878ad205d428e2dc63677",
+  "bodyPose": {
+    "x": -4.5895575340182404e-08,
+    "y": -5.4836270635405526e-08,
+    "z": 1.603635549545288
+  },
+  "targetPose": {
+    "x": -4.5895575340182404e-08,
+    "y": -5.4836270635405526e-08,
+    "z": -1.396364450454712
+  },
+  "riseMeters": 3.0,
+  "envelope": {
+    "bodyRadiusMeters": 0.75,
+    "localizationXYMeters": 0.5,
+    "localizationZMeters": 0.3,
+    "safetyMeters": 0.25,
+    "reviewState": "provisional",
+    "xyMarginMeters": 1.5,
+    "zMarginMeters": 1.3
+  },
+  "sourceGridCells": 110592,
+  "occupiedCellsRetained": 9306,
+  "phases": [
+    {
+      "phase": "initial_contact",
+      "startPose": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": 1.603635549545288
+      },
+      "endPose": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": 1.603635549545288
+      },
+      "sweptBounds": {
+        "id": "initial_contact",
+        "min": [
+          -1.5000000458955753,
+          -1.5000000548362706,
+          0.30363554954528804
+        ],
+        "max": [
+          1.4999999541044247,
+          1.4999999451637294,
+          2.903635549545288
+        ]
+      },
+      "result": {
+        "candidateId": "initial_contact",
+        "frame": "vehicle_local_ned",
+        "status": "blocked",
+        "coverageComplete": true,
+        "intersectingCellCount": 13750,
+        "occupiedIntersectionCount": 2720,
+        "reasons": [
+          "sampled_pawn_blocking_collision_intersection"
+        ],
+        "executionEligible": false,
+        "acceptedAsCompletionEvidence": false,
+        "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+      },
+      "geometricCheck": "blocked",
+      "allowedContact": {
+        "applicableDuringPhase": true,
+        "reviewUsable": false,
+        "retainedOccupiedIntersections": 2720,
+        "classifiedGroundIntersections": 0,
+        "unexplainedIntersections": 2720,
+        "classificationDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "rawCollisionResultUnchanged": true
+      },
+      "executionEligible": false,
+      "controlApplied": false
+    },
+    {
+      "phase": "liftoff",
+      "startPose": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": 1.603635549545288
+      },
+      "endPose": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": -0.14636445045471191
+      },
+      "sweptBounds": {
+        "id": "liftoff",
+        "min": [
+          -1.5000000458955753,
+          -1.5000000548362706,
+          -1.446364450454712
+        ],
+        "max": [
+          1.4999999541044247,
+          1.4999999451637294,
+          2.903635549545288
+        ]
+      },
+      "result": {
+        "candidateId": "liftoff",
+        "frame": "vehicle_local_ned",
+        "status": "blocked",
+        "coverageComplete": true,
+        "intersectingCellCount": 22500,
+        "occupiedIntersectionCount": 2720,
+        "reasons": [
+          "sampled_pawn_blocking_collision_intersection"
+        ],
+        "executionEligible": false,
+        "acceptedAsCompletionEvidence": false,
+        "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+      },
+      "geometricCheck": "blocked",
+      "allowedContact": {
+        "applicableDuringPhase": true,
+        "reviewUsable": false,
+        "retainedOccupiedIntersections": 2720,
+        "classifiedGroundIntersections": 0,
+        "unexplainedIntersections": 2720,
+        "classificationDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "rawCollisionResultUnchanged": true
+      },
+      "executionEligible": false,
+      "controlApplied": false
+    },
+    {
+      "phase": "airborne",
+      "startPose": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": -0.14636445045471191
+      },
+      "endPose": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": -1.396364450454712
+      },
+      "sweptBounds": {
+        "id": "airborne",
+        "min": [
+          -1.5000000458955753,
+          -1.5000000548362706,
+          -2.6963644504547117
+        ],
+        "max": [
+          1.4999999541044247,
+          1.4999999451637294,
+          1.1536355495452881
+        ]
+      },
+      "result": {
+        "candidateId": "airborne",
+        "frame": "vehicle_local_ned",
+        "status": "free_sampled",
+        "coverageComplete": true,
+        "intersectingCellCount": 20000,
+        "occupiedIntersectionCount": 0,
+        "reasons": [
+          "no_pawn_blocking_overlap_in_sampled_cells",
+          "snapshot_only_not_a_motion_authorization"
+        ],
+        "executionEligible": false,
+        "acceptedAsCompletionEvidence": false,
+        "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+      },
+      "geometricCheck": "free_sampled",
+      "allowedContact": {
+        "applicableDuringPhase": false,
+        "reviewUsable": false,
+        "retainedOccupiedIntersections": 0,
+        "classifiedGroundIntersections": 0,
+        "unexplainedIntersections": 0,
+        "classificationDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "rawCollisionResultUnchanged": true
+      },
+      "executionEligible": false,
+      "controlApplied": false
+    }
+  ],
+  "airbornePreviews": [
+    {
+      "riseMeters": 0.0,
+      "startPose": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": 1.603635549545288
+      },
+      "sweptBounds": {
+        "id": "vertical-after-rise-0.0",
+        "min": [
+          -1.5000000458955753,
+          -1.5000000548362706,
+          -2.6963644504547117
+        ],
+        "max": [
+          1.4999999541044247,
+          1.4999999451637294,
+          2.903635549545288
+        ]
+      },
+      "result": {
+        "candidateId": "vertical-after-rise-0.0",
+        "frame": "vehicle_local_ned",
+        "status": "blocked",
+        "coverageComplete": true,
+        "intersectingCellCount": 28750,
+        "occupiedIntersectionCount": 2720,
+        "reasons": [
+          "sampled_pawn_blocking_collision_intersection"
+        ],
+        "executionEligible": false,
+        "acceptedAsCompletionEvidence": false,
+        "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+      }
+    },
+    {
+      "riseMeters": 0.25,
+      "startPose": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": 1.353635549545288
+      },
+      "sweptBounds": {
+        "id": "vertical-after-rise-0.25",
+        "min": [
+          -1.5000000458955753,
+          -1.5000000548362706,
+          -2.6963644504547117
+        ],
+        "max": [
+          1.4999999541044247,
+          1.4999999451637294,
+          2.653635549545288
+        ]
+      },
+      "result": {
+        "candidateId": "vertical-after-rise-0.25",
+        "frame": "vehicle_local_ned",
+        "status": "blocked",
+        "coverageComplete": true,
+        "intersectingCellCount": 27500,
+        "occupiedIntersectionCount": 2720,
+        "reasons": [
+          "sampled_pawn_blocking_collision_intersection"
+        ],
+        "executionEligible": false,
+        "acceptedAsCompletionEvidence": false,
+        "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+      }
+    },
+    {
+      "riseMeters": 0.5,
+      "startPose": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": 1.103635549545288
+      },
+      "sweptBounds": {
+        "id": "vertical-after-rise-0.5",
+        "min": [
+          -1.5000000458955753,
+          -1.5000000548362706,
+          -2.6963644504547117
+        ],
+        "max": [
+          1.4999999541044247,
+          1.4999999451637294,
+          2.403635549545288
+        ]
+      },
+      "result": {
+        "candidateId": "vertical-after-rise-0.5",
+        "frame": "vehicle_local_ned",
+        "status": "blocked",
+        "coverageComplete": true,
+        "intersectingCellCount": 26250,
+        "occupiedIntersectionCount": 2720,
+        "reasons": [
+          "sampled_pawn_blocking_collision_intersection"
+        ],
+        "executionEligible": false,
+        "acceptedAsCompletionEvidence": false,
+        "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+      }
+    },
+    {
+      "riseMeters": 0.75,
+      "startPose": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": 0.8536355495452881
+      },
+      "sweptBounds": {
+        "id": "vertical-after-rise-0.75",
+        "min": [
+          -1.5000000458955753,
+          -1.5000000548362706,
+          -2.6963644504547117
+        ],
+        "max": [
+          1.4999999541044247,
+          1.4999999451637294,
+          2.153635549545288
+        ]
+      },
+      "result": {
+        "candidateId": "vertical-after-rise-0.75",
+        "frame": "vehicle_local_ned",
+        "status": "blocked",
+        "coverageComplete": true,
+        "intersectingCellCount": 25000,
+        "occupiedIntersectionCount": 2720,
+        "reasons": [
+          "sampled_pawn_blocking_collision_intersection"
+        ],
+        "executionEligible": false,
+        "acceptedAsCompletionEvidence": false,
+        "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+      }
+    },
+    {
+      "riseMeters": 1.0,
+      "startPose": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": 0.6036355495452881
+      },
+      "sweptBounds": {
+        "id": "vertical-after-rise-1.0",
+        "min": [
+          -1.5000000458955753,
+          -1.5000000548362706,
+          -2.6963644504547117
+        ],
+        "max": [
+          1.4999999541044247,
+          1.4999999451637294,
+          1.9036355495452881
+        ]
+      },
+      "result": {
+        "candidateId": "vertical-after-rise-1.0",
+        "frame": "vehicle_local_ned",
+        "status": "blocked",
+        "coverageComplete": true,
+        "intersectingCellCount": 23750,
+        "occupiedIntersectionCount": 1470,
+        "reasons": [
+          "sampled_pawn_blocking_collision_intersection"
+        ],
+        "executionEligible": false,
+        "acceptedAsCompletionEvidence": false,
+        "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+      }
+    },
+    {
+      "riseMeters": 1.25,
+      "startPose": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": 0.3536355495452881
+      },
+      "sweptBounds": {
+        "id": "vertical-after-rise-1.25",
+        "min": [
+          -1.5000000458955753,
+          -1.5000000548362706,
+          -2.6963644504547117
+        ],
+        "max": [
+          1.4999999541044247,
+          1.4999999451637294,
+          1.6536355495452881
+        ]
+      },
+      "result": {
+        "candidateId": "vertical-after-rise-1.25",
+        "frame": "vehicle_local_ned",
+        "status": "blocked",
+        "coverageComplete": true,
+        "intersectingCellCount": 22500,
+        "occupiedIntersectionCount": 220,
+        "reasons": [
+          "sampled_pawn_blocking_collision_intersection"
+        ],
+        "executionEligible": false,
+        "acceptedAsCompletionEvidence": false,
+        "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+      }
+    },
+    {
+      "riseMeters": 1.5,
+      "startPose": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": 0.10363554954528809
+      },
+      "sweptBounds": {
+        "id": "vertical-after-rise-1.5",
+        "min": [
+          -1.5000000458955753,
+          -1.5000000548362706,
+          -2.6963644504547117
+        ],
+        "max": [
+          1.4999999541044247,
+          1.4999999451637294,
+          1.4036355495452881
+        ]
+      },
+      "result": {
+        "candidateId": "vertical-after-rise-1.5",
+        "frame": "vehicle_local_ned",
+        "status": "blocked",
+        "coverageComplete": true,
+        "intersectingCellCount": 21250,
+        "occupiedIntersectionCount": 68,
+        "reasons": [
+          "sampled_pawn_blocking_collision_intersection"
+        ],
+        "executionEligible": false,
+        "acceptedAsCompletionEvidence": false,
+        "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+      }
+    },
+    {
+      "riseMeters": 1.75,
+      "startPose": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": -0.14636445045471191
+      },
+      "sweptBounds": {
+        "id": "vertical-after-rise-1.75",
+        "min": [
+          -1.5000000458955753,
+          -1.5000000548362706,
+          -2.6963644504547117
+        ],
+        "max": [
+          1.4999999541044247,
+          1.4999999451637294,
+          1.1536355495452881
+        ]
+      },
+      "result": {
+        "candidateId": "vertical-after-rise-1.75",
+        "frame": "vehicle_local_ned",
+        "status": "free_sampled",
+        "coverageComplete": true,
+        "intersectingCellCount": 20000,
+        "occupiedIntersectionCount": 0,
+        "reasons": [
+          "no_pawn_blocking_overlap_in_sampled_cells",
+          "snapshot_only_not_a_motion_authorization"
+        ],
+        "executionEligible": false,
+        "acceptedAsCompletionEvidence": false,
+        "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+      }
+    },
+    {
+      "riseMeters": 2.0,
+      "startPose": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": -0.3963644504547119
+      },
+      "sweptBounds": {
+        "id": "vertical-after-rise-2.0",
+        "min": [
+          -1.5000000458955753,
+          -1.5000000548362706,
+          -2.6963644504547117
+        ],
+        "max": [
+          1.4999999541044247,
+          1.4999999451637294,
+          0.9036355495452881
+        ]
+      },
+      "result": {
+        "candidateId": "vertical-after-rise-2.0",
+        "frame": "vehicle_local_ned",
+        "status": "free_sampled",
+        "coverageComplete": true,
+        "intersectingCellCount": 18750,
+        "occupiedIntersectionCount": 0,
+        "reasons": [
+          "no_pawn_blocking_overlap_in_sampled_cells",
+          "snapshot_only_not_a_motion_authorization"
+        ],
+        "executionEligible": false,
+        "acceptedAsCompletionEvidence": false,
+        "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+      }
+    },
+    {
+      "riseMeters": 2.25,
+      "startPose": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": -0.6463644504547119
+      },
+      "sweptBounds": {
+        "id": "vertical-after-rise-2.25",
+        "min": [
+          -1.5000000458955753,
+          -1.5000000548362706,
+          -2.6963644504547117
+        ],
+        "max": [
+          1.4999999541044247,
+          1.4999999451637294,
+          0.6536355495452881
+        ]
+      },
+      "result": {
+        "candidateId": "vertical-after-rise-2.25",
+        "frame": "vehicle_local_ned",
+        "status": "free_sampled",
+        "coverageComplete": true,
+        "intersectingCellCount": 17500,
+        "occupiedIntersectionCount": 0,
+        "reasons": [
+          "no_pawn_blocking_overlap_in_sampled_cells",
+          "snapshot_only_not_a_motion_authorization"
+        ],
+        "executionEligible": false,
+        "acceptedAsCompletionEvidence": false,
+        "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+      }
+    },
+    {
+      "riseMeters": 2.5,
+      "startPose": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": -0.8963644504547119
+      },
+      "sweptBounds": {
+        "id": "vertical-after-rise-2.5",
+        "min": [
+          -1.5000000458955753,
+          -1.5000000548362706,
+          -2.6963644504547117
+        ],
+        "max": [
+          1.4999999541044247,
+          1.4999999451637294,
+          0.40363554954528813
+        ]
+      },
+      "result": {
+        "candidateId": "vertical-after-rise-2.5",
+        "frame": "vehicle_local_ned",
+        "status": "free_sampled",
+        "coverageComplete": true,
+        "intersectingCellCount": 16250,
+        "occupiedIntersectionCount": 0,
+        "reasons": [
+          "no_pawn_blocking_overlap_in_sampled_cells",
+          "snapshot_only_not_a_motion_authorization"
+        ],
+        "executionEligible": false,
+        "acceptedAsCompletionEvidence": false,
+        "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+      }
+    },
+    {
+      "riseMeters": 2.75,
+      "startPose": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": -1.146364450454712
+      },
+      "sweptBounds": {
+        "id": "vertical-after-rise-2.75",
+        "min": [
+          -1.5000000458955753,
+          -1.5000000548362706,
+          -2.6963644504547117
+        ],
+        "max": [
+          1.4999999541044247,
+          1.4999999451637294,
+          0.15363554954528813
+        ]
+      },
+      "result": {
+        "candidateId": "vertical-after-rise-2.75",
+        "frame": "vehicle_local_ned",
+        "status": "free_sampled",
+        "coverageComplete": true,
+        "intersectingCellCount": 15000,
+        "occupiedIntersectionCount": 0,
+        "reasons": [
+          "no_pawn_blocking_overlap_in_sampled_cells",
+          "snapshot_only_not_a_motion_authorization"
+        ],
+        "executionEligible": false,
+        "acceptedAsCompletionEvidence": false,
+        "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+      }
+    },
+    {
+      "riseMeters": 3.0,
+      "startPose": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": -1.396364450454712
+      },
+      "sweptBounds": {
+        "id": "vertical-after-rise-3.0",
+        "min": [
+          -1.5000000458955753,
+          -1.5000000548362706,
+          -2.6963644504547117
+        ],
+        "max": [
+          1.4999999541044247,
+          1.4999999451637294,
+          -0.09636445045471187
+        ]
+      },
+      "result": {
+        "candidateId": "vertical-after-rise-3.0",
+        "frame": "vehicle_local_ned",
+        "status": "free_sampled",
+        "coverageComplete": true,
+        "intersectingCellCount": 13750,
+        "occupiedIntersectionCount": 0,
+        "reasons": [
+          "no_pawn_blocking_overlap_in_sampled_cells",
+          "snapshot_only_not_a_motion_authorization"
+        ],
+        "executionEligible": false,
+        "acceptedAsCompletionEvidence": false,
+        "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+      }
+    }
+  ],
+  "handover": {
+    "state": "sampled_candidate",
+    "riseMeters": 1.75,
+    "diagnosticSplitRiseMeters": 1.75,
+    "completeTakeoffPathVerified": false
+  },
+  "contactSupport": {
+    "state": "unverified",
+    "usable": false,
+    "reasons": [
+      "current_contact_support_review_missing"
+    ],
+    "reviewedCellCount": 0,
+    "scope": "explicit_reviewed_ground_cells_only; no_native_shape_certification",
+    "groundTopIntervalNed": null,
+    "executionEligible": false
+  },
+  "missingPrerequisites": [
+    "check_missing:corridorReviewed",
+    "check_missing:currentVehicleBinding",
+    "check_missing:dynamicsStopPolicyReviewed",
+    "check_missing:envelopeReviewed",
+    "check_missing:homeRegistered",
+    "check_missing:localizationBoundsReviewed",
+    "check_missing:singleControlOwnerVerified",
+    "current_contact_support_review_missing",
+    "geometry_envelope_review_pending",
+    "phase_initial_contact_blocked",
+    "phase_liftoff_blocked"
+  ],
+  "conditionalReadiness": false,
+  "actionEligibility": false,
+  "executionEligible": false,
+  "acceptedAsCompletionEvidence": false,
+  "controlApplied": false,
+  "limitations": [
+    "Caller facts require external provenance verification; booleans are not sensors.",
+    "Allowed contact interprets retained reviewed ground cells only; it never changes raw blocked results.",
+    "Continuous swept AABBs overapproximate geometry; contact dynamics and native shape state are not simulated.",
+    "All outputs remain shadow; no flight control command or executable permit is produced."
+  ]
+}

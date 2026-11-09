@@ -1,0 +1,4 @@
+{
+  "schemaVersion": "1.0",
+  "regions": [ { "id": "city_spawn_low_candidate_v1", "file": "city_spawn_low_candidate_v1.json" } ]
+}

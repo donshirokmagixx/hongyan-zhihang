@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>施工路口 · 图像证据审核</title>
+  <link rel="stylesheet" href="review.css">
+</head>
+<body>
+  <a class="skip-link" href="#current-title">跳转到当前图像</a>
+  <header class="page-header">
+    <div><h1>图像证据审核</h1><p>施工路口 · 对照原图，逐项记录判断与依据</p></div>
+    <p class="local-only">本地离线审核<span>结果只保存到本机或导出文件</span></p>
+  </header>
+  <main id="workspace">
+    <section id="fatal-error" class="message error" role="alert" hidden></section>
+    <div id="review-workspace" hidden>
+      <section class="review-toolbar" aria-label="选择审核图像">
+        <label>审核范围<select id="scope"><option value="priority">首批图像</option><option value="all">全部图像</option></select></label>
+        <label class="row-picker">当前图像<select id="row-picker"></select></label>
+        <div class="navigation"><button id="previous" type="button">上一张</button><span id="position" aria-live="polite"></span><button id="next" type="button">下一张</button></div>
+      </section>
+      <div class="review-layout">
+        <section class="visual-column" aria-label="图像与参考对照">
+          <div class="section-heading"><div><h2 id="current-title" tabindex="-1">当前图像</h2><p id="current-meta" class="muted"></p></div><button id="enlarge-current" type="button">查看原图</button></div>
+          <figure class="current-figure"><div id="image-stage" class="image-stage"><img id="current-image" alt="当前待审核的原始图像"><div id="roi-overlay" class="roi-overlay" hidden><span>人工记录区域</span></div></div><figcaption id="image-status" role="status"></figcaption></figure>
+          <section class="reference-section" aria-labelledby="reference-title"><div class="section-heading"><h2 id="reference-title">目标身份参考</h2><span class="muted">点击放大比较</span></div><p class="reference-note">参考身份已确认；参考区域为既有标注，不代表当前查询图已经满足要求。</p><div id="references" class="reference-grid"></div></section>
+          <details class="source-details"><summary>来源、只读分组与原图摘要</summary><dl id="source-details"></dl><p class="muted">分组仍待独立审核。本页不分配训练、校准或测试集合。</p></details>
+        </section>
+        <aside class="decision-column" aria-labelledby="decision-title">
+          <div class="section-heading"><h2 id="decision-title">逐项判断</h2><span id="row-status" class="muted">未审核</span></div>
+          <p class="decision-note">“未知”是有效判断。看不清、要求未定义或证据不足时，请写明原因。</p>
+          <p id="region-criterion" class="criterion-note"></p>
+          <form id="review-form" novalidate><div id="condition-fields"></div></form>
+          <section id="roi-editor" class="roi-editor" hidden aria-labelledby="roi-title"><h3 id="roi-title">必要区域正例的位置</h3><p class="muted">原图像素坐标，左上角为原点。标注你实际核对的完整区域。</p><div class="roi-inputs"><label>X<input id="roi-x" inputmode="decimal" type="number" min="0" step="1"></label><label>Y<input id="roi-y" inputmode="decimal" type="number" min="0" step="1"></label><label>宽<input id="roi-w" inputmode="decimal" type="number" min="1" step="1"></label><label>高<input id="roi-h" inputmode="decimal" type="number" min="1" step="1"></label></div><p id="roi-error" class="validation-message" role="status"></p></section>
+          <div class="roi-actions" id="roi-actions" hidden><button id="whole-image" type="button">整图区域</button><button id="clear-roi" type="button">清空区域</button></div>
+          <div class="save-row"><button id="save-draft" class="primary" type="button">保存本机草稿</button><span id="save-status" role="status" aria-live="polite">尚未保存</span></div>
+          <p id="storage-error" class="message error" role="alert" hidden></p>
+        </aside>
+      </div>
+      <section class="export-section" aria-labelledby="export-title">
+        <div><h2 id="export-title">导出审核记录</h2><p id="review-progress" class="muted"></p><p class="muted">草稿保留 assistant／pending。只有你明确核对并确认的记录才进入人工审核包；导出不放行校准或任务完成。</p></div>
+        <div class="export-controls"><button id="export-draft" type="button">导出 JSON 草稿</button><details id="human-export"><summary>准备人工审核包</summary><label>审核者标识<input id="reviewer-id" type="text" maxlength="128" placeholder="姓名或团队内唯一标识" autocomplete="off"></label><label class="confirm-label"><input id="human-confirm" type="checkbox"><span>我已亲自对照原图与参考，核对本次提交的逐项判断、理由和必要区域。</span></label><p id="human-summary" class="muted"></p><button id="export-human" class="primary" type="button" disabled>确认并导出人工审核包</button></details></div>
+        <p id="export-error" class="message error" role="alert" hidden></p>
+      </section>
+    </div>
+  </main>
+  <dialog id="image-dialog" aria-labelledby="dialog-title"><header><h2 id="dialog-title">原图对照</h2><button id="close-dialog" type="button" autofocus>关闭原图</button></header><figure><img id="dialog-image" alt=""><figcaption id="dialog-caption"></figcaption></figure></dialog>
+  <script id="review-data" type="application/json">__REVIEW_DATA__</script>
+  <script src="review.js" defer></script>
+</body>
+</html>

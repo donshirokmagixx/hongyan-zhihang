@@ -1,0 +1,103 @@
+{
+  "runId": "vertical-a0f0a518ff214672a19a36696da428c8",
+  "phase": "horizontal",
+  "stage": {
+    "scope": "native_horizontal_out_and_back_trial_only",
+    "phase": "outbound_stopping",
+    "binding": {
+      "executorInstance": "b6c459c804f041f181b503a3ab33bb48",
+      "runId": "vertical-a0f0a518ff214672a19a36696da428c8",
+      "commandId": "command-716c46040c9d4557956451c5e033954c",
+      "planSha256": "757fddcb6e7004922007a2bc552375ab1df912dbb0986734dd0dfb7876a54bfe",
+      "sceneGeneration": {
+        "pid": 33820,
+        "creationTicks": "134377511426112653",
+        "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+      }
+    },
+    "pendingProposal": null,
+    "handoffReady": false,
+    "completed": false,
+    "quarantined": false,
+    "reason": null,
+    "firstReason": null,
+    "reasons": [],
+    "independentRecovery": false,
+    "heartbeatExpired": false,
+    "heartbeatDeadline": 33344.578,
+    "sourceValidUntilMonotonic": 33378.975968,
+    "checkpoint": {
+      "state": "pending",
+      "evidenceState": "not_collected"
+    },
+    "pulseCounts": {
+      "outbound": 20,
+      "returning": 0
+    },
+    "stopConfirmed": false,
+    "stopReceiptRecorded": true,
+    "brakeEpisode": 1,
+    "brakeAttempts": 1,
+    "maxBrakeAttemptsPerEpisode": 2,
+    "brakeDurationSeconds": 4.0,
+    "brakeDeadlineMonotonic": 33345.765,
+    "missionSuccess": "unknown",
+    "acceptedAsCompletionEvidence": false,
+    "retainOwnership": true,
+    "landingProposed": false,
+    "motionReplayAllowed": false
+  },
+  "recordedAt": "2026-10-29T12:40:43.181126+00:00",
+  "acceptedAsCompletionEvidence": false,
+  "window": {
+    "sceneProcessIdentity": {
+      "pid": 33820,
+      "creationTicks": "134377511426112653",
+      "executable": "E:\\AUTMS\\A_No_CNN 150K\\CityEnviron\\WindowsNoEditor\\CityEnviron\\Binaries\\Win64\\CityEnviron.exe"
+    },
+    "windowHandle": 11144592,
+    "windowTitle": "CityEnviron (64-bit Development PCD3D_SM5) ",
+    "windowClass": "UnrealWindow",
+    "windowRect": {
+      "left": 83,
+      "top": 66,
+      "right": 1379,
+      "bottom": 825,
+      "width": 1296,
+      "height": 759
+    },
+    "clientRect": {
+      "left": 0,
+      "top": 0,
+      "right": 1280,
+      "bottom": 720,
+      "width": 1280,
+      "height": 720
+    },
+    "normalRect": {
+      "left": 83,
+      "top": 66,
+      "right": 1379,
+      "bottom": 825,
+      "width": 1296,
+      "height": 759
+    },
+    "windowVisible": true,
+    "minimized": false,
+    "cloaked": false,
+    "ownerWindowHandle": 0,
+    "foregroundWindowHandle": 11144592,
+    "foregroundPid": 33820,
+    "foregroundIsScene": true,
+    "focusRequested": true,
+    "focusApiReturned": true,
+    "focusConfirmed": true,
+    "windowPresentationAttempted": true,
+    "flightControlApplied": false,
+    "simulatorRpcApplied": false,
+    "scope": "window_presentation_only"
+  },
+  "captured": true,
+  "path": "C:\\Users\\35128\\AppData\\Local\\Temp\\codex-shot-2026-10-29_20-40-44.png",
+  "purpose": "operator_display_only"
+}

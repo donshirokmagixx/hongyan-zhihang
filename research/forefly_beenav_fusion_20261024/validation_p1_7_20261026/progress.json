@@ -1,0 +1,9 @@
+{
+  "phase": "P1.7",
+  "status": "complete",
+  "version": "0.4.7",
+  "primaryPlanComplete": false,
+  "evidenceId": "environment-01ece81781bd4f0c8de909543405f715",
+  "flightEnabled": false,
+  "next": "P1.8 ground contact/airborne transition and deployed vehicle envelope evidence"
+}

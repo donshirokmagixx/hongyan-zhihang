@@ -1,0 +1,19 @@
+{
+  "recordedAt": "2026-10-28T06:37:38.507748+00:00",
+  "test": "DeploymentFingerprintTests.test_symlink_escape_never_hashes_outside_file",
+  "testsRun": 1,
+  "passed": true,
+  "skipped": [],
+  "failures": 0,
+  "errors": 0,
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "log": "test_symlink_escape_never_hashes_outside_file (deployment_permission_test.DeploymentFingerprintTests.test_symlink_escape_never_hashes_outside_file) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.026s\n\nOK\n",
+  "sourceSha256": {
+    "tests\\test_deployment_fingerprint.py": "cea29e7c60e9b0437a72c62fdffd4d330ffee65f0e95a6a43d6321b268e7a823",
+    "autms_runtime\\deployment_fingerprint.py": "eb067306745dcc83e3afc8e5fc8018cc40d26dd8df382623c0abc90d59e9f399",
+    "scripts\\verify_windows_symlink.py": "cd200dee0bdd7ea901703a7508f6b71b850ff5978b052d705120021aea9d1d46"
+  },
+  "scope": "exact original test with a real file symlink in a temporary directory",
+  "windowsSettingsChanged": false,
+  "flightOrModelRequests": 0
+}

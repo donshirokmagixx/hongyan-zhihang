@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "checked": 130,
+  "missing": [],
+  "scope": "memory pages/logs, root protocol and new acceptance document; file targets only"
+}

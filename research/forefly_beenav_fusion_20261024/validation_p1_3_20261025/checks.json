@@ -1,0 +1,61 @@
+{
+  "date": "2026-10-25",
+  "timezone": "Asia/Shanghai",
+  "phase": "P1.3",
+  "version": "0.4.3",
+  "status": "complete_and_live",
+  "tests": {
+    "python": 92,
+    "pythonPassed": true,
+    "frontendProjectionGroups": 12,
+    "httpBff": true,
+    "maintenanceBlocksWrites": true,
+    "readOnlyReconcileRemainsAvailable": true,
+    "targetedEslint": true,
+    "typescript": true,
+    "productionBuild": true,
+    "python38Syntax": true,
+    "savedBrowserChecks": 16,
+    "readFaultRaceChecks": 12,
+    "viteTestCacheIsolated": true,
+    "developmentProductionCachesSeparated": true
+  },
+  "upgrade": {
+    "applied": true,
+    "from": "0.4.1",
+    "to": "0.4.3",
+    "runtimePid": 21700,
+    "executorPid": 35988,
+    "maintenance": false,
+    "log": "E:/AUTMS/demo_logs/20261025_130247_901853/upgrade.json"
+  },
+  "live": {
+    "browser": true,
+    "idempotence": true,
+    "threeFrameMission": "mission-ca2e364f620e4ffaafd3f3bf3782dd53",
+    "storageGuardMission": "mission-f73645d076c243a0b64baf37e300a294",
+    "noFlightOrModelRequests": true,
+    "actualCasesOnlyNewMissionStartPosts": [
+      "http://127.0.0.1:5174/api/runtime/missions",
+      "http://127.0.0.1:5174/api/runtime/missions/mission-ca2e364f620e4ffaafd3f3bf3782dd53/start",
+      "http://127.0.0.1:5174/api/runtime/missions",
+      "http://127.0.0.1:5174/api/runtime/missions/mission-f73645d076c243a0b64baf37e300a294/start"
+    ]
+  },
+  "preservation": "preservation.json",
+  "recoveryEvidence": "process_death_recovery.json",
+  "initialFailures": [
+    {
+      "scope": "synthetic process fixture",
+      "resolved": true,
+      "change": "Use native base Python for generation-bound process tests instead of the venv startup wrapper"
+    },
+    {
+      "scope": "legacy UI module loading",
+      "resolved": true,
+      "change": "Isolate temporary HTTP test Vite cache and separate development/production caches; saved record and race browser checks passed after correction"
+    }
+  ],
+  "scope": "Ground read-only capture and synthetic process failure; no horizontal flight, target calibration, trained foresight or homing",
+  "scenePreserved": "scene_preserved.json"
+}

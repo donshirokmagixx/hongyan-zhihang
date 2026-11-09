@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "1.0",
+  "observationId": "obs-ed66816bbe7646bca4727f090d01d853",
+  "candidatePoiId": "poi_construction_intersection_01",
+  "missionId": "",
+  "split": "reference",
+  "sessionId": "reference-20260911-b",
+  "sceneVersion": "city-v1",
+  "sourceMode": "airsim_live",
+  "receivedAt": "2026-09-11T10:32:28.222865+00:00",
+  "sensorTimestampNs": "1789122747711256064",
+  "sensorClockDomain": "airsim_simulation",
+  "requestDurationMs": 31.0,
+  "cameraId": "0",
+  "poseFrame": "airsim_ned",
+  "poseKind": "camera_pose_from_image_response",
+  "cameraPosition": {
+    "x": 227.48809814453125,
+    "y": 110.03202056884766,
+    "z": -79.94522094726562
+  },
+  "cameraOrientation": {
+    "w": 0.7445933222770691,
+    "x": 0.1853725165128708,
+    "y": -0.5951721668243408,
+    "z": 0.2387211173772812
+  },
+  "sha256": "5f015912d62cc41a07c2fd87ff541a9688c5e35432334e78b9a4ddc0a9a8a09f",
+  "quality": {
+    "width": 256,
+    "height": 144,
+    "keypoints": 433,
+    "laplacianVariance": 1195.8916309667222
+  },
+  "review": {
+    "state": "approved",
+    "roi": [
+      60,
+      28,
+      150,
+      105
+    ],
+    "reviewer": "Codex ROI annotation; target identity confirmed by user",
+    "reviewedAt": "2026-09-11T11:01:36.725727+00:00"
+  },
+  "note": "Selected POI is only a label candidate; camera proximity is not identity evidence.",
+  "acquisitionRunId": "20260911_183203",
+  "acquisitionRunProvenance": "backfilled from prior capture logs; initial ground diagnostics grouped with flight A"
+}

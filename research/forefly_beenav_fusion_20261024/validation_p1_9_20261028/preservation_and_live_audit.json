@@ -1,0 +1,78 @@
+{
+  "passed": true,
+  "checks": {
+    "unchanged_missions": true,
+    "unchanged_events": true,
+    "unchanged_execution_diagnostics": true,
+    "unchanged_geometry_surveys": true,
+    "unchanged_artifactHashes": true,
+    "unchanged_cameraJobs": true,
+    "global_settings_unchanged": true,
+    "scene_not_restarted_during_stage": true,
+    "service_instances_preserved": true,
+    "perception_preserved": true,
+    "models_unloaded": true,
+    "dossier_sha_bound": true,
+    "artifact_hashes_bound": true,
+    "asset_inputs_stable": true,
+    "scene_process_generation_bound": true,
+    "discovery_exact": true,
+    "fixed_property_allowlist": true,
+    "all_118_properties": true,
+    "snapshot_recomputed": true,
+    "envelope_recomputed": true,
+    "continuous_rotor_sweeps": true,
+    "separate_attitude_bound": true,
+    "old_radius_conflict_retained": true,
+    "candidate_075_pending": true,
+    "ten_child_enumerations": true,
+    "five_disabled_debug_glyphs": true,
+    "glyph_reviews_recomputed": true,
+    "49_readonly_console_requests": true,
+    "no_completion_or_control_granted": true,
+    "versions_unchanged_048": true,
+    "grounded_idle_released": true,
+    "no_ownership_or_maintenance": true,
+    "frozen_environment_preserved": true,
+    "frozen_contact_preserved": true,
+    "old_snapshots_not_rebound": true,
+    "old_region_not_promoted": true
+  },
+  "recordId": "envelope-1415dd498f55422a8cb91769e31284a6",
+  "artifactSha256": "ae11bcdfbba3b3f07bdfa03fbe04ae2c2daf276e81f4e682f6eace4d91feeb45",
+  "sourceFilesPreserved": 96,
+  "missionCount": 11,
+  "eventCount": 383,
+  "physicalBounds": {
+    "aabbMeters": {
+      "min": [
+        -0.5026735687255859,
+        -0.5028471755981445,
+        -0.1916818618774414
+      ],
+      "max": [
+        0.5025000381469726,
+        0.5028471755981445,
+        0.12530989646911622
+      ]
+    },
+    "aabbCoverage": "fixed_body_attitude_with_continuous_rotor_sweep",
+    "fullYawRadiusMetersUpperBound": 0.6941626680458669,
+    "fullAttitudeSphereRadiusMeters": 0.7170407090636993,
+    "xyRadiusIsUpperBound": true
+  },
+  "candidate": {
+    "id": "city_simpleflight_envelope_candidate_v2",
+    "reviewState": "pending",
+    "bodyRadiusMeters": 0.75,
+    "sourceEnvelopeId": "envelope-1415dd498f55422a8cb91769e31284a6",
+    "sourceScope": "body_and_four_rotors_asset_bounds_with_runtime_property_bindings",
+    "localisationMarginIncluded": false,
+    "safetyMarginIncluded": false,
+    "childCameraPrimitiveInventoryState": "disabled_debug_glyphs_only",
+    "physxShapesVerified": false,
+    "numericRoundingAllowanceMeters": 0.0001,
+    "executionEligible": false,
+    "acceptedAsCompletionEvidence": false
+  }
+}

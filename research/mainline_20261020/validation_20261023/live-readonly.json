@@ -1,0 +1,47 @@
+{
+  "passed": true,
+  "missionId": "mission-8638adc06c3c4ea0baec430de32eca5f",
+  "runId": "run-5258d6a3edd0411386440b7e65594b16",
+  "observations": 3,
+  "frameSizes": [
+    [
+      256,
+      144
+    ],
+    [
+      256,
+      144
+    ],
+    [
+      256,
+      144
+    ]
+  ],
+  "depthSizes": [
+    [
+      256,
+      144
+    ],
+    [
+      256,
+      144
+    ],
+    [
+      256,
+      144
+    ]
+  ],
+  "sensorSkewNs": [
+    0,
+    0,
+    0
+  ],
+  "landedStates": [
+    0,
+    0,
+    0
+  ],
+  "navigationAndInspection": "not_executed",
+  "modelRequests": 0,
+  "scope": "same-session read-only collection, not independent flight trials"
+}

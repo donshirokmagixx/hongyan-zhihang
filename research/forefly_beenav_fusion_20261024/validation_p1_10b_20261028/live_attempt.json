@@ -1,0 +1,112 @@
+{
+  "stage": "fresh",
+  "status": 200,
+  "response": {
+    "schemaVersion": "1.0",
+    "scope": "vertical_preflight_shadow_only",
+    "executionMode": "shadow",
+    "commandId": "fresh-210f27eca21b44aab9a3f78043fc9e94",
+    "evidenceId": "liftoff-a5a69311de0945e5984d06578bac651f",
+    "artifactSha256": "634cb9f2381a42d2c7f329b1ad23d14df942381e8417bdbee9dccc26920e74e4",
+    "executorInstance": "0e6331b7b38647f4b8535207cb2530e5",
+    "riseMeters": 3.0,
+    "targetPose": {
+      "x": -4.5895575340182404e-08,
+      "y": -5.4836270635405526e-08,
+      "z": -1.3963638544082642
+    },
+    "state": "blocked",
+    "conditionalReadiness": false,
+    "blockReasons": [
+      "check_missing:corridorReviewed",
+      "check_missing:currentVehicleBinding",
+      "check_missing:dynamicsStopPolicyReviewed",
+      "check_missing:envelopeReviewed",
+      "check_missing:homeRegistered",
+      "check_missing:localizationBoundsReviewed",
+      "check_missing:singleControlOwnerVerified",
+      "current_contact_support_review_missing",
+      "geometry_envelope_review_pending",
+      "phase_initial_contact_blocked",
+      "phase_liftoff_blocked",
+      "source_envelope_review_pending"
+    ],
+    "sourceMissingPrerequisites": [
+      "check_missing:corridorReviewed",
+      "check_missing:currentVehicleBinding",
+      "check_missing:dynamicsStopPolicyReviewed",
+      "check_missing:envelopeReviewed",
+      "check_missing:homeRegistered",
+      "check_missing:localizationBoundsReviewed",
+      "check_missing:singleControlOwnerVerified",
+      "current_contact_support_review_missing",
+      "geometry_envelope_review_pending",
+      "phase_initial_contact_blocked",
+      "phase_liftoff_blocked"
+    ],
+    "liveChecks": {
+      "executorInstanceMatches": true,
+      "evidenceExecutorInstanceMatches": true,
+      "connected": true,
+      "idle": true,
+      "notQuarantined": true,
+      "noActiveOwner": true,
+      "notInMaintenance": true,
+      "sceneGenerationMatches": true,
+      "settingsMatch": true,
+      "riseMatchesFrozenAnalysis": true,
+      "sourceEnvelopeReviewed": false,
+      "telemetryCacheFresh": true,
+      "sensorTimestampAdvancing": true,
+      "observationFresh": true,
+      "grounded": true,
+      "stationary": true,
+      "apiReleased": true,
+      "bodyReferenceMatches": true
+    },
+    "observationAgeSeconds": 4.881104128,
+    "telemetryCacheAgeSeconds": 0.48399999999674037,
+    "timestampAdvanceAgeSeconds": 0.48399999999674037,
+    "phases": [
+      {
+        "phase": "initial_contact",
+        "geometricCheck": "blocked",
+        "rawCollisionStatus": "blocked",
+        "occupiedIntersectionCount": 2720
+      },
+      {
+        "phase": "liftoff",
+        "geometricCheck": "blocked",
+        "rawCollisionStatus": "blocked",
+        "occupiedIntersectionCount": 2720
+      },
+      {
+        "phase": "airborne",
+        "geometricCheck": "free_sampled",
+        "rawCollisionStatus": "free_sampled",
+        "occupiedIntersectionCount": 0
+      }
+    ],
+    "actionGranted": false,
+    "executionEligible": false,
+    "acceptedAsCompletionEvidence": false,
+    "controlApplied": false,
+    "controlLeaseCreated": false,
+    "commandsSent": 0,
+    "limitations": [
+      "Immutable diagnostics and cached state are checked without refreshing a sensor or issuing a movement.",
+      "A review-ready shadow result is not an executable permit and never creates control ownership.",
+      "Caller must take a final trusted context snapshot before returning or consuming this report."
+    ],
+    "reportId": "preflight-ceacbf891016431da34cf9902e5ac7a9",
+    "request": {
+      "evidenceId": "liftoff-a5a69311de0945e5984d06578bac651f",
+      "artifactSha256": "634cb9f2381a42d2c7f329b1ad23d14df942381e8417bdbee9dccc26920e74e4",
+      "riseMeters": 3.0,
+      "expectedExecutorInstance": "0e6331b7b38647f4b8535207cb2530e5",
+      "commandId": "fresh-210f27eca21b44aab9a3f78043fc9e94"
+    },
+    "motionQueued": false,
+    "reportSha256": "00b2f9d40879263fb5ac5617a1e4dbef6077a8a2ec0e427594847b7f080234c8"
+  }
+}

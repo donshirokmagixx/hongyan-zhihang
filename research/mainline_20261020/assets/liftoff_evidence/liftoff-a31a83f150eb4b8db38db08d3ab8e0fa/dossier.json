@@ -1,0 +1,1430 @@
+{
+  "schemaVersion": "1.0",
+  "id": "liftoff-a31a83f150eb4b8db38db08d3ab8e0fa",
+  "recordedAt": "2026-10-28T17:32:16.505557+00:00",
+  "scope": "vertical_liftoff_shadow_diagnostic_only",
+  "sourceEnvelope": {
+    "id": "envelope-f9d50afe7cc84524947e7dfa1c5952af",
+    "recordedAt": "2026-10-28T17:32:16.063894+00:00",
+    "artifactSha256": "53f9595d49fa6fa789f30e81e3ef5d2e5f263988a5981dbfd0ad89525937d78b",
+    "scope": "vehicle_component_envelope_diagnostic_only",
+    "summary": {
+      "bindingState": "bound_diagnostic",
+      "physicalBounds": {
+        "aabbMeters": {
+          "min": [
+            -0.5026735687255859,
+            -0.5028471755981445,
+            -0.1916818618774414
+          ],
+          "max": [
+            0.5025000381469726,
+            0.5028471755981445,
+            0.12530989646911622
+          ]
+        },
+        "aabbCoverage": "fixed_body_attitude_with_continuous_rotor_sweep",
+        "fullYawRadiusMetersUpperBound": 0.6941626680458669,
+        "fullAttitudeSphereRadiusMeters": 0.7170407090636993,
+        "xyRadiusIsUpperBound": true
+      },
+      "collisionHullBounds": {
+        "aabbMeters": {
+          "min": [
+            -0.5026735687255859,
+            -0.5028471755981445,
+            -0.1916818618774414
+          ],
+          "max": [
+            0.5025000381469726,
+            0.5028471755981445,
+            0.12530989646911622
+          ]
+        },
+        "aabbCoverage": "fixed_body_attitude_with_continuous_rotor_sweep",
+        "fullYawRadiusMetersUpperBound": 0.613894877489921,
+        "fullAttitudeSphereRadiusMeters": 0.6148739257961294,
+        "xyRadiusIsUpperBound": true
+      },
+      "candidateProfile": {
+        "id": "city_simpleflight_envelope_candidate_v2",
+        "reviewState": "pending",
+        "bodyRadiusMeters": 0.75,
+        "sourceEnvelopeId": "envelope-f9d50afe7cc84524947e7dfa1c5952af",
+        "sourceScope": "body_and_four_rotors_asset_bounds_with_runtime_property_bindings",
+        "localisationMarginIncluded": false,
+        "safetyMarginIncluded": false,
+        "childCameraPrimitiveInventoryState": "disabled_debug_glyphs_only",
+        "physxShapesVerified": false,
+        "numericRoundingAllowanceMeters": 0.0001,
+        "executionEligible": false,
+        "acceptedAsCompletionEvidence": false
+      },
+      "legacyRadiusComparison": {
+        "radiusMeters": 0.5,
+        "collisionHullConflict": true,
+        "physicalReferenceConflict": true,
+        "comparisonScope": "conditional_model_bounds_only; does_not_identify_effective_runtime_collision"
+      }
+    },
+    "executionEligible": false
+  },
+  "sourceEnvelopeRecordedAt": "2026-10-28T17:32:16.063894+00:00",
+  "sceneProcessIdentity": {
+    "pid": 31748,
+    "creationTicks": "134376816291337592",
+    "executable": "E:\\AUTMS\\A_No_CNN 150K\\CityEnviron\\WindowsNoEditor\\CityEnviron\\Binaries\\Win64\\CityEnviron.exe"
+  },
+  "serviceInstances": {
+    "runtime": "bb44885d6a4949b788392006c3e48ff2",
+    "executor": "9bda1623bad849d6a008710cd53375ad"
+  },
+  "probe": {
+    "registration": {
+      "state": "verified",
+      "method": "paired_vehicle_actor_pose",
+      "reasons": [],
+      "actorName": "SimpleFlight",
+      "vehicleName": "SimpleFlight",
+      "sameActorConfirmed": true,
+      "stationaryVerified": true,
+      "globalBodyPose": {
+        "pose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.75013267993927
+        },
+        "orientation": {
+          "w": 0.9063065390255154,
+          "x": -1.5114100047111193e-07,
+          "y": 3.2412044747566676e-07,
+          "z": 0.42262093809874596
+        }
+      },
+      "vehicleBodyPose": {
+        "pose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "orientation": {
+          "w": 0.9063065390255154,
+          "x": -1.5114100047111193e-07,
+          "y": 3.2412044747566676e-07,
+          "z": 0.42262093809874596
+        }
+      },
+      "evidenceRefs": [
+        "registration.json"
+      ],
+      "localQueriesEligible": true,
+      "executionEligible": false,
+      "scope": "stationary paired-frame transform only; not home, calibration or collision clearance",
+      "before": {
+        "defaultVehiclePose": {
+          "pose": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.453824769574567e-08,
+            "z": 1.603636384010315
+          },
+          "orientation": {
+            "w": 0.9063065390255154,
+            "x": -1.5114100047111193e-07,
+            "y": 3.2412044747566676e-07,
+            "z": 0.42262093809874596
+          }
+        },
+        "reasons": [],
+        "vehicleName": "SimpleFlight",
+        "namedVehiclePose": {
+          "pose": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.453824769574567e-08,
+            "z": 1.603636384010315
+          },
+          "orientation": {
+            "w": 0.9063065390255154,
+            "x": -1.5114100047111193e-07,
+            "y": 3.2412044747566676e-07,
+            "z": 0.42262093809874596
+          }
+        },
+        "actorName": "SimpleFlight",
+        "globalBodyPose": {
+          "pose": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.453824769574567e-08,
+            "z": 1.75013267993927
+          },
+          "orientation": {
+            "w": 0.9063065390255154,
+            "x": -1.5114100047111193e-07,
+            "y": 3.2412044747566676e-07,
+            "z": 0.42262093809874596
+          }
+        }
+      },
+      "after": {
+        "defaultVehiclePose": {
+          "pose": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.453824769574567e-08,
+            "z": 1.603636384010315
+          },
+          "orientation": {
+            "w": 0.9063065390255154,
+            "x": -1.5114100047111193e-07,
+            "y": 3.2412044747566676e-07,
+            "z": 0.42262093809874596
+          }
+        },
+        "reasons": [],
+        "vehicleName": "SimpleFlight",
+        "namedVehiclePose": {
+          "pose": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.453824769574567e-08,
+            "z": 1.603636384010315
+          },
+          "orientation": {
+            "w": 0.9063065390255154,
+            "x": -1.5114100047111193e-07,
+            "y": 3.2412044747566676e-07,
+            "z": 0.42262093809874596
+          }
+        },
+        "actorName": "SimpleFlight",
+        "globalBodyPose": {
+          "pose": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.453824769574567e-08,
+            "z": 1.75013267993927
+          },
+          "orientation": {
+            "w": 0.9063065390255154,
+            "x": -1.5114100047111193e-07,
+            "y": 3.2412044747566676e-07,
+            "z": 0.42262093809874596
+          }
+        }
+      },
+      "inputSettingsSha256": "0376e14c46ad1b0c22d9c3cabf974954f8f987c736db7d9ad229bb86fc512e1c",
+      "bodyEstimateSynchronized": false
+    },
+    "bodyBefore": {
+      "pose": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.453824769574567e-08,
+        "z": 1.603636384010315
+      },
+      "orientation": {
+        "w": 0.9063065283796784,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.4226209609287915
+      },
+      "sensorTimestampNs": "1793208735140432896",
+      "landed": true,
+      "apiControl": false,
+      "speed": 0.0,
+      "linearVelocity": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "source": "getMultirotorState.kinematics_estimated",
+      "frame": "vehicle_local_ned"
+    },
+    "bodyAfter": {
+      "pose": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.453824769574567e-08,
+        "z": 1.603636384010315
+      },
+      "orientation": {
+        "w": 0.9063065283796784,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.4226209609287915
+      },
+      "sensorTimestampNs": "1793208735239435008",
+      "landed": true,
+      "apiControl": false,
+      "speed": 0.0,
+      "linearVelocity": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "source": "getMultirotorState.kinematics_estimated",
+      "frame": "vehicle_local_ned"
+    },
+    "settingsSha256": "0376e14c46ad1b0c22d9c3cabf974954f8f987c736db7d9ad229bb86fc512e1c",
+    "request": {
+      "schemaVersion": "1.0",
+      "frame": "airsim_global_ned",
+      "centerGlobalNed": {
+        "x": 0.0625,
+        "y": 0.0625,
+        "z": 0.08399629592895508
+      },
+      "sizeMeters": {
+        "x": 6,
+        "y": 6,
+        "z": 6
+      },
+      "resolutionMeters": 0.125,
+      "frameRegistration": {
+        "state": "verified",
+        "method": "paired_vehicle_actor_pose",
+        "reasons": [],
+        "actorName": "SimpleFlight",
+        "vehicleName": "SimpleFlight",
+        "sameActorConfirmed": true,
+        "stationaryVerified": true,
+        "globalBodyPose": {
+          "pose": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.453824769574567e-08,
+            "z": 1.75013267993927
+          },
+          "orientation": {
+            "w": 0.9063065390255154,
+            "x": -1.5114100047111193e-07,
+            "y": 3.2412044747566676e-07,
+            "z": 0.42262093809874596
+          }
+        },
+        "vehicleBodyPose": {
+          "pose": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.453824769574567e-08,
+            "z": 1.603636384010315
+          },
+          "orientation": {
+            "w": 0.9063065390255154,
+            "x": -1.5114100047111193e-07,
+            "y": 3.2412044747566676e-07,
+            "z": 0.42262093809874596
+          }
+        },
+        "evidenceRefs": [
+          "registration.json"
+        ],
+        "localQueriesEligible": true,
+        "executionEligible": false,
+        "scope": "stationary paired-frame transform only; not home, calibration or collision clearance"
+      },
+      "requestedBoundsGlobalNed": {
+        "min": [
+          -3.0,
+          -3.0,
+          -2.853503704071045
+        ],
+        "max": [
+          3.0,
+          3.0,
+          3.146496295928955
+        ]
+      },
+      "boundsVehicleLocalNed": {
+        "min": [
+          -3.0,
+          -3.0,
+          -3.0
+        ],
+        "max": [
+          3.0,
+          3.0,
+          3.0
+        ]
+      },
+      "collectionProfile": "ground_contact_v1",
+      "centerSelection": "paired_vehicle_actor_offset",
+      "parametersFrozenBeforeRpc": true,
+      "registrationFinalizedAfterCapture": true
+    },
+    "gridSummary": {
+      "schemaVersion": "1.0",
+      "request": {
+        "schemaVersion": "1.0",
+        "frame": "airsim_global_ned",
+        "centerGlobalNed": {
+          "x": 0.0625,
+          "y": 0.0625,
+          "z": 0.08399629592895508
+        },
+        "sizeMeters": {
+          "x": 6,
+          "y": 6,
+          "z": 6
+        },
+        "resolutionMeters": 0.125,
+        "frameRegistration": {
+          "state": "verified",
+          "method": "paired_vehicle_actor_pose",
+          "reasons": [],
+          "actorName": "SimpleFlight",
+          "vehicleName": "SimpleFlight",
+          "sameActorConfirmed": true,
+          "stationaryVerified": true,
+          "globalBodyPose": {
+            "pose": {
+              "x": -4.5895575340182404e-08,
+              "y": -5.453824769574567e-08,
+              "z": 1.75013267993927
+            },
+            "orientation": {
+              "w": 0.9063065390255154,
+              "x": -1.5114100047111193e-07,
+              "y": 3.2412044747566676e-07,
+              "z": 0.42262093809874596
+            }
+          },
+          "vehicleBodyPose": {
+            "pose": {
+              "x": -4.5895575340182404e-08,
+              "y": -5.453824769574567e-08,
+              "z": 1.603636384010315
+            },
+            "orientation": {
+              "w": 0.9063065390255154,
+              "x": -1.5114100047111193e-07,
+              "y": 3.2412044747566676e-07,
+              "z": 0.42262093809874596
+            }
+          },
+          "evidenceRefs": [
+            "registration.json"
+          ],
+          "localQueriesEligible": true,
+          "executionEligible": false,
+          "scope": "stationary paired-frame transform only; not home, calibration or collision clearance"
+        },
+        "requestedBoundsGlobalNed": {
+          "min": [
+            -3.0,
+            -3.0,
+            -2.853503704071045
+          ],
+          "max": [
+            3.0,
+            3.0,
+            3.146496295928955
+          ]
+        },
+        "boundsVehicleLocalNed": {
+          "min": [
+            -3.0,
+            -3.0,
+            -3.0
+          ],
+          "max": [
+            3.0,
+            3.0,
+            3.0
+          ]
+        },
+        "collectionProfile": "ground_contact_v1",
+        "centerSelection": "paired_vehicle_actor_offset",
+        "parametersFrozenBeforeRpc": true,
+        "registrationFinalizedAfterCapture": true
+      },
+      "dimensions": {
+        "x": 48,
+        "y": 48,
+        "z": 48
+      },
+      "coverageGlobalNed": {
+        "min": [
+          -3.0,
+          -3.0,
+          -2.853503704071045
+        ],
+        "max": [
+          3.0,
+          3.0,
+          3.146496295928955
+        ]
+      },
+      "globalToVehicleNedTranslation": [
+        0.0,
+        0.0,
+        -0.14649629592895508
+      ],
+      "occupiedCellCount": 9306,
+      "headerTransformIgnored": true,
+      "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors",
+      "executionEligible": false,
+      "cellCount": 110592
+    },
+    "candidates": [
+      {
+        "candidateId": "view-origin",
+        "frame": "vehicle_local_ned",
+        "status": "free_sampled",
+        "coverageComplete": true,
+        "intersectingCellCount": 14872,
+        "occupiedIntersectionCount": 0,
+        "reasons": [
+          "no_pawn_blocking_overlap_in_sampled_cells",
+          "snapshot_only_not_a_motion_authorization"
+        ],
+        "executionEligible": false,
+        "acceptedAsCompletionEvidence": false,
+        "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors",
+        "boundsVehicleLocalNed": {
+          "min": [
+            -1.5,
+            -1.5,
+            -2.8
+          ],
+          "max": [
+            1.5,
+            1.5,
+            -0.19999999999999996
+          ]
+        }
+      },
+      {
+        "candidateId": "view-north",
+        "frame": "vehicle_local_ned",
+        "status": "unknown",
+        "coverageComplete": false,
+        "intersectingCellCount": 12012,
+        "occupiedIntersectionCount": 0,
+        "reasons": [
+          "candidate_not_fully_covered_by_sampled_grid"
+        ],
+        "executionEligible": false,
+        "acceptedAsCompletionEvidence": false,
+        "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors",
+        "boundsVehicleLocalNed": {
+          "min": [
+            0.5,
+            -1.5,
+            -2.8
+          ],
+          "max": [
+            3.5,
+            1.5,
+            -0.19999999999999996
+          ]
+        }
+      },
+      {
+        "candidateId": "view-east",
+        "frame": "vehicle_local_ned",
+        "status": "unknown",
+        "coverageComplete": false,
+        "intersectingCellCount": 12012,
+        "occupiedIntersectionCount": 0,
+        "reasons": [
+          "candidate_not_fully_covered_by_sampled_grid"
+        ],
+        "executionEligible": false,
+        "acceptedAsCompletionEvidence": false,
+        "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors",
+        "boundsVehicleLocalNed": {
+          "min": [
+            -1.5,
+            0.5,
+            -2.8
+          ],
+          "max": [
+            1.5,
+            3.5,
+            -0.19999999999999996
+          ]
+        }
+      },
+      {
+        "candidateId": "takeoff-transition",
+        "frame": "vehicle_local_ned",
+        "status": "blocked",
+        "coverageComplete": true,
+        "intersectingCellCount": 31772,
+        "occupiedIntersectionCount": 2924,
+        "reasons": [
+          "sampled_pawn_blocking_collision_intersection"
+        ],
+        "executionEligible": false,
+        "acceptedAsCompletionEvidence": false,
+        "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors",
+        "boundsVehicleLocalNed": {
+          "min": [
+            -1.5000000458955753,
+            -1.5000000545382477,
+            -2.8
+          ],
+          "max": [
+            1.5,
+            1.5,
+            2.9036363840103148
+          ]
+        }
+      },
+      {
+        "candidateId": "connection-1",
+        "frame": "vehicle_local_ned",
+        "status": "unknown",
+        "coverageComplete": false,
+        "intersectingCellCount": 21164,
+        "occupiedIntersectionCount": 0,
+        "reasons": [
+          "candidate_not_fully_covered_by_sampled_grid"
+        ],
+        "executionEligible": false,
+        "acceptedAsCompletionEvidence": false,
+        "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors",
+        "boundsVehicleLocalNed": {
+          "min": [
+            -1.5,
+            -1.5,
+            -2.8
+          ],
+          "max": [
+            3.5,
+            1.5,
+            -0.19999999999999996
+          ]
+        }
+      },
+      {
+        "candidateId": "connection-2",
+        "frame": "vehicle_local_ned",
+        "status": "unknown",
+        "coverageComplete": false,
+        "intersectingCellCount": 30118,
+        "occupiedIntersectionCount": 0,
+        "reasons": [
+          "candidate_not_fully_covered_by_sampled_grid"
+        ],
+        "executionEligible": false,
+        "acceptedAsCompletionEvidence": false,
+        "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors",
+        "boundsVehicleLocalNed": {
+          "min": [
+            -1.5,
+            -1.5,
+            -2.8
+          ],
+          "max": [
+            3.5,
+            3.5,
+            -0.19999999999999996
+          ]
+        }
+      }
+    ],
+    "files": [
+      "settings.json",
+      "registration.json",
+      "voxel_request.json",
+      "collision.binvox",
+      "body_samples.json"
+    ],
+    "executionEligible": false,
+    "acceptedAsCompletionEvidence": false,
+    "controlApplied": false,
+    "collisionScope": "simple collision snapshot includes own vehicle and dynamic actors; not free-space clearance"
+  },
+  "gridSha256": "59d0708f46845968d35313c6f7833cb228e700883e9e59fd6256ac8801a8847e",
+  "regionDigest": "d63bf7e4aeb1a04cd48a765c23b1a4ea99bbf4441be3400708106412c688a39d",
+  "envelope": {
+    "bodyRadiusMeters": 0.75,
+    "localizationXYMeters": 0.5,
+    "localizationZMeters": 0.3,
+    "safetyMeters": 0.25,
+    "reviewState": "provisional"
+  },
+  "policyInputsBound": true,
+  "policyFactsReviewed": false,
+  "analysis": {
+    "schemaVersion": "1.0",
+    "scope": "vertical_liftoff_phase_shadow_diagnostic",
+    "executionMode": "shadow",
+    "frame": "vehicle_local_ned",
+    "gridDigest": "9c4206565d3bc65c5ed8a159c20b22524b9384fb75f143e91c160e66f42b383e",
+    "bodyPose": {
+      "x": -4.5895575340182404e-08,
+      "y": -5.453824769574567e-08,
+      "z": 1.603636384010315
+    },
+    "targetPose": {
+      "x": -4.5895575340182404e-08,
+      "y": -5.453824769574567e-08,
+      "z": -1.396363615989685
+    },
+    "riseMeters": 3.0,
+    "envelope": {
+      "bodyRadiusMeters": 0.75,
+      "localizationXYMeters": 0.5,
+      "localizationZMeters": 0.3,
+      "safetyMeters": 0.25,
+      "reviewState": "provisional",
+      "xyMarginMeters": 1.5,
+      "zMarginMeters": 1.3
+    },
+    "sourceGridCells": 110592,
+    "occupiedCellsRetained": 9306,
+    "phases": [
+      {
+        "phase": "initial_contact",
+        "startPose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "endPose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "sweptBounds": {
+          "id": "initial_contact",
+          "min": [
+            -1.5000000458955753,
+            -1.5000000545382477,
+            0.3036363840103149
+          ],
+          "max": [
+            1.4999999541044247,
+            1.4999999454617523,
+            2.9036363840103148
+          ]
+        },
+        "result": {
+          "candidateId": "initial_contact",
+          "frame": "vehicle_local_ned",
+          "status": "blocked",
+          "coverageComplete": true,
+          "intersectingCellCount": 13750,
+          "occupiedIntersectionCount": 2720,
+          "reasons": [
+            "sampled_pawn_blocking_collision_intersection"
+          ],
+          "executionEligible": false,
+          "acceptedAsCompletionEvidence": false,
+          "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+        },
+        "geometricCheck": "blocked",
+        "allowedContact": {
+          "applicableDuringPhase": true,
+          "reviewUsable": false,
+          "retainedOccupiedIntersections": 2720,
+          "classifiedGroundIntersections": 0,
+          "unexplainedIntersections": 2720,
+          "classificationDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "rawCollisionResultUnchanged": true
+        },
+        "executionEligible": false,
+        "controlApplied": false
+      },
+      {
+        "phase": "liftoff",
+        "startPose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "endPose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": -0.14636361598968506
+        },
+        "sweptBounds": {
+          "id": "liftoff",
+          "min": [
+            -1.5000000458955753,
+            -1.5000000545382477,
+            -1.446363615989685
+          ],
+          "max": [
+            1.4999999541044247,
+            1.4999999454617523,
+            2.9036363840103148
+          ]
+        },
+        "result": {
+          "candidateId": "liftoff",
+          "frame": "vehicle_local_ned",
+          "status": "blocked",
+          "coverageComplete": true,
+          "intersectingCellCount": 22500,
+          "occupiedIntersectionCount": 2720,
+          "reasons": [
+            "sampled_pawn_blocking_collision_intersection"
+          ],
+          "executionEligible": false,
+          "acceptedAsCompletionEvidence": false,
+          "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+        },
+        "geometricCheck": "blocked",
+        "allowedContact": {
+          "applicableDuringPhase": true,
+          "reviewUsable": false,
+          "retainedOccupiedIntersections": 2720,
+          "classifiedGroundIntersections": 0,
+          "unexplainedIntersections": 2720,
+          "classificationDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "rawCollisionResultUnchanged": true
+        },
+        "executionEligible": false,
+        "controlApplied": false
+      },
+      {
+        "phase": "airborne",
+        "startPose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": -0.14636361598968506
+        },
+        "endPose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": -1.396363615989685
+        },
+        "sweptBounds": {
+          "id": "airborne",
+          "min": [
+            -1.5000000458955753,
+            -1.5000000545382477,
+            -2.696363615989685
+          ],
+          "max": [
+            1.4999999541044247,
+            1.4999999454617523,
+            1.153636384010315
+          ]
+        },
+        "result": {
+          "candidateId": "airborne",
+          "frame": "vehicle_local_ned",
+          "status": "free_sampled",
+          "coverageComplete": true,
+          "intersectingCellCount": 20000,
+          "occupiedIntersectionCount": 0,
+          "reasons": [
+            "no_pawn_blocking_overlap_in_sampled_cells",
+            "snapshot_only_not_a_motion_authorization"
+          ],
+          "executionEligible": false,
+          "acceptedAsCompletionEvidence": false,
+          "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+        },
+        "geometricCheck": "free_sampled",
+        "allowedContact": {
+          "applicableDuringPhase": false,
+          "reviewUsable": false,
+          "retainedOccupiedIntersections": 0,
+          "classifiedGroundIntersections": 0,
+          "unexplainedIntersections": 0,
+          "classificationDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "rawCollisionResultUnchanged": true
+        },
+        "executionEligible": false,
+        "controlApplied": false
+      }
+    ],
+    "airbornePreviews": [
+      {
+        "riseMeters": 0.0,
+        "startPose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.603636384010315
+        },
+        "sweptBounds": {
+          "id": "vertical-after-rise-0.0",
+          "min": [
+            -1.5000000458955753,
+            -1.5000000545382477,
+            -2.696363615989685
+          ],
+          "max": [
+            1.4999999541044247,
+            1.4999999454617523,
+            2.9036363840103148
+          ]
+        },
+        "result": {
+          "candidateId": "vertical-after-rise-0.0",
+          "frame": "vehicle_local_ned",
+          "status": "blocked",
+          "coverageComplete": true,
+          "intersectingCellCount": 28750,
+          "occupiedIntersectionCount": 2720,
+          "reasons": [
+            "sampled_pawn_blocking_collision_intersection"
+          ],
+          "executionEligible": false,
+          "acceptedAsCompletionEvidence": false,
+          "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+        }
+      },
+      {
+        "riseMeters": 0.25,
+        "startPose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.353636384010315
+        },
+        "sweptBounds": {
+          "id": "vertical-after-rise-0.25",
+          "min": [
+            -1.5000000458955753,
+            -1.5000000545382477,
+            -2.696363615989685
+          ],
+          "max": [
+            1.4999999541044247,
+            1.4999999454617523,
+            2.6536363840103148
+          ]
+        },
+        "result": {
+          "candidateId": "vertical-after-rise-0.25",
+          "frame": "vehicle_local_ned",
+          "status": "blocked",
+          "coverageComplete": true,
+          "intersectingCellCount": 27500,
+          "occupiedIntersectionCount": 2720,
+          "reasons": [
+            "sampled_pawn_blocking_collision_intersection"
+          ],
+          "executionEligible": false,
+          "acceptedAsCompletionEvidence": false,
+          "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+        }
+      },
+      {
+        "riseMeters": 0.5,
+        "startPose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 1.103636384010315
+        },
+        "sweptBounds": {
+          "id": "vertical-after-rise-0.5",
+          "min": [
+            -1.5000000458955753,
+            -1.5000000545382477,
+            -2.696363615989685
+          ],
+          "max": [
+            1.4999999541044247,
+            1.4999999454617523,
+            2.4036363840103148
+          ]
+        },
+        "result": {
+          "candidateId": "vertical-after-rise-0.5",
+          "frame": "vehicle_local_ned",
+          "status": "blocked",
+          "coverageComplete": true,
+          "intersectingCellCount": 26250,
+          "occupiedIntersectionCount": 2720,
+          "reasons": [
+            "sampled_pawn_blocking_collision_intersection"
+          ],
+          "executionEligible": false,
+          "acceptedAsCompletionEvidence": false,
+          "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+        }
+      },
+      {
+        "riseMeters": 0.75,
+        "startPose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 0.8536363840103149
+        },
+        "sweptBounds": {
+          "id": "vertical-after-rise-0.75",
+          "min": [
+            -1.5000000458955753,
+            -1.5000000545382477,
+            -2.696363615989685
+          ],
+          "max": [
+            1.4999999541044247,
+            1.4999999454617523,
+            2.1536363840103148
+          ]
+        },
+        "result": {
+          "candidateId": "vertical-after-rise-0.75",
+          "frame": "vehicle_local_ned",
+          "status": "blocked",
+          "coverageComplete": true,
+          "intersectingCellCount": 25000,
+          "occupiedIntersectionCount": 2720,
+          "reasons": [
+            "sampled_pawn_blocking_collision_intersection"
+          ],
+          "executionEligible": false,
+          "acceptedAsCompletionEvidence": false,
+          "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+        }
+      },
+      {
+        "riseMeters": 1.0,
+        "startPose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 0.6036363840103149
+        },
+        "sweptBounds": {
+          "id": "vertical-after-rise-1.0",
+          "min": [
+            -1.5000000458955753,
+            -1.5000000545382477,
+            -2.696363615989685
+          ],
+          "max": [
+            1.4999999541044247,
+            1.4999999454617523,
+            1.903636384010315
+          ]
+        },
+        "result": {
+          "candidateId": "vertical-after-rise-1.0",
+          "frame": "vehicle_local_ned",
+          "status": "blocked",
+          "coverageComplete": true,
+          "intersectingCellCount": 23750,
+          "occupiedIntersectionCount": 1470,
+          "reasons": [
+            "sampled_pawn_blocking_collision_intersection"
+          ],
+          "executionEligible": false,
+          "acceptedAsCompletionEvidence": false,
+          "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+        }
+      },
+      {
+        "riseMeters": 1.25,
+        "startPose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 0.35363638401031494
+        },
+        "sweptBounds": {
+          "id": "vertical-after-rise-1.25",
+          "min": [
+            -1.5000000458955753,
+            -1.5000000545382477,
+            -2.696363615989685
+          ],
+          "max": [
+            1.4999999541044247,
+            1.4999999454617523,
+            1.653636384010315
+          ]
+        },
+        "result": {
+          "candidateId": "vertical-after-rise-1.25",
+          "frame": "vehicle_local_ned",
+          "status": "blocked",
+          "coverageComplete": true,
+          "intersectingCellCount": 22500,
+          "occupiedIntersectionCount": 220,
+          "reasons": [
+            "sampled_pawn_blocking_collision_intersection"
+          ],
+          "executionEligible": false,
+          "acceptedAsCompletionEvidence": false,
+          "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+        }
+      },
+      {
+        "riseMeters": 1.5,
+        "startPose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": 0.10363638401031494
+        },
+        "sweptBounds": {
+          "id": "vertical-after-rise-1.5",
+          "min": [
+            -1.5000000458955753,
+            -1.5000000545382477,
+            -2.696363615989685
+          ],
+          "max": [
+            1.4999999541044247,
+            1.4999999454617523,
+            1.403636384010315
+          ]
+        },
+        "result": {
+          "candidateId": "vertical-after-rise-1.5",
+          "frame": "vehicle_local_ned",
+          "status": "blocked",
+          "coverageComplete": true,
+          "intersectingCellCount": 21250,
+          "occupiedIntersectionCount": 68,
+          "reasons": [
+            "sampled_pawn_blocking_collision_intersection"
+          ],
+          "executionEligible": false,
+          "acceptedAsCompletionEvidence": false,
+          "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+        }
+      },
+      {
+        "riseMeters": 1.75,
+        "startPose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": -0.14636361598968506
+        },
+        "sweptBounds": {
+          "id": "vertical-after-rise-1.75",
+          "min": [
+            -1.5000000458955753,
+            -1.5000000545382477,
+            -2.696363615989685
+          ],
+          "max": [
+            1.4999999541044247,
+            1.4999999454617523,
+            1.153636384010315
+          ]
+        },
+        "result": {
+          "candidateId": "vertical-after-rise-1.75",
+          "frame": "vehicle_local_ned",
+          "status": "free_sampled",
+          "coverageComplete": true,
+          "intersectingCellCount": 20000,
+          "occupiedIntersectionCount": 0,
+          "reasons": [
+            "no_pawn_blocking_overlap_in_sampled_cells",
+            "snapshot_only_not_a_motion_authorization"
+          ],
+          "executionEligible": false,
+          "acceptedAsCompletionEvidence": false,
+          "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+        }
+      },
+      {
+        "riseMeters": 2.0,
+        "startPose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": -0.39636361598968506
+        },
+        "sweptBounds": {
+          "id": "vertical-after-rise-2.0",
+          "min": [
+            -1.5000000458955753,
+            -1.5000000545382477,
+            -2.696363615989685
+          ],
+          "max": [
+            1.4999999541044247,
+            1.4999999454617523,
+            0.903636384010315
+          ]
+        },
+        "result": {
+          "candidateId": "vertical-after-rise-2.0",
+          "frame": "vehicle_local_ned",
+          "status": "free_sampled",
+          "coverageComplete": true,
+          "intersectingCellCount": 18750,
+          "occupiedIntersectionCount": 0,
+          "reasons": [
+            "no_pawn_blocking_overlap_in_sampled_cells",
+            "snapshot_only_not_a_motion_authorization"
+          ],
+          "executionEligible": false,
+          "acceptedAsCompletionEvidence": false,
+          "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+        }
+      },
+      {
+        "riseMeters": 2.25,
+        "startPose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": -0.6463636159896851
+        },
+        "sweptBounds": {
+          "id": "vertical-after-rise-2.25",
+          "min": [
+            -1.5000000458955753,
+            -1.5000000545382477,
+            -2.696363615989685
+          ],
+          "max": [
+            1.4999999541044247,
+            1.4999999454617523,
+            0.653636384010315
+          ]
+        },
+        "result": {
+          "candidateId": "vertical-after-rise-2.25",
+          "frame": "vehicle_local_ned",
+          "status": "free_sampled",
+          "coverageComplete": true,
+          "intersectingCellCount": 17500,
+          "occupiedIntersectionCount": 0,
+          "reasons": [
+            "no_pawn_blocking_overlap_in_sampled_cells",
+            "snapshot_only_not_a_motion_authorization"
+          ],
+          "executionEligible": false,
+          "acceptedAsCompletionEvidence": false,
+          "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+        }
+      },
+      {
+        "riseMeters": 2.5,
+        "startPose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": -0.8963636159896851
+        },
+        "sweptBounds": {
+          "id": "vertical-after-rise-2.5",
+          "min": [
+            -1.5000000458955753,
+            -1.5000000545382477,
+            -2.696363615989685
+          ],
+          "max": [
+            1.4999999541044247,
+            1.4999999454617523,
+            0.403636384010315
+          ]
+        },
+        "result": {
+          "candidateId": "vertical-after-rise-2.5",
+          "frame": "vehicle_local_ned",
+          "status": "free_sampled",
+          "coverageComplete": true,
+          "intersectingCellCount": 16250,
+          "occupiedIntersectionCount": 0,
+          "reasons": [
+            "no_pawn_blocking_overlap_in_sampled_cells",
+            "snapshot_only_not_a_motion_authorization"
+          ],
+          "executionEligible": false,
+          "acceptedAsCompletionEvidence": false,
+          "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+        }
+      },
+      {
+        "riseMeters": 2.75,
+        "startPose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": -1.146363615989685
+        },
+        "sweptBounds": {
+          "id": "vertical-after-rise-2.75",
+          "min": [
+            -1.5000000458955753,
+            -1.5000000545382477,
+            -2.696363615989685
+          ],
+          "max": [
+            1.4999999541044247,
+            1.4999999454617523,
+            0.15363638401031499
+          ]
+        },
+        "result": {
+          "candidateId": "vertical-after-rise-2.75",
+          "frame": "vehicle_local_ned",
+          "status": "free_sampled",
+          "coverageComplete": true,
+          "intersectingCellCount": 15000,
+          "occupiedIntersectionCount": 0,
+          "reasons": [
+            "no_pawn_blocking_overlap_in_sampled_cells",
+            "snapshot_only_not_a_motion_authorization"
+          ],
+          "executionEligible": false,
+          "acceptedAsCompletionEvidence": false,
+          "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+        }
+      },
+      {
+        "riseMeters": 3.0,
+        "startPose": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.453824769574567e-08,
+          "z": -1.396363615989685
+        },
+        "sweptBounds": {
+          "id": "vertical-after-rise-3.0",
+          "min": [
+            -1.5000000458955753,
+            -1.5000000545382477,
+            -2.696363615989685
+          ],
+          "max": [
+            1.4999999541044247,
+            1.4999999454617523,
+            -0.09636361598968501
+          ]
+        },
+        "result": {
+          "candidateId": "vertical-after-rise-3.0",
+          "frame": "vehicle_local_ned",
+          "status": "free_sampled",
+          "coverageComplete": true,
+          "intersectingCellCount": 13750,
+          "occupiedIntersectionCount": 0,
+          "reasons": [
+            "no_pawn_blocking_overlap_in_sampled_cells",
+            "snapshot_only_not_a_motion_authorization"
+          ],
+          "executionEligible": false,
+          "acceptedAsCompletionEvidence": false,
+          "collisionScope": "ECC_Pawn; simple collision; snapshot including present actors"
+        }
+      }
+    ],
+    "handover": {
+      "state": "sampled_candidate",
+      "riseMeters": 1.75,
+      "diagnosticSplitRiseMeters": 1.75,
+      "completeTakeoffPathVerified": false
+    },
+    "contactSupport": {
+      "state": "unverified",
+      "usable": false,
+      "reasons": [
+        "current_contact_support_review_missing"
+      ],
+      "reviewedCellCount": 0,
+      "scope": "explicit_reviewed_ground_cells_only; no_native_shape_certification",
+      "groundTopIntervalNed": null,
+      "executionEligible": false
+    },
+    "missingPrerequisites": [
+      "check_missing:corridorReviewed",
+      "check_missing:currentVehicleBinding",
+      "check_missing:dynamicsStopPolicyReviewed",
+      "check_missing:envelopeReviewed",
+      "check_missing:homeRegistered",
+      "check_missing:localizationBoundsReviewed",
+      "check_missing:singleControlOwnerVerified",
+      "current_contact_support_review_missing",
+      "geometry_envelope_review_pending",
+      "phase_initial_contact_blocked",
+      "phase_liftoff_blocked"
+    ],
+    "conditionalReadiness": false,
+    "actionEligibility": false,
+    "executionEligible": false,
+    "acceptedAsCompletionEvidence": false,
+    "controlApplied": false,
+    "limitations": [
+      "Caller facts require external provenance verification; booleans are not sensors.",
+      "Allowed contact interprets retained reviewed ground cells only; it never changes raw blocked results.",
+      "Continuous swept AABBs overapproximate geometry; contact dynamics and native shape state are not simulated.",
+      "All outputs remain shadow; no flight control command or executable permit is produced."
+    ]
+  },
+  "sampledSupportCandidate": {
+    "state": "candidate",
+    "scope": "annular_surface_candidate_not_registered_ground",
+    "annulusInnerRadiusMeters": 1.0,
+    "annulusOuterRadiusMeters": 2.0,
+    "expectedColumns": 604,
+    "coveredColumns": 604,
+    "supportedColumns": 604,
+    "supportRatio": 1.0,
+    "resolutionUncertaintyMeters": 0.125,
+    "coverageComplete": true,
+    "topFaceRangeNed": {
+      "min": 1.75,
+      "max": 1.75
+    },
+    "terrainSurfaceIntervalNed": {
+      "min": 1.75,
+      "max": 1.875
+    },
+    "bodyAltitudeIntervalMeters": {
+      "min": 0.14636361598968506,
+      "max": 0.27136361598968506
+    },
+    "planeSpreadMeters": 0.0,
+    "minimumPlaneClearRiseMeters": 1.1536363840103148,
+    "reasons": [
+      "flat_annular_surface_candidate_only",
+      "ground_and_own_vehicle_attribution_unverified"
+    ],
+    "executionEligible": false,
+    "searchBandNed": {
+      "min": 1.103636384010315,
+      "max": 2.603636384010315
+    }
+  },
+  "artifacts": [
+    {
+      "file": "analysis.json",
+      "bytes": 20624,
+      "sha256": "25b85538af9b4dbb187a24fc5a64aab53d86d33c946972aad2de1858cea74d50"
+    },
+    {
+      "file": "contact_comparison.json",
+      "bytes": 37850,
+      "sha256": "90706deaadd7c449823fbb985cc1765fa7bd6f9a5232d48895c347c9f36917f8"
+    },
+    {
+      "file": "candidate_envelope.json",
+      "bytes": 2735,
+      "sha256": "bc3a37de43b3ab5dc27f5bf9c2447561652567b853983b66ff6d57bcc3ac8904"
+    },
+    {
+      "file": "policy_request.json",
+      "bytes": 1451,
+      "sha256": "1c5e6099a9f6b69690ebe012431a3d4af01120dcb2c9ef40f89507752b7f0c6b"
+    },
+    {
+      "file": "scene/settings.json",
+      "bytes": 1529,
+      "sha256": "0376e14c46ad1b0c22d9c3cabf974954f8f987c736db7d9ad229bb86fc512e1c"
+    },
+    {
+      "file": "scene/registration.json",
+      "bytes": 3516,
+      "sha256": "d1fbdfc499de78519f5a70a5f521733807eea156fe78aba1e17c06899f6f6684"
+    },
+    {
+      "file": "scene/voxel_request.json",
+      "bytes": 1948,
+      "sha256": "31802d41fc805f2156b2cedd05794e511815e82cd1c438e23903a8a9fa10f767"
+    },
+    {
+      "file": "scene/collision.binvox",
+      "bytes": 1204,
+      "sha256": "59d0708f46845968d35313c6f7833cb228e700883e9e59fd6256ac8801a8847e"
+    },
+    {
+      "file": "scene/body_samples.json",
+      "bytes": 3889,
+      "sha256": "3e751f121b73ad417798888c7e1849cf06967515021da9c0fbbafef239a1c105"
+    }
+  ],
+  "executionEligible": false,
+  "acceptedAsCompletionEvidence": false,
+  "controlApplied": false,
+  "usage": {
+    "voxelBuildRequests": 1,
+    "sourceGridCells": 110592,
+    "occupiedCellsRetained": 9306,
+    "imageRequests": 0,
+    "modelRequests": 0,
+    "flightRequests": 0
+  },
+  "fullDeploymentRehashed": false,
+  "sourceInventoryScope": "existing envelope asset inputs rechecked; no full deployment inventory refresh"
+}

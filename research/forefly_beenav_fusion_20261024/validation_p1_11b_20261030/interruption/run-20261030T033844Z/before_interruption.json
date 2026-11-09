@@ -1,0 +1,87 @@
+{
+  "acceptedAsCompletionEvidence": false,
+  "binding": {
+    "commandId": "synthetic-command",
+    "executorInstance": "synthetic-executor-no-rpc",
+    "planSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "runId": "vertical-eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "sceneGeneration": {
+      "creationTicks": "1",
+      "executable": "c:/users/35128/appdata/local/programs/python/python311/python.exe",
+      "pid": 1234
+    }
+  },
+  "budget": {
+    "maxArtifactBytes": 8388608,
+    "maxFrames": 1,
+    "maxRequestSeconds": 1.0
+  },
+  "finalized": false,
+  "missionSuccess": "unknown",
+  "motionReplayAllowed": false,
+  "ownerInstance": "interruption-parent-a",
+  "ownerKind": "motion_trial",
+  "packet": null,
+  "request": {
+    "candidate": null,
+    "error": null,
+    "requestId": "interruption-request-a",
+    "requestedAtMonotonic": 7722.703,
+    "resultReceivedAtMonotonic": null,
+    "state": "requested",
+    "window": {
+      "anchorZ": -2.8,
+      "binding": {
+        "commandId": "synthetic-command",
+        "executorInstance": "synthetic-executor-no-rpc",
+        "planSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "runId": "vertical-eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "sceneGeneration": {
+          "creationTicks": "1",
+          "executable": "c:/users/35128/appdata/local/programs/python/python311/python.exe",
+          "pid": 1234
+        }
+      },
+      "openedSensorTimestampNs": "1",
+      "origin": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "runtimeDeadlineMonotonic": 7723.693,
+      "settingsSha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "windowId": "interruption-window-a"
+    }
+  },
+  "reservationId": "capture-reservation-65a1886544d243af871ae6728cd443b8",
+  "runId": "vertical-eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+  "schemaVersion": "1.0",
+  "seq": 3,
+  "state": "capturing",
+  "updatedAt": "2026-10-30T03:38:46.005083+00:00",
+  "usage": {
+    "acceptedObservations": 0,
+    "artifactBytes": 0,
+    "discardedObservations": 0,
+    "partialArtifacts": 0,
+    "sensorFrameRequests": 1,
+    "sensorFramesPersisted": 0
+  },
+  "usageRecovery": {
+    "evidenceAdopted": false,
+    "reasons": [
+      "capture_worker_exit_and_artifacts_not_reconciled"
+    ],
+    "state": "pending"
+  },
+  "worker": {
+    "activationProtocol": "identity_before_activate_v1",
+    "processIdentity": {
+      "creationTicks": "134378051250099087",
+      "executable": "C:\\Users\\35128\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+      "pid": 37552
+    },
+    "workerId": "interruption-worker-a"
+  },
+  "workerStats": null
+}

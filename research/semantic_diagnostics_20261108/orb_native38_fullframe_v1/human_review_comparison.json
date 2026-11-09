@@ -1,0 +1,274 @@
+{
+  "offlineOnly": true,
+  "acceptedAsCompletionEvidence": false,
+  "calibrated": false,
+  "schemaVersion": "1.0",
+  "matchingResultsSavedBeforeHumanValuesWereRead": true,
+  "rawMatchingFileSha256": "8e588b8c2e840444378ddef9bd0828772ebf4a75ca4ef781fb704ce2858ab6c8",
+  "humanLabelSource": "research\\semantic_review_20261106\\review_versions\\dataset-fe7a327b6cef3cacc823c108c6845992\\label_audit.json",
+  "humanLabelSourceSha256": "18843f8adb2bcb43738d1ff1d9ed03f302b5eb8244ea9801b0b527a157d55032",
+  "queries": [
+    {
+      "queryId": "obs-095bbcec04f4499096c1d13603b10a4e",
+      "rawReferenceComparisons": [
+        {
+          "queryId": "obs-095bbcec04f4499096c1d13603b10a4e",
+          "referenceId": "obs-6627c591c35a482ab02f47742b87257b",
+          "queryImageSha256": "09c2a759738f66fa5243513a73d1598c3b3e50f7969d20b823c4e66576de1242",
+          "referenceImageSha256": "cc7a1ae387666c8a2085b0da0f15c79962599cb6e52cac7887527e5cca286dd0",
+          "raw": {
+            "inliers": 10,
+            "goodMatches": 12,
+            "inlierRatio": 0.8333333333333334,
+            "quality": {
+              "width": 256,
+              "height": 144,
+              "keypoints": 371,
+              "laplacianVariance": 1333.7167766175153
+            }
+          },
+          "sourceImagesUnchangedAfterComparison": true
+        },
+        {
+          "queryId": "obs-095bbcec04f4499096c1d13603b10a4e",
+          "referenceId": "obs-9bfb0f0811d94fa5837ce17e9252c99f",
+          "queryImageSha256": "09c2a759738f66fa5243513a73d1598c3b3e50f7969d20b823c4e66576de1242",
+          "referenceImageSha256": "91a9348afd1b55e6e872c2b4c115e2a813898f2fafee7fb1fe2b8e1c393ab478",
+          "raw": {
+            "inliers": 92,
+            "goodMatches": 116,
+            "inlierRatio": 0.7931034482758621,
+            "quality": {
+              "width": 256,
+              "height": 144,
+              "keypoints": 371,
+              "laplacianVariance": 1333.7167766175153
+            }
+          },
+          "sourceImagesUnchangedAfterComparison": true
+        },
+        {
+          "queryId": "obs-095bbcec04f4499096c1d13603b10a4e",
+          "referenceId": "obs-ed66816bbe7646bca4727f090d01d853",
+          "queryImageSha256": "09c2a759738f66fa5243513a73d1598c3b3e50f7969d20b823c4e66576de1242",
+          "referenceImageSha256": "5f015912d62cc41a07c2fd87ff541a9688c5e35432334e78b9a4ddc0a9a8a09f",
+          "raw": {
+            "inliers": 71,
+            "goodMatches": 81,
+            "inlierRatio": 0.8765432098765432,
+            "quality": {
+              "width": 256,
+              "height": 144,
+              "keypoints": 371,
+              "laplacianVariance": 1333.7167766175153
+            }
+          },
+          "sourceImagesUnchangedAfterComparison": true
+        }
+      ],
+      "independentHumanReview": {
+        "target_identity": "satisfied",
+        "required_region": "satisfied",
+        "image_quality": "satisfied"
+      },
+      "interpretation": "Descriptive paired review only; not a prediction, independent test or fitted threshold"
+    },
+    {
+      "queryId": "obs-2e364a14fcd2472d832b68e361beb248",
+      "rawReferenceComparisons": [
+        {
+          "queryId": "obs-2e364a14fcd2472d832b68e361beb248",
+          "referenceId": "obs-6627c591c35a482ab02f47742b87257b",
+          "queryImageSha256": "fd5b6bcf5eaac1b0c090bd55a885ab6d6301e3bff0400c92ea58a85935c7e2a4",
+          "referenceImageSha256": "cc7a1ae387666c8a2085b0da0f15c79962599cb6e52cac7887527e5cca286dd0",
+          "raw": {
+            "inliers": 156,
+            "goodMatches": 169,
+            "inlierRatio": 0.9230769230769231,
+            "quality": {
+              "width": 256,
+              "height": 144,
+              "keypoints": 373,
+              "laplacianVariance": 1345.383751762502
+            }
+          },
+          "sourceImagesUnchangedAfterComparison": true
+        },
+        {
+          "queryId": "obs-2e364a14fcd2472d832b68e361beb248",
+          "referenceId": "obs-9bfb0f0811d94fa5837ce17e9252c99f",
+          "queryImageSha256": "fd5b6bcf5eaac1b0c090bd55a885ab6d6301e3bff0400c92ea58a85935c7e2a4",
+          "referenceImageSha256": "91a9348afd1b55e6e872c2b4c115e2a813898f2fafee7fb1fe2b8e1c393ab478",
+          "raw": {
+            "inliers": 23,
+            "goodMatches": 30,
+            "inlierRatio": 0.7666666666666667,
+            "quality": {
+              "width": 256,
+              "height": 144,
+              "keypoints": 373,
+              "laplacianVariance": 1345.383751762502
+            }
+          },
+          "sourceImagesUnchangedAfterComparison": true
+        },
+        {
+          "queryId": "obs-2e364a14fcd2472d832b68e361beb248",
+          "referenceId": "obs-ed66816bbe7646bca4727f090d01d853",
+          "queryImageSha256": "fd5b6bcf5eaac1b0c090bd55a885ab6d6301e3bff0400c92ea58a85935c7e2a4",
+          "referenceImageSha256": "5f015912d62cc41a07c2fd87ff541a9688c5e35432334e78b9a4ddc0a9a8a09f",
+          "raw": {
+            "inliers": 45,
+            "goodMatches": 50,
+            "inlierRatio": 0.9,
+            "quality": {
+              "width": 256,
+              "height": 144,
+              "keypoints": 373,
+              "laplacianVariance": 1345.383751762502
+            }
+          },
+          "sourceImagesUnchangedAfterComparison": true
+        }
+      ],
+      "independentHumanReview": {
+        "target_identity": "satisfied",
+        "required_region": "satisfied",
+        "image_quality": "satisfied"
+      },
+      "interpretation": "Descriptive paired review only; not a prediction, independent test or fitted threshold"
+    },
+    {
+      "queryId": "obs-53ff2eb7bc934b4db115c2d95d0cc651",
+      "rawReferenceComparisons": [
+        {
+          "queryId": "obs-53ff2eb7bc934b4db115c2d95d0cc651",
+          "referenceId": "obs-6627c591c35a482ab02f47742b87257b",
+          "queryImageSha256": "16e7ec45e52a6576b2e58b2a19681d912e24a009923daf55f2503549c44a5a58",
+          "referenceImageSha256": "cc7a1ae387666c8a2085b0da0f15c79962599cb6e52cac7887527e5cca286dd0",
+          "raw": {
+            "inliers": 0,
+            "goodMatches": 2,
+            "inlierRatio": 0.0,
+            "quality": {
+              "width": 256,
+              "height": 144,
+              "keypoints": 230,
+              "laplacianVariance": 631.3226233934179
+            }
+          },
+          "sourceImagesUnchangedAfterComparison": true
+        },
+        {
+          "queryId": "obs-53ff2eb7bc934b4db115c2d95d0cc651",
+          "referenceId": "obs-9bfb0f0811d94fa5837ce17e9252c99f",
+          "queryImageSha256": "16e7ec45e52a6576b2e58b2a19681d912e24a009923daf55f2503549c44a5a58",
+          "referenceImageSha256": "91a9348afd1b55e6e872c2b4c115e2a813898f2fafee7fb1fe2b8e1c393ab478",
+          "raw": {
+            "inliers": 0,
+            "goodMatches": 0,
+            "inlierRatio": 0.0,
+            "quality": {
+              "width": 256,
+              "height": 144,
+              "keypoints": 230,
+              "laplacianVariance": 631.3226233934179
+            }
+          },
+          "sourceImagesUnchangedAfterComparison": true
+        },
+        {
+          "queryId": "obs-53ff2eb7bc934b4db115c2d95d0cc651",
+          "referenceId": "obs-ed66816bbe7646bca4727f090d01d853",
+          "queryImageSha256": "16e7ec45e52a6576b2e58b2a19681d912e24a009923daf55f2503549c44a5a58",
+          "referenceImageSha256": "5f015912d62cc41a07c2fd87ff541a9688c5e35432334e78b9a4ddc0a9a8a09f",
+          "raw": {
+            "inliers": 0,
+            "goodMatches": 2,
+            "inlierRatio": 0.0,
+            "quality": {
+              "width": 256,
+              "height": 144,
+              "keypoints": 230,
+              "laplacianVariance": 631.3226233934179
+            }
+          },
+          "sourceImagesUnchangedAfterComparison": true
+        }
+      ],
+      "independentHumanReview": {
+        "target_identity": "unknown",
+        "required_region": "violated",
+        "image_quality": "unknown"
+      },
+      "interpretation": "Descriptive paired review only; not a prediction, independent test or fitted threshold"
+    },
+    {
+      "queryId": "obs-8120b4574be34eeb8e2f3c51757fcf60",
+      "rawReferenceComparisons": [
+        {
+          "queryId": "obs-8120b4574be34eeb8e2f3c51757fcf60",
+          "referenceId": "obs-6627c591c35a482ab02f47742b87257b",
+          "queryImageSha256": "8e5ca694c1f93afedc27118695062053b6ba9aa8276602534daa8f92ff8775d0",
+          "referenceImageSha256": "cc7a1ae387666c8a2085b0da0f15c79962599cb6e52cac7887527e5cca286dd0",
+          "raw": {
+            "inliers": 53,
+            "goodMatches": 69,
+            "inlierRatio": 0.7681159420289855,
+            "quality": {
+              "width": 256,
+              "height": 144,
+              "keypoints": 448,
+              "laplacianVariance": 1284.9636098808712
+            }
+          },
+          "sourceImagesUnchangedAfterComparison": true
+        },
+        {
+          "queryId": "obs-8120b4574be34eeb8e2f3c51757fcf60",
+          "referenceId": "obs-9bfb0f0811d94fa5837ce17e9252c99f",
+          "queryImageSha256": "8e5ca694c1f93afedc27118695062053b6ba9aa8276602534daa8f92ff8775d0",
+          "referenceImageSha256": "91a9348afd1b55e6e872c2b4c115e2a813898f2fafee7fb1fe2b8e1c393ab478",
+          "raw": {
+            "inliers": 75,
+            "goodMatches": 82,
+            "inlierRatio": 0.9146341463414634,
+            "quality": {
+              "width": 256,
+              "height": 144,
+              "keypoints": 448,
+              "laplacianVariance": 1284.9636098808712
+            }
+          },
+          "sourceImagesUnchangedAfterComparison": true
+        },
+        {
+          "queryId": "obs-8120b4574be34eeb8e2f3c51757fcf60",
+          "referenceId": "obs-ed66816bbe7646bca4727f090d01d853",
+          "queryImageSha256": "8e5ca694c1f93afedc27118695062053b6ba9aa8276602534daa8f92ff8775d0",
+          "referenceImageSha256": "5f015912d62cc41a07c2fd87ff541a9688c5e35432334e78b9a4ddc0a9a8a09f",
+          "raw": {
+            "inliers": 108,
+            "goodMatches": 114,
+            "inlierRatio": 0.9473684210526315,
+            "quality": {
+              "width": 256,
+              "height": 144,
+              "keypoints": 448,
+              "laplacianVariance": 1284.9636098808712
+            }
+          },
+          "sourceImagesUnchangedAfterComparison": true
+        }
+      ],
+      "independentHumanReview": {
+        "target_identity": "satisfied",
+        "required_region": "satisfied",
+        "image_quality": "satisfied"
+      },
+      "interpretation": "Descriptive paired review only; not a prediction, independent test or fitted threshold"
+    }
+  ],
+  "formalErrorRates": null,
+  "limitation": "Only four queries from one route/run and same-junction reference views; not independent calibration/test coverage"
+}

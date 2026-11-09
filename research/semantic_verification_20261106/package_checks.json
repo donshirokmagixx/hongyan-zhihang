@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "checks": {
+    "real_74_rows_all_222_conditions_unknown": true,
+    "no_calibration_thresholds_or_fake_zero_error": true,
+    "no_random_train_or_test_split": true,
+    "offline_no_actions": true,
+    "changed_label_bytes": true,
+    "wrong_original_hash_even_with_new_package_digest": true,
+    "cross_image_source_index": true,
+    "path_escape": true,
+    "unreviewed_test_assignment": true,
+    "valid_metadata_from_different_run": true
+  },
+  "scope": "Real package read-only plus disposable corrupted copies; no source file mutation or service calls"
+}

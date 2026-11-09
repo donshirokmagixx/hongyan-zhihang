@@ -1,0 +1,88 @@
+{
+  "recordedAt": "2026-11-06T11:57:33.836464+00:00",
+  "previousStage": "P2.0",
+  "previousState": "complete",
+  "previousVersion": "0.4.17",
+  "previousCommitment": "Semantic evidence calibration and constrained recovery interfaces",
+  "remainingP20Closeout": [],
+  "newStage": "P2.1A labels, global partition protocol and offline checks",
+  "modifiedPriorSource": [],
+  "dataDelta": {
+    "changed": [],
+    "removed": [],
+    "added": []
+  },
+  "ports": {
+    "5174": true,
+    "5180": true,
+    "5181": false,
+    "5182": false,
+    "41451": false
+  },
+  "services": {
+    "runtime": {
+      "current": {
+        "pid": 35800,
+        "creationTicks": "134384107751389331",
+        "executable": "C:\\Users\\35128\\AppData\\Local\\Programs\\Python\\Python311\\python.exe"
+      },
+      "matchesPreviousIdentity": true
+    },
+    "web": {
+      "current": {
+        "pid": 18904,
+        "creationTicks": "134384107758767159",
+        "executable": "C:\\Program Files\\nodejs\\node.exe"
+      },
+      "matchesPreviousIdentity": true
+    }
+  },
+  "newFlight": false,
+  "newCapture": false,
+  "newPaidApi": false,
+  "newTraining": false,
+  "runtimeHealth": {
+    "service": "autms-research-runtime",
+    "version": "0.4.17",
+    "schemaVersion": "2.0",
+    "observationSchemaVersion": "3.0",
+    "instanceId": "9bd773bab50540ec816e037e0e5fb4cb",
+    "pid": 35800,
+    "workspace": "E:\\AUTMS",
+    "activeMissionId": null,
+    "dataRoot": "E:\\AUTMS\\research\\mainline_20261020\\runtime_data",
+    "maintenance": false,
+    "activeCameraJobId": null,
+    "verticalPreflightPending": false,
+    "verticalTrialPending": false,
+    "motionCapturePending": false,
+    "motionCaptureRecoveryPending": [],
+    "observationTaskPending": false,
+    "observationTaskRecoveryPending": [],
+    "captureRecoveryPending": [],
+    "surveyPending": [],
+    "capabilities": {
+      "capture": true,
+      "flight": false,
+      "inPlaceFlightDiagnostic": true,
+      "visualCompletion": false,
+      "foresightCheckpoint": false,
+      "pathCheck": true,
+      "geometrySurvey": true,
+      "groundCameraCollection": true,
+      "environmentEvidence": true,
+      "contactEvidence": true,
+      "verticalPreflight": true,
+      "baseAdmission": true,
+      "guardedVerticalTrial": true,
+      "horizontalAdmission": true,
+      "boundedHorizontalTrial": true,
+      "airborneCheckpointCapture": true,
+      "boundedObservationTasks": true,
+      "taskEvidenceVerification": true
+    }
+  },
+  "runtimeMatchesPrevious": true,
+  "noPriorArtifactChanges": true,
+  "previousCloseoutComplete": true
+}

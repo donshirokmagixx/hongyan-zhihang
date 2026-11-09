@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "python_regression",
+      "exitCode": 0,
+      "passed": true
+    },
+    {
+      "name": "native_liftoff",
+      "exitCode": 0,
+      "passed": true
+    },
+    {
+      "name": "native_compile",
+      "exitCode": 0,
+      "passed": true
+    },
+    {
+      "name": "original_real_file_symlink_privileged_complement",
+      "passed": true,
+      "note": "Separate exact original-case run, with unchanged source hashes; normal token still lacks the Windows privilege."
+    }
+  ]
+}

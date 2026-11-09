@@ -1,0 +1,20 @@
+.observation-task-actions { display: grid; gap: 12px; min-width: 0; }
+.observation-task-actions button { width: 100%; }
+.observation-task-artifacts { display: flex; gap: 8px 16px; flex-wrap: wrap; align-items: center; }
+.observation-task-results { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.observation-task-events ol { list-style: none; margin: 0; padding: 0; max-height: 32rem; overflow: auto; scrollbar-gutter: stable; }
+.observation-task-events li { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-block: 12px; border-bottom: 1px solid var(--ui-border); }
+.observation-task-events li > span { display: grid; gap: 4px; min-width: 0; }
+.observation-task-events time { color: var(--ui-muted); font-size: 13px; }
+.observation-task-events strong { font-size: 14px; font-weight: 500; overflow-wrap: anywhere; }
+.observation-task-events button { flex-shrink: 0; }
+.observation-task-form form { max-width: 760px; display: grid; gap: 12px; }
+.observation-task-form details[open] { display: grid; gap: 12px; }
+.observation-task-form details > :not(summary) { margin-top: 12px; }
+.observation-task-form label { display: block; color: var(--ui-muted); font-size: 13px; }
+.observation-task-form input,.observation-task-form select { width: 100%; min-width: 0; }
+@media (max-width: 760px) {
+  .observation-task-results { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .observation-task-events li { align-items: flex-start; }
+  .observation-task-artifacts > * { flex-grow: 1; justify-content: center; }
+}

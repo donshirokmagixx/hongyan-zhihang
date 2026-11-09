@@ -1,0 +1,87 @@
+/* AUTMS research workspace. Legacy demo retains its independent visual system. */
+.app-shell.app-shell--research {
+  --ui-bg: #111416;
+  --ui-surface: #191e23;
+  --ui-surface-raised: #222930;
+  --ui-border: #343e48;
+  --ui-control-border: #607080;
+  --ui-text: #e6ebf0;
+  --ui-muted: #a7b2bd;
+  --ui-subtle: #8e9ba8;
+  --ui-accent: #96bfe8;
+  --ui-focus: #b5d5f6;
+  --ui-warning: #e4bd87;
+  --ui-danger: #efaaa5;
+  --ui-success: #9acbb5;
+  --text: var(--ui-text);
+  --muted: var(--ui-muted);
+  --muted-strong: #c7d1da;
+  --border: var(--ui-border);
+  --border-strong: #4b5a68;
+  --cyan: var(--ui-accent);
+  --radius-md: 12px;
+  --shadow: none;
+  --space-group: 12px;
+  --space-section: 24px;
+  position: relative;
+  isolation: isolate;
+  min-height: 100dvh;
+  max-width: none;
+  padding: 0;
+  background: var(--ui-bg);
+  color: var(--ui-text);
+  font-family: 'Segoe UI', 'Microsoft YaHei UI', 'PingFang SC', sans-serif;
+  font-size: 14px;
+  line-height: 1.65;
+}
+html:has(.app-shell--research) { scrollbar-gutter: stable; }
+body:has(.app-shell--research) { background: #111416; }
+body:has(.app-shell--research)::before, body:has(.app-shell--research)::after { display: none; }
+.app-shell--research > .app-shell__backdrop { display: none; }
+.app-shell--research .app-shell__content { width: min(100%, 1648px); margin: 0 auto; padding: 32px; }
+.app-shell--research :where(h1,h2,h3,p,blockquote) { margin: 0; }
+.app-shell--research :where(h1,h2,h3) { font-family: inherit; color: var(--ui-text); letter-spacing: -.02em; line-height: 1.4; font-weight: 600; }
+.app-shell--research .page-hero h1 { background: none; color: var(--ui-text); -webkit-text-fill-color: currentColor; font-size: 28px; }
+.app-shell--research .page-hero { display: flex; align-items: start; gap: 24px; padding: 0; }
+.app-shell--research .page-hero > div:first-child { display: grid; gap: 8px; min-width: 0; }
+.app-shell--research .page-hero p { color: var(--ui-muted); max-width: 70ch; font-size: 14px; line-height: 1.75; overflow-wrap: anywhere; }
+.app-shell--research .page-shell { gap: 28px; }
+.app-shell--research .surface-card { background: none; border: 0; box-shadow: none; backdrop-filter: none; transform: none; }
+.app-shell--research .surface-card::before,.app-shell--research .surface-card::after { display: none; }
+.app-shell--research :where(button,input,select,textarea) { font: inherit; }
+.app-shell--research :where(button,a,select,summary) { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+.app-shell--research :where(button:not(.ui-feedback-button)) { min-height: 44px; transition: background-color 120ms ease, border-color 120ms ease, color 120ms ease; }
+.app-shell--research :where(button:disabled) { cursor: not-allowed; opacity: .55; }
+.app-shell--research :where(a) { color: var(--ui-accent); text-underline-offset: 4px; }
+.app-shell--research :where(a,button,input,select,textarea,summary):focus-visible { outline: 2px solid var(--ui-focus); outline-offset: 3px; }
+.app-shell--research :where(input,textarea) { caret-color: var(--ui-accent); }
+.app-shell--research .run-selection select,
+.app-shell--research .runtime-field select,
+.app-shell--research .research-panel :is(input,textarea,select),
+.app-shell--research :is(.runtime-button,.runtime-evidence__toolbar button,.run-header-actions button,.run-data-state button,.research-panel button,.research-error button) { border-color: var(--ui-control-border); }
+.app-shell--research :where(input,textarea)::placeholder { color: var(--ui-subtle); opacity: 1; }
+.app-shell--research ::selection { background: #33516e; color: #fff; }
+.app-shell--research :where(code,time,dd,.runtime-score-list) { font-variant-numeric: tabular-nums; }
+.app-shell--research :where(details) { min-width: 0; }
+.app-shell--research :where(summary) { cursor: pointer; min-height: 44px; align-content: center; color: var(--ui-accent); }
+.app-shell--research :where(pre) { padding: 16px; border: 1px solid var(--ui-border); border-radius: 8px; background: var(--ui-bg); color: var(--ui-text); font-size: 13px; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; overflow: auto; max-height: 420px; }
+.app-shell--research .skip-link { position: fixed; z-index: 10; inset: 8px auto auto 12px; padding: 12px 18px; background: var(--ui-text); color: var(--ui-bg); border-radius: 6px; transform: translateY(-160%); }
+.app-shell--research .skip-link:focus { transform: none; }
+.ui-inline-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.ui-meta { color: var(--ui-muted); font-size: 14px; }
+.ui-state-label { color: var(--ui-muted); font-size: 14px; }
+.ui-skeleton { border-radius: 6px; background: var(--ui-surface-raised); height: 14px; max-width: 280px; }
+.ui-skeleton--image { height: auto; aspect-ratio: 16 / 9; max-width: none; }
+.ui-loading-layout { display: grid; grid-template-columns: .7fr 1.6fr .7fr; gap: 24px; margin-top: 24px; }
+.ui-loading-layout > div { display: grid; align-content: start; gap: 16px; }
+@media (max-width: 1000px) { .app-shell--research .app-shell__content { padding: 24px; } }
+@media (max-width: 640px) {
+  .app-shell--research .app-shell__content { padding: 24px 16px; }
+  .app-shell--research .page-hero { display: grid; gap: 12px; }
+  .app-shell--research .page-hero h1 { font-size: 24px; }
+  .app-shell--research :where(input,select,textarea) { font-size: 16px; }
+  .ui-loading-layout { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .app-shell--research :where(button:not(.ui-feedback-button),a) { transition-property: color, background-color, border-color; transition-duration: 0s; }
+}

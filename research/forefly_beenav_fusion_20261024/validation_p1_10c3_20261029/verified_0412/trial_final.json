@@ -1,0 +1,169 @@
+{
+  "schemaVersion": "1.0",
+  "runId": "vertical-ffd41236e1564b81a1e2a46cf08ffc59",
+  "grant": {
+    "binding": {
+      "executorInstance": "8634e99251ac41738fe0f206902fec6f",
+      "runId": "vertical-ffd41236e1564b81a1e2a46cf08ffc59",
+      "commandId": "command-fc765be5bca0476db6a31ff4fb3fec38",
+      "planSha256": "a0815feca91e2a3c562106157555aef30c377d89ed5689ea7973efc8e05ad246",
+      "sceneGeneration": {
+        "pid": 31748,
+        "creationTicks": "134376816291337592",
+        "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+      }
+    },
+    "origin": {
+      "x": -4.5895575340182404e-08,
+      "y": -5.453824769574567e-08,
+      "z": 1.603636384010315
+    },
+    "limits": {
+      "riseMeters": 3.0,
+      "maxHorizontalDriftMeters": 0.2,
+      "maxSpeedMetersPerSecond": 3.0,
+      "maxTiltDegrees": 15.0,
+      "heartbeatTtlSeconds": 3.0,
+      "maxTelemetryAgeSeconds": 0.5,
+      "settleSeconds": 1.0,
+      "stationarySpeedMetersPerSecond": 0.05,
+      "maxDescentMeters": 0.05,
+      "targetToleranceMeters": 0.2,
+      "reviewState": "reviewed",
+      "landingAllowed": true
+    },
+    "profileReference": {
+      "id": "admission-05715dccef21323f34b13e3949eaa9f5",
+      "artifactSha256": "5a15e34f5a1e18e887e0d95523435e9dd35b53a3516b6324d98972fadd1c12e4"
+    },
+    "settingsSha256": "0376e14c46ad1b0c22d9c3cabf974954f8f987c736db7d9ad229bb86fc512e1c",
+    "scope": "native_vertical_trial_only"
+  },
+  "state": "quarantined",
+  "quarantined": true,
+  "reason": "landing_not_confirmed",
+  "commandsSent": 13,
+  "correctionPulses": 6,
+  "maxHeightMeters": 2.8035579919815063,
+  "maxHorizontalDriftMeters": 0.0,
+  "initialCollisionTimestampNs": "1793208036755534336",
+  "initialSensorTimestampNs": "1793210076793054208",
+  "lastTelemetry": {
+    "sensorTimestampNs": "1793210107543710208",
+    "landed": false,
+    "position": {
+      "x": -4.5895575340182404e-08,
+      "y": -5.453824769574567e-08,
+      "z": 1.6127333641052246
+    },
+    "speed": 0.0,
+    "orientation": {
+      "w": 0.9063064455986023,
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.42262089252471924
+    },
+    "tiltDeg": 0.0,
+    "collisionTimestampNs": "1793210098945526784",
+    "hasCollided": false,
+    "apiControl": true,
+    "referencePosition": {
+      "x": -4.5895575340182404e-08,
+      "y": -5.453824769574567e-08,
+      "z": 1.6127333641052246
+    },
+    "positionSampleSkewSeconds": 0.016000000000076398,
+    "simulatorPaused": false,
+    "referenceSource": "simGetVehiclePose; simulation_only_not_hardware_localisation_truth"
+  },
+  "positionCrosscheck": {
+    "referencePosition": {
+      "x": -4.5895575340182404e-08,
+      "y": -5.453824769574567e-08,
+      "z": 1.6127333641052246
+    },
+    "xyDiscrepancyMeters": 0.0,
+    "zDiscrepancyMeters": 0.0,
+    "positionSampleSkewSeconds": 0.016000000000076398,
+    "scope": "simulation_reference_crosscheck_not_statistical_calibration"
+  },
+  "targetReached": true,
+  "stopConfirmed": true,
+  "landingCommandSent": true,
+  "apiReleaseConfirmed": false,
+  "guardStatus": {
+    "schemaVersion": "1.0",
+    "scope": "vertical_guard_advisory_only",
+    "binding": {
+      "executorInstance": "8634e99251ac41738fe0f206902fec6f",
+      "runId": "vertical-ffd41236e1564b81a1e2a46cf08ffc59",
+      "commandId": "command-fc765be5bca0476db6a31ff4fb3fec38",
+      "planSha256": "a0815feca91e2a3c562106157555aef30c377d89ed5689ea7973efc8e05ad246",
+      "sceneGeneration": {
+        "pid": 31748,
+        "creationTicks": "134376816291337592",
+        "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+      }
+    },
+    "state": "stop_requested",
+    "decision": "request_stop_and_hold",
+    "suggestedActions": [
+      "stop",
+      "hold"
+    ],
+    "reasons": [
+      "vertical_target_reached",
+      "motion_resumed_after_stop_confirmation"
+    ],
+    "stopRequestId": "vertical-stop-082873f45768490c8ee717f41aeedaa5",
+    "stopSent": false,
+    "stopReceiptId": null,
+    "stopConfirmed": false,
+    "releaseEligible": false,
+    "retainOwnership": true,
+    "heartbeatExpired": false,
+    "landingAllowed": true,
+    "landingProposed": false,
+    "motionReplayAllowed": false,
+    "missionSuccess": "unknown",
+    "executionEligible": false,
+    "controlApplied": false
+  },
+  "lastIntent": {
+    "action": "land",
+    "parameters": {},
+    "receiptId": "vertical-receipt-d63cc35b39db41f09fe984f3efdf1b39"
+  },
+  "updatedAt": "2026-10-28T17:55:16.241330+00:00",
+  "lastCorrectionAt": 3906.953,
+  "landingAttempts": 1,
+  "landingCollisionBaselineNs": "1793208036755534336",
+  "faultReason": "landing_not_confirmed",
+  "active": true,
+  "missionSuccess": "unknown",
+  "scope": "native_vertical_trial_only",
+  "motionReplayAllowed": false,
+  "flightControlApplied": true,
+  "controlApplied": true,
+  "result": {
+    "outcome": "unknown",
+    "targetReached": true,
+    "maxHeightMeters": 2.8035579919815063,
+    "maxHorizontalDriftMeters": 0.0,
+    "correctionPulses": 6
+  },
+  "correctionLimits": {
+    "nativeVerticalVelocityMetersPerSecond": -0.2,
+    "durationSeconds": 0.2,
+    "maxCommandedRiseMetersPerPulse": 0.04,
+    "maxPulses": 20,
+    "maxSeconds": 5,
+    "startingHeightMeters": [
+      2.0,
+      2.8
+    ],
+    "startingSpeedBelowMetersPerSecond": 0.15,
+    "subsequentPulseSpeedAtMostMetersPerSecond": 0.3,
+    "targetToleranceMeters": 0.2
+  }
+}

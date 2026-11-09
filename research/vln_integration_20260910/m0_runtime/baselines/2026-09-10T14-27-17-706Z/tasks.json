@@ -1,0 +1,190 @@
+{
+  "schemaVersion": "1.0",
+  "purpose": "M0 smoke plan; not a validated benchmark",
+  "tasks": [
+    {
+      "id": "poi-1-name",
+      "text": "前往中心喷泉草坪",
+      "target": "poi_central_fountain_lawn_01",
+      "category": "named_navigation",
+      "status": "not_run"
+    },
+    {
+      "id": "poi-1-visual",
+      "text": "观察中心喷泉草坪并拍照取证",
+      "target": "poi_central_fountain_lawn_01",
+      "category": "visual_evidence",
+      "expectedM0": "blocked",
+      "status": "not_run"
+    },
+    {
+      "id": "poi-1-relation",
+      "text": "前往中心喷泉草坪右侧的目标",
+      "target": null,
+      "category": "ambiguous_relation",
+      "expectedM0": "blocked",
+      "status": "not_run"
+    },
+    {
+      "id": "poi-2-name",
+      "text": "前往国际大厦楼顶",
+      "target": "poi_international_tower_roof_01",
+      "category": "named_navigation",
+      "status": "not_run"
+    },
+    {
+      "id": "poi-2-visual",
+      "text": "观察国际大厦楼顶并拍照取证",
+      "target": "poi_international_tower_roof_01",
+      "category": "visual_evidence",
+      "expectedM0": "blocked",
+      "status": "not_run"
+    },
+    {
+      "id": "poi-2-relation",
+      "text": "前往国际大厦楼顶右侧的目标",
+      "target": null,
+      "category": "ambiguous_relation",
+      "expectedM0": "blocked",
+      "status": "not_run"
+    },
+    {
+      "id": "poi-3-name",
+      "text": "前往金融中心外围",
+      "target": "poi_financial_center_perimeter_01",
+      "category": "named_navigation",
+      "status": "not_run"
+    },
+    {
+      "id": "poi-3-visual",
+      "text": "观察金融中心外围并拍照取证",
+      "target": "poi_financial_center_perimeter_01",
+      "category": "visual_evidence",
+      "expectedM0": "blocked",
+      "status": "not_run"
+    },
+    {
+      "id": "poi-3-relation",
+      "text": "前往金融中心外围右侧的目标",
+      "target": null,
+      "category": "ambiguous_relation",
+      "expectedM0": "blocked",
+      "status": "not_run"
+    },
+    {
+      "id": "poi-4-name",
+      "text": "前往施工路口",
+      "target": "poi_construction_intersection_01",
+      "category": "named_navigation",
+      "status": "not_run"
+    },
+    {
+      "id": "poi-4-visual",
+      "text": "观察施工路口并拍照取证",
+      "target": "poi_construction_intersection_01",
+      "category": "visual_evidence",
+      "expectedM0": "blocked",
+      "status": "not_run"
+    },
+    {
+      "id": "poi-4-relation",
+      "text": "前往施工路口右侧的目标",
+      "target": null,
+      "category": "ambiguous_relation",
+      "expectedM0": "blocked",
+      "status": "not_run"
+    },
+    {
+      "id": "poi-5-name",
+      "text": "前往新城社区",
+      "target": "poi_new_town_community_01",
+      "category": "named_navigation",
+      "status": "not_run"
+    },
+    {
+      "id": "poi-5-visual",
+      "text": "观察新城社区并拍照取证",
+      "target": "poi_new_town_community_01",
+      "category": "visual_evidence",
+      "expectedM0": "blocked",
+      "status": "not_run"
+    },
+    {
+      "id": "poi-5-relation",
+      "text": "前往新城社区右侧的目标",
+      "target": null,
+      "category": "ambiguous_relation",
+      "expectedM0": "blocked",
+      "status": "not_run"
+    },
+    {
+      "id": "poi-6-name",
+      "text": "前往楼顶太阳能板群",
+      "target": "poi_rooftop_solar_array_01",
+      "category": "named_navigation",
+      "status": "not_run"
+    },
+    {
+      "id": "poi-6-visual",
+      "text": "观察楼顶太阳能板群并拍照取证",
+      "target": "poi_rooftop_solar_array_01",
+      "category": "visual_evidence",
+      "expectedM0": "blocked",
+      "status": "not_run"
+    },
+    {
+      "id": "poi-6-relation",
+      "text": "前往楼顶太阳能板群右侧的目标",
+      "target": null,
+      "category": "ambiguous_relation",
+      "expectedM0": "blocked",
+      "status": "not_run"
+    },
+    {
+      "id": "poi-7-name",
+      "text": "前往任务调度中心塔",
+      "target": "poi_task_dispatch_center_tower_01",
+      "category": "named_navigation",
+      "status": "not_run"
+    },
+    {
+      "id": "poi-7-visual",
+      "text": "观察任务调度中心塔并拍照取证",
+      "target": "poi_task_dispatch_center_tower_01",
+      "category": "visual_evidence",
+      "expectedM0": "blocked",
+      "status": "not_run"
+    },
+    {
+      "id": "poi-7-relation",
+      "text": "前往任务调度中心塔右侧的目标",
+      "target": null,
+      "category": "ambiguous_relation",
+      "expectedM0": "blocked",
+      "status": "not_run"
+    },
+    {
+      "id": "poi-8-name",
+      "text": "前往西城十字路口",
+      "target": "poi_west_city_intersection_01",
+      "category": "named_navigation",
+      "status": "not_run"
+    },
+    {
+      "id": "poi-8-visual",
+      "text": "观察西城十字路口并拍照取证",
+      "target": "poi_west_city_intersection_01",
+      "category": "visual_evidence",
+      "expectedM0": "blocked",
+      "status": "not_run"
+    },
+    {
+      "id": "poi-8-relation",
+      "text": "前往西城十字路口右侧的目标",
+      "target": null,
+      "category": "ambiguous_relation",
+      "expectedM0": "blocked",
+      "status": "not_run"
+    }
+  ]
+}

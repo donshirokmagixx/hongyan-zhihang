@@ -1,0 +1,33 @@
+{
+  "recordedAt": "2026-11-06T03:54:21.083986+00:00",
+  "checks": [
+    {
+      "command": "npm run build",
+      "exitCode": 0,
+      "passed": true
+    },
+    {
+      "command": "npm run test:p0",
+      "exitCode": 0,
+      "passed": true,
+      "newTaskVerificationGroups": 10
+    },
+    {
+      "command": "npx eslint (five changed TS/TSX files)",
+      "exitCode": 0,
+      "passed": true
+    }
+  ],
+  "commandEvidence": "Commands executed in the current Codex turn; compact tool output retained in chat",
+  "passed": true,
+  "sourceSha256": {
+    "package.json": "421b9da6ae1bc8f5cf38f83d92509c80ee6c86570efbd7e9817d39e2f9de0836",
+    "src/types/taskVerification.ts": "1171fc961fc02dea9d043adb2d72b62c72e367bd3ad486df05898c3f5858dc15",
+    "src/services/taskVerification.ts": "8b44c55f0528cf5bf4e129dd2f413385ff6ae7c68cb9c4ae946857baf7e5380d",
+    "src/components/runtime/TaskEvidenceVerificationPanel.tsx": "9c4c5c454d96a8d55e27de88f8544802e89167b092a37489b3d79241e0064f8f",
+    "src/components/runtime/taskEvidenceVerification.css": "d6eaa1d7618b4d4242bee2971b94a40529bff1b2d05ce49d918791259866536b",
+    "src/components/runtime/RuntimeMissionReport.tsx": "03ba43003e8bbf7d5d4e2974605733231558ca497eca41b1c590ee16635377a6",
+    "src/components/runtime/ObservationTaskView.tsx": "9aaffdc713d847d9e5d2f24a5b679b2771cb2e67c39666b1e13d8d2ad39aaa3e",
+    "scripts/test-task-verification.mjs": "9ba594a0a5152fd7517bac895db0fbf3a45ce630d1c0240d9f6294d12774b384"
+  }
+}

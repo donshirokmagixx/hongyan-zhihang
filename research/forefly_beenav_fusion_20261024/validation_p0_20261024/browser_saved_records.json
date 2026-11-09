@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "scope": "saved records; no flight, model or capture requests",
+  "checks": [
+    "unconfirmed_result_preserved",
+    "real_640_image_available",
+    "source_bound_dino_overlay",
+    "observation_switch_clears_overlay",
+    "control_report_same_run",
+    "prefix_excludes_future_image",
+    "prefix_excludes_future_analysis",
+    "research_uses_shared_selection",
+    "refresh_revalidates_selection",
+    "diagnostic_not_inspection",
+    "legacy_hash_provenance",
+    "wrong_run_no_fallback",
+    "conflicting_url_stays_invalid",
+    "root_redirect_keeps_identity",
+    "research_mode_cannot_mount_legacy_control",
+    "read_only_navigation_zero_posts"
+  ],
+  "writes": []
+}

@@ -1,0 +1,71 @@
+{
+  "stage": "P1.12",
+  "date": "2026-10-31",
+  "state": "complete_p112_closeout",
+  "sourceVersion": "0.4.16",
+  "liveVersion": "0.4.16",
+  "liveTaskId": "observation-task-22ee3fd14ec7466e94cca9ce6ea63cdf",
+  "liveRunId": "vertical-ed66cab6882046958ca15cad6ab45c7a",
+  "noLandingTaskId": "observation-task-cb7485d1508543f5ab2e598cc605165c",
+  "expiredAdmissionTaskId": "observation-task-407be0a62bb7438eb52efe12ac8b3a47",
+  "completed": [
+    "Independent finite observation task contract and durable request identity",
+    "Exact native run acceptance callback before capture initialization",
+    "Read-only task reports and explicit end reconciliation",
+    "Fixed-route frontend task creation, shared selection, control and report views",
+    "Explicit native pre-dispatch refusal distinguished from ambiguous transport failure",
+    "Strict no-worker capture initialization recovery proof"
+  ],
+  "verification": {
+    "initialTaskCoreTests": "29 passed on Python 3.11 and 3.8 before the final zero-capture recovery addition",
+    "httpTests": "15 passed on Python 3.11 and 3.8 before the final zero-capture recovery addition",
+    "gateTests": "5 passed on Python 3.11 before the final zero-capture recovery addition",
+    "frontendBuild": "passed initial build",
+    "frontendTests": "passed; early null-run event fixture added afterwards and its 11 groups passed",
+    "fullRegression": "Historical 923 ordinary / 450 native checks from 2026-10-31; subsequent hotfix separately tested",
+    "nativeRegression": "450 tests passed in 84.336 seconds; native compile passed; original permission hashes unchanged",
+    "browser": "created no_landing blocked task and expired-admission task through real form; expired start rejected before native acceptance with no pending marker",
+    "liveTask": "2026-10-31 motion passed and RGBD captured; 2026-11-06 explicitly reconciled without replay",
+    "hotfix": "126 targeted cases passed in each interpreter; final additional gate suite 8 passed in each",
+    "closeout": "25 reconciliation, 33 preservation and 42 browser checks passed",
+    "currentTargeted": "127 relevant checks passed in each interpreter; first native loopback failure retained, same-source recheck passed",
+    "currentFrontend": "build and test:p0 passed on 2026-11-06"
+  },
+  "resume": [
+    "P1.12 closeout is complete; read docs/memory/NEXT_STEPS.md for the current mainline.",
+    "This task is reconciled: never resend its start or reuse its expired admission.",
+    "For new simulation work, use the desktop research launcher and verify fresh workspace/service/scene identities.",
+    "Follow the 2026-11-06 confirmed execution-verification/local-recovery direction; model/action/difficult-case choices remain subject to the pending interview."
+  ],
+  "firstLiveTaskId": "observation-task-a45f6977684a4952a21d2a4a0fe10d6d",
+  "firstLiveRunId": "vertical-0f42c14fe79b404597c7f9748b10b077",
+  "firstLiveResult": {
+    "motion": "interrupted_scene_ended",
+    "capture": "unconfirmed",
+    "semanticMission": "unknown",
+    "reason": "reviewed_source_expired",
+    "nativeGroundVerified": false,
+    "apiReleaseConfirmed": false
+  },
+  "hotfix": "Require at least 45 seconds source validity before capture-route acceptance; quarantined report projects blocked",
+  "liveMonitor": "Finished; do not resume or reuse the old process identity",
+  "liveValidationFolder": "immediate_0416",
+  "rejectedFreshTaskId": "observation-task-900f64e80b284bd7b4e55e26bc79eaee",
+  "previousResume_20261031": [
+    "Inspect the exact accepted task and run; do not replay any start or old one-shot validation script",
+    "Wait for functions cell 85 to return the read-only monitor process, then check its final result",
+    "Reconcile only after actual terminal flight and capture worker exit/accounting are confirmed",
+    "Finish browser desktop/narrow-screen review, source/preservation audit and final acceptance document",
+    "Preserve baseline and all earlier mission, capture and flight archives"
+  ],
+  "completedDateAsiaShanghai": "2026-11-06",
+  "closeoutEvidenceDirectory": "research/forefly_beenav_fusion_20261024/validation_p1_12_20261106",
+  "currentDeployment": {
+    "runtimeVersion": "0.4.16",
+    "mode": "record_viewing_only",
+    "executorRunning": false,
+    "sceneRunning": false,
+    "perceptionRunning": false
+  },
+  "historicalLiveMonitor_20261031": "node_repl immediateMonitor, PID38044, reads only"
+}

@@ -1,0 +1,7 @@
+{
+  "runId": "vertical-209d9549d0ac4963b2b7ffb6affbf8b2",
+  "state": "pending_fresh_ground_recovery",
+  "controlApplied": false,
+  "scope": "ground_stop_disarm_release_only",
+  "motionReplayAllowed": false
+}

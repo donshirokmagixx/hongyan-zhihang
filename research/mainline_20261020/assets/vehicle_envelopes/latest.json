@@ -1,0 +1,66 @@
+{
+  "id": "envelope-abc04294fc6845c187eeca57d257759c",
+  "recordedAt": "2026-10-31T04:08:57.877516+00:00",
+  "artifactSha256": "fb0f14d644949412985b385c4219e49cf10410bc0d67ca02ff88369d9c6d2fbe",
+  "scope": "vehicle_component_envelope_diagnostic_only",
+  "summary": {
+    "bindingState": "bound_diagnostic",
+    "physicalBounds": {
+      "aabbMeters": {
+        "min": [
+          -0.5026735687255859,
+          -0.5028471755981445,
+          -0.1916818618774414
+        ],
+        "max": [
+          0.5025000381469726,
+          0.5028471755981445,
+          0.12530989646911622
+        ]
+      },
+      "aabbCoverage": "fixed_body_attitude_with_continuous_rotor_sweep",
+      "fullYawRadiusMetersUpperBound": 0.6941626680458669,
+      "fullAttitudeSphereRadiusMeters": 0.7170407090636993,
+      "xyRadiusIsUpperBound": true
+    },
+    "collisionHullBounds": {
+      "aabbMeters": {
+        "min": [
+          -0.5026735687255859,
+          -0.5028471755981445,
+          -0.1916818618774414
+        ],
+        "max": [
+          0.5025000381469726,
+          0.5028471755981445,
+          0.12530989646911622
+        ]
+      },
+      "aabbCoverage": "fixed_body_attitude_with_continuous_rotor_sweep",
+      "fullYawRadiusMetersUpperBound": 0.613894877489921,
+      "fullAttitudeSphereRadiusMeters": 0.6148739257961294,
+      "xyRadiusIsUpperBound": true
+    },
+    "candidateProfile": {
+      "id": "city_simpleflight_envelope_candidate_v2",
+      "reviewState": "pending",
+      "bodyRadiusMeters": 0.75,
+      "sourceEnvelopeId": "envelope-abc04294fc6845c187eeca57d257759c",
+      "sourceScope": "body_and_four_rotors_asset_bounds_with_runtime_property_bindings",
+      "localisationMarginIncluded": false,
+      "safetyMarginIncluded": false,
+      "childCameraPrimitiveInventoryState": "disabled_debug_glyphs_only",
+      "physxShapesVerified": false,
+      "numericRoundingAllowanceMeters": 0.0001,
+      "executionEligible": false,
+      "acceptedAsCompletionEvidence": false
+    },
+    "legacyRadiusComparison": {
+      "radiusMeters": 0.5,
+      "collisionHullConflict": true,
+      "physicalReferenceConflict": true,
+      "comparisonScope": "conditional_model_bounds_only; does_not_identify_effective_runtime_collision"
+    }
+  },
+  "executionEligible": false
+}

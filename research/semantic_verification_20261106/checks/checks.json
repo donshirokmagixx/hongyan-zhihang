@@ -1,0 +1,28 @@
+{
+  "recordedAt": "2026-11-06T12:06:43.270372+00:00",
+  "checks": [
+    {
+      "name": "python311",
+      "interpreter": "C:\\Users\\35128\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+      "passed": true,
+      "exitCode": 0,
+      "testsRun": 34
+    },
+    {
+      "name": "native38",
+      "interpreter": "E:/anaconda/envs/airsim_drl/python.exe",
+      "passed": true,
+      "exitCode": 0,
+      "testsRun": 34
+    }
+  ],
+  "passed": true,
+  "sourceUnchanged": true,
+  "sourceSha256": {
+    "autms_runtime/semantic_dataset.py": "c3d9736242fe2c9bd6c72fac4e1347bf814cb935dd689d28594c8c202def07da",
+    "tests/test_semantic_dataset.py": "2ba399970b87c7ab7f93656df0168bbee1cc8ceeed2594908b2b10b3b5888eba",
+    "autms_runtime/dataset.py": "05720722a5404d5fb15d941666c50065dd727669de8d74dfc91e971891d6d6ae",
+    "tests/test_perception_geometry.py": "304e84d62975c467bb8635f982f599a5785234541456e1150f73aff13d51e17f"
+  },
+  "scope": "New offline protocol plus existing feature-export/geometry regression; synthetic and temporary stores only, no P2.0 stage replay"
+}

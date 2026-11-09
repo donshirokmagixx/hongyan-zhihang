@@ -1,0 +1,77 @@
+{
+  "passed": true,
+  "case": "normal",
+  "diagnostic": {
+    "id": "diagnostic-1819fab19c094cf3a98e9b5d6ff097e1",
+    "ownerInstance": "ea7345aafce7488e899e36431f0e1631",
+    "state": "passed",
+    "createdAt": "2026-10-23T13:25:26.169237+00:00",
+    "landingAllowed": true,
+    "missionSuccess": "unknown",
+    "scope": "in-place dynamics diagnostic; not an inspection mission",
+    "executorInstance": "98a9e4ed951549bea02d5115aa196334",
+    "reason": null,
+    "updatedAt": "2026-10-23T13:25:49.672199+00:00",
+    "origin": {
+      "x": -4.5895575340182404e-08,
+      "y": -5.4836270635405526e-08,
+      "z": 1.6127327680587769
+    },
+    "initialCollisionTimestampNs": "1792761577439477248",
+    "initialSensorTimestampNs": "1792761925575904000",
+    "startedMonotonicSeconds": 39858.109,
+    "maxHeight": 2.6352221965789795,
+    "maxHorizontalDrift": 0,
+    "groundSupport": {
+      "nativeLandedBeforeDisarm": false,
+      "returnedToOriginGround": true,
+      "stableSeconds": 1.0160000000032596,
+      "deltaHeight": 1.7881393432617188e-06,
+      "horizontalDrift": 0.0,
+      "telemetry": {
+        "sensorTimestampNs": "1792761948520393472",
+        "landed": false,
+        "position": {
+          "x": -4.5895575340182404e-08,
+          "y": -5.4836270635405526e-08,
+          "z": 1.6127309799194336
+        },
+        "speed": 0.0,
+        "tiltDeg": 0.0,
+        "collisionTimestampNs": "1792761947473371136",
+        "hasCollided": false,
+        "apiControl": true
+      }
+    },
+    "finishedAt": "2026-10-23T13:25:49.652442+00:00",
+    "finalTelemetry": {
+      "sensorTimestampNs": "1792761948799399424",
+      "landed": true,
+      "position": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.4836270635405526e-08,
+        "z": 1.6127309799194336
+      },
+      "speed": 0.0,
+      "tiltDeg": 0.0,
+      "collisionTimestampNs": "1792761947473371136",
+      "hasCollided": false,
+      "apiControl": false
+    }
+  },
+  "controlCommands": [
+    "enable",
+    "takeoff",
+    "climb",
+    "hover",
+    "land",
+    "disarm",
+    "release"
+  ],
+  "samples": 208,
+  "runtimeTerminatedForTest": false,
+  "poseClampUsed": false,
+  "inspectionSuccess": "unknown",
+  "eventFile": "E:\\AUTMS\\research\\mainline_20261020\\runtime_data\\diagnostics\\diagnostic-1819fab19c094cf3a98e9b5d6ff097e1\\events.jsonl",
+  "scope": "one local simulation diagnostic, not route navigation or inspection performance"
+}

@@ -1,0 +1,81 @@
+{
+  "runtime": {
+    "service": "autms-research-runtime",
+    "version": "0.4.13",
+    "schemaVersion": "2.0",
+    "observationSchemaVersion": "3.0",
+    "instanceId": "dcf5c20af59c4d108a0411f93e915421",
+    "pid": 39204,
+    "workspace": "E:\\AUTMS",
+    "activeMissionId": null,
+    "dataRoot": "E:\\AUTMS\\research\\mainline_20261020\\runtime_data",
+    "maintenance": false,
+    "activeCameraJobId": null,
+    "verticalPreflightPending": false,
+    "verticalTrialPending": false,
+    "captureRecoveryPending": [],
+    "surveyPending": [],
+    "capabilities": {
+      "capture": true,
+      "flight": false,
+      "inPlaceFlightDiagnostic": true,
+      "visualCompletion": false,
+      "foresightCheckpoint": false,
+      "pathCheck": true,
+      "geometrySurvey": true,
+      "groundCameraCollection": true,
+      "environmentEvidence": true,
+      "contactEvidence": true,
+      "verticalPreflight": true,
+      "baseAdmission": true,
+      "guardedVerticalTrial": true
+    }
+  },
+  "executor": {
+    "service": "autms-executor",
+    "version": "0.4.13",
+    "workspace": "E:\\AUTMS",
+    "pid": 39160,
+    "pythonVersion": "3.8.20",
+    "storageSqliteVersion": "3.51.0",
+    "instanceId": "f165c3990b4b4f20a41f49545faecefd",
+    "connected": true,
+    "quarantined": false,
+    "diagnosticId": null,
+    "phase": "idle",
+    "telemetry": {
+      "sensorTimestampNs": "1793211330111791104",
+      "landed": true,
+      "position": {
+        "x": -4.5895575340182404e-08,
+        "y": -5.453824769574567e-08,
+        "z": 1.6127333641052246
+      },
+      "speed": 0.0,
+      "orientation": {
+        "w": 0.9063064455986023,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.42262089252471924
+      },
+      "tiltDeg": 0.0,
+      "collisionTimestampNs": "1793210098945526784",
+      "hasCollided": false,
+      "apiControl": false
+    },
+    "activeCameraJobId": null,
+    "cameraJob": null,
+    "cameraQuarantined": false,
+    "cameraHeartbeatTtlSeconds": 3.0,
+    "verticalPreflightPending": false,
+    "collisionProbePending": false,
+    "verticalTrialPending": false,
+    "verticalTrialId": null,
+    "verticalTrialReconcilePending": false,
+    "verticalTrialReconcileError": null,
+    "heartbeatTtlSeconds": 3.0,
+    "controlScope": "in_place_diagnostic_only",
+    "generalFlightEnabled": false,
+    "available": true
+  }
+}

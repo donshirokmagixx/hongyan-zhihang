@@ -1,0 +1,48 @@
+{
+  "sceneProcessIdentity": {
+    "pid": 31748,
+    "creationTicks": "134376816291337592",
+    "executable": "E:\\AUTMS\\A_No_CNN 150K\\CityEnviron\\WindowsNoEditor\\CityEnviron\\Binaries\\Win64\\CityEnviron.exe"
+  },
+  "windowHandle": 1708006,
+  "windowTitle": "CityEnviron (64-bit Development PCD3D_SM5) ",
+  "windowClass": "UnrealWindow",
+  "windowRect": {
+    "left": 56,
+    "top": 79,
+    "right": 1392,
+    "bottom": 860,
+    "width": 1336,
+    "height": 781
+  },
+  "clientRect": {
+    "left": 0,
+    "top": 0,
+    "right": 1320,
+    "bottom": 742,
+    "width": 1320,
+    "height": 742
+  },
+  "normalRect": {
+    "left": 56,
+    "top": 79,
+    "right": 1392,
+    "bottom": 860,
+    "width": 1336,
+    "height": 781
+  },
+  "windowVisible": true,
+  "minimized": false,
+  "cloaked": false,
+  "ownerWindowHandle": 0,
+  "foregroundWindowHandle": 1708006,
+  "foregroundPid": 31748,
+  "foregroundIsScene": true,
+  "focusRequested": true,
+  "focusApiReturned": true,
+  "focusConfirmed": true,
+  "windowPresentationAttempted": true,
+  "flightControlApplied": false,
+  "simulatorRpcApplied": false,
+  "scope": "window_presentation_only"
+}

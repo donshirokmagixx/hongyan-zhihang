@@ -1,0 +1,48 @@
+{
+  "state": "interrupted_scene_ended",
+  "runId": "vertical-d0f051b491054bbca811d649417c37c4",
+  "alreadyRetired": false,
+  "proof": {
+    "schemaVersion": "1.0",
+    "scope": "closed_scene_retirement_only",
+    "runId": "vertical-d0f051b491054bbca811d649417c37c4",
+    "retirementId": "scene-retire-8c2fde15b23fc4343524980f77e849d5",
+    "recordedAt": "2026-10-29T12:37:13.708211+00:00",
+    "sceneGeneration": {
+      "pid": 37480,
+      "creationTicks": "134377504329533437",
+      "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+    },
+    "sceneAbsence": {
+      "oldGenerationAbsent": true,
+      "reason": "opened_process_exited",
+      "requestedGeneration": {
+        "pid": 37480,
+        "creationTicks": "134377504329533437",
+        "executable": "e:/autms/a_no_cnn 150k/cityenviron/windowsnoeditor/cityenviron/binaries/win64/cityenviron.exe"
+      },
+      "observedProcess": null
+    },
+    "rpcReservation": {
+      "host": "127.0.0.1",
+      "port": 41451,
+      "exclusiveBindHeld": true
+    },
+    "sourceSha256": {
+      "state_before.json": "8c2fde15b23fc4343524980f77e849d577f5acfae1c38dce7134954d1577c647",
+      "marker_before.json": "8c2fde15b23fc4343524980f77e849d577f5acfae1c38dce7134954d1577c647",
+      "events_before.jsonl": "12559c9f60b317adad2a9cce955d9787e2b81e24b22bba70f2a5c76f3f6a6bc0"
+    },
+    "originalReason": "checkpoint_drift_after_stop",
+    "nativeGroundVerified": false,
+    "apiReleaseConfirmed": false,
+    "missionSuccess": "unknown",
+    "controlApplied": false,
+    "flightControlApplied": false,
+    "motionReplayAllowed": false
+  },
+  "proofSha256": "680b88bf1c9ead187670c305f74e9f36e021df8be5c07b44ead15c23548d43d1",
+  "nativeGroundVerified": false,
+  "apiReleaseConfirmed": false,
+  "controlApplied": false
+}

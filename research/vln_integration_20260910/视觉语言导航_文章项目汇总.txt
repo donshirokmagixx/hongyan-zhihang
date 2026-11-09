@@ -1,0 +1,412 @@
+「视觉语言导航」公众号
+无人机 · AI · 强化学习 · 导航 主题文章汇总
+项目总结 · 来源特点 · 研究对象 · 论文/项目出处与链接
+来源账号：视觉语言导航（湖南 长沙）
+投稿邮箱：xml.nudt@gmail.com
+整理日期：2026-09-09
+
+目录
+
+
+
+一、整理说明与筛选标准
+本文档针对微信公众号「视觉语言导航」（定位：具身导航前沿分享、技术梳理与经典论文解读，投稿邮箱 xml.nudt@gmail.com，98 篇原创内容）中与无人机、AI、强化学习、导航相关的文章进行搜集与汇总。
+筛选标准：
+主题至少命中「无人机 / AI / 强化学习 / 导航」四个关键词之一（多数文章同时命中多个）；
+覆盖具身导航领域的原创论文解读、综述、项目与数据集介绍；
+优先收录含明确论文出处、项目主页、代码仓库与数据集信息的条目。
+统计概览：
+共收录文章 12 篇；
+关键词分布：无人机 8 篇，AI 12 篇，强化学习 6 篇，导航 12 篇；
+其中以「无人机 + 视觉语言导航（UAV-VLN）」为核心的研究/项目占比最高，反映该账号的核心方向。
+
+二、文章项目总览表
+下表按序号列出所有文章的核心信息，便于快速定位。点击「公众号文章链接」可跳转原文。
+#
+文章标题
+来源/单位
+命中关键词
+研究对象
+论文 / 项目出处链接
+1
+让无人机「自主修正」飞行失误！RecoverFly：故障感知 RL 框架刷新空中视觉导航 SOTA
+吉林大学、清华大学、北京航空航天大学、中关村实验室
+无人机、AI、强化学习、导航
+端到端无人机视觉语言导航（UAV-VLN）自主飞行纠错，针对飞行偏离、碰撞、迷路等故障场景。
+📄 论文
+
+🔗 原文
+2
+CVPR-2026｜密集城市无人机定位不再迷路！LoD-Loc v3：实例轮廓对齐实现跨场景通用航拍精准定位
+国防科技大学、西北工业大学（SAW Lab）
+无人机、AI、导航
+密集城市环境下的无人机视觉定位（航拍图像 → 4-DoF 绝对位姿求解）。
+📄 论文
+💻 代码
+🔗 原文
+3
+无人机室内找物不再难！AION：基于双策略强化学习的室内空中目标物体导航
+新加坡国立大学电气与计算机工程系
+无人机、AI、强化学习、导航
+无外部定位、无全局地图的室内空中 3D 零样本目标物体导航（ObjectNav）。
+📄 论文
+
+🔗 原文
+4
+高低空无人机组队搜目标！CoNav-UAV：用 Stackelberg 博弈实现纯机载视觉自主航拍导航
+上海交通大学、中国人民大学、上海人工智能创新研究院
+无人机、AI、导航
+高低空双无人机协同目标搜索航拍导航（全局勘探 + 低空无碰撞抵近）。
+📄 论文
+
+🔗 原文
+5
+碾压所有基线模型！VLFly：仅用单目 RGB 的无人机 VLN 框架，零微调泛化室内外场景
+南洋理工大学（NTU）机械与航空航天工程学院
+无人机、AI、导航
+仅用机载单目 RGB 的无人机视觉语言导航（开放词汇目标理解 + 连续控制）。
+📄 论文
+💻 代码
+🔗 原文
+6
+综述解读｜军科院综述，让无人机「听懂人话」飞行：空中视觉语言导航研究综述、进展与挑战
+军事科学院国防科技创新研究院、中国科学院空天信息创新研究院
+无人机、AI、导航
+系统梳理空中视觉语言导航（Aerial VLN）整个领域。
+📄 论文
+
+🔗 原文
+7
+中科院空天院无人机视觉语言导航新基准！AeroVerse：航空航天具身世界模型测试基准
+中国科学院空天信息创新研究院、中国科学院大学
+无人机、AI、导航
+航空航天具身智能体（UAV）的模拟、预训练、微调、评估全链路基准。
+📄 论文
+
+🔗 原文
+8
+脑启社区｜中科大自适应推理具身导航框架 AdaNav：基于不确定性驱动自适应推理的视觉语言导航
+中国科学技术大学、微软研究院、南京大学、中南大学、浙江大学、清华大学人工智能产业研究院
+AI、强化学习、导航
+通用视觉语言导航（VLN）智能体的自适应推理与高效决策。
+📄 论文
+💻 代码
+🔗 原文
+9
+解锁机器人全场景自主导航！PROSPECT：语义-空间融合与隐预测表征的统一流式 VLN 框架
+上海交通大学、清华大学、阿德莱德大学、武汉大学、香港科技大学（广州）、北京交通大学等
+AI、强化学习、导航
+通用流式视觉语言导航（VLN-CE）及真机机器人连续导航。
+📄 论文
+
+🔗 原文
+10
+让机器人听懂「言外之意」！中科院 ReasonWalker：攻克隐式指令下迭代导航难题（IEEE Trans. Cybernetics 2026）
+中国科学院沈阳自动化研究所、中国科学院大学、穆罕默德·本·扎耶德人工智能大学、哈工大（深圳）、朴茨茅斯大学等
+AI、强化学习、导航
+家庭服务机器人在固定场景反复导航、理解隐式/抽象指令的推理迭代导航。
+📄 论文
+💻 代码
+🔗 原文
+11
+Arxiv 速递｜南航提出 HTNav：融合模仿学习与强化学习的城市无人机视觉语言导航框架
+南京航空航天大学、脑机智能技术教育部重点实验室
+无人机、AI、强化学习、导航
+城市场景无人机视觉-语言导航（Aerial VLN），泛化、长距离规划与空间理解。
+📄 论文
+
+🔗 原文
+12
+东南大学视觉语言导航最新综述！大模型如何破解「听懂+导航」双重难题
+东南大学仪器科学与工程学院、中英智能移动联合研究中心、综合 PNT 网络与装备技术国家重点实验室
+AI、导航
+大语言模型增强的视觉语言导航（LLM-based VLN）系统性综述。
+📄 论文
+
+🔗 原文
+
+三、文章项目逐篇详解
+1. 让无人机「自主修正」飞行失误！RecoverFly：故障感知 RL 框架刷新空中视觉导航 SOTA
+① 来源特点
+视觉语言导航（公众号原创解读）
+作者：Boxiong Wang, Hui Kang, Geng Sun, Jiahui Li, Chao Yu, Daxin Tian
+单位：吉林大学、清华大学、北京航空航天大学、中关村实验室
+命中关键词：无人机、AI、强化学习、导航
+② 研究对象
+端到端无人机视觉语言导航（UAV-VLN）自主飞行纠错，针对飞行偏离、碰撞、迷路等故障场景。
+③ 项目/方法总结
+提出 RecoverFly 一体化后训练框架：Token 级 PPO 强化学习、动态故障回放池、两阶段长尾场景课程 + KL 正则约束。仅用原训练集 30% 交互数据，在 TravelUAV 的见过地图/未见地图/未见物体三大场景刷新导航 SOTA，成功率较 AerialVLA 基线提升 3.12~8.37 个百分点。
+④ 论文与项目出处链接
+论文标题：RecoverFly: A Failure-Aware Reinforcement Learning Post-Training Framework for Aerial Vision-Language Navigation
+论文链接：https://arxiv.org/abs/2608.09467v1
+公众号原文：http://mp.weixin.qq.com/s?__biz=MzkwMTgxNjk5OA==&mid=2247518238&idx=1&sn=57c17fb1f7d1064820d1e8d5116ab8d9
+数据集/基准：TravelUAV 基准（7922 条训练轨迹）
+⑤ 备注
+无需额外标注、不改视觉语言骨干，仅微调 LoRA 适配器即可完成后训练，面向城市巡检、应急搜救、空地目标追踪。
+
+2. CVPR-2026｜密集城市无人机定位不再迷路！LoD-Loc v3：实例轮廓对齐实现跨场景通用航拍精准定位
+① 来源特点
+视觉语言导航（公众号原创解读）
+作者：Shuaibang Peng, Juelin Zhu, Xia Li, Kun Yang, Maojun Zhang, Yu Liu, Shen Yan
+单位：国防科技大学、西北工业大学（SAW Lab）
+命中关键词：无人机、AI、导航
+② 研究对象
+密集城市环境下的无人机视觉定位（航拍图像 → 4-DoF 绝对位姿求解）。
+③ 项目/方法总结
+提出 LoD-Loc v3：构建最大规模航拍实例分割合成数据集 InsLoD-Loc（10 万+标注图像，6 国 40 个飞行区域），将语义轮廓对齐升级为实例轮廓对齐，破解密集建筑定位歧义。在公开基准 + 自建 Tokyo-LoDv3 密集集上，(2m,2°) 精度提升约 2000%，零样本跨域达 SOTA。
+④ 论文与项目出处链接
+论文标题：LoD-Loc v3: Generalized Aerial Localization in Dense Cities using Instance Silhouette Alignment
+论文链接：https://arxiv.org/abs/2603.19609
+公众号原文：http://mp.weixin.qq.com/s?__biz=MzkwMTgxNjk5OA==&mid=2247512277&idx=1&sn=351ff47091c35a9e492a0c7017c773da
+代码仓库：https://github.com/nudt-sawlab/LoD-Loc-v3
+项目主页：https://nudt-sawlab.github.io/LoD-Locv3/
+数据集/基准：InsLoD-Loc（UE5+Cesium+AirSim 合成）、UAVD4L-LoDv2、Swiss-EPFLv2、Tokyo-LoDv3
+⑤ 备注
+投稿邮箱所属团队（nudt）相关成果；定位精度依赖实例分割，极端天气下分割失效会影响精度。
+
+3. 无人机室内找物不再难！AION：基于双策略强化学习的室内空中目标物体导航
+① 来源特点
+视觉语言导航（公众号原创解读）
+作者：Zichen Yan, Yuchen Hou, Shenao Wang, Yichao Gao, Rui Huang, Lin Zhao
+单位：新加坡国立大学电气与计算机工程系
+命中关键词：无人机、AI、强化学习、导航
+② 研究对象
+无外部定位、无全局地图的室内空中 3D 零样本目标物体导航（ObjectNav）。
+③ 项目/方法总结
+提出 AION 双策略强化学习框架：寻的策略（AION-g，A3C）+ 探索策略（AION-e，A3C），融合 CLIP、DINOv2、YOLO 多模态特征与深度空间感知。在 AI2-THOR、ProcTHOR 训练，IsaacSim + Pegasus + PX4/ROS2 真机动力学验证，零样本未见物体 SR 达 87~95%，碰撞率极低。
+④ 论文与项目出处链接
+论文标题：AION: Aerial Indoor Object-Goal Navigation Using Dual-Policy Reinforcement Learning
+论文链接：https://arxiv.org/pdf/2601.15614
+公众号原文：http://mp.weixin.qq.com/s?__biz=MzkwMTgxNjk5OA==&mid=2247505105&idx=1&sn=e74132a901de8a7f9616466b5dd9936e
+数据集/基准：AI2-THOR、ProcTHOR、IsaacSim（OmniGibson 真实室内场景）
+⑤ 备注
+将地面 ObjectNav 拓展至空中 3D，首次系统解决室内无人机零样本找物与安全避障。
+
+4. 高低空无人机组队搜目标！CoNav-UAV：用 Stackelberg 博弈实现纯机载视觉自主航拍导航
+① 来源特点
+视觉语言导航（公众号原创解读，转载于「无人机」）
+作者：Junru Song, Wenhao Zhang, Yang Yang, Xuekai Qiu, Feifei Wang, Weien Zhou, Tingsong Jiang, Ying Wen, Yang Li, Wen Yao
+单位：上海交通大学、中国人民大学、上海人工智能创新研究院
+命中关键词：无人机、AI、导航
+② 研究对象
+高低空双无人机协同目标搜索航拍导航（全局勘探 + 低空无碰撞抵近）。
+③ 项目/方法总结
+首次将高低空双无人机协同建模为主从 Stackelberg 博弈，提出 CoNav-UAV + 迭代 Stackelberg 学习（ISL）：高空冻结 VLM 记忆增强无梯度学习，低空 VLA 经 DAgger 专家蒸馏。仅用机载 RGB + 自然语言指令，摆脱外部特权信息，导航成功率最高提升 30.8%。
+④ 论文与项目出处链接
+论文标题：CoNav-UAV: Cooperative Dual-Altitude Aerial Navigation via Stackelberg Learning
+论文链接：https://arxiv.org/abs/2608.01802v1
+公众号原文：http://mp.weixin.qq.com/s?__biz=MzkyNjcwNzk3Mw==&mid=2247669687&idx=3&sn=115af2d258e25933abea137c9ebd5834
+数据集/基准：AerialVLN 高保真城市场景
+⑤ 备注
+面向灾害搜救、城市巡检、安防巡逻；多机协同博弈论框架。
+
+5. 碾压所有基线模型！VLFly：仅用单目 RGB 的无人机 VLN 框架，零微调泛化室内外场景
+① 来源特点
+视觉语言导航（公众号转载解读，原作南洋理工大学）
+作者：Yuhang Zhang, Haosheng Yu, Jiaping Xiao, Mir Feroskhan
+单位：南洋理工大学（NTU）机械与航空航天工程学院
+命中关键词：无人机、AI、导航
+② 研究对象
+仅用机载单目 RGB 的无人机视觉语言导航（开放词汇目标理解 + 连续控制）。
+③ 项目/方法总结
+提出 VLFly：LLM 指令编码 → VLM（CLIP）目标检索 → 航点规划 + PID 连续控制，输出线速度/角速度指令，无需 GPS、深度、动作模板。直接指令成功率 83%、间接指令 70%，无需场景微调，仿真与真实（Tello Edu）均优于基线。
+④ 论文与项目出处链接
+论文标题：Grounded Vision-Language Navigation for UAVs with Open-Vocabulary Goal Understanding
+论文链接：https://arxiv.org/pdf/2506.10756
+公众号原文：http://mp.weixin.qq.com/s?__biz=MzU1MjY4MTA1MQ==&mid=2247738930&idx=1&sn=77551259fd6d797c5aebd32da4448a0d
+代码仓库：https://github.com/zzzzzyh111/Vision-Language-Fly
+项目主页：https://zzzzzyh111.github.io/VLFly/
+数据集/基准：自定义仿真环境（箱子/家具/障碍）+ 真实室内外
+⑤ 备注
+将 VLN 从离散动作拓展到无人机连续控制，无外部定位/测距传感器。
+
+6. 综述解读｜军科院综述，让无人机「听懂人话」飞行：空中视觉语言导航研究综述、进展与挑战
+① 来源特点
+视觉语言导航（公众号转载解读，原综述）
+作者：Xingyu Xia, Lekai Zhou, Yujie Tang, Xiaozhou Zhu, Hai Zhu, Wen Yao
+单位：军事科学院国防科技创新研究院、中国科学院空天信息创新研究院
+命中关键词：无人机、AI、导航
+② 研究对象
+系统梳理空中视觉语言导航（Aerial VLN）整个领域。
+③ 项目/方法总结
+形式化定义 Aerial VLN，区分单指令（AVIN）与对话式（AVDN）范式，将方法分为五大类（Seq2Seq/注意力、端到端 LLM/VLM、分层、多智能体、对话式），在 AerialVLN-S、AVDN、OpenUAV、CityNav 四个基准对比，提出长时程、视角鲁棒、6-DoF 控制、机载部署、集群导航等七大开放问题。
+④ 论文与项目出处链接
+论文标题：Vision-Language Navigation for Aerial Robots: Towards the Era of Large Language Models
+论文链接：https://arxiv.org/abs/2604.07705
+公众号原文：http://mp.weixin.qq.com/s?__biz=MzYzMjM4MTM1MQ==&mid=2247485981&idx=1&sn=f8d710f5c1fbda5a3c865d13153ea9ea
+数据集/基准：AerialVLN-S、AVDN、OpenUAV、CityNav
+⑤ 备注
+领域权威综述，极佳的入门与研究路线图参考。
+
+7. 中科院空天院无人机视觉语言导航新基准！AeroVerse：航空航天具身世界模型测试基准
+① 来源特点
+视觉语言导航（公众号转载首发，作者 Fanglong Yao）
+作者：Fanglong Yao, Yuanchang Yue, Youzhi Liu, Xian Sun, Kun Fu
+单位：中国科学院空天信息创新研究院、中国科学院大学
+命中关键词：无人机、AI、导航
+② 研究对象
+航空航天具身智能体（UAV）的模拟、预训练、微调、评估全链路基准。
+③ 项目/方法总结
+构建 AeroVerse 套件：真实图像-文本预训练集 AerialAgent-Ego10k（10,000 张城市场景）、虚拟对齐集 CyberAgent-Ego500k（50 万帧），定义场景感知/空间推理/导航探索/任务规划/运动决策 5 大下游任务及 SkyAgent 系列指令集，配套基于 GPT-4 的 SkyAgent-Eval 自动评估与 AeroSimulator（UE4+AirSim）。
+④ 论文与项目出处链接
+论文标题：AeroVerse: UAV-Agent Benchmark Suite for Simulating, Pre-training, Finetuning, and Evaluating Aerospace Embodied World Models
+论文链接：https://arxiv.org/pdf/2408.15511
+公众号原文：http://mp.weixin.qq.com/s?__biz=MzkyMTc1NTI3Ng==&mid=2247486780&idx=2&sn=668a16a30c78d5ce174599104a74cf4d
+数据集/基准：AerialAgent-Ego10k、CyberAgent-Ego500k、SkyAgent-Scene/Reason/Nav/Plan/Act 3k
+⑤ 备注
+投稿邮箱 xml.nudt@gmail.com 关联账号（nudt）对应领域的重要数据集基准。
+
+8. 脑启社区｜中科大自适应推理具身导航框架 AdaNav：基于不确定性驱动自适应推理的视觉语言导航
+① 来源特点
+视觉语言导航（公众号文章，脑启社区转载）
+作者：Xin Ding, Jianyu Wei, Yifan Yang, Shiqi Jiang, Qianxi Zhang, Hao Wu, Fucheng Jia, Liang Mi, Yuxuan Yan, Weijun Wang, Yunxin Liu, Zhibo Chen, Ting Cao
+单位：中国科学技术大学、微软研究院、南京大学、中南大学、浙江大学、清华大学人工智能产业研究院
+命中关键词：AI、强化学习、导航
+② 研究对象
+通用视觉语言导航（VLN）智能体的自适应推理与高效决策。
+③ 项目/方法总结
+提出 AdaNav：不确定性自适应推理块（UAR Block）+ 启发式到强化学习（Heuristic-to-RL）训练机制，按需动态触发推理，解决固定步长推理导致的性能次优与计算开销。仅用 6K 训练样本，在 R2R val-unseen 成功率提升 20%、RxR-CE 提升 11.7%、真实世界提升 11.4%，超过百万级数据闭源模型。
+④ 论文与项目出处链接
+论文标题：AdaNav: Adaptive Reasoning with Uncertainty for Vision-Language Navigation
+论文链接：https://arxiv.org/pdf/2509.24387v1
+公众号原文：https://nanhubrain.csdn.net/6a1d40ec10ee7a33f276cb6b.html
+代码仓库：https://github.com/xinding-sys/AdaNav
+数据集/基准：R2R、RxR、真实世界场景
+⑤ 备注
+强化学习 + 大模型推理结合，难度感知、模式自适应的导航推理。
+
+9. 解锁机器人全场景自主导航！PROSPECT：语义-空间融合与隐预测表征的统一流式 VLN 框架
+① 来源特点
+视觉语言导航（公众号原创解读）
+作者：Zehua Fan, Wenqi Lyu, Wenxuan Song, Linge Zhao, Yifei Yang, Xi Wang, Junjie He, Lida Huang, Haiyan Liu, Bingchuan Sun, Guangjun Bao, Xuanyao Mao, Liang Xu, Yan Wang, Feng Gao
+单位：上海交通大学、清华大学、阿德莱德大学、武汉大学、香港科技大学（广州）、北京交通大学等
+命中关键词：AI、强化学习、导航
+② 研究对象
+通用流式视觉语言导航（VLN-CE）及真机机器人连续导航。
+③ 项目/方法总结
+提出 PROSPECT：SigLIP 2D 语义 + CUT3R 绝对尺度 3D 空间融合，流式查询 Token + 隐表征预测学习（训练建模环境动态、推理零额外开销），部署于 ARX-Lift2 机器人达 4Hz 实时控制，在室内外、昼夜、长时序场景鲁棒性全面优于 NaVid、StreamVLN。
+④ 论文与项目出处链接
+论文标题：PROSPECT: Unified Streaming Vision-Language Navigation via Semantic–Spatial Fusion and Latent Predictive Representation
+论文链接：https://arxiv.org/abs/2603.03739
+公众号原文：http://mp.weixin.qq.com/s?__biz=MzkwMTgxNjk5OA==&mid=2247513189&idx=1&sn=0bcb090fb6c5271d47d9e7db906d5bbf
+数据集/基准：R2R、RxR、R2R-EnvDrop、ScaleVLN（约 140 万样本）
+⑤ 备注
+以单目 RGB 实现真机全场景导航，隐式世界模型思路。
+
+10. 让机器人听懂「言外之意」！中科院 ReasonWalker：攻克隐式指令下迭代导航难题（IEEE Trans. Cybernetics 2026）
+① 来源特点
+视觉语言导航（公众号原创解读）
+作者：Xudong Wang, Baichen Liu, Jiahua Dong, Xi'ai Chen, Yandong Tang, Honghai Liu, Lianqing Liu, Zhi Han
+单位：中国科学院沈阳自动化研究所、中国科学院大学、穆罕默德·本·扎耶德人工智能大学、哈工大（深圳）、朴茨茅斯大学等
+命中关键词：AI、强化学习、导航
+② 研究对象
+家庭服务机器人在固定场景反复导航、理解隐式/抽象指令的推理迭代导航。
+③ 项目/方法总结
+提出推理迭代导航新任务，ReasonWalker 智能体 = 场景语义建图（SSMM）+ 推理导航动作（RNAM，Qwen2-7B）。分层两阶段训练：模仿学习（DAgger）掌握移动避障 + 强化学习学会解读隐式指令，构建 Implicit-IR2R-CE 数据集（159,852 条隐式指令），显式/隐式指令均达 SOTA。
+④ 论文与项目出处链接
+论文标题：ReasonWalker: Reasoning Iterative Vision-and-Language Navigation With Implicit Instructions
+论文链接：https://ieeexplore.ieee.org/document/11655574
+公众号原文：http://mp.weixin.qq.com/s?__biz=MzkwMTgxNjk5OA==&mid=2247519526&idx=1&sn=2b95c895652a6b9e8974665f5d32436c
+代码仓库：https://github.com/WangXudongSIA/ReasonWalker
+项目主页：https://wangxudongsia.github.io/ReasonWalker-Web/
+数据集/基准：Implicit-IR2R-CE（159,852 条隐式指令）
+⑤ 备注
+大模型 + 强化学习 + 场景语义地图，服务机器人自然语言导航新范式。
+
+11. Arxiv 速递｜南航提出 HTNav：融合模仿学习与强化学习的城市无人机视觉语言导航框架
+① 来源特点
+视觉语言导航（公众号转载，原作「具身智能导航」）
+作者：Chengjie Fan, Cong Pan, Zijian Liu, Ningzhong Liu, Jie Qin
+单位：南京航空航天大学、脑机智能技术教育部重点实验室
+命中关键词：无人机、AI、强化学习、导航
+② 研究对象
+城市场景无人机视觉-语言导航（Aerial VLN），泛化、长距离规划与空间理解。
+③ 项目/方法总结
+提出 HTNav：混合模仿学习（IL）+ 强化学习（PPO）训练、MacroPlanner 宏观规划 + MicroActor 微观执行分层决策、残差网络 + SCConv 地图表示学习，并人工修正 CityNav 约 800 处标注。在 CityNav 基准全面领先。
+④ 论文与项目出处链接
+论文标题：HTNav: A Hybrid Navigation Framework with Tiered Structure for Urban Aerial Vision-and-Language Navigation
+论文链接：https://arxiv.org/abs/2604.08883
+公众号原文：http://mp.weixin.qq.com/s?__biz=MzYzMjM4MTM1MQ==&mid=2247485778&idx=1&sn=e41b1cc9087a1be645fd672cfe56f3fc
+数据集/基准：CityNav（含修正版）
+⑤ 备注
+IL + RL 混合训练是城市级 Aerial VLN 的代表性方案。
+
+12. 东南大学视觉语言导航最新综述！大模型如何破解「听懂+导航」双重难题
+① 来源特点
+视觉语言导航（公众号首发，转载于「智驾机器人技术前线」）
+作者：Zecheng Li, Xiaolin Meng, Xu He, Youdong Zhang, Wenxuan Yin
+单位：东南大学仪器科学与工程学院、中英智能移动联合研究中心、综合 PNT 网络与装备技术国家重点实验室
+命中关键词：AI、导航
+② 研究对象
+大语言模型增强的视觉语言导航（LLM-based VLN）系统性综述。
+③ 项目/方法总结
+首次从指令理解、环境感知、高层规划、低层控制四大组件系统梳理 LLM 赋能 VLN，构建「语义-认知-控制」技术体系；专门梳理边缘部署与工程化落地，总结数据集/仿真/评测协议，并剖析能力层与生态层挑战。
+④ 论文与项目出处链接
+论文标题：Large-Scale Model-Enhanced Vision-Language Navigation: Recent Advances, Practical Applications, and Future Challenges
+论文链接：https://www.preprints.org/frontend/manuscript/88e1f7155894cf44dbc989bed6a1b455/download_pub
+公众号原文：http://mp.weixin.qq.com/s?__biz=MzkwOTQ0ODY1Nw==&mid=2247508271&idx=1&sn=76452612fa59b86ffb144367cde2cc48
+⑤ 备注
+VLN 与大模型结合的方向性综述，涵盖 NavGPT、MapGPT、VLFly、NaviLLM、NaviD 等前沿方法。
+
+
+四、来源特点总结
+4.1 账号定位与内容取向
+专注「具身导航（Embodied Navigation）」前沿，98 篇原创，技术梳理 + 论文解读并重；
+投稿邮箱为 xml.nudt@gmail.com（nudt = 国防科技大学），大量收录国防科大、中科院、军科院、上海交大等团队的具身导航成果，偏重无人机与空中 VLN；
+内容形态以「导读 + 研究背景 + 核心贡献 + 方法 + 实验 + 总结」为主，可读性强，兼顾专业深度与科普；
+高频主题：UAV-VLN、视觉定位、强化学习、大模型（LLM/VLM）驱动的导航、真实机器人/无人机部署。
+4.2 研究脉络共性
+从传统 SLAM/Seq2Seq 走向 LLM/VLM/VLA 驱动的端到端或分层架构；
+强化学习（PPO、A3C、DAgger + RL）广泛用于提升泛化、纠错与安全；
+仿真（AirSim/UE、IsaacSim、AI2-THOR、CityNav、TravelUAV）+ 真机/真动力学验证成为标配；
+重视 Sim2Real、边缘/机载部署、零样本泛化、长时程与多机协同。
+4.3 四类关键词覆盖情况
+无人机：收录 AION、CoNav-UAV、VLFly、LoD-Loc v3、RecoverFly、HTNav、AeroVerse、Aerial VLN 综述；
+AI（大模型/VLM）：收录 PROSPECT、ReasonWalker、AdaNav、VLFly、NavGPT/MapGPT 系列、东南大学综述；
+强化学习：收录 RecoverFly、AION、AdaNav、ReasonWalker、HTNav、PROSPECT；
+导航（VLN/定位）：收录 全部条目；含室内 ObjectNav、城市 Aerial VLN、视觉定位、流式 VLN、迭代导航；
+五、论文与项目链接汇总
+1. RecoverFly: A Failure-Aware Reinforcement Learning Post-Training Framework for Aerial Vision-Language Navigation
+论文：https://arxiv.org/abs/2608.09467v1
+原文：http://mp.weixin.qq.com/s?__biz=MzkwMTgxNjk5OA==&mid=2247518238&idx=1&sn=57c17fb1f7d1064820d1e8d5116ab8d9
+2. LoD-Loc v3: Generalized Aerial Localization in Dense Cities using Instance Silhouette Alignment
+论文：https://arxiv.org/abs/2603.19609
+原文：http://mp.weixin.qq.com/s?__biz=MzkwMTgxNjk5OA==&mid=2247512277&idx=1&sn=351ff47091c35a9e492a0c7017c773da
+代码：https://github.com/nudt-sawlab/LoD-Loc-v3
+项目主页：https://nudt-sawlab.github.io/LoD-Locv3/
+3. AION: Aerial Indoor Object-Goal Navigation Using Dual-Policy Reinforcement Learning
+论文：https://arxiv.org/pdf/2601.15614
+原文：http://mp.weixin.qq.com/s?__biz=MzkwMTgxNjk5OA==&mid=2247505105&idx=1&sn=e74132a901de8a7f9616466b5dd9936e
+4. CoNav-UAV: Cooperative Dual-Altitude Aerial Navigation via Stackelberg Learning
+论文：https://arxiv.org/abs/2608.01802v1
+原文：http://mp.weixin.qq.com/s?__biz=MzkyNjcwNzk3Mw==&mid=2247669687&idx=3&sn=115af2d258e25933abea137c9ebd5834
+5. Grounded Vision-Language Navigation for UAVs with Open-Vocabulary Goal Understanding
+论文：https://arxiv.org/pdf/2506.10756
+原文：http://mp.weixin.qq.com/s?__biz=MzU1MjY4MTA1MQ==&mid=2247738930&idx=1&sn=77551259fd6d797c5aebd32da4448a0d
+代码：https://github.com/zzzzzyh111/Vision-Language-Fly
+项目主页：https://zzzzzyh111.github.io/VLFly/
+6. Vision-Language Navigation for Aerial Robots: Towards the Era of Large Language Models
+论文：https://arxiv.org/abs/2604.07705
+原文：http://mp.weixin.qq.com/s?__biz=MzYzMjM4MTM1MQ==&mid=2247485981&idx=1&sn=f8d710f5c1fbda5a3c865d13153ea9ea
+7. AeroVerse: UAV-Agent Benchmark Suite for Simulating, Pre-training, Finetuning, and Evaluating Aerospace Embodied World Models
+论文：https://arxiv.org/pdf/2408.15511
+原文：http://mp.weixin.qq.com/s?__biz=MzkyMTc1NTI3Ng==&mid=2247486780&idx=2&sn=668a16a30c78d5ce174599104a74cf4d
+8. AdaNav: Adaptive Reasoning with Uncertainty for Vision-Language Navigation
+论文：https://arxiv.org/pdf/2509.24387v1
+原文：https://nanhubrain.csdn.net/6a1d40ec10ee7a33f276cb6b.html
+代码：https://github.com/xinding-sys/AdaNav
+9. PROSPECT: Unified Streaming Vision-Language Navigation via Semantic–Spatial Fusion and Latent Predictive Representation
+论文：https://arxiv.org/abs/2603.03739
+原文：http://mp.weixin.qq.com/s?__biz=MzkwMTgxNjk5OA==&mid=2247513189&idx=1&sn=0bcb090fb6c5271d47d9e7db906d5bbf
+10. ReasonWalker: Reasoning Iterative Vision-and-Language Navigation With Implicit Instructions
+论文：https://ieeexplore.ieee.org/document/11655574
+原文：http://mp.weixin.qq.com/s?__biz=MzkwMTgxNjk5OA==&mid=2247519526&idx=1&sn=2b95c895652a6b9e8974665f5d32436c
+代码：https://github.com/WangXudongSIA/ReasonWalker
+项目主页：https://wangxudongsia.github.io/ReasonWalker-Web/
+11. HTNav: A Hybrid Navigation Framework with Tiered Structure for Urban Aerial Vision-and-Language Navigation
+论文：https://arxiv.org/abs/2604.08883
+原文：http://mp.weixin.qq.com/s?__biz=MzYzMjM4MTM1MQ==&mid=2247485778&idx=1&sn=e41b1cc9087a1be645fd672cfe56f3fc
+12. Large-Scale Model-Enhanced Vision-Language Navigation: Recent Advances, Practical Applications, and Future Challenges
+论文：https://www.preprints.org/frontend/manuscript/88e1f7155894cf44dbc989bed6a1b455/download_pub
+原文：http://mp.weixin.qq.com/s?__biz=MzkwOTQ0ODY1Nw==&mid=2247508271&idx=1&sn=76452612fa59b86ffb144367cde2cc48
+（注：部分公众号文章链接为搜索收录地址，打开前请确保登录微信或复制完整链接；论文链接以 arXiv / IEEE / 项目主页为准。）

@@ -1,0 +1,438 @@
+{
+  "schemaVersion": "1.0",
+  "state": "conditional_reference_only",
+  "frame": "body_reference_Unreal_axes_meters",
+  "sourceAssetEvidenceSha256": "97d204a6202dac2f7e798e08e2672a6a17922f2c04b6b6f99a6d2e440a9fd3e5",
+  "sourceFiles": [
+    {
+      "relativePath": "A_No_CNN 150K\\CityEnviron\\WindowsNoEditor\\CityEnviron\\Plugins\\AirSim\\Content\\Blueprints\\BP_FlyingPawn.uasset",
+      "bytes": 10608,
+      "sha256": "8fc8ae64478044693d97bcf77de1d03d3360dc51d6e3d3d813037ad969167828"
+    },
+    {
+      "relativePath": "A_No_CNN 150K\\CityEnviron\\WindowsNoEditor\\CityEnviron\\Plugins\\AirSim\\Content\\Blueprints\\BP_FlyingPawn.uexp",
+      "bytes": 7249,
+      "sha256": "acc98fdec1177548f5a6f843ae1f3130e9d450c5ef6c6a67897b71c37e5d788c"
+    },
+    {
+      "relativePath": "A_No_CNN 150K\\CityEnviron\\WindowsNoEditor\\CityEnviron\\Plugins\\AirSim\\Content\\Models\\QuadRotor1\\Quadrotor1.uasset",
+      "bytes": 2627,
+      "sha256": "6bf0c721e58755b7191cd462dde3fb05aafac14b6aa4bf8b9e12e6aaa98e7caf"
+    },
+    {
+      "relativePath": "A_No_CNN 150K\\CityEnviron\\WindowsNoEditor\\CityEnviron\\Plugins\\AirSim\\Content\\Models\\QuadRotor1\\Quadrotor1.uexp",
+      "bytes": 1226498,
+      "sha256": "f08cd4d215aa47e5c21c3a50e63dfc68fd899c42ee48428283e564cb2a102b47"
+    },
+    {
+      "relativePath": "A_No_CNN 150K\\CityEnviron\\WindowsNoEditor\\CityEnviron\\Plugins\\AirSim\\Content\\Models\\QuadRotor1\\Propeller.uasset",
+      "bytes": 2394,
+      "sha256": "50e16fb6469e3ab1dc3901f037c510564abe6699f053d042129af8b231da9375"
+    },
+    {
+      "relativePath": "A_No_CNN 150K\\CityEnviron\\WindowsNoEditor\\CityEnviron\\Plugins\\AirSim\\Content\\Models\\QuadRotor1\\Propeller.uexp",
+      "bytes": 216891,
+      "sha256": "883181988c5aab3c010ee378b43cd8b7504de7036e7239aa6cef224fb7a51235"
+    }
+  ],
+  "bindingBasis": "explicit_effective_parameter_reference",
+  "assumptions": [
+    "Caller-supplied effective transforms/axes are model parameters; runtime verification is external."
+  ],
+  "collisionHullReference": {
+    "aabbMeters": {
+      "min": [
+        -0.5026735687255859,
+        -0.5028471755981445,
+        -0.1916818618774414
+      ],
+      "max": [
+        0.5025000381469726,
+        0.5028471755981445,
+        0.12530989646911622
+      ]
+    },
+    "aabbCoverage": "fixed_body_attitude_with_continuous_rotor_sweep",
+    "fullYawRadiusMetersUpperBound": 0.613894877489921,
+    "fullAttitudeSphereRadiusMeters": 0.6148739257961294,
+    "xyRadiusIsUpperBound": true
+  },
+  "physicalBoundsReference": {
+    "aabbMeters": {
+      "min": [
+        -0.5026735687255859,
+        -0.5028471755981445,
+        -0.1916818618774414
+      ],
+      "max": [
+        0.5025000381469726,
+        0.5028471755981445,
+        0.12530989646911622
+      ]
+    },
+    "aabbCoverage": "fixed_body_attitude_with_continuous_rotor_sweep",
+    "fullYawRadiusMetersUpperBound": 0.6941626680458669,
+    "fullAttitudeSphereRadiusMeters": 0.7170407090636993,
+    "xyRadiusIsUpperBound": true
+  },
+  "components": [
+    {
+      "name": "BodyMesh_GEN_VARIABLE",
+      "kind": "body",
+      "transform": {
+        "translationMeters": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotationXYZW": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rotorAxisComponent": null,
+        "provenance": "runtime_GETALL_root_identity_in_body_reference; world_pose_excluded"
+      },
+      "collisionHullSweep": {
+        "aabbMeters": {
+          "min": [
+            -0.5026735687255859,
+            -0.5028471755981445,
+            -0.1916818618774414
+          ],
+          "max": [
+            0.5025000381469726,
+            0.5028471755981445,
+            0.12530989646911622
+          ]
+        },
+        "fullYawRadiusMetersUpperBound": 0.613894877489921,
+        "fullAttitudeSphereRadiusMeters": 0.6148739257961294,
+        "rotationCoverage": "fixed_component",
+        "xyRadiusIsUpperBound": true,
+        "method": "analytic_Rodrigues_coordinate_extrema; no_angle_sampling",
+        "pointCount": 32
+      },
+      "renderBoxSweep": {
+        "aabbMeters": {
+          "min": [
+            -0.49084709167480467,
+            -0.49084716796875,
+            -0.17968185424804686
+          ],
+          "max": [
+            0.49084709167480467,
+            0.49084716796875,
+            0.11330989837646484
+          ]
+        },
+        "fullYawRadiusMetersUpperBound": 0.6941626680458669,
+        "fullAttitudeSphereRadiusMeters": 0.7170407090636993,
+        "rotationCoverage": "fixed_component",
+        "xyRadiusIsUpperBound": true,
+        "method": "analytic_Rodrigues_coordinate_extrema; no_angle_sampling",
+        "pointCount": 8
+      }
+    },
+    {
+      "name": "Prop0_GEN_VARIABLE",
+      "kind": "rotor",
+      "transform": {
+        "translationMeters": [
+          0.25,
+          0.25,
+          0.0010000299999999998
+        ],
+        "rotationXYZW": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rotorAxisComponent": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "provenance": "runtime_GETALL_direct_body_attachment; uniform_root_scale; local_Z_full_360_sweep_makes_current_yaw_phase_irrelevant"
+      },
+      "collisionHullSweep": {
+        "aabbMeters": {
+          "min": [
+            0.07367046444491016,
+            0.07367046444491016,
+            -0.016613556187362672
+          ],
+          "max": [
+            0.42632953555508984,
+            0.42632953555508984,
+            0.03850003
+          ]
+        },
+        "fullYawRadiusMetersUpperBound": 0.5298829261483636,
+        "fullAttitudeSphereRadiusMeters": 0.530863428631652,
+        "rotationCoverage": "continuous_360_degrees",
+        "xyRadiusIsUpperBound": true,
+        "method": "analytic_Rodrigues_coordinate_extrema; no_angle_sampling",
+        "pointCount": 10
+      },
+      "renderBoxSweep": {
+        "aabbMeters": {
+          "min": [
+            0.04148630559851185,
+            0.04148630559851185,
+            -0.0053459012915802
+          ],
+          "max": [
+            0.45851369440148815,
+            0.45851369440148815,
+            0.0241088687966156
+          ]
+        },
+        "fullYawRadiusMetersUpperBound": 0.562067084994762,
+        "fullAttitudeSphereRadiusMeters": 0.5625839009331508,
+        "rotationCoverage": "continuous_360_degrees",
+        "xyRadiusIsUpperBound": true,
+        "method": "analytic_Rodrigues_coordinate_extrema; no_angle_sampling",
+        "pointCount": 8
+      }
+    },
+    {
+      "name": "Prop1_GEN_VARIABLE",
+      "kind": "rotor",
+      "transform": {
+        "translationMeters": [
+          -0.25,
+          -0.25,
+          0.00099993
+        ],
+        "rotationXYZW": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rotorAxisComponent": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "provenance": "runtime_GETALL_direct_body_attachment; uniform_root_scale; local_Z_full_360_sweep_makes_current_yaw_phase_irrelevant"
+      },
+      "collisionHullSweep": {
+        "aabbMeters": {
+          "min": [
+            -0.42632953555508984,
+            -0.42632953555508984,
+            -0.01661365618736267
+          ],
+          "max": [
+            -0.07367046444491016,
+            -0.07367046444491016,
+            0.03849993
+          ]
+        },
+        "fullYawRadiusMetersUpperBound": 0.5298829261483636,
+        "fullAttitudeSphereRadiusMeters": 0.5308634225566469,
+        "rotationCoverage": "continuous_360_degrees",
+        "xyRadiusIsUpperBound": true,
+        "method": "analytic_Rodrigues_coordinate_extrema; no_angle_sampling",
+        "pointCount": 10
+      },
+      "renderBoxSweep": {
+        "aabbMeters": {
+          "min": [
+            -0.45851369440148815,
+            -0.45851369440148815,
+            -0.0053460012915802005
+          ],
+          "max": [
+            -0.04148630559851185,
+            -0.04148630559851185,
+            0.0241087687966156
+          ]
+        },
+        "fullYawRadiusMetersUpperBound": 0.562067084994762,
+        "fullAttitudeSphereRadiusMeters": 0.5625838966477777,
+        "rotationCoverage": "continuous_360_degrees",
+        "xyRadiusIsUpperBound": true,
+        "method": "analytic_Rodrigues_coordinate_extrema; no_angle_sampling",
+        "pointCount": 8
+      }
+    },
+    {
+      "name": "Prop2_GEN_VARIABLE",
+      "kind": "rotor",
+      "transform": {
+        "translationMeters": [
+          0.25,
+          -0.25,
+          0.0010000299999999998
+        ],
+        "rotationXYZW": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rotorAxisComponent": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "provenance": "runtime_GETALL_direct_body_attachment; uniform_root_scale; local_Z_full_360_sweep_makes_current_yaw_phase_irrelevant"
+      },
+      "collisionHullSweep": {
+        "aabbMeters": {
+          "min": [
+            0.07367046444491016,
+            -0.42632953555508984,
+            -0.016613556187362672
+          ],
+          "max": [
+            0.42632953555508984,
+            -0.07367046444491016,
+            0.03850003
+          ]
+        },
+        "fullYawRadiusMetersUpperBound": 0.5298829261483636,
+        "fullAttitudeSphereRadiusMeters": 0.530863428631652,
+        "rotationCoverage": "continuous_360_degrees",
+        "xyRadiusIsUpperBound": true,
+        "method": "analytic_Rodrigues_coordinate_extrema; no_angle_sampling",
+        "pointCount": 10
+      },
+      "renderBoxSweep": {
+        "aabbMeters": {
+          "min": [
+            0.04148630559851185,
+            -0.45851369440148815,
+            -0.0053459012915802
+          ],
+          "max": [
+            0.45851369440148815,
+            -0.04148630559851185,
+            0.0241088687966156
+          ]
+        },
+        "fullYawRadiusMetersUpperBound": 0.562067084994762,
+        "fullAttitudeSphereRadiusMeters": 0.5625839009331508,
+        "rotationCoverage": "continuous_360_degrees",
+        "xyRadiusIsUpperBound": true,
+        "method": "analytic_Rodrigues_coordinate_extrema; no_angle_sampling",
+        "pointCount": 8
+      }
+    },
+    {
+      "name": "Prop3_GEN_VARIABLE",
+      "kind": "rotor",
+      "transform": {
+        "translationMeters": [
+          -0.25,
+          0.25,
+          0.00099993
+        ],
+        "rotationXYZW": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "rotorAxisComponent": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "provenance": "runtime_GETALL_direct_body_attachment; uniform_root_scale; local_Z_full_360_sweep_makes_current_yaw_phase_irrelevant"
+      },
+      "collisionHullSweep": {
+        "aabbMeters": {
+          "min": [
+            -0.42632953555508984,
+            0.07367046444491016,
+            -0.01661365618736267
+          ],
+          "max": [
+            -0.07367046444491016,
+            0.42632953555508984,
+            0.03849993
+          ]
+        },
+        "fullYawRadiusMetersUpperBound": 0.5298829261483636,
+        "fullAttitudeSphereRadiusMeters": 0.5308634225566469,
+        "rotationCoverage": "continuous_360_degrees",
+        "xyRadiusIsUpperBound": true,
+        "method": "analytic_Rodrigues_coordinate_extrema; no_angle_sampling",
+        "pointCount": 10
+      },
+      "renderBoxSweep": {
+        "aabbMeters": {
+          "min": [
+            -0.45851369440148815,
+            0.04148630559851185,
+            -0.0053460012915802005
+          ],
+          "max": [
+            -0.04148630559851185,
+            0.45851369440148815,
+            0.0241087687966156
+          ]
+        },
+        "fullYawRadiusMetersUpperBound": 0.562067084994762,
+        "fullAttitudeSphereRadiusMeters": 0.5625838966477777,
+        "rotationCoverage": "continuous_360_degrees",
+        "xyRadiusIsUpperBound": true,
+        "method": "analytic_Rodrigues_coordinate_extrema; no_angle_sampling",
+        "pointCount": 8
+      }
+    }
+  ],
+  "legacyRadiusComparison": {
+    "radiusMeters": 0.5,
+    "collisionHullConflict": true,
+    "physicalReferenceConflict": true,
+    "comparisonScope": "conditional_model_bounds_only; does_not_identify_effective_runtime_collision"
+  },
+  "rotationCoverage": {
+    "rotors": "continuous_360_degrees",
+    "bodyYaw": "cylinder_radius_upper_bound",
+    "bodyAttitude": "origin_centred_sphere; separate_from_yaw_cylinder"
+  },
+  "limitations": [
+    "Render box corners conservatively enclose asset render bounds; they are not measured physical vertices.",
+    "Serialized collision hulls do not prove which shapes or collision channels are active in the deployed Pawn.",
+    "Effective runtime transforms, rotor-axis/pivot bindings, additional components and binary/source correspondence remain unverified.",
+    "No localisation/safety margin, contact permission, free-space evidence or swept flight path is supplied."
+  ],
+  "runtimeComponentTransformsVerified": false,
+  "runtimeCollisionUsageVerified": false,
+  "executionEligible": false,
+  "acceptedAsCompletionEvidence": false,
+  "controlApplied": false
+}

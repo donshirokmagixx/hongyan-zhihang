@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0",
+  "id": "city_spawn_low_candidate_v1",
+  "label": "基地邻域低空候选区域（待审核）",
+  "sceneVersion": "city_environ_v1",
+  "mapVersion": "city_spawn_low_candidate_v1",
+  "frame": "airsim_ned",
+  "units": "meters",
+  "bounds": { "min": [-6, -6, -4], "max": [6, 6, 0.25] },
+  "freeVolumes": [],
+  "obstacleVolumes": [],
+  "noEntryVolumes": [],
+  "unknownVolumes": [],
+  "unlistedSpace": "unknown",
+  "envelope": { "bodyRadiusMeters": 0.5, "localizationXYMeters": 0.5, "localizationZMeters": 0.3, "safetyMeters": 0.25, "reviewState": "provisional" },
+  "review": { "state": "pending", "evidenceRefs": [] },
+  "homeCandidate": { "position": { "x": 0, "y": 0, "z": 1.6036219596862793 }, "state": "unregistered", "sourceMissionId": "mission-ca2e364f620e4ffaafd3f3bf3782dd53" },
+  "observationCandidates": [
+    { "id": "view-origin", "position": { "x": 0, "y": 0, "z": -1.5 }, "state": "unreviewed" },
+    { "id": "view-north", "position": { "x": 2, "y": 0, "z": -1.5 }, "state": "unreviewed" },
+    { "id": "view-east", "position": { "x": 0, "y": 2, "z": -1.5 }, "state": "unreviewed" }
+  ],
+  "provenance": { "kind": "candidate_only", "basis": "recorded spawn body estimate and declared local extent; not collision survey", "legacyMapNotImported": true },
+  "notes": [ "没有标记已核查自由空间；未列出的空间保持未知。", "机体尺寸和定位误差是待测假设，不构成安全保证。", "NED 的正 z 向下；本候选区域不包含已验证起飞走廊。", "基地及观察点尚未注册或放行。" ]
+}

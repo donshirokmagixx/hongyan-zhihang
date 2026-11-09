@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "1.0",
+  "confirmationSha256": "fe7a327b6cef3cacc823c108c6845992c802df99cd93627312bcfd16ea6c2709",
+  "recordedAt": "2026-11-07T17:14:08.483208+00:00",
+  "source": "User explicitly declared completed review in this conversation",
+  "userStatement": "你现在打开的是手机浏览器模式我根本看不全，而且这些图片我审核过了，除了第3张只要周围大楼的侧面照片之外其他都符合要求，这个审核环节直接过掉",
+  "displayOrderSource": "workspace_v2 embedded review-data, firstBatch rows in displayed order",
+  "mapping": [
+    {
+      "number": 1,
+      "rowId": "obs-095bbcec04f4499096c1d13603b10a4e",
+      "imageSha256": "09c2a759738f66fa5243513a73d1598c3b3e50f7969d20b823c4e66576de1242",
+      "role": "sample",
+      "width": 256,
+      "height": 144,
+      "overall": "meets_requirements"
+    },
+    {
+      "number": 2,
+      "rowId": "obs-2e364a14fcd2472d832b68e361beb248",
+      "imageSha256": "fd5b6bcf5eaac1b0c090bd55a885ab6d6301e3bff0400c92ea58a85935c7e2a4",
+      "role": "sample",
+      "width": 256,
+      "height": 144,
+      "overall": "meets_requirements"
+    },
+    {
+      "number": 3,
+      "rowId": "obs-53ff2eb7bc934b4db115c2d95d0cc651",
+      "imageSha256": "16e7ec45e52a6576b2e58b2a19681d912e24a009923daf55f2503549c44a5a58",
+      "role": "sample",
+      "width": 256,
+      "height": 144,
+      "overall": "insufficient"
+    },
+    {
+      "number": 4,
+      "rowId": "obs-6627c591c35a482ab02f47742b87257b",
+      "imageSha256": "cc7a1ae387666c8a2085b0da0f15c79962599cb6e52cac7887527e5cca286dd0",
+      "role": "reference",
+      "width": 256,
+      "height": 144,
+      "overall": "meets_requirements"
+    },
+    {
+      "number": 5,
+      "rowId": "obs-8120b4574be34eeb8e2f3c51757fcf60",
+      "imageSha256": "8e5ca694c1f93afedc27118695062053b6ba9aa8276602534daa8f92ff8775d0",
+      "role": "sample",
+      "width": 256,
+      "height": 144,
+      "overall": "meets_requirements"
+    },
+    {
+      "number": 6,
+      "rowId": "obs-9bfb0f0811d94fa5837ce17e9252c99f",
+      "imageSha256": "91a9348afd1b55e6e872c2b4c115e2a813898f2fafee7fb1fe2b8e1c393ab478",
+      "role": "reference",
+      "width": 256,
+      "height": 144,
+      "overall": "meets_requirements"
+    },
+    {
+      "number": 7,
+      "rowId": "obs-ed66816bbe7646bca4727f090d01d853",
+      "imageSha256": "5f015912d62cc41a07c2fd87ff541a9688c5e35432334e78b9a4ddc0a9a8a09f",
+      "role": "reference",
+      "width": 256,
+      "height": 144,
+      "overall": "meets_requirements"
+    }
+  ],
+  "roiScope": "Full-image verification coverage transcribed from accepted images; not a claim of manually drawn boxes",
+  "timeScope": "reviewedAt is the time of recording the current declaration; individual viewing times were not provided",
+  "thirdImageUnspecifiedConditions": "Identity and task-quality remain pending/unknown; target absence in frame does not imply blur or nonexistence",
+  "existingReviewFilesOverwritten": false,
+  "modelCalibrationApproved": false
+}

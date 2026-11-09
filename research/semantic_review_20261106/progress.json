@@ -1,0 +1,40 @@
+{
+  "dateAsiaShanghai": "2026-11-08",
+  "stage": "P2.1B",
+  "state": "review_workflow_complete_awaiting_independent_review_and_data",
+  "priorStage": "P2.1A preserved",
+  "confirmedThisTurn": "Required region: junction core, nearest marked crossing and adjacent curb structure clearly discernible",
+  "scope": "Local image review, assistant drafts, explicit human export and versioned offline import",
+  "boundaries": {
+    "newFlight": false,
+    "newCapture": false,
+    "onlineModel": false,
+    "training": false,
+    "runtimeEvidence": false
+  },
+  "resume": [
+    "Use workspace_v2 via 打开图像审核.cmd; do not re-run old flight or overwrite dataset_v1",
+    "Operator reviews initial query/insufficient images, exports explicit human package; criterion and original reference identity need no repeat confirmation",
+    "Import the new JSON via wrapper; compare source/hash/ROI/reasons and inspect unknowns; do not auto-merge sibling versions",
+    "Review spatial/template/near-neighbor grouping and obtain independent coverage before calibration and test",
+    "Only after trusted semantic production/adapter validation continue P2.2 constrained recovery"
+  ],
+  "startedDate": "2026-11-06",
+  "completedAt": "2026-11-07T16:48:54.093412+00:00",
+  "checks": {
+    "eachInterpreter": 57,
+    "browser": 27,
+    "localFile": 6,
+    "preservation": true
+  },
+  "actualHumanApprovals": 0,
+  "overallP21": "in_progress_not_calibrated",
+  "evidence": [
+    "validation_20261108/closeout.json",
+    "validation_20261108/checks.json",
+    "validation_20261108/browser_acceptance.json",
+    "validation_20261108/local_file_checks.json",
+    "validation_20261108/workflow_checks.json",
+    "validation_20261108/browser_import_checks.json"
+  ]
+}

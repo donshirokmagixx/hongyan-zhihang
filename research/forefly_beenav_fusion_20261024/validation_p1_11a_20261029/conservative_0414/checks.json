@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "prior_full_787_and_native_314",
+      "passed": true
+    },
+    {
+      "name": "only_two_reviewed_constant_and_test_changes",
+      "passed": true,
+      "changed": [
+        "autms_runtime/flight_adapter.py",
+        "tests/test_horizontal_trial.py"
+      ]
+    },
+    {
+      "name": "horizontal_311",
+      "passed": true
+    },
+    {
+      "name": "horizontal_native",
+      "passed": true
+    },
+    {
+      "name": "native_compile",
+      "passed": true
+    }
+  ]
+}

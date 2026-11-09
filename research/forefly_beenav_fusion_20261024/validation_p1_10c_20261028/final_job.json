@@ -1,0 +1,122 @@
+{
+  "schemaVersion": "1.0",
+  "jobId": "collision-15cf20ddafba4d26b3c31f67960d2994",
+  "spec": {
+    "jobId": "collision-15cf20ddafba4d26b3c31f67960d2994",
+    "sceneProcessIdentity": {
+      "pid": 28788,
+      "creationTicks": "134376252555314495",
+      "executable": "E:\\AUTMS\\A_No_CNN 150K\\CityEnviron\\WindowsNoEditor\\CityEnviron\\Binaries\\Win64\\CityEnviron.exe"
+    },
+    "actorPath": "/Game/Main_CityEnvironment.Main_CityEnvironment:PersistentLevel.SimpleFlight",
+    "request": {
+      "schemaVersion": "1.0",
+      "frame": "airsim_global_ned",
+      "centerGlobalNed": {
+        "x": 0.0625,
+        "y": 0.0625,
+        "z": 0.08399629592895508
+      },
+      "sizeMeters": {
+        "x": 6,
+        "y": 6,
+        "z": 6
+      },
+      "resolutionMeters": 0.125,
+      "frameRegistration": {
+        "state": "verified",
+        "method": "paired_vehicle_actor_pose",
+        "reasons": [],
+        "actorName": "SimpleFlight",
+        "vehicleName": "SimpleFlight",
+        "sameActorConfirmed": true,
+        "stationaryVerified": true,
+        "globalBodyPose": {
+          "pose": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.4836270635405526e-08,
+            "z": 1.750132441520691
+          },
+          "orientation": {
+            "w": 0.9063065390255154,
+            "x": -1.5114100047111193e-07,
+            "y": 3.2412044747566676e-07,
+            "z": 0.42262093809874596
+          }
+        },
+        "vehicleBodyPose": {
+          "pose": {
+            "x": -4.5895575340182404e-08,
+            "y": -5.4836270635405526e-08,
+            "z": 1.6036361455917358
+          },
+          "orientation": {
+            "w": 0.9063065390255154,
+            "x": -1.5114100047111193e-07,
+            "y": 3.2412044747566676e-07,
+            "z": 0.42262093809874596
+          }
+        },
+        "evidenceRefs": [
+          "registration.json"
+        ],
+        "localQueriesEligible": true,
+        "executionEligible": false,
+        "scope": "stationary paired-frame transform only; not home, calibration or collision clearance"
+      },
+      "requestedBoundsGlobalNed": {
+        "min": [
+          -3.0,
+          -3.0,
+          -2.853503704071045
+        ],
+        "max": [
+          3.0,
+          3.0,
+          3.146496295928955
+        ]
+      },
+      "boundsVehicleLocalNed": {
+        "min": [
+          -3.0,
+          -3.0,
+          -3.0
+        ],
+        "max": [
+          3.0,
+          3.0,
+          3.0
+        ]
+      },
+      "collectionProfile": "ground_contact_v1",
+      "centerSelection": "paired_vehicle_actor_offset",
+      "parametersFrozenBeforeRpc": true,
+      "registrationFinalizedAfterCapture": true
+    },
+    "outputFolder": "E:\\AUTMS\\research\\mainline_20261020\\runtime_data\\collision_probes\\collision-15cf20ddafba4d26b3c31f67960d2994",
+    "originalPause": false,
+    "originalCollision": true
+  },
+  "state": "succeeded",
+  "quarantined": false,
+  "reason": null,
+  "simulationStateWrites": 4,
+  "voxelRequests": 3,
+  "pauseMayHaveChanged": true,
+  "collisionMayHaveChanged": true,
+  "restorationVerified": true,
+  "recoveryOnly": false,
+  "origin": {
+    "x": -4.5895575340182404e-08,
+    "y": -5.4836270635405526e-08,
+    "z": 1.6036361455917358
+  },
+  "lastIntent": {
+    "operation": "is_paused",
+    "args": []
+  },
+  "updatedAt": "2026-10-28T12:19:01.965472+00:00",
+  "active": false,
+  "flightControlApplied": false,
+  "scope": "state_mutating_simulator_collision_attribution_only"
+}
