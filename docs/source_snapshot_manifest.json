@@ -2366,8 +2366,8 @@
     },
     {
       "path": "docs/PROJECT_PLAN.md",
-      "bytes": 17854,
-      "sha256": "5d2c1539310c678204b8f81c59198547509fdc110afdf329fea0d5514474fdb1",
+      "bytes": 18018,
+      "sha256": "dd1980bba17231a484cdb18a14785187edc0e2cf83758176042dd9e3227e1d5a",
       "original_sha256": "776b976ec6e4a9c9eab3e9ff9ef71dbce2e7a0cdd69b92593d6cdf2cb9e1997f"
     },
     {
@@ -2382,8 +2382,8 @@
     },
     {
       "path": "docs/memory/ENVIRONMENT.md",
-      "bytes": 5396,
-      "sha256": "449769c7f27f195d4bf7489b45feb6df0af5d4328b950829e15576b1bf0e7245",
+      "bytes": 5502,
+      "sha256": "72e90b20a514ba4c086d68e8427e064a7140871cf1384c9022629c1cd8125331",
       "original_sha256": "b10ea9d91cc5296deb374651079de79075e513dc2803321e4fe32efe31f58c4c"
     },
     {
@@ -2393,14 +2393,14 @@
     },
     {
       "path": "docs/memory/NEXT_STEPS.md",
-      "bytes": 6890,
-      "sha256": "ce5894b4d410eca6a798ff6f3ca680547c55439a4e9457096409f7e9d41a87af",
+      "bytes": 7031,
+      "sha256": "0b021c10e7ac4d9423b4bfadd33ab79a50fe9e1a04e495ac590dfe1a1937fa4c",
       "original_sha256": "41e5ff2284ac493387612be96968fa1a4d270aa6b9cfa7063184326853320a44"
     },
     {
       "path": "docs/memory/PROGRESS.md",
-      "bytes": 14844,
-      "sha256": "b1dda8bf964d502cc696ad547cdb9ae1a56ad2a0e2817c72b2e2309a29e64da7",
+      "bytes": 15121,
+      "sha256": "e6f97005046277eeff3198a35622aba0e02da22e436d4e47e0a207abf069ce2b",
       "original_sha256": "07a2d526f9aaff0bfd9a9c1496581db8dce5bdbc562d2bc72fef079219278106"
     },
     {
@@ -9091,5 +9091,6 @@
       "history": "retained in operational workspace; source files exported without nested .git"
     }
   ],
-  "curated_files_note": "Root README, ignore rules, third-party notice and resource/import manifests were added during source curation; AGENTS and progress documents explicitly describe the separate source workspace."
+  "curated_files_note": "Root README, ignore rules, third-party notice and resource/import manifests were added during source curation; AGENTS and progress documents explicitly describe the separate source workspace.",
+  "verification_note": "445 key source/configuration files tracked; no nested gitlink; original runtime remains separate."
 }

@@ -14,12 +14,12 @@
     "note": "Build generator was tested with external old-demo assets absent; original generated source snapshot then restored for import fidelity."
   },
   "credential_scan": {
-    "text_files": 1779,
+    "text_files": 1783,
     "findings": 0,
     "scope": "credential prefixes, literal assignments, embedded URL passwords; no values printed"
   },
   "runtime_flight": "not run; original workspace untouched",
-  "upload": "waiting for GitHub CLI browser authorization",
+  "upload": "initial source push completed; documentation closeout commit follows",
   "manifest_entries": 1812,
   "curated_changed_original_files": [
     "AGENTS.md",
@@ -27,5 +27,21 @@
     "docs/memory/ENVIRONMENT.md",
     "docs/memory/NEXT_STEPS.md",
     "docs/memory/PROGRESS.md"
-  ]
+  ],
+  "repository_url": "https://github.com/donshirokmagixx/hongyan-zhihang",
+  "is_private": true,
+  "branch": "main",
+  "initial_source_commit": "d499852f0cfdc5d5300919c8b1a3f75a01f3355b",
+  "initial_remote_head_matches": true,
+  "critical_files_tracked": 445,
+  "nested_gitlinks": 0,
+  "document_checks": {
+    "files": 10,
+    "local_links": 123,
+    "missing": 0
+  },
+  "legacy_whitespace": {
+    "status": "existing whitespace found in imported source; preserved without mass formatting",
+    "git_config": "core.autocrlf=false; source byte hashes retained"
+  }
 }

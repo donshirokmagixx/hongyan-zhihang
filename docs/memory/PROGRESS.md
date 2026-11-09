@@ -5,7 +5,7 @@
 ## 源码纳管与文档清理
 
 - **已完成 / 已核实（2026-11-09，用户授权删除）**：三份被替代稿已迁移独有内容、修复引用并删除。原字节备份与独立 Git 提交 `cb330cfdaa675790f23370adb4c84553e02c4e4d` 位于 `E:\AUTMS-backups\document_cleanup_20261109`；3份备份及 Git blob 的 SHA-256 匹配，7份关联文档74个本地链接通过。[清理记录](../PROJECT_PLAN.md#8-文档与-git-承接)
-- **已核实 / 准备推送（2026-11-09）**：白名单源码已整理到 `E:\AUTMS-source` 并初始化独立 main 仓库，原运行目录、服务和嵌套仓库未切换。包括必要研究配置、前端父 POI、A*/RL 定制依赖；环境、凭据、运行数据库及大型资源外置。新目录 Python 编译检查、39项证据测试、22项语义审核测试、前端 build 与 test:p0 通过；凭据模式扫描未发现命中。GitHub 目标为 `donshirokmagixx/hongyan-zhihang` 私有仓库，本机 gh 浏览器授权已完成且登录账号已核对，尚待创建私有仓库并推送。导出与扫描报告在 `E:\AUTMS-backups\source_export_20261109`；本批未验完整仿真。
+- **已完成 / 已核实（2026-11-09）**：白名单源码已整理到 `E:\AUTMS-source` 并初始化独立 main 仓库，原运行目录、服务和嵌套仓库未切换。包括必要研究配置、前端父 POI、A*/RL 定制依赖；环境、凭据、运行数据库及大型资源外置。新目录 Python 编译检查、39项证据测试、22项语义审核测试、前端 build 与 test:p0 通过；凭据模式扫描未发现命中。GitHub 目标为 `donshirokmagixx/hongyan-zhihang` 私有仓库，本机 gh 浏览器授权已完成，私有仓库 https://github.com/donshirokmagixx/hongyan-zhihang 已创建并推送 main；初始源码提交 d499852f0cfdc5d5300919c8b1a3f75a01f3355b 的远程 HEAD 与本地一致，isPrivate=true 已核对。另复核445份关键源码/配置均被跟踪且无gitlink；10份关联文档123个本地链接通过。导出与扫描报告在 `E:\AUTMS-backups\source_export_20261109`；本批未验完整仿真。
 
 ## AUTMS 主线
 

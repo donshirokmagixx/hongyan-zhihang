@@ -153,7 +153,7 @@ Windows 首版按此前方案使用 Electron 复用现有前端/BFF，运行环�
 
 本文作为本轮方案整理入口，保留历史确认与原始证据。新的算法建议未获进一步讨论前，不修改原主线执行权限或已验收结果。
 
-已确认的源码纳管安排已于 2026-11-09 开始落实：白名单源码已整理至 `E:\AUTMS-source` 并初始化独立 Git main 仓库；原 `E:\AUTMS` 保留运行资源和历史仓库，完整演示运行环境未切换。必要的研究配置、前端父目录 POI 清单和定制 A*/RL 依赖保留；密钥、运行数据库、控制锁、虚拟环境、模型及大型场景外置。新目录已通过 Python 定向检查及前端 build/test:p0；完整仿真尚未迁移验收。目标为 `donshirokmagixx/hongyan-zhihang` 私有仓库，本机 gh 浏览器登录已完成且账号已核对，尚待创建私有仓库及推送。
+已确认的源码纳管安排已于 2026-11-09 开始落实：白名单源码已整理至 `E:\AUTMS-source` 并初始化独立 Git main 仓库；原 `E:\AUTMS` 保留运行资源和历史仓库，完整演示运行环境未切换。必要的研究配置、前端父目录 POI 清单和定制 A*/RL 依赖保留；密钥、运行数据库、控制锁、虚拟环境、模型及大型场景外置。新目录已通过 Python 定向检查及前端 build/test:p0；完整仿真尚未迁移验收。目标为 `donshirokmagixx/hongyan-zhihang` 私有仓库，本机 gh 浏览器登录已完成且账号已核对，私有仓库已创建并推送 main，isPrivate=true 与初始提交远程HEAD均已核对。源仓库地址：https://github.com/donshirokmagixx/hongyan-zhihang。
 
 2026-11-09 用户进一步明确授权助手删除以下三份旧稿；已先保存原字节及 SHA-256 清单到本机 `E:\AUTMS-backups\document_cleanup_20261109`，并建立独立 Git 备份。此备份目录与原运行目录分开，不作为上传源码的组成部分。
 

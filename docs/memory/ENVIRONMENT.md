@@ -4,7 +4,7 @@
 
 ## 2026-11-09 源码与运行目录
 
-`E:\AUTMS` 仍为现有运行及历史工件目录；新增 `E:\AUTMS-source` 是独立 Git 源码快照，main 分支，拟上传至 `donshirokmagixx/hongyan-zhihang` 私有库。新目录不包含场景、模型、虚拟环境、运行数据库或控制锁，完整 AirSim 链路尚未迁移验收；启动前先配置外部资源与解释器并核对旧服务释放。不要将新目录当作已可直接控制旧 AirSim 的部署。本机安装 Git 2.53.0、gh 2.86.0、Node 24.13.1、npm 11.8.0；gh 浏览器授权已完成，登录为 donshirokmagixx，尚待创建私有仓库及推送，连接器登录不等同于 CLI 登录。导出清单及来源在新目录 `docs/source_snapshot_manifest.json`、`docs/external_resources.json`、`THIRD_PARTY_NOTICES.md`。
+`E:\AUTMS` 仍为现有运行及历史工件目录；新增 `E:\AUTMS-source` 是独立 Git 源码快照，main 分支，已上传至 `donshirokmagixx/hongyan-zhihang` 私有库（isPrivate=true，main远程与本地已核对）。新目录不包含场景、模型、虚拟环境、运行数据库或控制锁，完整 AirSim 链路尚未迁移验收；启动前先配置外部资源与解释器并核对旧服务释放。不要将新目录当作已可直接控制旧 AirSim 的部署。本机安装 Git 2.53.0、gh 2.86.0、Node 24.13.1、npm 11.8.0；gh 浏览器授权、私有建仓和首次推送均已完成，登录为 donshirokmagixx，连接器登录不等同于 CLI 登录。导出清单及来源在新目录 `docs/source_snapshot_manifest.json`、`docs/external_resources.json`、`THIRD_PARTY_NOTICES.md`。
 
 ## 原运行目录的启动方式
 
