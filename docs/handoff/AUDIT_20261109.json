@@ -1,0 +1,103 @@
+{
+  "date_client": "2026-11-09",
+  "timezone": "America/New_York",
+  "baseline_commit": "a773f919cbd88554d3bd2d425a6dfbb135d90b0e",
+  "scope": "Documentation, current source inspection, project chat user/assistant messages, local metadata and original artifacts; not new flight or algorithm validation",
+  "workspaces": {
+    "source": "E:\\AUTMS-source",
+    "original_runtime": "E:\\AUTMS",
+    "private_repository": "https://github.com/donshirokmagixx/hongyan-zhihang"
+  },
+  "code_comparison": {
+    "files": 1549,
+    "different": [],
+    "note": "Snapshot comparison before documentation edits; no runtime source changed"
+  },
+  "environment_observed": {
+    "default_python": "3.11.9",
+    "native_python": "3.8.20",
+    "perception_python": "3.11.9",
+    "ram_gib": 15.73,
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "gpu_memory_mib": 8151,
+    "checked_ports": [
+      5174,
+      5175,
+      5180,
+      5181,
+      5182,
+      8790,
+      41451
+    ],
+    "listening_on_checked_ports": []
+  },
+  "p21c": {
+    "progress_state": "group_audit_and_development_diagnostics_in_progress",
+    "raw_orb_comparisons": 12,
+    "risk_groups": 13,
+    "reference_linked_frames": 8,
+    "historical_checks_per_interpreter": 94,
+    "historical_actual_report_checks": 11,
+    "closeout_exists_in_source": false,
+    "closeout_exists_in_original": false,
+    "formal_calibration_completed": false
+  },
+  "ui_evidence": {
+    "source_inspection": true,
+    "fresh_browser_session": false,
+    "screenshots": "Historical 2026-10-25 desktop/narrow captures only; no current visual or performance claim"
+  },
+  "not_run": [
+    "service_start",
+    "AirSim",
+    "flight",
+    "image_capture",
+    "online_LLM",
+    "model_training",
+    "runtime_regression_reexecution"
+  ],
+  "validation": {
+    "documents": 18,
+    "local_links_checked": 493,
+    "missing_local_links": [],
+    "runtime_logic_unchanged": true,
+    "handoff_lines": 1620,
+    "credential_pattern_scan": {
+      "text_files": 1793,
+      "findings": 0
+    },
+    "handoff_sha256": "e17e2cc0ac05e03a5d69efc93cf4e9e31ea2ab29fba54c31999fcbeb26edd9d1"
+  },
+  "chapters": [
+    {
+      "path": "docs/handoff/01_PROJECT_MASTER_PLAN.md",
+      "lines": 263,
+      "bytes": 23382,
+      "sha256": "41de8f66713140b608dcd55804937f536d15ab08280b8eeb3f2cb42f7e16faca"
+    },
+    {
+      "path": "docs/handoff/02_BACKEND_AND_RUNTIME.md",
+      "lines": 318,
+      "bytes": 32977,
+      "sha256": "9af2dd86d7d05256810dfc85e31a7386e76caf879d6bd782bb552a4a41214f74"
+    },
+    {
+      "path": "docs/handoff/03_FRONTEND_UX_AND_REFACTOR.md",
+      "lines": 288,
+      "bytes": 32720,
+      "sha256": "35967826fdc54703560511361a36a44bc2d2f9341f7496efc2019e02dc707555"
+    },
+    {
+      "path": "docs/handoff/04_RESEARCH_REFERENCES_AND_LABS.md",
+      "lines": 477,
+      "bytes": 50398,
+      "sha256": "e0652db01407f5fab1bd640ed21082d7fe094e340e675b057e3a9acd3984a9b7"
+    },
+    {
+      "path": "docs/handoff/05_WORKSPACES_ROADMAP_AND_AGENT_RUNBOOK.md",
+      "lines": 235,
+      "bytes": 20396,
+      "sha256": "b1f8e7b3c0bc1d6cd8ffe2561bc366ba1288b7394d3298371d0df354e601d090"
+    }
+  ]
+}

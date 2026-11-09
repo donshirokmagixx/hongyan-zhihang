@@ -6,6 +6,10 @@
 
 `E:\AUTMS` 仍为现有运行及历史工件目录；新增 `E:\AUTMS-source` 是独立 Git 源码快照，main 分支，已上传至 `donshirokmagixx/hongyan-zhihang` 私有库（isPrivate=true，main远程与本地已核对）。新目录不包含场景、模型、虚拟环境、运行数据库或控制锁，完整 AirSim 链路尚未迁移验收；启动前先配置外部资源与解释器并核对旧服务释放。不要将新目录当作已可直接控制旧 AirSim 的部署。本机安装 Git 2.53.0、gh 2.86.0、Node 24.13.1、npm 11.8.0；gh 浏览器授权、私有建仓和首次推送均已完成，登录为 donshirokmagixx，连接器登录不等同于 CLI 登录。导出清单及来源在新目录 `docs/source_snapshot_manifest.json`、`docs/external_resources.json`、`THIRD_PARTY_NOTICES.md`。
 
+## 2026-11-09本次只读现场
+
+本轮核查默认Python3.11.9、原AirSim解释器3.8.20、原感知环境3.11.9、RAM15.73GiB和RTX5060Laptop8151MiB；所查5174/5175/5180/5181/5182/8790/41451端口当时未见监听。本轮不启动服务，仅记录采样；下次运行仍需新鲜身份检查。源码和运行迁移细则见[接手手册](../handoff/05_WORKSPACES_ROADMAP_AND_AGENT_RUNBOOK.md)。
+
 ## 原运行目录的启动方式
 
 | 模式 | 启动入口 | 默认地址和依赖 |

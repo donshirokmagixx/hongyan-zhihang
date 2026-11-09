@@ -4,7 +4,8 @@
 
 | 问题 | 处理与验证 |
 | --- | --- |
-| P2.1现有图像不等于可校准数据 | 74帧仅3参考身份曾确认，222项新充分性条件待审，14个run组的空间/模板独立性未审定。12份早期深度缺原哈希，9份metadata有事件补充字段差异，均保留来源，不补写旧记录；校准保持阻塞。[数据缺口](../../research/semantic_verification_20261106/首批审核入口与数据缺口.md) |
+| P2.1现有图像不等于可校准数据 | 七图人审已有19项批准（18支持/1违反，203项未知）；P2.1C将14采集分量合为13风险组、参考关联8帧，空间/模板独立性仍未审定，不能据此冻结正式测试。12份早期深度缺原哈希，9份metadata有事件补充字段差异，均保留来源，不补写旧记录；校准保持阻塞。[数据缺口](../../research/semantic_verification_20261106/首批审核入口与数据缺口.md) |
+| P2.1C阶段说明引用的最终closeout缺失 | 2026-11-09核查原/source均无validation/closeout.json，progress仍in_progress；分组/ORB和相关检查已有工件，最终保全不能只凭说明追认。先核原始基线再收尾，不重做已完成匹配。[阶段说明](../../research/semantic_diagnostics_20261108/P2.1C_分组隔离与离线基线.md) |
 | P1.12 首次固定观察因 `reviewed_source_expired` 中断 | 归档 `interrupted_scene_ended`。采集未确认，原生接地与 API 释放均无证据。热修要求采集路线准入时审核来源至少剩 45 秒，并做双解释器定向补测。后一次运行结果分开记录。 [验证进度](../../research/forefly_beenav_fusion_20261024/validation_p1_12_20261031/progress.json) |
 | P1.12 后一次运动已结束但任务未核对（已解决，2026-11-06） | 核对精确 run、原生接地/释放、worker 代际已退出、锁空闲和账本后，经现有入口结算为 `reconciled`，标记解除；重复核对不改字节、事件或成本，未重发启动。原生/采集工件保持，语义仍未知。[25 项核对](../../research/forefly_beenav_fusion_20261024/validation_p1_12_20261106/reconciliation_checks.json) · [历史标记原件](../../research/forefly_beenav_fusion_20261024/validation_p1_12_20261106/marker_before.json) |
 | 源码、手册和历史进度可能写着不同版本 | 2026-11-06 P2.0源码0.4.17，手册首节已补当前范围，后续保留各历史版本。判断部署需查健康接口的实际版本及实例；当前记录查看与完整仿真分开。 [版本声明](../../autms_runtime/__init__.py) · [运行时手册](../../autms_runtime/README.md) |

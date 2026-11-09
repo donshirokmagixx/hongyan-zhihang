@@ -3,7 +3,7 @@
 ## 新会话先恢复上下文
 
 1. 以本文件所在目录为 AUTMS 源码工作区根。本目录已建立独立 Git main 仓库，第三方源码以保留来源说明的普通文件纳管。原 `E:\AUTMS` 仍保留现有运行环境、资源及历史嵌套仓库；新源码目录的完整仿真尚未迁移验收。在 Codex 中从所需工作区根打开项目；若客户端未自动加载本文件，显式读取它再继续。
-2. 每次新会话先读 [记忆索引](docs/memory/README.md)、[项目背景](docs/memory/PROJECT.md)、[当前进度](docs/memory/PROGRESS.md)、[下一步](docs/memory/NEXT_STEPS.md)。恢复时辨明任务属于 AUTMS 主线、旧演示、FPV Lab 或 TrustRace Lab。
+2. 每次新会话先读 [记忆索引](docs/memory/README.md)、[项目背景](docs/memory/PROJECT.md)、[当前进度](docs/memory/PROGRESS.md)、[下一步](docs/memory/NEXT_STEPS.md)。恢复时辨明任务属于 AUTMS 主线、旧演示、FPV Lab 或 TrustRace Lab。全面技术交接再读 [最终交接索引](docs/handoff/README.md)；可将 [完整合订本](docs/PROJECT_HANDOFF_COMPLETE.md) 交给其他模型。
 3. 按任务补读 [架构](docs/memory/ARCHITECTURE.md)、[环境](docs/memory/ENVIRONMENT.md)、[决策](docs/memory/DECISIONS.md)、[问题](docs/memory/ISSUES.md) 对应章节。按索引查原始记录或阶段日志，只打开与当前问题有关的文件。恢复架构或技术交接时读架构页。
 4. 实施前核对目标路径、适用的局部指令、当前代码与配置。关于运行状态，核对对应环境、运行身份及原始工件。代码和匹配范围内的实际测试或运行证据优先于旧摘要。历史 PID、任务状态和测试结论只适用于当时的环境与对象。
 
